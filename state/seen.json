@@ -1,7 +1,7 @@
 {
  "companies": {
   "https://adobe.wd5.myworkdayjobs.com/external_experienced": {
-   "fails": 1,
+   "fails": 2,
    "seen": {
     "/job/Bangalore/Enterprise-Architect--Martech-_R172042": "2026-12-03",
     "/job/Bangalore/Enterprise-Architect_R169928": "2026-12-03",
@@ -87,14 +87,13 @@
    "started": "2026-12-03"
   },
   "https://airproducts.wd5.myworkdayjobs.com/AP0001": {
-   "fails": 2
+   "fails": 3
   },
   "https://alfalaval.wd3.myworkdayjobs.com/Alfa_Laval_jobs": {
-   "fails": 2
+   "fails": 3
   },
   "https://apply.careers.microsoft.com/careers": {
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "fails": 1,
    "seen": {
     "1970393556933528": "2026-12-03",
     "1970393556958098": "2026-12-03",
@@ -162,13 +161,13 @@
    "started": "2026-12-03"
   },
   "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays": {
-   "fails": 2
+   "fails": 3
   },
   "https://bpinternational.wd3.myworkdayjobs.com/bpCareers": {
-   "fails": 2
+   "fails": 3
   },
   "https://broadcom.wd1.myworkdayjobs.com/External_Career": {
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "/job/ARE-Dubai-Business-Central-Tower/Senior-Technical-Adoption-Manager_R027613": "2026-12-03",
     "/job/AUS-Sydney--Pitt-St/Commercial-Account-Executive--Australia--NSW--Remote-_R027387-1": "2026-12-03",
@@ -254,7 +253,7 @@
    "started": "2026-12-03"
   },
   "https://cadence.wd1.myworkdayjobs.com/External_Careers": {
-   "fails": 2
+   "fails": 3
   },
   "https://careers.amd.com/careers-home/jobs": {
    "fails": 0,
@@ -298,9 +297,11 @@
     "107150": "2026-12-03",
     "87860": "2026-12-03",
     "88488": "2026-12-03",
+    "91102": "2026-12-03",
     "91962": "2026-12-03",
     "92539": "2026-12-03",
     "92552": "2026-12-03",
+    "92941": "2026-12-03",
     "93699": "2026-12-03",
     "93811": "2026-12-03",
     "97101": "2026-12-03",
@@ -1282,6 +1283,7 @@
     "https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Bangalore-KA-560001/1454469733/": "2026-12-03",
     "https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Bangalore-KA-560001/1454471433/": "2026-12-03",
     "https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Bangalore-KA-560001/1454472833/": "2026-12-03",
+    "https://careers.ey.com/ey/job/Bengaluru-DE-NCLC-Power-Platform-Develop-GDSN02-KA-560016/1454104633/": "2026-12-03",
     "https://careers.ey.com/ey/job/Bengaluru-FSRC-R-AND-CT-RCT-PYTHON-AI-MANAGER-KA-560016/1454078133/": "2026-12-03",
     "https://careers.ey.com/ey/job/Bengaluru-Project-Consultant-PAS-WKFA-National-CNS-PC-WORKFORCE-ADVISORY-Bangalore-KA-560001/1444548333/": "2026-12-03",
     "https://careers.ey.com/ey/job/Bengaluru-Project-Consultant-PAS-WKFA-National-CNS-PC-WORKFORCE-ADVISORY-Bangalore-KA-560001/1444556933/": "2026-12-03",
@@ -1391,6 +1393,7 @@
     "162686": "2026-12-03",
     "162702": "2026-12-03",
     "162713": "2026-12-03",
+    "162740": "2026-12-03",
     "162746": "2026-12-03",
     "162751": "2026-12-03",
     "162754": "2026-12-03",
@@ -1517,6 +1520,8 @@
     "352397": "2026-12-03",
     "352399": "2026-12-03",
     "352401": "2026-12-03",
+    "352402": "2026-12-03",
+    "352403": "2026-12-03",
     "352404": "2026-12-03",
     "352406": "2026-12-03",
     "352408": "2026-12-03",
@@ -1541,7 +1546,9 @@
     "352476": "2026-12-03",
     "352492": "2026-12-03",
     "352498": "2026-12-03",
-    "352512": "2026-12-03"
+    "352512": "2026-12-03",
+    "352565": "2026-12-03",
+    "352581": "2026-12-03"
    },
    "started": "2026-12-03"
   },
@@ -1622,14 +1629,17 @@
    "seen": {
     "113407": "2026-12-03",
     "123804": "2026-12-03",
+    "125657": "2026-12-03",
     "127299": "2026-12-03",
     "128864": "2026-12-03",
     "128920": "2026-12-03",
+    "129139": "2026-12-03",
     "134195": "2026-12-03",
     "135920": "2026-12-03",
     "136682": "2026-12-03",
     "138012": "2026-12-03",
     "138140": "2026-12-03",
+    "138659": "2026-12-03",
     "139499": "2026-12-03",
     "140048": "2026-12-03",
     "140366": "2026-12-03",
@@ -1649,16 +1659,19 @@
     "149493": "2026-12-03",
     "149497": "2026-12-03",
     "149971": "2026-12-03",
+    "150069": "2026-12-03",
     "150073": "2026-12-03",
     "150075": "2026-12-03",
     "150728": "2026-12-03",
     "150758": "2026-12-03",
+    "151415": "2026-12-03",
     "151611": "2026-12-03",
     "151907": "2026-12-03",
     "152013": "2026-12-03",
     "152271": "2026-12-03",
     "152734": "2026-12-03",
     "152758": "2026-12-03",
+    "152802": "2026-12-03",
     "152828": "2026-12-03",
     "153029": "2026-12-03",
     "153096": "2026-12-03",
@@ -1671,7 +1684,10 @@
     "154323": "2026-12-03",
     "154362": "2026-12-03",
     "154383": "2026-12-03",
-    "154390": "2026-12-03"
+    "154388": "2026-12-03",
+    "154390": "2026-12-03",
+    "154412": "2026-12-03",
+    "154418": "2026-12-03"
    },
    "started": "2026-12-03"
   },
@@ -2683,7 +2699,14 @@
     "744000165052577": "2026-12-03",
     "744000165052769": "2026-12-03",
     "744000165053179": "2026-12-03",
-    "744000165053439": "2026-12-03"
+    "744000165053439": "2026-12-03",
+    "744000165056788": "2026-12-03",
+    "744000165057039": "2026-12-03",
+    "744000165059190": "2026-12-03",
+    "744000165059800": "2026-12-03",
+    "744000165065419": "2026-12-03",
+    "744000165066730": "2026-12-03",
+    "744000165068149": "2026-12-03"
    },
    "started": "2026-12-03"
   },
@@ -3363,7 +3386,10 @@
     "744000165030050": "2026-12-03",
     "744000165033776": "2026-12-03",
     "744000165042612": "2026-12-03",
-    "744000165046369": "2026-12-03"
+    "744000165046369": "2026-12-03",
+    "744000165056188": "2026-12-03",
+    "744000165057839": "2026-12-03",
+    "744000165062274": "2026-12-03"
    },
    "started": "2026-12-03"
   },
@@ -3515,10 +3541,10 @@
    "started": "2026-12-03"
   },
   "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers": {
-   "fails": 2
+   "fails": 3
   },
   "https://citi.wd5.myworkdayjobs.com/2": {
-   "fails": 2
+   "fails": 3
   },
   "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs": {
    "fails": 0,
@@ -3581,6 +3607,7 @@
     "83489": "2026-12-03",
     "83530": "2026-12-03",
     "83547": "2026-12-03",
+    "83600": "2026-12-03",
     "83695": "2026-12-03",
     "83719": "2026-12-03",
     "83755": "2026-12-03",
@@ -3628,7 +3655,7 @@
    "started": "2026-12-03"
   },
   "https://equifax.wd5.myworkdayjobs.com/External": {
-   "fails": 2
+   "fails": 3
   },
   "https://explore.jobs.netflix.net/careers": {
    "fails": 0,
@@ -3698,7 +3725,7 @@
    "started": "2026-12-03"
   },
   "https://fis.wd5.myworkdayjobs.com/SearchJobs": {
-   "fails": 2
+   "fails": 3
   },
   "https://higher.gs.com/results": {
    "fails": 0,
@@ -3804,12 +3831,13 @@
     "190387_GS_NOTICE_OF_FILING_LCA": "2026-12-03",
     "190410_GS_EARLY_CAREER": "2026-12-03",
     "190425_GS_EARLY_CAREER": "2026-12-03",
-    "190453_GS_NOTICE_OF_FILING_LCA": "2026-12-03"
+    "190453_GS_NOTICE_OF_FILING_LCA": "2026-12-03",
+    "190456_GS_NOTICE_OF_FILING_LCA": "2026-12-03"
    },
    "started": "2026-12-03"
   },
   "https://intel.wd1.myworkdayjobs.com/External": {
-   "fails": 1,
+   "fails": 2,
    "seen": {
     "/job/Canada-Toronto/GPU-Validation-Engineer_JR0287993": "2026-12-03",
     "/job/Canada-Toronto/Marketing-Campaign-Specialist--Global-Consumer-and-Gaming_JR0288371": "2026-12-03",
@@ -3901,6 +3929,8 @@
     "6852954": "2026-12-03",
     "7107054": "2026-12-03",
     "7230257": "2026-12-03",
+    "7417293": "2026-12-03",
+    "7417294": "2026-12-03",
     "7453190": "2026-12-03",
     "7525479": "2026-12-03",
     "7528577": "2026-12-03",
@@ -4665,6 +4695,7 @@
     "5481255008": "2026-12-03",
     "5481263008": "2026-12-03",
     "5484909008": "2026-12-03",
+    "5484997008": "2026-12-03",
     "5485420008": "2026-12-03",
     "5485453008": "2026-12-03",
     "5486347008": "2026-12-03",
@@ -5058,6 +5089,7 @@
     "8414434": "2026-12-03",
     "8414502": "2026-12-03",
     "8416965": "2026-12-03",
+    "8417709": "2026-12-03",
     "8418089": "2026-12-03",
     "8418996": "2026-12-03",
     "8419878": "2026-12-03",
@@ -5519,8 +5551,12 @@
     "8380192": "2026-12-03",
     "8381085": "2026-12-03",
     "8381086": "2026-12-03",
+    "8381092": "2026-12-03",
+    "8381093": "2026-12-03",
     "8386724": "2026-12-03",
     "8386725": "2026-12-03",
+    "8386762": "2026-12-03",
+    "8386763": "2026-12-03",
     "8393442": "2026-12-03",
     "8394046": "2026-12-03",
     "8404838": "2026-12-03",
@@ -8942,7 +8978,14 @@
     "744000165037209": "2026-12-03",
     "744000165044668": "2026-12-03",
     "744000165048999": "2026-12-03",
-    "744000165049089": "2026-12-03"
+    "744000165049089": "2026-12-03",
+    "744000165054498": "2026-12-03",
+    "744000165055150": "2026-12-03",
+    "744000165055289": "2026-12-03",
+    "744000165055729": "2026-12-03",
+    "744000165057766": "2026-12-03",
+    "744000165059194": "2026-12-03",
+    "744000165062931": "2026-12-03"
    },
    "started": "2026-12-03"
   },
@@ -8972,6 +9015,7 @@
     "303384": "2026-12-03",
     "303402": "2026-12-03",
     "303536": "2026-12-03",
+    "303569": "2026-12-03",
     "303705": "2026-12-03",
     "303831": "2026-12-03",
     "304024": "2026-12-03",
@@ -9014,6 +9058,7 @@
     "305176": "2026-12-03",
     "305180": "2026-12-03",
     "305193": "2026-12-03",
+    "305215": "2026-12-03",
     "305241": "2026-12-03",
     "305245": "2026-12-03",
     "305335": "2026-12-03",
@@ -9115,6 +9160,7 @@
    "seen": {
     "210623214": "2026-12-03",
     "210716618": "2026-12-03",
+    "210742431": "2026-12-03",
     "210747513": "2026-12-03",
     "210749931": "2026-12-03",
     "210756298": "2026-12-03",
@@ -9133,6 +9179,8 @@
     "210776209": "2026-12-03",
     "210777623": "2026-12-03",
     "210780012": "2026-12-03",
+    "210780051": "2026-12-03",
+    "210781161": "2026-12-03",
     "210781312": "2026-12-03",
     "210781313": "2026-12-03",
     "210782285": "2026-12-03",
@@ -9140,6 +9188,7 @@
     "210783399": "2026-12-03",
     "210783747": "2026-12-03",
     "210784360": "2026-12-03",
+    "210784443": "2026-12-03",
     "210786029": "2026-12-03",
     "210786214": "2026-12-03",
     "210788682": "2026-12-03",
@@ -9155,8 +9204,10 @@
     "210794842": "2026-12-03",
     "210796184": "2026-12-03",
     "210801175": "2026-12-03",
+    "210801777": "2026-12-03",
     "210802823": "2026-12-03",
     "210802868": "2026-12-03",
+    "210803339": "2026-12-03",
     "210803403": "2026-12-03",
     "210803745": "2026-12-03",
     "210804432": "2026-12-03",
@@ -9167,17 +9218,23 @@
     "210807361": "2026-12-03",
     "210807978": "2026-12-03",
     "210808280": "2026-12-03",
+    "210808631": "2026-12-03",
     "210808787": "2026-12-03",
     "210809559": "2026-12-03",
+    "210810004": "2026-12-03",
     "210810230": "2026-12-03",
     "210810330": "2026-12-03",
     "210810465": "2026-12-03",
     "210810667": "2026-12-03",
+    "210810850": "2026-12-03",
     "210811338": "2026-12-03",
+    "210811577": "2026-12-03",
     "210811693": "2026-12-03",
     "210811826": "2026-12-03",
     "210811930": "2026-12-03",
     "210811996": "2026-12-03",
+    "210812025": "2026-12-03",
+    "210812161": "2026-12-03",
     "210812172": "2026-12-03",
     "210812256": "2026-12-03",
     "210812313": "2026-12-03",
@@ -9195,14 +9252,17 @@
     "210812849": "2026-12-03",
     "210812877": "2026-12-03",
     "210812890": "2026-12-03",
+    "210812926": "2026-12-03",
     "210812970": "2026-12-03",
     "210813108": "2026-12-03",
     "210813117": "2026-12-03",
     "210813121": "2026-12-03",
     "210813250": "2026-12-03",
     "210813254": "2026-12-03",
+    "210813346": "2026-12-03",
     "210813385": "2026-12-03",
     "210813411": "2026-12-03",
+    "210813437": "2026-12-03",
     "210813474": "2026-12-03",
     "210813478": "2026-12-03",
     "210813510": "2026-12-03",
@@ -9215,18 +9275,19 @@
     "210813870": "2026-12-03",
     "210813878": "2026-12-03",
     "210813879": "2026-12-03",
-    "210813899": "2026-12-03"
+    "210813899": "2026-12-03",
+    "210813945": "2026-12-03"
    },
    "started": "2026-12-03"
   },
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": {
-   "fails": 2
+   "fails": 3
   },
   "https://micron.wd1.myworkdayjobs.com/External": {
-   "fails": 2
+   "fails": 3
   },
   "https://ms.wd5.myworkdayjobs.com/External": {
-   "fails": 0,
+   "fails": 1,
    "seen": {
     "/job/1-New-York-Plaza/VP--Department-Manager--Client-Onboarding_PT-JR046231-2": "2026-12-03",
     "/job/750-Seventh-Ave--NY/Engineering-Lead---Equities-Derivatives-Technology---Executive-Director_PT-JR037125": "2026-12-03",
@@ -9398,10 +9459,10 @@
    "started": "2026-12-03"
   },
   "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers": {
-   "fails": 2
+   "fails": 3
   },
   "https://philips.wd3.myworkdayjobs.com/jobs-and-careers": {
-   "fails": 2
+   "fails": 3
   },
   "https://quant.dolatcapital.com/careers/": {
    "fails": 0,
@@ -9411,10 +9472,10 @@
    "started": "2026-12-03"
   },
   "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation": {
-   "fails": 2
+   "fails": 3
   },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site": {
-   "fails": 1,
+   "fails": 2,
    "seen": {
     "/job/Brazil---Sao-Paulo/Account-Executive---Small-Business_JR369397": "2026-12-03",
     "/job/Brazil---Sao-Paulo/Territory-Account-Executive_JR368965": "2026-12-03",
@@ -9500,7 +9561,7 @@
    "started": "2026-12-03"
   },
   "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs": {
-   "fails": 2
+   "fails": 3
   },
   "https://www.amazon.jobs/en/": {
    "fails": 0,
@@ -9706,6 +9767,9 @@
     "10619942": "2026-12-03",
     "10619951": "2026-12-03",
     "10619966": "2026-12-03",
+    "10619972": "2026-12-03",
+    "10619977": "2026-12-03",
+    "10619979": "2026-12-03",
     "SF260126689": "2026-12-03"
    },
    "started": "2026-12-03"
@@ -9717,11 +9781,18 @@
     "102582975979233990": "2026-12-03",
     "103658023473291974": "2026-12-03",
     "103757254397698758": "2026-12-03",
+    "104358412380185286": "2026-12-03",
     "106941165193831110": "2026-12-03",
+    "108237489402979014": "2026-12-03",
     "109373559792378566": "2026-12-03",
+    "110638822798041798": "2026-12-03",
+    "111131404007285446": "2026-12-03",
+    "111483247728173766": "2026-12-03",
     "111668240559547078": "2026-12-03",
+    "111835091449062086": "2026-12-03",
     "111848560466502342": "2026-12-03",
     "112051970117640902": "2026-12-03",
+    "112482703797822150": "2026-12-03",
     "113497827908166342": "2026-12-03",
     "113837577001149126": "2026-12-03",
     "115104214396347078": "2026-12-03",
@@ -9733,16 +9804,24 @@
     "120592976442204870": "2026-12-03",
     "121600026014032582": "2026-12-03",
     "121807421394821830": "2026-12-03",
+    "121845045308334790": "2026-12-03",
     "125958593185751750": "2026-12-03",
+    "126486083889177286": "2026-12-03",
     "126555112603558598": "2026-12-03",
+    "126626821377532614": "2026-12-03",
     "126688394028688070": "2026-12-03",
     "126738155687551686": "2026-12-03",
     "128145521813398214": "2026-12-03",
+    "128318969772679878": "2026-12-03",
     "128799456354017990": "2026-12-03",
+    "131890183539696326": "2026-12-03",
+    "132326689655923398": "2026-12-03",
     "132626031696585414": "2026-12-03",
     "133171114586055366": "2026-12-03",
+    "133508664655782598": "2026-12-03",
     "133555943655776966": "2026-12-03",
     "134112296539431622": "2026-12-03",
+    "135707687911334598": "2026-12-03",
     "136089218446172870": "2026-12-03",
     "136669348268778182": "2026-12-03",
     "137903412632003270": "2026-12-03",
@@ -9755,21 +9834,29 @@
     "74032782174495430": "2026-12-03",
     "74349441523294918": "2026-12-03",
     "74993755337171654": "2026-12-03",
+    "75046531895304902": "2026-12-03",
     "75103981377856198": "2026-12-03",
     "75979192633565894": "2026-12-03",
     "76000973486465734": "2026-12-03",
+    "76087769406808774": "2026-12-03",
     "77263422214808262": "2026-12-03",
     "77542423290356422": "2026-12-03",
+    "79342323825025734": "2026-12-03",
     "79690869011030726": "2026-12-03",
     "80647444127195846": "2026-12-03",
+    "80661737778356934": "2026-12-03",
     "81045742214357702": "2026-12-03",
+    "82069112661910214": "2026-12-03",
+    "82332995452576454": "2026-12-03",
     "86046321097482950": "2026-12-03",
     "86155997382353606": "2026-12-03",
+    "86854187265991366": "2026-12-03",
     "87094155678753478": "2026-12-03",
     "88871791102960326": "2026-12-03",
     "89243426033148614": "2026-12-03",
     "89470200306377414": "2026-12-03",
     "90272568916746950": "2026-12-03",
+    "90598024358568646": "2026-12-03",
     "90710174544601798": "2026-12-03",
     "91689014771229382": "2026-12-03",
     "92463070957183686": "2026-12-03",
@@ -9792,8 +9879,10 @@
   "https://www.ibm.com/careers/search": {
    "fails": 0,
    "seen": {
+    "https://careers.ibm.com/careers/JobDetail?jobId=129774": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=132392": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=133332": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=133876": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=134500": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=137127": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=137372": "2026-12-03",
@@ -9803,6 +9892,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=138585": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=139160": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=139774": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140405": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=140417": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=140525": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=140580": "2026-12-03",
@@ -9810,6 +9900,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=140851": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=140953": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=141078": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=141277": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=141499": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=141505": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=141552": "2026-12-03",
@@ -9817,8 +9908,14 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=142109": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=142115": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=142178": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=142324": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=142326": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=142351": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=142367": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=142549": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=142598": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=142645": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=142646": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=142717": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=142719": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=142733": "2026-12-03",
@@ -9839,14 +9936,21 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=143092": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=143285": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=143332": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=143430": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=143432": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=143558": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=143678": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144071": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144218": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144630": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144775": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=144810": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=145235": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=145738": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=145741": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=146091": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=146098": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=146137": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=146235": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=146364": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=146366": "2026-12-03",
@@ -9855,6 +9959,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=146398": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=146495": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=146717": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=146719": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=146750": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=146772": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=146775": "2026-12-03",
@@ -9866,6 +9971,11 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=147149": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=147163": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=147247": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=147298": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=147382": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=147385": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=147390": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=147391": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=147425": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=147434": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=147437": "2026-12-03",
@@ -9878,6 +9988,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=147582": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=147598": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=147604": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=147605": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=147612": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=147615": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=147618": "2026-12-03",
@@ -9891,7 +10002,8 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=147671": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=147737": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=147804": "2026-12-03",
-    "https://careers.ibm.com/careers/JobDetail?jobId=147870": "2026-12-03"
+    "https://careers.ibm.com/careers/JobDetail?jobId=147870": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=147872": "2026-12-03"
    },
    "started": "2026-12-03"
   }
@@ -9904,5 +10016,5 @@
   ],
   "locations": []
  },
- "tg_offset": 127012674
+ "tg_offset": 127012678
 }
