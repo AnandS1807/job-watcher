@@ -1,0 +1,905 @@
+"""Job watcher: checks company career pages and sends a Telegram alert when a
+matching job appears.
+
+    python watcher.py                  normal run (what GitHub Actions does)
+    python watcher.py --check          test companies.xlsx: what was found per company, no alerts
+    python watcher.py --dry-run        full run, prints alerts instead of sending, saves nothing
+    python watcher.py --telegram-setup find your Telegram chat id (needs TELEGRAM_BOT_TOKEN)
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import re
+import sys
+import threading
+import time
+from concurrent.futures import ThreadPoolExecutor
+from dataclasses import dataclass
+from datetime import date, timedelta
+from html import escape
+from pathlib import Path
+from urllib.parse import unquote, urljoin, urlparse
+
+import requests
+from bs4 import BeautifulSoup
+from openpyxl import load_workbook
+
+ROOT = Path(__file__).resolve().parent
+EXCEL = ROOT / "companies.xlsx"
+STATE_FILE = ROOT / "state" / "seen.json"
+
+TIMEOUT = 25
+WORKERS = 12
+FAIL_WARN_AFTER = 6  # consecutive failed runs before a Telegram warning (~1 hour at 10 min)
+FORGET_AFTER_DAYS = 90  # drop remembered jobs not listed for this long
+MAX_JOBS_PER_ALERT = 15
+
+SESSION = requests.Session()
+SESSION.headers.update(
+    {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+        "(KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+        "Accept-Language": "en-US,en;q=0.9",
+    }
+)
+
+
+# --------------------------------------------------------------------------- data
+
+
+@dataclass
+class Company:
+    name: str
+    url: str
+    keywords: list[str]
+    locations: list[str]
+    exclude: list[str]
+
+
+@dataclass
+class Job:
+    id: str
+    title: str
+    location: str
+    url: str
+    fresh: bool = True  # False when the site says it was posted long ago
+
+
+def _split(value: object) -> list[str]:
+    if value is None:
+        return []
+    return [p.strip().lower() for p in re.split(r"[,;\n]", str(value)) if p.strip()]
+
+
+def read_companies(path: Path = EXCEL) -> list[Company]:
+    if not path.exists():
+        sys.exit(f"Missing {path.name}. Put your company list there (see README).")
+    ws = load_workbook(path, read_only=True, data_only=True).worksheets[0]
+    rows = list(ws.iter_rows(values_only=True))
+    if not rows:
+        sys.exit(f"{path.name} is empty.")
+
+    header = [str(h or "").strip().lower() for h in rows[0]]
+
+    def col(*names: str) -> int | None:
+        for i, h in enumerate(header):
+            if any(n in h for n in names):
+                return i
+        return None
+
+    c_name = col("company", "name")
+    c_url = col("url", "career", "website", "link")
+    c_kw = col("keyword", "title", "role")
+    c_loc = col("location", "city", "country")
+    c_ex = col("exclude", "skip", "ignore")
+    if c_name is None or c_url is None:
+        sys.exit(f"{path.name}: the first row needs a 'Company' column and a 'Career URL' column.")
+
+    def cell(row: tuple, i: int | None) -> object:
+        return row[i] if i is not None and i < len(row) else None
+
+    out: list[Company] = []
+    for row in rows[1:]:
+        name = str(cell(row, c_name) or "").strip()
+        url = str(cell(row, c_url) or "").strip()
+        if not url:
+            continue
+        if not url.lower().startswith(("http://", "https://")):
+            url = "https://" + url
+        out.append(
+            Company(
+                name=name or urlparse(url).netloc,
+                url=url,
+                keywords=_split(cell(row, c_kw)),
+                locations=_split(cell(row, c_loc)),
+                exclude=_split(cell(row, c_ex)),
+            )
+        )
+    return out
+
+
+def _first_hit(words: list[str], text: str) -> str | None:
+    """Words match at the start of a word: 'engineer' matches 'Engineering', 'ai' doesn't match 'maintain'."""
+    text = text.lower()
+    for w in words:
+        if re.search(r"(?<![a-z0-9])" + re.escape(w), text):
+            return w
+    return None
+
+
+def matched_keyword(c: Company, job: Job, prefs: dict | None = None) -> str | None:
+    """The keyword this job matches, or None. Your Telegram settings (prefs) apply to every
+    company; a company's own Keywords/Locations cells in the Excel override them for that row."""
+    prefs = prefs or {}
+    keywords = c.keywords or prefs.get("keywords", [])
+    locations = c.locations or prefs.get("locations", [])
+    if _first_hit(c.exclude + prefs.get("exclude", []), job.title):
+        return None
+    hit = _first_hit(keywords, job.title)
+    if not hit:
+        return None
+    if locations and job.location and not _first_hit(locations, job.location):  # unknown location never blocks
+        return None
+    return hit
+
+
+def matches(c: Company, job: Job, prefs: dict | None = None) -> bool:
+    return matched_keyword(c, job, prefs) is not None
+
+
+# --------------------------------------------------------------------------- ATS detection
+
+# Most company career pages are powered by an applicant-tracking system (ATS) that
+# has a public JSON feed. Using the feed is faster and far more reliable than
+# scraping the page, and it works even when the page is built with JavaScript.
+_ATS = [
+    ("greenhouse", re.compile(r"(?:boards|job-boards)(?:\.eu)?\.greenhouse\.io/(?:embed/job_board(?:/js)?\?for=)?([a-z0-9_-]+)", re.I)),
+    ("lever", re.compile(r"jobs\.(eu\.)?lever\.co/([a-z0-9_.-]+)", re.I)),
+    ("ashby", re.compile(r"jobs\.ashbyhq\.com/([a-z0-9_.%-]+)", re.I)),
+    ("workday", re.compile(r"([a-z0-9-]+)\.(wd\d+)\.myworkdayjobs\.com/(?:[a-z]{2}-[a-z]{2}/)?([a-z0-9_-]+)", re.I)),
+    ("smartrecruiters", re.compile(r"(?:careers|jobs)\.smartrecruiters\.com/([a-z0-9_-]+)", re.I)),
+    ("workable", re.compile(r"apply\.workable\.com/([a-z0-9_-]+)", re.I)),
+    ("recruitee", re.compile(r"([a-z0-9-]+)\.recruitee\.com", re.I)),
+]
+_NOT_A_SLUG = {"embed", "api", "v1", "www", "app", "wday", "js", "static", "assets", "careers", "jobs"}
+
+
+def detect_ats(text: str) -> tuple[str, tuple[str, ...]] | None:
+    for kind, rx in _ATS:
+        for m in rx.finditer(text):
+            groups = tuple(g or "" for g in m.groups())
+            if groups[-1].lower() in _NOT_A_SLUG:
+                continue
+            return kind, groups
+    return None
+
+
+def _get_json(url: str, **kw):
+    r = SESSION.get(url, timeout=TIMEOUT, **kw)
+    r.raise_for_status()
+    return r.json()
+
+
+def _post_json(url: str, payload: dict):
+    for wait in (5, 15, 0):
+        r = SESSION.post(url, json=payload, timeout=TIMEOUT, headers={"Accept": "application/json"})
+        if r.status_code != 429 or not wait:
+            break
+        time.sleep(wait)  # rate-limited: back off and retry
+    r.raise_for_status()
+    return r.json()
+
+
+def _place(*parts: object) -> str:
+    return ", ".join(str(p) for p in parts if p)
+
+
+def fetch_greenhouse(board: str) -> list[Job]:
+    data = _get_json(f"https://boards-api.greenhouse.io/v1/boards/{board}/jobs")
+    return [
+        Job(str(j["id"]), j["title"], (j.get("location") or {}).get("name", ""), j["absolute_url"])
+        for j in data.get("jobs", [])
+    ]
+
+
+def fetch_lever(eu: str, slug: str) -> list[Job]:
+    host = "api.eu.lever.co" if eu else "api.lever.co"
+    data = _get_json(f"https://{host}/v0/postings/{slug}", params={"mode": "json"})
+    return [
+        Job(j["id"], j["text"], (j.get("categories") or {}).get("location", "") or "", j["hostedUrl"])
+        for j in data
+    ]
+
+
+def fetch_ashby(slug: str) -> list[Job]:
+    data = _get_json(f"https://api.ashbyhq.com/posting-api/job-board/{unquote(slug)}")
+    return [
+        Job(j["id"], j["title"], j.get("location", "") or "", j.get("jobUrl", ""))
+        for j in data.get("jobs", [])
+        if j.get("isListed", True)
+    ]
+
+
+def _workday_fresh(posted: str) -> bool:
+    p = posted.lower()
+    if not p or "today" in p or "yesterday" in p:
+        return True
+    m = re.search(r"(\d+)\+?\s*days? ago", p)
+    return bool(m) and int(m.group(1)) <= 3 and "+" not in p
+
+
+_WORKDAY_LOCK = threading.BoundedSemaphore(3)  # at most 3 Workday requests at once
+
+
+def fetch_workday(tenant: str, wd: str, site: str, keywords: list[str]) -> list[Job]:
+    host = f"{tenant}.{wd}.myworkdayjobs.com"
+    api = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
+    jobs: dict[str, Job] = {}
+    # Big Workday sites list thousands of jobs; searching your keywords keeps it fast.
+    searches = keywords or [""]
+    max_pages = 2 if keywords else 4
+    for text in searches:
+        for page in range(max_pages):
+            with _WORKDAY_LOCK:  # Workday rate-limits bursts (HTTP 429): few at a time, spaced
+                time.sleep(0.5)
+                data = _post_json(api, {"appliedFacets": {}, "limit": 20, "offset": page * 20, "searchText": text})
+            posts = data.get("jobPostings", [])
+            for p in posts:
+                path = p.get("externalPath")
+                if path and path not in jobs:
+                    jobs[path] = Job(
+                        path,
+                        p.get("title", ""),
+                        p.get("locationsText", ""),
+                        f"https://{host}/{site}{path}",
+                        fresh=_workday_fresh(p.get("postedOn", "")),
+                    )
+            if len(posts) < 20:
+                break
+    return list(jobs.values())
+
+
+def fetch_smartrecruiters(slug: str) -> list[Job]:
+    jobs: list[Job] = []
+    for page in range(10):
+        data = _get_json(
+            f"https://api.smartrecruiters.com/v1/companies/{slug}/postings",
+            params={"limit": 100, "offset": page * 100},
+        )
+        for j in data.get("content", []):
+            loc = j.get("location") or {}
+            where = "Remote" if loc.get("remote") else _place(loc.get("city"), loc.get("country"))
+            jobs.append(Job(str(j["id"]), j["name"], where, f"https://jobs.smartrecruiters.com/{slug}/{j['id']}"))
+        if (page + 1) * 100 >= data.get("totalFound", 0):
+            break
+    return jobs
+
+
+def fetch_workable(slug: str) -> list[Job]:
+    jobs: list[Job] = []
+    payload: dict = {"query": "", "location": [], "department": [], "worktype": [], "remote": []}
+    for _ in range(10):
+        data = _post_json(f"https://apply.workable.com/api/v3/accounts/{slug}/jobs", payload)
+        for j in data.get("results", []):
+            loc = j.get("location") or {}
+            where = "Remote" if j.get("remote") else _place(loc.get("city"), loc.get("country"))
+            jobs.append(Job(j["shortcode"], j["title"], where, f"https://apply.workable.com/{slug}/j/{j['shortcode']}/"))
+        if not data.get("nextPage"):
+            break
+        payload["token"] = data["nextPage"]
+    return jobs
+
+
+def fetch_recruitee(sub: str) -> list[Job]:
+    data = _get_json(f"https://{sub}.recruitee.com/api/offers/")
+    return [
+        Job(str(j["id"]), j["title"], j.get("location", "") or "", j.get("careers_url", ""))
+        for j in data.get("offers", [])
+    ]
+
+
+# --------------------------------------------------------------------------- big-company portals
+# Each of these was checked against the live site on 2026-12-03, and each lists newest jobs
+# first, so reading the first few pages is enough to catch new postings.
+
+
+def fetch_eightfold(host: str, domain: str) -> list[Job]:
+    """Eightfold (Microsoft, Qualcomm, Netflix, ...). Two API generations exist."""
+    jobs: list[Job] = []
+    r = SESSION.get(f"https://{host}/api/pcsx/search", params={"domain": domain, "query": "", "location": "", "start": 0, "sort_by": "timestamp"}, timeout=TIMEOUT)
+    if r.ok:
+        for start in range(0, 60, 10):
+            if start:
+                r = SESSION.get(f"https://{host}/api/pcsx/search", params={"domain": domain, "query": "", "location": "", "start": start, "sort_by": "timestamp"}, timeout=TIMEOUT)
+                r.raise_for_status()
+            for p in r.json()["data"]["positions"]:
+                jobs.append(Job(str(p["id"]), p["name"], "; ".join(p.get("locations") or []), f"https://{host}{p.get('positionUrl') or '/careers/job/' + str(p['id'])}"))
+        return jobs
+    alt = domain.split(".")[-2] + ".com"  # e.g. explore.jobs.netflix.net serves domain netflix.com
+    if alt != domain and not SESSION.get(f"https://{host}/api/apply/v2/jobs", params={"domain": domain, "num": 1}, timeout=TIMEOUT).ok:
+        domain = alt
+    for start in range(0, 60, 10):
+        data = _get_json(f"https://{host}/api/apply/v2/jobs", params={"domain": domain, "start": start, "num": 10, "sort_by": "timestamp"})
+        for p in data.get("positions", []):
+            jobs.append(Job(str(p["id"]), p["name"], p.get("location", ""), p.get("canonicalPositionUrl") or f"https://{host}/careers/job/{p['id']}"))
+    return jobs
+
+
+def fetch_oracle(host: str, site: str) -> list[Job]:
+    """Oracle Recruiting Cloud (Oracle, JPMorgan, Texas Instruments, Honeywell, Uber, ...)."""
+    jobs: list[Job] = []
+    for offset in range(0, 100, 25):
+        data = _get_json(
+            f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions",
+            params={"onlyData": "true", "expand": "requisitionList.secondaryLocations",
+                    "finder": f"findReqs;siteNumber={site},facetsList=NONE,limit=25,offset={offset},sortBy=POSTING_DATES_DESC"},
+        )
+        for q in (data.get("items") or [{}])[0].get("requisitionList", []):
+            jobs.append(Job(str(q["Id"]), q["Title"], q.get("PrimaryLocation", ""), f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{q['Id']}"))
+    return jobs
+
+
+def fetch_jibe(origin: str, jobs_page: str) -> list[Job]:
+    """iCIMS Jibe career sites (AMD, ZS, Schneider Electric, ...)."""
+    jobs: list[Job] = []
+    for page in range(1, 6):
+        data = _get_json(f"{origin}/api/jobs", params={"page": page, "sortBy": "posted_date", "descending": "true", "internal": "false"})
+        for j in data.get("jobs", []):
+            d = j["data"]
+            jobs.append(Job(str(d.get("req_id") or d["slug"]), d["title"], d.get("full_location", ""), f"{jobs_page.rstrip('/')}/{d['slug']}"))
+    return jobs
+
+
+def fetch_amazon() -> list[Job]:
+    jobs: list[Job] = []
+    for offset in (0, 100):
+        data = _get_json("https://www.amazon.jobs/en/search.json", params={"offset": offset, "result_limit": 100, "sort": "recent"})
+        for j in data.get("jobs", []):
+            jobs.append(Job(str(j["id_icims"]), j["title"], j.get("normalized_location") or j.get("location", ""), "https://www.amazon.jobs" + j["job_path"]))
+    return jobs
+
+
+def fetch_successfactors(search_url: str) -> list[Job]:
+    """SAP SuccessFactors career sites (EY, ExxonMobil, ...): a server-rendered results table."""
+    base = search_url.split("?")[0]
+    jobs: list[Job] = []
+    for start in (0, 25):
+        r = SESSION.get(base, params={"q": "", "sortColumn": "referencedate", "sortDirection": "desc", "startrow": start}, timeout=TIMEOUT)
+        r.raise_for_status()
+        for row in BeautifulSoup(r.text, "html.parser").select("tr.data-row"):
+            a, loc = row.select_one("a.jobTitle-link"), row.select_one("span.jobLocation")
+            if a:
+                href = urljoin(base, a["href"])
+                jobs.append(Job(href, a.get_text(strip=True), loc.get_text(" ", strip=True) if loc else "", href))
+    return jobs
+
+
+def fetch_phenom(origin: str, ref: str, locale: str, country: str, page_id: str) -> list[Job]:
+    """Phenom career sites (BCG, ...). Its sort parameter is ignored, so read everything."""
+    jobs: list[Job] = []
+    lang = locale.split("_")[0]
+    for start in range(0, 3000, 100):
+        body = {"lang": locale, "deviceType": "desktop", "country": country, "pageName": "search-results", "ddoKey": "refineSearch",
+                "sortBy": "Most recent", "subsearch": "", "from": start, "jobs": True, "counts": False, "all_fields": [], "size": 100,
+                "clearAll": False, "jdsource": "facets", "isSliderEnable": False, "pageId": page_id, "siteType": "external",
+                "keywords": "", "global": True, "selected_fields": {}, "refNum": ref}
+        data = _post_json(f"{origin}/widgets", body)["refineSearch"]
+        batch = data["data"]["jobs"]
+        for x in batch:
+            jobs.append(Job(str(x.get("jobSeqNo") or x["jobId"]), x["title"], x.get("location", ""), f"{origin}/{country}/{lang}/job/{x['jobId']}"))
+        if not batch or start + 100 >= data.get("totalHits", 0):
+            break
+    return jobs
+
+
+def fetch_google() -> list[Job]:
+    jobs: list[Job] = []
+    for page in (1, 2, 3):
+        r = SESSION.get("https://www.google.com/about/careers/applications/jobs/results", params={"sort_by": "date", "page": page}, timeout=TIMEOUT)
+        r.raise_for_status()
+        m = re.search(r"AF_initDataCallback\(\{key: 'ds:1'.*?data:(\[.*?\]), sideChannel", r.text, re.S)
+        if not m:
+            raise RuntimeError("Google careers page layout changed")
+        for x in json.loads(m.group(1))[0] or []:
+            where = "; ".join(loc[0] for loc in (x[9] or []) if loc)
+            jobs.append(Job(x[0], x[1], where, f"https://www.google.com/about/careers/applications/jobs/results/{x[0]}"))
+    return jobs
+
+
+def fetch_apple() -> list[Job]:
+    jobs: list[Job] = []
+    for page in (1, 2, 3):
+        r = SESSION.get("https://jobs.apple.com/en-us/search", params={"sort": "newest", "page": page}, timeout=TIMEOUT)
+        r.raise_for_status()
+        m = re.search(r'window\.__staticRouterHydrationData\s*=\s*JSON\.parse\("(.*?)"\);', r.text, re.S)
+        if not m:
+            raise RuntimeError("Apple jobs page layout changed")
+        for x in json.loads(json.loads(f'"{m.group(1)}"'))["loaderData"]["search"]["searchResults"]:
+            where = "; ".join(loc.get("name", "") for loc in x.get("locations") or [])
+            jobs.append(Job(x["positionId"], x["postingTitle"], where,
+                            f"https://jobs.apple.com/en-us/details/{x['positionId']}/{x.get('transformedPostingTitle', '')}"))
+    return jobs
+
+
+def fetch_ibm() -> list[Job]:
+    body = {"appId": "careers", "scopes": ["careers2"], "query": {"bool": {"must": []}}, "size": 100, "sort": [{"dcdate": "desc"}],
+            "lang": "zz", "localeSelector": {}, "sm": {"query": "", "lang": "zz"}, "_source": ["_id", "title", "url", "field_keyword_19"]}
+    hits = _post_json("https://www-api.ibm.com/search/api/v2", body)["hits"]["hits"]
+    return [Job(h["_source"]["url"], h["_source"]["title"], h["_source"].get("field_keyword_19", ""), h["_source"]["url"]) for h in hits]
+
+
+def fetch_goldman() -> list[Job]:
+    query = ("query GetRoles($searchQueryInput: RoleSearchQueryInput!) { roleSearch(searchQueryInput: $searchQueryInput) "
+             "{ totalCount items { roleId jobTitle locations { primary country city } } } }")
+    body = {"operationName": "GetRoles", "query": query, "variables": {"searchQueryInput": {
+        "page": {"pageSize": 100, "pageNumber": 0}, "sort": {"sortStrategy": "POSTED_DATE", "sortOrder": "DESC"},
+        "filters": [], "experiences": ["EARLY_CAREER", "PROFESSIONAL"], "searchTerm": ""}}}
+    r = SESSION.post("https://api-higher.gs.com/gateway/api/v1/graphql", json=body, timeout=TIMEOUT,
+                     headers={"Origin": "https://higher.gs.com", "Referer": "https://higher.gs.com/"})
+    r.raise_for_status()
+    out = []
+    for x in r.json()["data"]["roleSearch"]["items"]:
+        where = "; ".join(_place(loc.get("city"), loc.get("country")) for loc in x.get("locations") or [])
+        out.append(Job(x["roleId"], x["jobTitle"], where, f"https://higher.gs.com/roles/{x['roleId'].split('_')[0]}"))
+    return out
+
+
+def fetch_sap() -> list[Job]:
+    jobs: list[Job] = []
+    for page in (1, 2, 3, 4):
+        r = SESSION.get("https://jobs.sap.com/en/jobs/", params={"page": page}, timeout=TIMEOUT)
+        r.raise_for_status()
+        text = r.text.replace('\\"', '"')
+        for m in re.finditer(r'\{"id":"(\d+)","title":"(.*?)","url":"(.*?)".*?"locations":"(.*?)"', text):
+            title = json.loads(f'"{m.group(2)}"')
+            jobs.append(Job(m.group(1), title, m.group(4), "https://jobs.sap.com" + m.group(3)))
+    if not jobs:
+        raise RuntimeError("SAP jobs page layout changed")
+    return jobs
+
+
+_ORACLE_URL = re.compile(r"([a-z0-9]+\.fa\.[a-z0-9.]*oraclecloud\.com)/hcmUI/CandidateExperience/[a-z]{2}(?:-[a-z]{2})?/sites/([a-z0-9_]+)", re.I)
+_FIXED_PORTALS = {"www.amazon.jobs": "amazon", "amazon.jobs": "amazon", "jobs.apple.com": "apple", "careers.ibm.com": "ibm",
+                  "higher.gs.com": "goldman", "jobs.sap.com": "sap"}
+
+
+def detect_portal(url: str, html: str | None = None) -> tuple[str, tuple[str, ...]] | None:
+    """Recognise a big-company portal from its URL, or from its page's HTML."""
+    p = urlparse(url)
+    host, origin = p.netloc.lower(), f"{p.scheme}://{p.netloc}"
+    if host in _FIXED_PORTALS:
+        return _FIXED_PORTALS[host], ()
+    if host.endswith("google.com") and "/careers" in p.path:
+        return "google", ()
+    if host.endswith("ibm.com") and "/careers" in p.path:
+        return "ibm", ()
+    m = _ORACLE_URL.search(url)
+    if m:
+        return "oracle", (m.group(1), m.group(2))
+    if not html:
+        return None
+    hosts = re.findall(r"([a-z0-9]+\.fa\.[a-z0-9.]*oraclecloud\.com)", html)
+    sites = re.findall(r'siteNumber["\s:=]+["\']?([A-Za-z0-9_]+)', html)
+    if hosts and sites:
+        return "oracle", (hosts[0], sites[0])
+    if hosts:
+        return "oracle", (hosts[0], "CX_1")
+    if "eightfold" in html.lower():
+        m = re.search(r'"domain"\s*:\s*"([a-z0-9-]+(?:\.[a-z0-9-]+)+)"', html)
+        domain = m.group(1) if m else ".".join(host.split(".")[-2:])
+        return "eightfold", (host, domain)
+    ph = re.search(r"var phApp = phApp \|\| (\{.*?\});", html, re.S)
+    if ph:
+        cfg = json.loads(ph.group(1))
+        return "phenom", (origin, cfg["refNum"], cfg.get("locale", "en_us"), cfg.get("country", "us"), cfg.get("pageId", "page1"))
+    if re.search(r"rmkcdn|j2w\.", html):
+        return "successfactors", (url if "/search" in p.path else origin + "/search/",)
+    if re.search(r"jibe", html, re.I):
+        try:
+            if "jobs" in SESSION.get(f"{origin}/api/jobs", params={"page": 1}, timeout=TIMEOUT).json():
+                return "jibe", (origin, url.split("?")[0])
+        except Exception:
+            pass
+    return None
+
+
+def fetch_ats(kind: str, groups: tuple[str, ...], c: Company) -> list[Job]:
+    portal = {"eightfold": fetch_eightfold, "oracle": fetch_oracle, "jibe": fetch_jibe, "amazon": fetch_amazon,
+              "successfactors": fetch_successfactors, "phenom": fetch_phenom, "google": fetch_google, "apple": fetch_apple,
+              "ibm": fetch_ibm, "goldman": fetch_goldman, "sap": fetch_sap}
+    if kind in portal:
+        return portal[kind](*groups)
+    if kind == "greenhouse":
+        return fetch_greenhouse(groups[0])
+    if kind == "lever":
+        return fetch_lever(*groups)
+    if kind == "ashby":
+        return fetch_ashby(groups[0])
+    if kind == "workday":
+        return fetch_workday(*groups, keywords=c.keywords)
+    if kind == "smartrecruiters":
+        return fetch_smartrecruiters(groups[0])
+    if kind == "workable":
+        return fetch_workable(groups[0])
+    if kind == "recruitee":
+        return fetch_recruitee(groups[0])
+    raise ValueError(kind)
+
+
+# --------------------------------------------------------------------------- plain web pages
+
+_JOB_HREF = re.compile(
+    r"/(jobs?|careers?|positions?|openings?|vacanc(y|ies)|requisitions?|opportunit(y|ies)|roles?)/[^/?#]+"
+    r"|[?&](job|gh_jid|jobid|job_id|req|reqid|requisitionid|id)=",
+    re.I,
+)
+_NAV_TEXT = {
+    "jobs", "careers", "all jobs", "view all jobs", "see all jobs", "open positions", "open roles",
+    "apply", "apply now", "learn more", "search jobs", "job search", "read more", "view job",
+    "view details", "see openings", "explore jobs", "join us", "life at", "benefits", "students",
+}
+
+
+def fetch_page_links(url: str) -> list[Job]:
+    r = SESSION.get(url, timeout=TIMEOUT)
+    r.raise_for_status()
+    soup = BeautifulSoup(r.text, "html.parser")
+    base = url.split("#")[0].rstrip("/")
+    jobs: dict[str, Job] = {}
+    for a in soup.find_all("a", href=True):
+        href = urljoin(url, a["href"]).split("#")[0]
+        if not href.startswith("http") or href.rstrip("/") == base or not _JOB_HREF.search(href):
+            continue
+        text = " ".join(a.get_text(" ").split())[:150]
+        if len(text) < 4 or text.lower() in _NAV_TEXT:
+            continue
+        jobs.setdefault(href, Job(href, text, "", href))
+    return list(jobs.values())
+
+
+def get_jobs(c: Company, remembered: str | None) -> tuple[list[Job], str, str | None]:
+    """Return (jobs, how they were found, feed to remember for next time)."""
+    found = detect_ats(c.url) or detect_portal(c.url)
+    if found:
+        return fetch_ats(*found, c), f"{found[0]} feed", None
+
+    if remembered:  # a feed discovered on this company's page in an earlier run
+        kind, _, rest = remembered.partition(":")
+        return fetch_ats(kind, tuple(json.loads(rest)), c), f"{kind} feed (via page)", remembered
+
+    r = SESSION.get(c.url, timeout=TIMEOUT)
+    r.raise_for_status()
+    found = detect_ats(r.url) or detect_portal(r.url, r.text) or detect_ats(r.text)
+    if found:
+        return fetch_ats(*found, c), f"{found[0]} feed (via page)", f"{found[0]}:{json.dumps(found[1])}"
+    page_jobs = fetch_page_links(c.url)
+    guessed = guess_feed(c, page_jobs)
+    if guessed:
+        kind, groups, jobs = guessed
+        return jobs, f"{kind} feed (matched page)", f"{kind}:{json.dumps(groups)}"
+    return page_jobs, "page links", None
+
+
+def _norm(t: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()
+
+
+def guess_feed(c: Company, page_jobs: list[Job]) -> tuple[str, tuple[str, ...], list[Job]] | None:
+    """Many custom career pages are a skin over Greenhouse/Lever/Ashby, showing one
+    page of results at a time. Try the obvious board names, and accept one only if
+    its job titles match titles visible on the page (so we never pick a namesake)."""
+    if len(page_jobs) < 2:
+        return None
+    host = urlparse(c.url).netloc.lower().removeprefix("www.")
+    parts = [p for p in host.split(".") if p not in {"careers", "jobs", "career", "com", "co", "in", "io", "org", "net"}]
+    name = re.sub(r"\(.*?\)", "", c.name).lower()
+    slugs = dict.fromkeys(s for s in (parts[0] if parts else "", re.sub(r"[^a-z0-9]", "", name), re.sub(r"[^a-z0-9]+", "-", name).strip("-")) if s)
+    page_titles = {_norm(j.title) for j in page_jobs}
+    for slug in slugs:
+        for kind, groups in (("greenhouse", (slug,)), ("lever", ("", slug)), ("ashby", (slug,))):
+            try:
+                jobs = fetch_ats(kind, groups, c)
+            except Exception:
+                continue
+            overlap = sum(any(_norm(j.title) in t or t in _norm(j.title) for t in page_titles) for j in jobs[:2000])
+            if jobs and overlap >= min(2, len(page_titles)):
+                return kind, groups, jobs
+    return None
+
+
+# --------------------------------------------------------------------------- telegram
+
+
+def tg_send(text: str, dry_run: bool) -> None:
+    if dry_run:
+        print("\n----- telegram -----\n" + re.sub(r"<[^>]+>", "", text) + "\n--------------------")
+        return
+    token, chat = os.environ["TELEGRAM_BOT_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]
+    chunks, cur = [], ""
+    for line in text.split("\n"):
+        if len(cur) + len(line) > 3800:
+            chunks.append(cur)
+            cur = ""
+        cur += line + "\n"
+    chunks.append(cur)
+    for chunk in chunks:
+        for attempt in range(3):
+            r = requests.post(
+                f"https://api.telegram.org/bot{token}/sendMessage",
+                data={"chat_id": chat, "text": chunk, "parse_mode": "HTML", "disable_web_page_preview": "true"},
+                timeout=TIMEOUT,
+            )
+            if r.status_code == 429:
+                time.sleep(int(r.json().get("parameters", {}).get("retry_after", 5)) + 1)
+                continue
+            if not r.ok:
+                raise RuntimeError(f"Telegram refused the message: {r.status_code} {r.text[:200]}")
+            break
+
+
+def telegram_setup() -> None:
+    token = os.environ.get("TELEGRAM_BOT_TOKEN")
+    if not token:
+        sys.exit("Set TELEGRAM_BOT_TOKEN first (the token @BotFather gave you).")
+    data = requests.get(f"https://api.telegram.org/bot{token}/getUpdates", timeout=TIMEOUT).json()
+    if not data.get("ok"):
+        sys.exit(f"Telegram says: {data.get('description')}")
+    chats = {}
+    for u in data.get("result", []):
+        msg = u.get("message") or u.get("channel_post") or {}
+        chat = msg.get("chat")
+        if chat:
+            chats[chat["id"]] = chat.get("title") or chat.get("first_name") or chat.get("username")
+    if not chats:
+        sys.exit("No messages yet. Open your bot in Telegram, press Start, send it 'hi', then run this again.")
+    for cid, name in chats.items():
+        print(f"chat id {cid}  ({name})")
+
+
+# --------------------------------------------------------------------------- main
+
+
+def job_line(j: Job, keyword: str | None = None) -> str:
+    where = f" — {escape(j.location[:80])}" if j.location else ""
+    extra = []
+    ref = j.id.strip("/") if len(j.id) <= 30 and not j.id.startswith("http") else ""
+    if not ref:  # long internal ids (Workday paths, page URLs): use the requisition number in the link
+        m = re.search(r"[_/=-]((?:JR|REQ|R)?[-_]?\d{4,}[A-Z0-9-]*)/?(?:[?#].*)?$", j.url, re.I)
+        ref = m.group(1).lstrip("_-") if m else ""
+    if ref:
+        extra.append(f"ID {escape(ref)}")
+    if keyword:
+        extra.append(f"#{escape(keyword.replace(' ', '_'))}")
+    tail = f"\n   <i>{' · '.join(extra)}</i>" if extra else ""
+    return f'• <a href="{escape(j.url, quote=True)}">{escape(" ".join(j.title.split()))}</a>{where}{tail}'
+
+
+# --------------------------------------------------------------------------- telegram commands
+
+HELP = """<b>Job watcher commands</b>
+/add software engineer, ai engineer — start alerts for these job titles
+/remove ai engineer — stop alerts for a title
+/clear — remove all titles (alerts pause)
+/search it support — list jobs open right now, without saving it
+/location india, bengaluru, remote — only these places (/location any to reset)
+/exclude senior, director — never alert for these words (/exclude none to reset)
+/list — show your current settings
+
+Commas separate several. Matching ignores capitals; 'engineer' also matches 'Engineering'.
+Commands are read on the next check (every ~10 min), so replies can take a few minutes."""
+
+
+def describe_prefs(p: dict) -> str:
+    def show(xs: list[str], empty: str) -> str:
+        return ", ".join(escape(x) for x in xs) if xs else f"<i>{empty}</i>"
+    return (f"🔎 Titles: {show(p['keywords'], 'none: alerts paused, use /add')}\n"
+            f"📍 Locations: {show(p['locations'], 'anywhere')}\n"
+            f"🚫 Exclude: {show(p['exclude'], 'nothing')}")
+
+
+def read_commands(state: dict) -> list[str]:
+    """New messages you sent the bot, oldest first. Messages from anyone else are ignored."""
+    token, chat = os.environ["TELEGRAM_BOT_TOKEN"], str(os.environ["TELEGRAM_CHAT_ID"])
+    r = requests.get(f"https://api.telegram.org/bot{token}/getUpdates",
+                     params={"offset": state.get("tg_offset", 0), "timeout": 0, "allowed_updates": '["message"]'}, timeout=TIMEOUT)
+    r.raise_for_status()
+    texts = []
+    for u in r.json().get("result", []):
+        state["tg_offset"] = u["update_id"] + 1
+        msg = u.get("message") or {}
+        if str(msg.get("chat", {}).get("id")) == chat and msg.get("text"):
+            texts.append(msg["text"].strip())
+    return texts
+
+
+def apply_commands(texts: list[str], prefs: dict, send) -> list[str]:
+    """Update prefs from your commands, reply to each, and return terms to search right away."""
+    search_now: list[str] = []
+    for text in texts:
+        cmd, _, arg = text.partition(" ")
+        cmd = cmd.split("@")[0].lower()
+        items = _split(arg)
+        if cmd in ("/add", "/watch"):
+            new = [k for k in items if k not in prefs["keywords"]]
+            prefs["keywords"] += new
+            search_now += new
+            send(f"✅ Added: {escape(', '.join(items)) or '(nothing)'}\nI'll send what's open right now, then alert on new ones.\n\n" + describe_prefs(prefs))
+        elif cmd in ("/remove", "/stop", "/delete"):
+            prefs["keywords"] = [k for k in prefs["keywords"] if k not in items]
+            send("🗑 Removed.\n\n" + describe_prefs(prefs))
+        elif cmd == "/clear":
+            prefs["keywords"] = []
+            send("⏸ All titles removed, alerts paused.\n\n" + describe_prefs(prefs))
+        elif cmd == "/search":
+            search_now += items
+            send(f"🔎 Searching open jobs for: {escape(', '.join(items))}…\n<i>For big companies this covers their newest 50–200 jobs, "
+                 "not their whole archive.</i>" if items else "Usage: /search data analyst")
+        elif cmd in ("/location", "/locations"):
+            prefs["locations"] = [] if items in ([], ["any"], ["anywhere"], ["clear"]) else items
+            send("📍 Updated.\n\n" + describe_prefs(prefs))
+        elif cmd == "/exclude":
+            prefs["exclude"] = [] if items in ([], ["none"], ["clear"]) else items
+            send("🚫 Updated.\n\n" + describe_prefs(prefs))
+        elif cmd in ("/list", "/settings", "/keywords", "/status"):
+            send(describe_prefs(prefs))
+        else:  # /start, /help, or anything else
+            send(HELP + "\n\n" + describe_prefs(prefs))
+    return search_now
+
+
+def search_message(term: str, results: list, prefs: dict, limit: int = 40) -> str:
+    one = {**prefs, "keywords": [term]}
+    found = [(c, j) for c, jobs, _, _ in results if jobs for j in jobs
+             if matched_keyword(Company(c.name, c.url, [], c.locations, c.exclude), j, one)]
+    if not found:
+        return f"🔎 <b>{escape(term)}</b>: no open jobs right now among your companies. I'll alert you when one appears."
+    lines = [f"🔎 <b>{escape(term)}</b>: {len(found)} open now"]
+    last = None
+    for c, j in found[:limit]:
+        if c.name != last:
+            lines.append(f"\n<b>{escape(c.name)}</b>")
+            last = c.name
+        lines.append(job_line(j))
+    if len(found) > limit:
+        lines.append(f"\n…and {len(found) - limit} more. Add /location or /exclude to narrow it down.")
+    return "\n".join(lines)
+
+
+def load_state() -> dict:
+    if STATE_FILE.exists():
+        return json.loads(STATE_FILE.read_text(encoding="utf-8"))
+    return {"companies": {}}
+
+
+def save_state(state: dict) -> None:
+    STATE_FILE.parent.mkdir(exist_ok=True)
+    tmp = STATE_FILE.with_suffix(".tmp")
+    tmp.write_text(json.dumps(state, indent=1, sort_keys=True), encoding="utf-8")
+    tmp.replace(STATE_FILE)
+
+
+def _fetch(c: Company, st: dict) -> tuple[Company, list[Job] | None, str, str | None]:
+    try:
+        return c, *get_jobs(c, st.get("feed"))
+    except Exception as e:  # one broken site must not stop the others
+        if st.get("feed"):
+            st.pop("feed", None)  # the remembered feed may have moved; rediscover next run
+        return c, None, f"{type(e).__name__}: {str(e)[:160]}", None
+
+
+def run(check: bool, dry_run: bool) -> int:
+    if not (check or dry_run):
+        missing = [v for v in ("TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID") if not os.environ.get(v)]
+        if missing:
+            sys.exit(f"Missing {', '.join(missing)} (GitHub repo secrets). Use --dry-run to test without them.")
+
+    companies = read_companies()
+    state = load_state()
+    seen_all: dict = state.setdefault("companies", {})
+    today = date.today().isoformat()
+    forget_before = (date.today() - timedelta(days=FORGET_AFTER_DAYS)).isoformat()
+    prefs: dict = state.setdefault("prefs", {})
+    for k in ("keywords", "locations", "exclude"):
+        prefs.setdefault(k, [])
+
+    search_now: list[str] = []
+    if not (check or dry_run):
+        try:
+            search_now = apply_commands(read_commands(state), prefs, lambda m: tg_send(m, dry_run))
+        except Exception as e:  # never let a Telegram hiccup stop the job check
+            print(f"[warn] could not read Telegram commands: {e}")
+
+    with ThreadPoolExecutor(WORKERS) as pool:
+        results = list(pool.map(lambda c: _fetch(c, seen_all.get(c.url, {})), companies))
+
+    if check:
+        print(f"{'Company':28} {'Found via':28} {'Jobs':>5} {'Match':>6}  Note")
+        for c, jobs, source, feed in results:
+            if jobs is None:
+                print(f"{c.name[:28]:28} {'ERROR':28} {'':>5} {'':>6}  {source}")
+                continue
+            n_match = sum(matches(c, j, prefs) for j in jobs)
+            note = "0 jobs: page probably needs a browser, send me the URL" if not jobs else ""
+            print(f"{c.name[:28]:28} {source[:28]:28} {len(jobs):>5} {n_match:>6}  {note}")
+            for j in [j for j in jobs if matches(c, j, prefs)][:3]:
+                print(f"{'':30}e.g. {j.title[:70]}  [{j.location[:30]}]")
+        return 0
+
+    started, failing, recovered = [], [], []
+    alerts = 0
+    for c, jobs, source, feed in results:
+        st = seen_all.setdefault(c.url, {})
+        if jobs is None:
+            st["fails"] = st.get("fails", 0) + 1
+            print(f"[fail] {c.name}: {source}")
+            if st["fails"] == FAIL_WARN_AFTER:
+                failing.append(f"• {escape(c.name)}: {escape(source)}")
+            continue
+        if st.get("fails", 0) >= FAIL_WARN_AFTER:
+            recovered.append(f"• {escape(c.name)}")
+        st["fails"] = 0
+        if feed:
+            st["feed"] = feed
+
+        seen: dict = st.setdefault("seen", {})
+        first_time = "started" not in st
+        new = [j for j in jobs if j.id not in seen]
+        for j in jobs:
+            seen[j.id] = today
+        st["seen"] = {k: v for k, v in seen.items() if v >= forget_before}
+        print(f"[ok]   {c.name}: {len(jobs)} jobs via {source}, {len(new)} new")
+
+        if first_time:
+            st["started"] = today
+            started.append(f"• {escape(c.name)}: {len(jobs)} open")
+            if not jobs:
+                started[-1] += " ⚠️ found nothing, the page may need a browser"
+            continue
+
+        hits = [(j, k) for j in new if j.fresh and (k := matched_keyword(c, j, prefs))]
+        if hits:
+            alerts += len(hits)
+            lines = [f"🆕 <b>{escape(c.name)}</b>: {len(hits)} new job{'s' if len(hits) > 1 else ''}"]
+            lines += [job_line(j, k) for j, k in hits[:MAX_JOBS_PER_ALERT]]
+            if len(hits) > MAX_JOBS_PER_ALERT:
+                lines.append(f'…and {len(hits) - MAX_JOBS_PER_ALERT} more: <a href="{escape(c.url, quote=True)}">careers page</a>')
+            tg_send("\n".join(lines), dry_run)
+
+    for term in dict.fromkeys(search_now):
+        tg_send(search_message(term, results, prefs), dry_run)
+    if started:
+        tip = "" if prefs["keywords"] else "\n\nNo job titles set yet. Send /add software engineer (or /help) to start alerts."
+        tg_send("👀 <b>Now watching</b> (current jobs saved, you'll hear about new ones):\n" + "\n".join(started) + tip, dry_run)
+    if failing:
+        tg_send("⚠️ <b>Can't read these career pages</b> (failing for a while):\n" + "\n".join(failing), dry_run)
+    if recovered:
+        tg_send("✅ <b>Working again:</b>\n" + "\n".join(recovered), dry_run)
+
+    # Forget companies removed from the Excel.
+    for url in list(seen_all):
+        if url not in {c.url for c in companies}:
+            del seen_all[url]
+    if not dry_run:
+        save_state(state)
+    print(f"done: {len(companies)} companies, {alerts} new matching jobs alerted")
+    return 0
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--check", action="store_true", help="test the company list, no alerts, no saving")
+    ap.add_argument("--dry-run", action="store_true", help="print alerts instead of sending; save nothing")
+    ap.add_argument("--telegram-setup", action="store_true", help="print your Telegram chat id")
+    args = ap.parse_args()
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")  # emoji on Windows consoles
+    if args.telegram_setup:
+        telegram_setup()
+        return
+    sys.exit(run(args.check, args.dry_run))
+
+
+if __name__ == "__main__":
+    main()

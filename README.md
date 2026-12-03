@@ -1,0 +1,95 @@
+# Job watcher
+
+Checks your companies' career pages every ~10 minutes and sends you a **Telegram message** when
+a new job that matches your keywords is posted. It runs free on GitHub Actions, so it keeps
+working while your computer is off.
+
+## How it reads career pages
+
+| Career site type | How it's read | Reliability |
+|---|---|---|
+| Greenhouse, Lever, Ashby, Workday, SmartRecruiters, Workable, Recruitee | their public job feed | very good, sees every job |
+| Company's own page that is really one of the above (e.g. stripe.com/jobs, careers.airbnb.com) | finds the feed behind it automatically | very good |
+| Big-company portals: Eightfold (Microsoft, Qualcomm, Netflix), Oracle Cloud (Oracle, JPMorgan, TI, Honeywell, Uber, BNY), Jibe (AMD, ZS, Schneider), SuccessFactors (EY, ExxonMobil), Phenom (BCG), and Google, Apple, Amazon, IBM, Goldman Sachs, SAP | each portal's own job data, newest first | very good |
+| Any other plain page | reads the job links on the page | OK, but only what's on the first page |
+| Pages built entirely by JavaScript (some big-company portals) | not supported yet | `--check` shows **0 jobs**: send me those URLs |
+
+The first time it sees a company it saves the jobs already listed **without alerting** (you get one
+"Now watching" summary instead). After that you're alerted only for jobs that are new.
+
+## Choosing what to look for: from Telegram, any time
+
+You don't set job titles in the Excel. Message your bot instead, and change them whenever you like:
+
+| Send | What happens |
+|---|---|
+| `/add software engineer, ai engineer` | alerts for these titles, plus a list of matching jobs open right now |
+| `/remove ai engineer` | stop alerts for that title |
+| `/search it support` | one-off list of matching open jobs, nothing saved |
+| `/location india, bengaluru, remote` | only these places (`/location any` resets) |
+| `/exclude senior, director` | never alert on these words (`/exclude none` resets) |
+| `/clear` | remove all titles; alerts pause |
+| `/list` | show current settings · `/help` shows this list |
+
+Every alert shows the job title (as a link), location, job ID, and which of your titles it matched.
+Commands are read at the next check, so replies take up to ~10 minutes (GitHub runs can be late).
+With no titles set, no alerts are sent.
+
+`/search` and the list after `/add` cover the jobs the watcher reads: everything for smaller boards,
+but only the newest 50–200 for the big companies (Google, Amazon, Workday sites, ...). New postings
+are always caught; old ones deep in a big company's archive may not show up in a search.
+
+## 1. Company list: `companies.xlsx`
+
+Columns: **Company** and **Career URL** are what matter; rows without a URL are skipped (the
+Status column says why). **Keywords / Locations / Exclude** cells are optional: fill them only to
+give one company different rules from your Telegram settings.
+
+Test it on your computer:
+
+```powershell
+cd C:\Users\ANAND\job-watcher
+.venv\Scripts\python.exe watcher.py --check
+```
+
+## 2. Create the Telegram bot (2 minutes)
+
+1. In Telegram, message **@BotFather** → `/newbot` → choose a name. It gives you a **token**.
+2. Open your new bot, press **Start**, and send it "hi".
+3. Get your chat id:
+
+```powershell
+$env:TELEGRAM_BOT_TOKEN = "paste-token-here"; .venv\Scripts\python.exe watcher.py --telegram-setup
+```
+
+## 3. Put it on GitHub
+
+1. Create a new repository on github.com, e.g. `job-watcher`.
+   - **Public**: free unlimited runs, every 10 min. Your company list is visible to others, but
+     your Telegram token is not (it's stored as a secret).
+   - **Private**: free plan gives 2,000 minutes a month, and one check of the full list takes
+     about 2 minutes, so it can only run about every hour: change the cron in
+     `.github/workflows/watch.yml` to `0 * * * *`. Public is strongly recommended.
+2. Repository → **Settings → Secrets and variables → Actions → New repository secret**:
+   `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`.
+3. Push this folder:
+
+```powershell
+git init; git add .; git commit -m "Job watcher"; git branch -M main; git remote add origin https://github.com/YOUR-NAME/job-watcher.git; git push -u origin main
+```
+
+4. **Actions** tab → *watch-jobs* → **Run workflow** to start it now. You should get the
+   "Now watching" message on Telegram.
+
+## Changing the list later
+
+Edit `companies.xlsx` and push it again (or upload it on github.com). New companies are picked up
+on the next run. Before you edit, run `git pull` because the watcher commits `state/seen.json`.
+
+## Good to know
+
+- GitHub's 10-minute schedule is "best effort": runs can start 5–15 minutes late when GitHub is busy.
+- If a page keeps failing for about an hour, you get one ⚠️ message, and a ✅ when it works again.
+- GitHub also emails you if a run itself fails (e.g. a wrong secret).
+- GitHub pauses schedules in repos with no activity for 60 days. The watcher's own commits should
+  count as activity, but if alerts stop, check the Actions tab and re-enable the workflow.
