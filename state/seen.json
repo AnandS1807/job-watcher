@@ -1,7 +1,7 @@
 {
  "companies": {
   "https://adobe.wd5.myworkdayjobs.com/external_experienced": {
-   "fails": 2,
+   "fails": 3,
    "seen": {
     "/job/Bangalore/Enterprise-Architect--Martech-_R172042": "2026-12-03",
     "/job/Bangalore/Enterprise-Architect_R169928": "2026-12-03",
@@ -87,23 +87,26 @@
    "started": "2026-12-03"
   },
   "https://airproducts.wd5.myworkdayjobs.com/AP0001": {
-   "fails": 3
+   "fails": 4
   },
   "https://alfalaval.wd3.myworkdayjobs.com/Alfa_Laval_jobs": {
-   "fails": 3
+   "fails": 4
   },
   "https://apply.careers.microsoft.com/careers": {
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556933528": "2026-12-03",
     "1970393556958098": "2026-12-03",
     "1970393556962252": "2026-12-03",
+    "1970393556972090": "2026-12-03",
     "1970393556978169": "2026-12-03",
     "1970393556982614": "2026-12-03",
     "1970393556988939": "2026-12-03",
     "1970393557002993": "2026-12-03",
     "1970393557008259": "2026-12-03",
     "1970393557016470": "2026-12-03",
+    "1970393557023800": "2026-12-03",
     "1970393557025903": "2026-12-03",
     "1970393557027262": "2026-12-03",
     "1970393557039421": "2026-12-03",
@@ -117,16 +120,20 @@
     "1970393557048446": "2026-12-03",
     "1970393557050334": "2026-12-03",
     "1970393557051130": "2026-12-03",
+    "1970393557053019": "2026-12-03",
     "1970393557053170": "2026-12-03",
     "1970393557053994": "2026-12-03",
     "1970393557055305": "2026-12-03",
+    "1970393557055352": "2026-12-03",
     "1970393557070050": "2026-12-03",
     "1970393557070145": "2026-12-03",
+    "1970393557070230": "2026-12-03",
     "1970393557070630": "2026-12-03",
     "1970393557072817": "2026-12-03",
     "1970393557073282": "2026-12-03",
     "1970393557073284": "2026-12-03",
     "1970393557073516": "2026-12-03",
+    "1970393557074111": "2026-12-03",
     "1970393557074937": "2026-12-03",
     "1970393557074957": "2026-12-03",
     "1970393557075559": "2026-12-03",
@@ -146,6 +153,7 @@
     "1970393557095884": "2026-12-03",
     "1970393557096077": "2026-12-03",
     "1970393557106766": "2026-12-03",
+    "1970393557106779": "2026-12-03",
     "1970393557107261": "2026-12-03",
     "1970393557109122": "2026-12-03",
     "1970393557109136": "2026-12-03",
@@ -153,21 +161,23 @@
     "1970393557110025": "2026-12-03",
     "1970393557110066": "2026-12-03",
     "1970393557110517": "2026-12-03",
+    "1970393557111010": "2026-12-03",
     "1970393557111253": "2026-12-03",
     "1970393557112246": "2026-12-03",
     "1970393557112726": "2026-12-03",
-    "1970393557113395": "2026-12-03"
+    "1970393557113395": "2026-12-03",
+    "1970393557114415": "2026-12-03"
    },
    "started": "2026-12-03"
   },
   "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays": {
-   "fails": 3
+   "fails": 4
   },
   "https://bpinternational.wd3.myworkdayjobs.com/bpCareers": {
-   "fails": 3
+   "fails": 4
   },
   "https://broadcom.wd1.myworkdayjobs.com/External_Career": {
-   "fails": 0,
+   "fails": 1,
    "seen": {
     "/job/ARE-Dubai-Business-Central-Tower/Senior-Technical-Adoption-Manager_R027613": "2026-12-03",
     "/job/AUS-Sydney--Pitt-St/Commercial-Account-Executive--Australia--NSW--Remote-_R027387-1": "2026-12-03",
@@ -253,7 +263,7 @@
    "started": "2026-12-03"
   },
   "https://cadence.wd1.myworkdayjobs.com/External_Careers": {
-   "fails": 3
+   "fails": 4
   },
   "https://careers.amd.com/careers-home/jobs": {
    "fails": 0,
@@ -1660,6 +1670,7 @@
     "149497": "2026-12-03",
     "149971": "2026-12-03",
     "150069": "2026-12-03",
+    "150072": "2026-12-03",
     "150073": "2026-12-03",
     "150075": "2026-12-03",
     "150728": "2026-12-03",
@@ -3453,6 +3464,7 @@
     "25015214": "2026-12-03",
     "25015216": "2026-12-03",
     "25015964": "2026-12-03",
+    "25016016": "2026-12-03",
     "25016331": "2026-12-03",
     "25016332": "2026-12-03",
     "25016336": "2026-12-03",
@@ -3541,10 +3553,10 @@
    "started": "2026-12-03"
   },
   "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers": {
-   "fails": 3
+   "fails": 4
   },
   "https://citi.wd5.myworkdayjobs.com/2": {
-   "fails": 3
+   "fails": 4
   },
   "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs": {
    "fails": 0,
@@ -3655,7 +3667,7 @@
    "started": "2026-12-03"
   },
   "https://equifax.wd5.myworkdayjobs.com/External": {
-   "fails": 3
+   "fails": 4
   },
   "https://explore.jobs.netflix.net/careers": {
    "fails": 0,
@@ -3725,7 +3737,7 @@
    "started": "2026-12-03"
   },
   "https://fis.wd5.myworkdayjobs.com/SearchJobs": {
-   "fails": 3
+   "fails": 4
   },
   "https://higher.gs.com/results": {
    "fails": 0,
@@ -3837,7 +3849,7 @@
    "started": "2026-12-03"
   },
   "https://intel.wd1.myworkdayjobs.com/External": {
-   "fails": 2,
+   "fails": 3,
    "seen": {
     "/job/Canada-Toronto/GPU-Validation-Engineer_JR0287993": "2026-12-03",
     "/job/Canada-Toronto/Marketing-Campaign-Specialist--Global-Consumer-and-Gaming_JR0288371": "2026-12-03",
@@ -8672,6 +8684,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Technology-Solutions-Professional-Finished-Lubricants-KA-560066/1390943500/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baton-Rouge-Turnaround-Planner-%28Baton-Rouge%2C-LA%29-LA-70805/1447456300/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Process-Control-Applications-Engineer-TX-77520/1455338900/": "2026-12-03",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Venture-Planning-Advisor-TX-77520/1455324600/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Beaumont-Environmental-Coordinator-TX-77701/1407491600/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Employee-Services-Advisor-Associate-Capi-C1107CBE/1455248500/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Employee-Services-Advisor-Associate-Capi-C1107CBE/1455263100/": "2026-12-03",
@@ -9281,13 +9294,13 @@
    "started": "2026-12-03"
   },
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": {
-   "fails": 3
+   "fails": 4
   },
   "https://micron.wd1.myworkdayjobs.com/External": {
-   "fails": 3
+   "fails": 4
   },
   "https://ms.wd5.myworkdayjobs.com/External": {
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "/job/1-New-York-Plaza/VP--Department-Manager--Client-Onboarding_PT-JR046231-2": "2026-12-03",
     "/job/750-Seventh-Ave--NY/Engineering-Lead---Equities-Derivatives-Technology---Executive-Director_PT-JR037125": "2026-12-03",
@@ -9327,6 +9340,7 @@
     "/job/Menlo-Park-California-United-States-of-America/Wealth-Management-Analyst_JR041910": "2026-12-03",
     "/job/Middleton-Massachusetts-United-States-of-America/Client-Service-Associate_JR045645": "2026-12-03",
     "/job/Montreal-Canada/Data-Scientist--NLP-Specialist---Hybrid-----Scientifique-des-donnes-principal-e---spcialiste-en-TALN---hybride-_PT-JR046648": "2026-12-03",
+    "/job/Montreal-Canada/DevOps-Engineering-Specialist--Hybrid-----Spcialiste-en-ingnierie-DevOps--hybride-_PT-JR046866": "2026-12-03",
     "/job/Mumbai-India/Data-Quality-Governance--US-Banks--Associate--Wealth-Management_PT-JR047314-1": "2026-12-03",
     "/job/Mumbai-India/EDD-Reviewer--1L-Financial-Crimes-Risk--Associate--Wealth-Management_PT-JR046981": "2026-12-03",
     "/job/Mumbai-India/FSS-Data-Services-DQC--Associate-Director--Data-Management_JR042842": "2026-12-03",
@@ -9373,7 +9387,7 @@
    "started": "2026-12-03"
   },
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": {
-   "fails": 0,
+   "fails": 1,
    "seen": {
     "/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214": "2026-12-03",
     "/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1": "2026-12-03",
@@ -9459,10 +9473,10 @@
    "started": "2026-12-03"
   },
   "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers": {
-   "fails": 3
+   "fails": 4
   },
   "https://philips.wd3.myworkdayjobs.com/jobs-and-careers": {
-   "fails": 3
+   "fails": 4
   },
   "https://quant.dolatcapital.com/careers/": {
    "fails": 0,
@@ -9472,10 +9486,10 @@
    "started": "2026-12-03"
   },
   "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation": {
-   "fails": 3
+   "fails": 4
   },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site": {
-   "fails": 2,
+   "fails": 0,
    "seen": {
     "/job/Brazil---Sao-Paulo/Account-Executive---Small-Business_JR369397": "2026-12-03",
     "/job/Brazil---Sao-Paulo/Territory-Account-Executive_JR368965": "2026-12-03",
@@ -9487,6 +9501,7 @@
     "/job/California---San-Francisco/Director--Product-Management---Hunter_JR369824": "2026-12-03",
     "/job/California---San-Francisco/Director--Product-Marketing--Field-Service-Portfolio-_JR368454": "2026-12-03",
     "/job/California---San-Francisco/Event-Program-Manager_JR369643": "2026-12-03",
+    "/job/California---San-Francisco/Lead-Software-Engineer---Platform-Services_JR370059-1": "2026-12-03",
     "/job/California---San-Francisco/Lead-Software-Engineer--AI-Labs--Product-and-Customer-Facing----Cleared_JR369159": "2026-12-03",
     "/job/California---San-Francisco/Manager--Office-of-the-CISO_JR369419": "2026-12-03",
     "/job/California---San-Francisco/Regional-Vice-President_JR326964": "2026-12-03",
@@ -9502,19 +9517,24 @@
     "/job/Colorado---Denver/Named-SLG-Account-Executive--Rocky-Mountains_JR366206": "2026-12-03",
     "/job/Denmark---Copenhagen/Cloud-Account-Executive---Revenue-Cloud---Denmark_JR369729": "2026-12-03",
     "/job/District-of-Columbia---Washington/Customer-Success-Manager---Public-Sector--MuleSoft-_JR367464-1": "2026-12-03",
+    "/job/France---Paris/Sr-Solution-Architect---Enterprise---Pharmaceutical-Solutions---Native-AI-Delivery_JR364024-1": "2026-12-03",
+    "/job/France---Paris/Sr-Solution-Architect---Enterprise---Pharmaceutical-Solutions---Native-AI-Delivery_JR364030-1": "2026-12-03",
     "/job/France---Remote/Account-Executive--General-Business----East-of-France_JR353108": "2026-12-03",
     "/job/Georgia---Atlanta/Manager--Revenue-Strategy_JR359612": "2026-12-03",
     "/job/Germany---Dusseldorf/Account-Executive--Data-360_JR369925": "2026-12-03",
+    "/job/Germany---Frankfurt/Named-Account-Executive---Financial-Services_JR363892-1": "2026-12-03",
     "/job/Illinois---Chicago/Account-Solution-Engineer---Higher-Education_JR369757": "2026-12-03",
     "/job/Illinois---Chicago/Agentic-Change---Communications-Coordinator_JR369199-1": "2026-12-03",
     "/job/Illinois---Chicago/Senior-Technical-Architect---Voice---Contact-Center_JR369619": "2026-12-03",
     "/job/India---Bangalore/Business-Development-Representative_JR362074": "2026-12-03",
     "/job/India---Bangalore/Business-Development-Representative_JR367354": "2026-12-03",
     "/job/India---Bangalore/Senior-Technical-Consultant---Salesforce-Revenue-Cloud---CPQ-Experience-Mandatory_JR370076": "2026-12-03",
+    "/job/India---Bangalore/Software-Engineering-LMTS_JR338174": "2026-12-03",
     "/job/India---Bangalore/Strategic-Builder_JR362385-1": "2026-12-03",
     "/job/India---Gurgaon/Account-Executive---Manufacturing-Industry_JR354799": "2026-12-03",
     "/job/India---Gurgaon/Account-Executive---Public-Sector_JR368339": "2026-12-03",
     "/job/India---Hyderabad/Customer-Success-Manager--Tableau-Exp-Mandatory--AMER-Shift_JR365355": "2026-12-03",
+    "/job/India---Hyderabad/Director--Enterprise-Data-Platform-Reliability--Triage-and-Sev-0-1-_JR368837": "2026-12-03",
     "/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576": "2026-12-03",
     "/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514": "2026-12-03",
     "/job/India---Hyderabad/Salesforce-Senior-Architect_JR322959": "2026-12-03",
@@ -9531,7 +9551,10 @@
     "/job/Indiana---Remote/Technical-Architect---Slack_JR361969": "2026-12-03",
     "/job/Ireland---Dublin/Director--Indirect-Tax_JR368868": "2026-12-03",
     "/job/Ireland---Dublin/Enterprise-Account-Executive---Data---Integration--MuleSoft---Informatica-_JR370358": "2026-12-03",
+    "/job/Ireland---Dublin/Lead-Salesforce-Instructor---Tableau-and-Marketing-Cloud_JR366732": "2026-12-03",
+    "/job/Ireland---Dublin/Manager--Sales-Development_JR369976": "2026-12-03",
     "/job/Ireland---Dublin/Sales-Development-Representative-UK---Ireland-Market_JR347552-1": "2026-12-03",
+    "/job/Ireland---Dublin/Technical-Support-Engineer---German---English_JR365542": "2026-12-03",
     "/job/Israel---Tel-Aviv/Senior-Software-Engineer---Backup---Recover_JR367689": "2026-12-03",
     "/job/Italy---Milan/Lead-Forward-Deployed-Engineer--Italian-Speaking_JR370101": "2026-12-03",
     "/job/Italy---Milan/Sr-Account-Solution-Engineer_JR369794": "2026-12-03",
@@ -9561,7 +9584,7 @@
    "started": "2026-12-03"
   },
   "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs": {
-   "fails": 3
+   "fails": 4
   },
   "https://www.amazon.jobs/en/": {
    "fails": 0,
@@ -10012,9 +10035,12 @@
   "exclude": [],
   "keywords": [
    "software engineer",
-   "it support"
+   "it support",
+   "service delivery"
   ],
-  "locations": []
+  "locations": [
+   "remote"
+  ]
  },
- "tg_offset": 127012678
+ "tg_offset": 127012680
 }
