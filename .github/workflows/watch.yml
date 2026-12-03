@@ -2,10 +2,11 @@ name: watch-jobs
 
 on:
   schedule:
-    # Every 10 minutes (GitHub may start runs a few minutes late when busy).
-    # PRIVATE repo on the free plan: change to "0 * * * *" (hourly) to stay inside
+    # Every 10 minutes, at odd minutes: GitHub is busiest (and drops more scheduled
+    # runs) at :00, :10, ... (it may still start runs a few minutes late).
+    # PRIVATE repo on the free plan: change to "7 * * * *" (hourly) to stay inside
     # the 2,000 free Actions minutes per month. Public repos are unlimited.
-    - cron: "*/10 * * * *"
+    - cron: "7,17,27,37,47,57 * * * *"
   workflow_dispatch: {}   # "Run workflow" button for a manual check
 
 permissions:
