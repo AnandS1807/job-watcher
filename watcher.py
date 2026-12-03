@@ -652,9 +652,11 @@ def telegram_setup() -> None:
         msg = u.get("message") or u.get("channel_post") or {}
         chat = msg.get("chat")
         if chat:
-            chats[chat["id"]] = chat.get("title") or chat.get("first_name") or chat.get("username")
+            kind = "group" if chat.get("type") in ("group", "supergroup") else "private chat"
+            chats[chat["id"]] = f"{kind}: {chat.get('title') or chat.get('first_name') or chat.get('username')}"
     if not chats:
-        sys.exit("No messages yet. Open your bot in Telegram, press Start, send it 'hi', then run this again.")
+        sys.exit("No messages yet. Send /start to the bot (in the group: /start in the group chat), "
+                 "then run this again within a few minutes.")
     for cid, name in chats.items():
         print(f"chat id {cid}  ({name})")
 
@@ -710,8 +712,10 @@ def read_commands(state: dict) -> list[str]:
     for u in r.json().get("result", []):
         state["tg_offset"] = u["update_id"] + 1
         msg = u.get("message") or {}
-        if str(msg.get("chat", {}).get("id")) == chat and msg.get("text"):
-            texts.append(msg["text"].strip())
+        text = (msg.get("text") or "").strip()
+        # Only commands: in a group the bot also sees normal chat, which it must not answer.
+        if str(msg.get("chat", {}).get("id")) == chat and text.startswith("/"):
+            texts.append(text)
     return texts
 
 
