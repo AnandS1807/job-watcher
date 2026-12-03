@@ -1,7 +1,7 @@
 {
  "companies": {
   "https://adobe.wd5.myworkdayjobs.com/external_experienced": {
-   "fails": 0,
+   "fails": 1,
    "seen": {
     "/job/Bangalore/Enterprise-Architect--Martech-_R172042": "2026-12-03",
     "/job/Bangalore/Enterprise-Architect_R169928": "2026-12-03",
@@ -87,10 +87,10 @@
    "started": "2026-12-03"
   },
   "https://airproducts.wd5.myworkdayjobs.com/AP0001": {
-   "fails": 1
+   "fails": 2
   },
   "https://alfalaval.wd3.myworkdayjobs.com/Alfa_Laval_jobs": {
-   "fails": 1
+   "fails": 2
   },
   "https://apply.careers.microsoft.com/careers": {
    "fails": 0,
@@ -107,8 +107,10 @@
     "1970393557016470": "2026-12-03",
     "1970393557025903": "2026-12-03",
     "1970393557027262": "2026-12-03",
+    "1970393557039421": "2026-12-03",
     "1970393557041631": "2026-12-03",
     "1970393557042197": "2026-12-03",
+    "1970393557044985": "2026-12-03",
     "1970393557045558": "2026-12-03",
     "1970393557046593": "2026-12-03",
     "1970393557048060": "2026-12-03",
@@ -130,6 +132,7 @@
     "1970393557074957": "2026-12-03",
     "1970393557075559": "2026-12-03",
     "1970393557076128": "2026-12-03",
+    "1970393557076452": "2026-12-03",
     "1970393557076497": "2026-12-03",
     "1970393557077599": "2026-12-03",
     "1970393557078060": "2026-12-03",
@@ -159,13 +162,13 @@
    "started": "2026-12-03"
   },
   "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays": {
-   "fails": 1
+   "fails": 2
   },
   "https://bpinternational.wd3.myworkdayjobs.com/bpCareers": {
-   "fails": 1
+   "fails": 2
   },
   "https://broadcom.wd1.myworkdayjobs.com/External_Career": {
-   "fails": 0,
+   "fails": 1,
    "seen": {
     "/job/ARE-Dubai-Business-Central-Tower/Senior-Technical-Adoption-Manager_R027613": "2026-12-03",
     "/job/AUS-Sydney--Pitt-St/Commercial-Account-Executive--Australia--NSW--Remote-_R027387-1": "2026-12-03",
@@ -251,7 +254,7 @@
    "started": "2026-12-03"
   },
   "https://cadence.wd1.myworkdayjobs.com/External_Careers": {
-   "fails": 1
+   "fails": 2
   },
   "https://careers.amd.com/careers-home/jobs": {
    "fails": 0,
@@ -1449,6 +1452,7 @@
     "342921": "2026-12-03",
     "343168": "2026-12-03",
     "343304": "2026-12-03",
+    "344155": "2026-12-03",
     "344246": "2026-12-03",
     "344694": "2026-12-03",
     "345285": "2026-12-03",
@@ -1568,6 +1572,7 @@
     "446721321121": "2026-12-03",
     "446721321154": "2026-12-03",
     "446721455859": "2026-12-03",
+    "446721534319": "2026-12-03",
     "446721626931": "2026-12-03",
     "446721761067": "2026-12-03",
     "446721996709": "2026-12-03",
@@ -1585,10 +1590,12 @@
     "446722440630": "2026-12-03",
     "446722444647": "2026-12-03",
     "446722449458": "2026-12-03",
+    "446722450286": "2026-12-03",
     "446722452589": "2026-12-03",
     "446722456368": "2026-12-03",
     "446722457357": "2026-12-03",
     "446722457786": "2026-12-03",
+    "446722457791": "2026-12-03",
     "446722458321": "2026-12-03",
     "446722464423": "2026-12-03",
     "446722464437": "2026-12-03",
@@ -1597,9 +1604,14 @@
     "446722470696": "2026-12-03",
     "446722470710": "2026-12-03",
     "446722472635": "2026-12-03",
+    "446722472734": "2026-12-03",
     "446722472737": "2026-12-03",
     "446722472946": "2026-12-03",
     "446722476109": "2026-12-03",
+    "446722477352": "2026-12-03",
+    "446722477792": "2026-12-03",
+    "446722480700": "2026-12-03",
+    "446722480730": "2026-12-03",
     "446722481456": "2026-12-03"
    },
    "started": "2026-12-03"
@@ -1620,6 +1632,7 @@
     "138140": "2026-12-03",
     "139499": "2026-12-03",
     "140048": "2026-12-03",
+    "140366": "2026-12-03",
     "140544": "2026-12-03",
     "141308": "2026-12-03",
     "141449": "2026-12-03",
@@ -1636,6 +1649,7 @@
     "149493": "2026-12-03",
     "149497": "2026-12-03",
     "149971": "2026-12-03",
+    "150073": "2026-12-03",
     "150075": "2026-12-03",
     "150728": "2026-12-03",
     "150758": "2026-12-03",
@@ -2663,7 +2677,13 @@
     "744000165043534": "2026-12-03",
     "744000165047429": "2026-12-03",
     "744000165048809": "2026-12-03",
-    "744000165049657": "2026-12-03"
+    "744000165049657": "2026-12-03",
+    "744000165050981": "2026-12-03",
+    "744000165051849": "2026-12-03",
+    "744000165052577": "2026-12-03",
+    "744000165052769": "2026-12-03",
+    "744000165053179": "2026-12-03",
+    "744000165053439": "2026-12-03"
    },
    "started": "2026-12-03"
   },
@@ -3449,6 +3469,7 @@
     "25020198": "2026-12-03",
     "25020217": "2026-12-03",
     "25020261": "2026-12-03",
+    "25020289": "2026-12-03",
     "25020297": "2026-12-03",
     "25020306": "2026-12-03",
     "25020312": "2026-12-03",
@@ -3462,6 +3483,7 @@
     "25020410": "2026-12-03",
     "25020413": "2026-12-03",
     "25020417": "2026-12-03",
+    "25020419": "2026-12-03",
     "25020422": "2026-12-03",
     "25020425": "2026-12-03",
     "25020427": "2026-12-03",
@@ -3493,10 +3515,10 @@
    "started": "2026-12-03"
   },
   "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers": {
-   "fails": 1
+   "fails": 2
   },
   "https://citi.wd5.myworkdayjobs.com/2": {
-   "fails": 1
+   "fails": 2
   },
   "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs": {
    "fails": 0,
@@ -3560,6 +3582,7 @@
     "83530": "2026-12-03",
     "83547": "2026-12-03",
     "83695": "2026-12-03",
+    "83719": "2026-12-03",
     "83755": "2026-12-03",
     "83757": "2026-12-03",
     "83758": "2026-12-03",
@@ -3605,7 +3628,7 @@
    "started": "2026-12-03"
   },
   "https://equifax.wd5.myworkdayjobs.com/External": {
-   "fails": 1
+   "fails": 2
   },
   "https://explore.jobs.netflix.net/careers": {
    "fails": 0,
@@ -3675,7 +3698,7 @@
    "started": "2026-12-03"
   },
   "https://fis.wd5.myworkdayjobs.com/SearchJobs": {
-   "fails": 1
+   "fails": 2
   },
   "https://higher.gs.com/results": {
    "fails": 0,
@@ -3698,6 +3721,7 @@
     "167749_GS_MID_CAREER": "2026-12-03",
     "169324_GS_MID_CAREER": "2026-12-03",
     "169648_GS_MID_CAREER": "2026-12-03",
+    "169661_GS_MID_CAREER": "2026-12-03",
     "172357_GS_MID_CAREER": "2026-12-03",
     "174177_GS_MID_CAREER": "2026-12-03",
     "174505_GS_EARLY_CAREER": "2026-12-03",
@@ -3779,12 +3803,13 @@
     "190383_GS_NOTICE_OF_FILING_LCA": "2026-12-03",
     "190387_GS_NOTICE_OF_FILING_LCA": "2026-12-03",
     "190410_GS_EARLY_CAREER": "2026-12-03",
-    "190425_GS_EARLY_CAREER": "2026-12-03"
+    "190425_GS_EARLY_CAREER": "2026-12-03",
+    "190453_GS_NOTICE_OF_FILING_LCA": "2026-12-03"
    },
    "started": "2026-12-03"
   },
   "https://intel.wd1.myworkdayjobs.com/External": {
-   "fails": 0,
+   "fails": 1,
    "seen": {
     "/job/Canada-Toronto/GPU-Validation-Engineer_JR0287993": "2026-12-03",
     "/job/Canada-Toronto/Marketing-Campaign-Specialist--Global-Consumer-and-Gaming_JR0288371": "2026-12-03",
@@ -5438,6 +5463,7 @@
     "8438082": "2026-12-03",
     "8438760": "2026-12-03",
     "8439126": "2026-12-03",
+    "8441440": "2026-12-03",
     "8441766": "2026-12-03",
     "8441817": "2026-12-03",
     "8441869": "2026-12-03"
@@ -9099,6 +9125,7 @@
     "210766056": "2026-12-03",
     "210768123": "2026-12-03",
     "210768761": "2026-12-03",
+    "210770493": "2026-12-03",
     "210770938": "2026-12-03",
     "210771384": "2026-12-03",
     "210772820": "2026-12-03",
@@ -9129,6 +9156,7 @@
     "210796184": "2026-12-03",
     "210801175": "2026-12-03",
     "210802823": "2026-12-03",
+    "210802868": "2026-12-03",
     "210803403": "2026-12-03",
     "210803745": "2026-12-03",
     "210804432": "2026-12-03",
@@ -9182,6 +9210,7 @@
     "210813661": "2026-12-03",
     "210813671": "2026-12-03",
     "210813686": "2026-12-03",
+    "210813724": "2026-12-03",
     "210813869": "2026-12-03",
     "210813870": "2026-12-03",
     "210813878": "2026-12-03",
@@ -9191,22 +9220,188 @@
    "started": "2026-12-03"
   },
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": {
-   "fails": 1
+   "fails": 2
   },
   "https://micron.wd1.myworkdayjobs.com/External": {
-   "fails": 1
+   "fails": 2
   },
   "https://ms.wd5.myworkdayjobs.com/External": {
-   "fails": 1
+   "fails": 0,
+   "seen": {
+    "/job/1-New-York-Plaza/VP--Department-Manager--Client-Onboarding_PT-JR046231-2": "2026-12-03",
+    "/job/750-Seventh-Ave--NY/Engineering-Lead---Equities-Derivatives-Technology---Executive-Director_PT-JR037125": "2026-12-03",
+    "/job/Alpharetta-GA-3/XMLNAME-2027-Financial-Services-Representative--SIE----Alpharetta--GA_JR043193": "2026-12-03",
+    "/job/Alpharetta-Georgia-United-States-of-America/XMLNAME-2027-Overnight-Financial-Services-Representative---Alpharetta--GA---Sandy--UT_JR045992": "2026-12-03",
+    "/job/Baltimore-Maryland-United-States-of-America/Finance-Change-Business-Analyst---Data-Management-Director_PT-JR047292": "2026-12-03",
+    "/job/Baltimore-Maryland-United-States-of-America/Lead-Cybersecurity-Engineer--Vice-President---Baltimore--MD--Hybrid-_PT-JR046984": "2026-12-03",
+    "/job/Barrington-Illinois-United-States-of-America/Client-Relationship-Analyst-FARS_JR046173": "2026-12-03",
+    "/job/Barrington-Illinois-United-States-of-America/Client-Relationship-Analyst_JR046110": "2026-12-03",
+    "/job/Beavercreek-Ohio-United-States-of-America/Registered-Client-Relationship-Analyst_JR046409": "2026-12-03",
+    "/job/Bengaluru-India/Institutional-Equity-Division---Senior-Manager--AML--Bangalore-_JR047159": "2026-12-03",
+    "/job/Bengaluru-India/Penetration-Testing---Director---Cybersecurity-Engineerin_PT-JR046864": "2026-12-03",
+    "/job/Bengaluru-India/Senior--KYC-Training-Subject-Matter-Expert---Vice-President---Core-Services_PT-JR047065": "2026-12-03",
+    "/job/Bengaluru-India/Senior-HR-Business-Partner--Asia--Director-HR-Business-Partners_PT-JR044872": "2026-12-03",
+    "/job/Boston-Massachusetts-United-States-of-America/Portfolio-Management-Associate_JR037563": "2026-12-03",
+    "/job/Budapest-Hungary/Private-Credit---Portfolio-Valuation-Senior-Associate_PT-JR046271": "2026-12-03",
+    "/job/Charleston-South-Carolina-United-States-of-America/Registered-Client-Service-Associate_JR045261": "2026-12-03",
+    "/job/Chicago-IL-10/XMLNAME-2027-Financial-Services-Representative--SIE----Chicago--IL_JR043194": "2026-12-03",
+    "/job/Dallas-TX-5960/Global-Financial-Crimes-Negative-News-Vice-President_PT-JR044468-1": "2026-12-03",
+    "/job/Denver-Colorado-United-States-of-America/Client-Service-Associate_JR042543": "2026-12-03",
+    "/job/Denver-Colorado-United-States-of-America/Service-Associate---Part-Time_JR042348": "2026-12-03",
+    "/job/Dublin-Ireland/Investment-Management---Distribution-Oversight----Vice-President_JR045050": "2026-12-03",
+    "/job/Durango-Colorado-United-States-of-America/Registered-Client-Service-Associate_JR045006": "2026-12-03",
+    "/job/Garden-City-New-York-United-States-of-America/Client-Relationship-Analyst_JR036497-2": "2026-12-03",
+    "/job/Gilbert-AZ-400-Call-Ctr/XMLNAME-2027-Financial-Services-Representative--SIE----Gilbert--AZ_JR043195-1": "2026-12-03",
+    "/job/Glasgow-United-Kingdom/Provisions-Team-Director-in-Tax--AVP-Equivalent-_PT-JR047220": "2026-12-03",
+    "/job/Glasgow-United-Kingdom/Sustainability-Disclosure-Accountant-Director--AVP-equivalent-_PT-JR042754": "2026-12-03",
+    "/job/Grand-Forks-North-Dakota-United-States-of-America/Client-Relationship-Analyst_JR045059": "2026-12-03",
+    "/job/Homewood-AL-740/Business-Service-Officer_JR047221-1": "2026-12-03",
+    "/job/Kansas-City-Missouri-United-States-of-America/Client-Relationship-Analyst_JR046401-1": "2026-12-03",
+    "/job/London-United-Kingdom/Developer--Python-_PT-JR043526": "2026-12-03",
+    "/job/London-United-Kingdom/Fixed-Income-Division--EU-SPG-Strategist--Vice-President--London-_JR047160": "2026-12-03",
+    "/job/London-United-Kingdom/Investment-Banking-Division---Industrials----Vice-President---London_JR044179": "2026-12-03",
+    "/job/London-United-Kingdom/Investment-Banking-Division---Media---Communications---Associate-Senior-Analyst_JR043976": "2026-12-03",
+    "/job/London-United-Kingdom/VP---P4--Lead-Software-Eng---Job-Level---Vice-President_PT-JR046068": "2026-12-03",
+    "/job/Mclean-Virginia-United-States-of-America/Registered-Client-Service-Associate_JR039163-1": "2026-12-03",
+    "/job/Menlo-Park-California-United-States-of-America/Wealth-Management-Analyst_JR041910": "2026-12-03",
+    "/job/Middleton-Massachusetts-United-States-of-America/Client-Service-Associate_JR045645": "2026-12-03",
+    "/job/Montreal-Canada/Data-Scientist--NLP-Specialist---Hybrid-----Scientifique-des-donnes-principal-e---spcialiste-en-TALN---hybride-_PT-JR046648": "2026-12-03",
+    "/job/Mumbai-India/Data-Quality-Governance--US-Banks--Associate--Wealth-Management_PT-JR047314-1": "2026-12-03",
+    "/job/Mumbai-India/EDD-Reviewer--1L-Financial-Crimes-Risk--Associate--Wealth-Management_PT-JR046981": "2026-12-03",
+    "/job/Mumbai-India/FSS-Data-Services-DQC--Associate-Director--Data-Management_JR042842": "2026-12-03",
+    "/job/Mumbai-India/Fixed-Income-Division---ISDA-Docs-Negotiator--Mumbai-_JR047184": "2026-12-03",
+    "/job/Mumbai-India/Fixed-Income-Division---Manager--Senior-Manager--Financial-Resource-Management--Mumbai-_JR047313": "2026-12-03",
+    "/job/Mumbai-India/GFC-Transaction-Monitoring--Vice-President--Oversight--Monitoring-and-Testing_JR038171-1": "2026-12-03",
+    "/job/Mumbai-India/Institutional-Equity-Division---Manager--Product-Development---CCS--Mumbai-_JR047158-1": "2026-12-03",
+    "/job/Mumbai-India/Institutional-Equity-Division--Manager--EMEA-Transaction-Management-Group-Trade-Management_JR047196-1": "2026-12-03",
+    "/job/Mumbai-India/Institutional-Equity-Division--Senior-Manager---Non-Market-Risk--EMEA---Mumbai_JR047210-2": "2026-12-03",
+    "/job/Mumbai-India/Institutional-Securities-Strategic-Consulting---Transformation---Associate-Senior-Associate--Business-Solutions-Group---ISGM_JR047189": "2026-12-03",
+    "/job/Mumbai-India/Java-Developer---Vice-President---Software-Engineering_PT-JR038769-1": "2026-12-03",
+    "/job/New-York-New-York-United-States-of-America/Agentic-AI---Technical-Lead---VP_PT-JR046750-1": "2026-12-03",
+    "/job/New-York-New-York-United-States-of-America/Alternative-Investments-Sales-Desk-Associate_PT-JR045323-1": "2026-12-03",
+    "/job/New-York-New-York-United-States-of-America/Fixed-Income-Compliance-Officer--Vice-President---Securitized-Products-and-Rates_PT-JR042780": "2026-12-03",
+    "/job/New-York-New-York-United-States-of-America/Fixed-Income-Division---Associate--ETF-Desk-Quantitative-Strategist---New-York-_JR046962": "2026-12-03",
+    "/job/New-York-New-York-United-States-of-America/Fixed-Income-Division---Vice-President--Quantitative-Developer--New-York-_JR046309": "2026-12-03",
+    "/job/New-York-New-York-United-States-of-America/Fixed-Income-Division---Vice-President--SPG-Modeling-Strategist--New-York-_JR047235": "2026-12-03",
+    "/job/New-York-New-York-United-States-of-America/Fixed-Income-Division---Vice-President--SPG-Trading-Desk-Strat--New-York-_JR047232-1": "2026-12-03",
+    "/job/New-York-New-York-United-States-of-America/Global-Financial-Crimes-Sanctions-Screening-Controls-Officer_PT-JR047274-1": "2026-12-03",
+    "/job/New-York-New-York-United-States-of-America/Global-Investment-Office---Institutional-Portfolio---Risk-Analytics--Vice-President_PT-JR041925": "2026-12-03",
+    "/job/New-York-New-York-United-States-of-America/International-Registered-CSA_JR040613-1": "2026-12-03",
+    "/job/New-York-New-York-United-States-of-America/Private-Wealth-Management-Registered-Client-Service-Associate_JR040735-1": "2026-12-03",
+    "/job/New-York-New-York-United-States-of-America/Private-Wealth-Management-Registered-Client-Service-Associate_JR046924-1": "2026-12-03",
+    "/job/New-York-New-York-United-States-of-America/Private-Wealth-Management-Registered-Client-Service-Associate_JR047281": "2026-12-03",
+    "/job/New-York-New-York-United-States-of-America/Registered-Client-Service-Associate_JR040610-2": "2026-12-03",
+    "/job/New-York-New-York-United-States-of-America/Senior-Java-Software-Engineer---Vice-President_PT-JR041827": "2026-12-03",
+    "/job/New-York-New-York-United-States-of-America/Workforce-Analytics-System-Administrator_PT-JR046833": "2026-12-03",
+    "/job/Purchase-New-York-United-States-of-America/Assoc--P2--Communications---Job-Level---Associate_PT-JR046443": "2026-12-03",
+    "/job/Purchase-New-York-United-States-of-America/Client-Success-Manager--Associate_PT-JR045403-1": "2026-12-03",
+    "/job/Purchase-New-York-United-States-of-America/Digital-Client-Experience---Platforms-Product-Owner---Vice-President_PT-JR047297": "2026-12-03",
+    "/job/Purchase-New-York-United-States-of-America/NNA-and-Transaction-Flow-Insights-Analyst--Vice-President_PT-JR045015": "2026-12-03",
+    "/job/Sandy-Utah-United-States-of-America/Client-Success-Manager--Associate_PT-JR046280-1": "2026-12-03",
+    "/job/Singapore-Singapore/Fixed-Income-Division---Associate-Vice-President--Bulks---Metals-Trading--Singapore-_JR046212": "2026-12-03",
+    "/job/Singapore-Singapore/MSIM---Senior-Associate--Portfolio-Surveillance--Singapore-_JR046519": "2026-12-03",
+    "/job/Singapore-Singapore/Research---Analyst-Associate--Singapore-_JR047285-1": "2026-12-03",
+    "/job/South-Jordan-Utah-United-States-of-America/Director---FX-Settlements-Operations_PT-JR047054": "2026-12-03",
+    "/job/South-Towne-Corp-Center-II/XMLNAME-2027-Financial-Services-Representative--SIE----Sandy--UT_JR043197": "2026-12-03",
+    "/job/Stillwater-Minnesota-United-States-of-America/Client-Relationship-Analyst_JR047318": "2026-12-03",
+    "/job/Tampa-FL-4050-Call-Center/XMLNAME-2027-Financial-Services-Representative--SIE----Tampa--FL_JR043198": "2026-12-03",
+    "/job/Tucson-Arizona-United-States-of-America/Registered-Client-Service-Associate_JR047013": "2026-12-03",
+    "/job/Washington-District-of-Columbia-United-States-of-America/Client-Service-Associate_JR047280": "2026-12-03",
+    "/job/West-Des-Moines-Iowa-United-States-of-America/Wealth-Management-Associate_JR041929-1": "2026-12-03"
+   },
+   "started": "2026-12-03"
   },
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": {
-   "fails": 1
+   "fails": 0,
+   "seen": {
+    "/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214": "2026-12-03",
+    "/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1": "2026-12-03",
+    "/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447": "2026-12-03",
+    "/job/China-Shanghai/Machine-Learning-Engineer---Humanoid-Robotics_JR2031014": "2026-12-03",
+    "/job/China-Shanghai/Senior-AI-Agent-Test-Development-Engineer--SDET_JR2030658": "2026-12-03",
+    "/job/China-Shanghai/Senior-CUDA-Test-Development-Software-Engineer--SDET_JR2031015": "2026-12-03",
+    "/job/China-Shanghai/Senior-Deep-Learning-Solution-Architect_JR2015694": "2026-12-03",
+    "/job/China-Shanghai/Senior-Sim-to-Real-Robotics-Engineer--Humanoids---Isaac-Sim_JR2030697": "2026-12-03",
+    "/job/China-Shanghai/Senior-System-Software-Engineer--CPU_JR2030951": "2026-12-03",
+    "/job/China-Shenzhen/Senior-System-Software-Engineer--Build-and-Test-Infrastructure_JR2030872": "2026-12-03",
+    "/job/Finland-Helsinki/Office-Coordinator_JR2030413": "2026-12-03",
+    "/job/Germany-Berlin/DevOps-Engineer---Build---CI-CD_JR2026439": "2026-12-03",
+    "/job/Germany-Wuerselen/Developer-Technology-Intern--AI-SoC-Performance---2027_JR2030743-1": "2026-12-03",
+    "/job/India-Bengaluru/IO-Characterization-ATE-Test-Engineer_JR2025702": "2026-12-03",
+    "/job/India-Bengaluru/Senior-Compiler-Engineer--Machine-Learning---GPU_JR2030939-1": "2026-12-03",
+    "/job/India-Bengaluru/Senior-Network-Site-Reliability-Engineer_JR2029598": "2026-12-03",
+    "/job/India-Bengaluru/Software-Engineering-Manager--Agentic-Transformation-for-Graphics-Systems_JR2024865": "2026-12-03",
+    "/job/India-Hyderabad/Senior-Technical-Program-Manager_JR2023373": "2026-12-03",
+    "/job/India-Pune/Inventory-Controller_JR2030113": "2026-12-03",
+    "/job/India-Pune/Senior-Product-Engineer_JR2030700": "2026-12-03",
+    "/job/India-Pune/Senior-Software-Engineer--AI-Infrastructure-Solutions_JR2029182": "2026-12-03",
+    "/job/Israel-Raanana/SONiC-Software-Engineer---Python_JR2017236": "2026-12-03",
+    "/job/Israel-Tel-Aviv/Senior-Product-Designer_JR2030722": "2026-12-03",
+    "/job/Israel-Yokneam/Hardware-Network-Engineer_JR2029717": "2026-12-03",
+    "/job/Israel-Yokneam/Hardware-Network-Engineer_JR2029719": "2026-12-03",
+    "/job/Israel-Yokneam/IC-Package-Reliability-Engineer_JR2029584": "2026-12-03",
+    "/job/Israel-Yokneam/Senior-AI-Systems-Engineer_JR2025271-1": "2026-12-03",
+    "/job/Israel-Yokneam/Senior-Engineer--Technical-Project-Lead_JR2030551": "2026-12-03",
+    "/job/Israel-Yokneam/Senior-Mechanical-Engineer--Manufacturing-Development_JR2027177-1": "2026-12-03",
+    "/job/Israel-Yokneam/Senior-NPI-to-Mass-Production-Engineer_JR2030087": "2026-12-03",
+    "/job/Israel-Yokneam/Senior-Product-Quality-Manager_JR2024516": "2026-12-03",
+    "/job/Israel-Yokneam/Senior-Product-Quality-Manager_JR2024517-1": "2026-12-03",
+    "/job/Israel-Yokneam/Senior-Product-Quality-and-Reliability-Engineer_JR2024867": "2026-12-03",
+    "/job/Israel-Yokneam/Senior-QA-Automation-Engineer--Network-Simulation-Platform_JR2030741": "2026-12-03",
+    "/job/Israel-Yokneam/Senior-Software-Developer---Networking_JR2030740": "2026-12-03",
+    "/job/Israel-Yokneam/Senior-Software-Engineer---Networking_JR2007890": "2026-12-03",
+    "/job/Israel-Yokneam/Software-Performance-Engineer_JR2024413": "2026-12-03",
+    "/job/Israel-Yokneam/Software-Verification-Engineer_JR2017219": "2026-12-03",
+    "/job/Mexico-Remote/Senior-Staff-Product-Engineer--Manufacturing_JR2026222": "2026-12-03",
+    "/job/Poland-Remote/Senior-Account-Manager-Telecommunications_JR2024139": "2026-12-03",
+    "/job/Poland-Warsaw/Sales-Operations-Intern---2027_JR2030813": "2026-12-03",
+    "/job/Poland-Warsaw/Senior-QA-Software-Engineer--Networking_JR2024415-1": "2026-12-03",
+    "/job/Poland-Warsaw/Senior-QA-Software-Engineer--Networking_JR2024418": "2026-12-03",
+    "/job/Switzerland-Zurich/Research-Scientist-Intern---2027_JR2030742": "2026-12-03",
+    "/job/Taiwan-Taipei/Senior-System-Software-Engineer---GPU-Server_JR2030476": "2026-12-03",
+    "/job/Thailand-Remote/Factory-Planning-Manager_JR2030207": "2026-12-03",
+    "/job/US-CA-Remote/Ecosystem-and-Product-Operations-Manager_JR2030667": "2026-12-03",
+    "/job/US-CA-Remote/Senior-Content-Engineer--AI-and-Automation_JR2030532": "2026-12-03",
+    "/job/US-CA-Remote/Senior-Product-Manager--Accelerated-Physics-Libraries_JR2030277": "2026-12-03",
+    "/job/US-CA-Remote/Senior-Software-Engineer--DGX-Cloud-Orchestration_JR2030344": "2026-12-03",
+    "/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242": "2026-12-03",
+    "/job/US-CA-Santa-Clara/Business-Development-Manager--Ecosystem-GTM---Retail-and-Supply-Chain_JR2020131": "2026-12-03",
+    "/job/US-CA-Santa-Clara/Director--Network-Delivery-and-Security_JR2030448": "2026-12-03",
+    "/job/US-CA-Santa-Clara/Director--Production-Test-Operations-Engineering_JR2022744-1": "2026-12-03",
+    "/job/US-CA-Santa-Clara/Implementation-Methodology-Engineer---GPU_JR2011872": "2026-12-03",
+    "/job/US-CA-Santa-Clara/Lead-Safety-Architect---Autonomous-Vehicles_JR2014137": "2026-12-03",
+    "/job/US-CA-Santa-Clara/Principal-Platform-Software-Engineer---Data-Center-Server-Management_JR1978573": "2026-12-03",
+    "/job/US-CA-Santa-Clara/Principal-Solutions-Architect---Semiconductor-Test_JR2018609": "2026-12-03",
+    "/job/US-CA-Santa-Clara/Product-Manager--AI-Platform-Kernels-and-Communication-Libraries_JR2019227": "2026-12-03",
+    "/job/US-CA-Santa-Clara/Senior-Business-Development-Manager---Industrial-Engineering-and-CAE_JR2023584": "2026-12-03",
+    "/job/US-CA-Santa-Clara/Senior-Circuit-Design-Engineer_JR2014593": "2026-12-03",
+    "/job/US-CA-Santa-Clara/Senior-Customer-Solution-Architect--Application-Engineering_JR2025705": "2026-12-03",
+    "/job/US-CA-Santa-Clara/Senior-Data-Application-Engineer---Enterprise-Data-Management_JR2026148": "2026-12-03",
+    "/job/US-CA-Santa-Clara/Senior-Director--ATE-Test-Development_JR2026278": "2026-12-03",
+    "/job/US-CA-Santa-Clara/Senior-Failure-Analysis-Engineer--Optical-Fault-Isolation_JR2020050": "2026-12-03",
+    "/job/US-CA-Santa-Clara/Senior-Fulfillment-and-Logistics-Data-Analyst_JR2023188": "2026-12-03",
+    "/job/US-CA-Santa-Clara/Senior-Full-Stack-Software-Engineer--Data-Platform_JR2024872": "2026-12-03",
+    "/job/US-CA-Santa-Clara/Senior-Machine-Learning-Engineer--Perception---Autonomous-Driving_JR2024785": "2026-12-03",
+    "/job/US-CA-Santa-Clara/Senior-Research-Scientist--User-Simulation-and-Advanced-Synthetic-Data-Generation_JR2030503": "2026-12-03",
+    "/job/US-CA-Santa-Clara/Senior-Software-Engineer---Local-AI_JR2021826": "2026-12-03",
+    "/job/US-CA-Santa-Clara/Senior-Software-Engineer--Deep-Learning-Inference---TensorRT_JR2013020": "2026-12-03",
+    "/job/US-CA-Santa-Clara/Senior-Software-Test-Development-Engineer---Deep-Learning_JR2030844": "2026-12-03",
+    "/job/US-CA-Santa-Clara/Senior-System-Software-Engineer---Camera-and-Imaging_JR2030937": "2026-12-03",
+    "/job/US-MA-Westford/Software-Verification-Engineer---Networking_JR2030671": "2026-12-03",
+    "/job/US-MI-Remote/Director--NVIDIA-LaunchPad_JR2030188": "2026-12-03",
+    "/job/US-NC-Remote/Senior-Infrastructure-Automation-Engineer--Compute-Platform_JR2023962": "2026-12-03",
+    "/job/US-OR-Hillsboro/HPC-Compiler-Optimizations-Engineer_JR2030926": "2026-12-03",
+    "/job/US-OR-Hillsboro/Hardware-Validation-Engineer_JR2028411": "2026-12-03",
+    "/job/Vietnam-Hanoi/Senior-Product-Engineer_JR2029985": "2026-12-03",
+    "/job/Vietnam-Remote/Senior-Infrastructure-Manufacture-Engineer_JR2030084": "2026-12-03"
+   },
+   "started": "2026-12-03"
   },
   "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers": {
-   "fails": 1
+   "fails": 2
   },
   "https://philips.wd3.myworkdayjobs.com/jobs-and-careers": {
-   "fails": 1
+   "fails": 2
   },
   "https://quant.dolatcapital.com/careers/": {
    "fails": 0,
@@ -9216,10 +9411,10 @@
    "started": "2026-12-03"
   },
   "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation": {
-   "fails": 1
+   "fails": 2
   },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site": {
-   "fails": 0,
+   "fails": 1,
    "seen": {
     "/job/Brazil---Sao-Paulo/Account-Executive---Small-Business_JR369397": "2026-12-03",
     "/job/Brazil---Sao-Paulo/Territory-Account-Executive_JR368965": "2026-12-03",
@@ -9305,7 +9500,7 @@
    "started": "2026-12-03"
   },
   "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs": {
-   "fails": 1
+   "fails": 2
   },
   "https://www.amazon.jobs/en/": {
    "fails": 0,
@@ -9501,6 +9696,7 @@
     "10619907": "2026-12-03",
     "10619910": "2026-12-03",
     "10619912": "2026-12-03",
+    "10619918": "2026-12-03",
     "10619920": "2026-12-03",
     "10619921": "2026-12-03",
     "10619922": "2026-12-03",
@@ -9509,6 +9705,7 @@
     "10619937": "2026-12-03",
     "10619942": "2026-12-03",
     "10619951": "2026-12-03",
+    "10619966": "2026-12-03",
     "SF260126689": "2026-12-03"
    },
    "started": "2026-12-03"
@@ -9541,13 +9738,18 @@
     "126688394028688070": "2026-12-03",
     "126738155687551686": "2026-12-03",
     "128145521813398214": "2026-12-03",
+    "128799456354017990": "2026-12-03",
     "132626031696585414": "2026-12-03",
+    "133171114586055366": "2026-12-03",
     "133555943655776966": "2026-12-03",
+    "134112296539431622": "2026-12-03",
     "136089218446172870": "2026-12-03",
     "136669348268778182": "2026-12-03",
     "137903412632003270": "2026-12-03",
     "138701658073768646": "2026-12-03",
     "139733274858529478": "2026-12-03",
+    "142547749747729094": "2026-12-03",
+    "142582934119817926": "2026-12-03",
     "72746628447904454": "2026-12-03",
     "73344762773414598": "2026-12-03",
     "74032782174495430": "2026-12-03",
@@ -9558,14 +9760,20 @@
     "76000973486465734": "2026-12-03",
     "77263422214808262": "2026-12-03",
     "77542423290356422": "2026-12-03",
+    "79690869011030726": "2026-12-03",
     "80647444127195846": "2026-12-03",
     "81045742214357702": "2026-12-03",
     "86046321097482950": "2026-12-03",
+    "86155997382353606": "2026-12-03",
     "87094155678753478": "2026-12-03",
+    "88871791102960326": "2026-12-03",
+    "89243426033148614": "2026-12-03",
     "89470200306377414": "2026-12-03",
+    "90272568916746950": "2026-12-03",
     "90710174544601798": "2026-12-03",
     "91689014771229382": "2026-12-03",
     "92463070957183686": "2026-12-03",
+    "92770659335054022": "2026-12-03",
     "92805843707142854": "2026-12-03",
     "92942458026894022": "2026-12-03",
     "93162532151141062": "2026-12-03",
@@ -9575,7 +9783,9 @@
     "95355370653786822": "2026-12-03",
     "96496079607866054": "2026-12-03",
     "96822634561315526": "2026-12-03",
-    "98787186962244294": "2026-12-03"
+    "98690429939000006": "2026-12-03",
+    "98787186962244294": "2026-12-03",
+    "98822371334333126": "2026-12-03"
    },
    "started": "2026-12-03"
   },
@@ -9688,8 +9898,11 @@
  },
  "prefs": {
   "exclude": [],
-  "keywords": [],
+  "keywords": [
+   "software engineer",
+   "it support"
+  ],
   "locations": []
  },
- "tg_offset": 127012670
+ "tg_offset": 127012674
 }
