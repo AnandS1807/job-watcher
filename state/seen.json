@@ -1,7 +1,7 @@
 {
  "companies": {
   "https://adobe.wd5.myworkdayjobs.com/external_experienced": {
-   "fails": 9,
+   "fails": 10,
    "seen": {
     "/job/Bangalore/Enterprise-Architect--Martech-_R172042": "2026-12-03",
     "/job/Bangalore/Enterprise-Architect_R169928": "2026-12-03",
@@ -87,7 +87,7 @@
    "started": "2026-12-03"
   },
   "https://airproducts.wd5.myworkdayjobs.com/AP0001": {
-   "fails": 4,
+   "fails": 5,
    "seen": {
     "/job/Allentown-Pennsylvania/Manager-of-Information-Technology_JR-2026-22940": "2026-12-04",
     "/job/Allentown-Pennsylvania/Pr-Spec---Piping-Design---Layout_JR-2026-23056": "2026-12-04",
@@ -173,10 +173,11 @@
    "started": "2026-12-04"
   },
   "https://alfalaval.wd3.myworkdayjobs.com/Alfa_Laval_jobs": {
-   "fails": 10
+   "fails": 11
   },
   "https://apply.careers.microsoft.com/careers": {
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556753211": "2026-12-05",
     "1970393556864608": "2026-12-04",
@@ -420,13 +421,13 @@
    "started": "2026-12-03"
   },
   "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays": {
-   "fails": 10
+   "fails": 11
   },
   "https://bpinternational.wd3.myworkdayjobs.com/bpCareers": {
-   "fails": 10
+   "fails": 11
   },
   "https://broadcom.wd1.myworkdayjobs.com/External_Career": {
-   "fails": 7,
+   "fails": 8,
    "seen": {
     "/job/ARE-Dubai-Business-Central-Tower/Senior-Technical-Adoption-Manager_R027613": "2026-12-03",
     "/job/AUS-Sydney--Pitt-St/Commercial-Account-Executive--Australia--NSW--Remote-_R027387-1": "2026-12-03",
@@ -512,7 +513,7 @@
    "started": "2026-12-03"
   },
   "https://cadence.wd1.myworkdayjobs.com/External_Careers": {
-   "fails": 10
+   "fails": 11
   },
   "https://careers.amd.com/careers-home/jobs": {
    "fails": 0,
@@ -1773,6 +1774,7 @@
     "https://careers.ey.com/ey/job/New-Delhi-Senior-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-New-Delhi-Nati-110037/1445465733/": "2026-12-05",
     "https://careers.ey.com/ey/job/New-Delhi-Senior-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-New-Delhi-Nati-110037/1445467633/": "2026-12-05",
     "https://careers.ey.com/ey/job/New-Delhi-Senior-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-New-Delhi-Nati-110037/1445468933/": "2026-12-05",
+    "https://careers.ey.com/ey/job/New-Delhi-Senior-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-New-Delhi-Nati-110037/1445472333/": "2026-12-05",
     "https://careers.ey.com/ey/job/New-Delhi-Senior-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-New-Delhi-Nati-110037/1445476033/": "2026-12-05",
     "https://careers.ey.com/ey/job/New-Delhi-Senior-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-New-Delhi-Nati-110037/1445482433/": "2026-12-05",
     "https://careers.ey.com/ey/job/New-Delhi-Senior-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-New-Delhi-Nati-110037/1445484733/": "2026-12-05",
@@ -2127,6 +2129,7 @@
     "351638": "2026-12-03",
     "351642": "2026-12-03",
     "351644": "2026-12-04",
+    "351647": "2026-12-05",
     "351652": "2026-12-05",
     "351653": "2026-12-05",
     "351674": "2026-12-04",
@@ -2141,6 +2144,7 @@
     "352000": "2026-12-04",
     "352060": "2026-12-05",
     "352093": "2026-12-03",
+    "352125": "2026-12-05",
     "352138": "2026-12-03",
     "352157": "2026-12-04",
     "352227": "2026-12-03",
@@ -2188,6 +2192,7 @@
     "352492": "2026-12-03",
     "352498": "2026-12-03",
     "352512": "2026-12-04",
+    "352527": "2026-12-05",
     "352529": "2026-12-05",
     "352534": "2026-12-05",
     "352565": "2026-12-04",
@@ -2207,6 +2212,7 @@
     "352742": "2026-12-05",
     "352749": "2026-12-04",
     "352756": "2026-12-04",
+    "352764": "2026-12-05",
     "352772": "2026-12-05",
     "352775": "2026-12-05",
     "352779": "2026-12-05",
@@ -4550,7 +4556,7 @@
    "started": "2026-12-03"
   },
   "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers": {
-   "fails": 5,
+   "fails": 6,
    "seen": {
     "/job/Akashi-Hyogo/---Fixed-term-0301_R0000405603": "2026-12-03",
     "/job/Akashi-Hyogo/-Fixed-term-0301_R0000405439": "2026-12-03",
@@ -4636,7 +4642,7 @@
    "started": "2026-12-03"
   },
   "https://citi.wd5.myworkdayjobs.com/2": {
-   "fails": 4,
+   "fails": 5,
    "seen": {
     "/job/1124-SHIVAJI-GARDENS-MOONLI/Apigee-API-Platform-Engineer_261010601": "2026-12-04",
     "/job/Acayucan-Veracruz-Mexico/BANAMEX-COATZACOALCOS--EJECUTIVO-PYME-ACAYUCAN_261013758-1": "2026-12-04",
@@ -4858,7 +4864,7 @@
    "started": "2026-12-03"
   },
   "https://equifax.wd5.myworkdayjobs.com/External": {
-   "fails": 4,
+   "fails": 5,
    "seen": {
     "/job/ARG---Buenos-Aires---Alem/Account-Manager---Specialist--Banca-_J00180476": "2026-12-04",
     "/job/ARG---Buenos-Aires---Alem/Analista-BI-de-Operaciones-y-Facturacin_J00180088-1": "2026-12-04",
@@ -5018,7 +5024,7 @@
    "started": "2026-12-03"
   },
   "https://fis.wd5.myworkdayjobs.com/SearchJobs": {
-   "fails": 5,
+   "fails": 6,
    "seen": {
     "/job/AUS-MLBN-Virtual/Cybersecurity-Analyst-Lead---HSM---Cryptographic-Key-Management_JR0310397": "2026-12-03",
     "/job/AUS-MLBN-Virtual/Forward-Deployed-Engineer_JR0309019-1": "2026-12-03",
@@ -5246,7 +5252,7 @@
    "started": "2026-12-03"
   },
   "https://intel.wd1.myworkdayjobs.com/External": {
-   "fails": 4,
+   "fails": 5,
    "seen": {
     "/job/Canada-Toronto/GPU-Validation-Engineer_JR0287993": "2026-12-03",
     "/job/Canada-Toronto/Marketing-Campaign-Specialist--Global-Consumer-and-Gaming_JR0288371": "2026-12-03",
@@ -9102,6 +9108,7 @@
     "7782805": "2026-12-05",
     "7865849": "2026-12-05",
     "7966928": "2026-12-05",
+    "7993959": "2026-12-05",
     "8001804": "2026-12-05",
     "8007449": "2026-12-05",
     "8026211": "2026-12-04",
@@ -11261,6 +11268,7 @@
     "210810465": "2026-12-03",
     "210810487": "2026-12-05",
     "210810488": "2026-12-05",
+    "210810514": "2026-12-05",
     "210810523": "2026-12-05",
     "210810524": "2026-12-05",
     "210810574": "2026-12-05",
@@ -11402,10 +11410,10 @@
    "started": "2026-12-03"
   },
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": {
-   "fails": 10
+   "fails": 11
   },
   "https://micron.wd1.myworkdayjobs.com/External": {
-   "fails": 4,
+   "fails": 5,
    "seen": {
     "/job/Bengaluru-India/MTS-HBM-DESIGN-ARCHITECTURE_JR117820": "2026-12-03",
     "/job/Boise-ID---ID1/Sem-Classifier---RDA-Process-Tech_JR117474": "2026-12-03",
@@ -11541,7 +11549,7 @@
    "started": "2026-12-03"
   },
   "https://ms.wd5.myworkdayjobs.com/External": {
-   "fails": 5,
+   "fails": 6,
    "seen": {
     "/job/1-New-York-Plaza/VP--Department-Manager--Client-Onboarding_PT-JR046231-2": "2026-12-03",
     "/job/750-Seventh-Ave--NY/Engineering-Lead---Equities-Derivatives-Technology---Executive-Director_PT-JR037125": "2026-12-03",
@@ -11628,7 +11636,7 @@
    "started": "2026-12-03"
   },
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": {
-   "fails": 5,
+   "fails": 6,
    "seen": {
     "/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214": "2026-12-03",
     "/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1": "2026-12-03",
@@ -11714,7 +11722,7 @@
    "started": "2026-12-03"
   },
   "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers": {
-   "fails": 5,
+   "fails": 6,
    "seen": {
     "/job/Berlin-Germany/Major-Account-Manager---Public-Sector-Federal--Ministry-of-Digitization-_JR-019165": "2026-12-03",
     "/job/Berlin-Germany/Regional-Sales-Manager-Healthcare_JR-024624": "2026-12-03",
@@ -11800,7 +11808,7 @@
    "started": "2026-12-03"
   },
   "https://philips.wd3.myworkdayjobs.com/jobs-and-careers": {
-   "fails": 3,
+   "fails": 4,
    "seen": {
     "/job/Amsterdam/HRBP-Integrated-Supply-Chain-Personal-Health_595262-2": "2026-12-04",
     "/job/Amsterdam/Internship--Sales---TikTok-Shop-Western-Europe_596049": "2026-12-04",
@@ -11893,7 +11901,7 @@
    "started": "2026-12-03"
   },
   "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation": {
-   "fails": 10
+   "fails": 11
   },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site": {
    "fails": 0,
@@ -12092,7 +12100,7 @@
    "started": "2026-12-03"
   },
   "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs": {
-   "fails": 3,
+   "fails": 4,
    "seen": {
     "/job/ANDOVER-MN/Branch-Manager-North-Twin-Cities_R-590437": "2026-12-04",
     "/job/ANKENY-IA/Teller-Part-Time-Ankeny_R-587455": "2026-12-04",
@@ -12662,6 +12670,7 @@
     "10621520": "2026-12-05",
     "10621523": "2026-12-05",
     "10621525": "2026-12-05",
+    "10621541": "2026-12-05",
     "10621544": "2026-12-05",
     "10621553": "2026-12-05",
     "10621555": "2026-12-05",
@@ -13141,6 +13150,8 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=144094": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=144098": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=144113": "2026-12-05",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144118": "2026-12-05",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144133": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=144159": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=144160": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=144169": "2026-12-05",
