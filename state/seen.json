@@ -1,7 +1,7 @@
 {
  "companies": {
   "https://adobe.wd5.myworkdayjobs.com/external_experienced": {
-   "fails": 8,
+   "fails": 9,
    "seen": {
     "/job/Bangalore/Enterprise-Architect--Martech-_R172042": "2026-12-03",
     "/job/Bangalore/Enterprise-Architect_R169928": "2026-12-03",
@@ -87,7 +87,7 @@
    "started": "2026-12-03"
   },
   "https://airproducts.wd5.myworkdayjobs.com/AP0001": {
-   "fails": 3,
+   "fails": 4,
    "seen": {
     "/job/Allentown-Pennsylvania/Manager-of-Information-Technology_JR-2026-22940": "2026-12-04",
     "/job/Allentown-Pennsylvania/Pr-Spec---Piping-Design---Layout_JR-2026-23056": "2026-12-04",
@@ -173,11 +173,10 @@
    "started": "2026-12-04"
   },
   "https://alfalaval.wd3.myworkdayjobs.com/Alfa_Laval_jobs": {
-   "fails": 9
+   "fails": 10
   },
   "https://apply.careers.microsoft.com/careers": {
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "fails": 1,
    "seen": {
     "1970393556753211": "2026-12-05",
     "1970393556864608": "2026-12-04",
@@ -421,13 +420,13 @@
    "started": "2026-12-03"
   },
   "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays": {
-   "fails": 9
+   "fails": 10
   },
   "https://bpinternational.wd3.myworkdayjobs.com/bpCareers": {
-   "fails": 9
+   "fails": 10
   },
   "https://broadcom.wd1.myworkdayjobs.com/External_Career": {
-   "fails": 6,
+   "fails": 7,
    "seen": {
     "/job/ARE-Dubai-Business-Central-Tower/Senior-Technical-Adoption-Manager_R027613": "2026-12-03",
     "/job/AUS-Sydney--Pitt-St/Commercial-Account-Executive--Australia--NSW--Remote-_R027387-1": "2026-12-03",
@@ -513,7 +512,7 @@
    "started": "2026-12-03"
   },
   "https://cadence.wd1.myworkdayjobs.com/External_Careers": {
-   "fails": 9
+   "fails": 10
   },
   "https://careers.amd.com/careers-home/jobs": {
    "fails": 0,
@@ -1809,6 +1808,7 @@
     "https://careers.ey.com/ey/job/San-Antonio-Service-Delivery-Center-Guidewire-Consulting-Senior-TX-78205/1435375333/": "2026-12-05",
     "https://careers.ey.com/ey/job/San-Antonio-Service-Delivery-Center-Microsoft-Dynamics-Developer-Analyst-TX-78249/1435399933/": "2026-12-05",
     "https://careers.ey.com/ey/job/San-Francisco-Cyber-AI-Enabled-Vulnerability-Management-Manager-Consulting-Bay-Area-CA-94105-2907/1445199833/": "2026-12-04",
+    "https://careers.ey.com/ey/job/Santiago-Pr%C3%A1ctica-Profesional-Enterprise-Risk-1-Z_-M/1445299733/": "2026-12-05",
     "https://careers.ey.com/ey/job/Seattle-Supply-Chain-Analyst-SCO-Manufacturing-Manager-Multiple-Positions-1758095-WA-98104/1454874633/": "2026-12-05",
     "https://careers.ey.com/ey/job/Senior-AssociateManager%2C-Finance-Technology-&-EPM-Business-Consulting-048583/1454534533/": "2026-12-05",
     "https://careers.ey.com/ey/job/Sint-Denijs-Westrem-Manager-Finance-&-Accounting-Ghent-Industries-9051/1445523033/": "2026-12-05",
@@ -3671,7 +3671,17 @@
     "744000165342679": "2026-12-05",
     "744000165343109": "2026-12-05",
     "744000165343269": "2026-12-05",
-    "744000165377078": "2026-12-05"
+    "744000165377078": "2026-12-05",
+    "744000165377408": "2026-12-05",
+    "744000165377410": "2026-12-05",
+    "744000165377483": "2026-12-05",
+    "744000165377488": "2026-12-05",
+    "744000165377538": "2026-12-05",
+    "744000165377628": "2026-12-05",
+    "744000165377728": "2026-12-05",
+    "744000165377908": "2026-12-05",
+    "744000165385813": "2026-12-05",
+    "744000165387458": "2026-12-05"
    },
    "started": "2026-12-03"
   },
@@ -4540,7 +4550,7 @@
    "started": "2026-12-03"
   },
   "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers": {
-   "fails": 4,
+   "fails": 5,
    "seen": {
     "/job/Akashi-Hyogo/---Fixed-term-0301_R0000405603": "2026-12-03",
     "/job/Akashi-Hyogo/-Fixed-term-0301_R0000405439": "2026-12-03",
@@ -4626,7 +4636,7 @@
    "started": "2026-12-03"
   },
   "https://citi.wd5.myworkdayjobs.com/2": {
-   "fails": 3,
+   "fails": 4,
    "seen": {
     "/job/1124-SHIVAJI-GARDENS-MOONLI/Apigee-API-Platform-Engineer_261010601": "2026-12-04",
     "/job/Acayucan-Veracruz-Mexico/BANAMEX-COATZACOALCOS--EJECUTIVO-PYME-ACAYUCAN_261013758-1": "2026-12-04",
@@ -4848,7 +4858,7 @@
    "started": "2026-12-03"
   },
   "https://equifax.wd5.myworkdayjobs.com/External": {
-   "fails": 3,
+   "fails": 4,
    "seen": {
     "/job/ARG---Buenos-Aires---Alem/Account-Manager---Specialist--Banca-_J00180476": "2026-12-04",
     "/job/ARG---Buenos-Aires---Alem/Analista-BI-de-Operaciones-y-Facturacin_J00180088-1": "2026-12-04",
@@ -5001,12 +5011,14 @@
     "790319878697": "2026-12-05",
     "790319879891": "2026-12-05",
     "790319879926": "2026-12-05",
-    "790319899435": "2026-12-05"
+    "790319899435": "2026-12-05",
+    "790319901173": "2026-12-05",
+    "790319901209": "2026-12-05"
    },
    "started": "2026-12-03"
   },
   "https://fis.wd5.myworkdayjobs.com/SearchJobs": {
-   "fails": 4,
+   "fails": 5,
    "seen": {
     "/job/AUS-MLBN-Virtual/Cybersecurity-Analyst-Lead---HSM---Cryptographic-Key-Management_JR0310397": "2026-12-03",
     "/job/AUS-MLBN-Virtual/Forward-Deployed-Engineer_JR0309019-1": "2026-12-03",
@@ -5113,6 +5125,7 @@
     "166724_GS_MID_CAREER": "2026-12-04",
     "167078_GS_MID_CAREER": "2026-12-04",
     "167749_GS_MID_CAREER": "2026-12-04",
+    "168515_GS_MID_CAREER": "2026-12-05",
     "169324_GS_MID_CAREER": "2026-12-05",
     "169648_GS_MID_CAREER": "2026-12-05",
     "169661_GS_MID_CAREER": "2026-12-05",
@@ -5233,7 +5246,7 @@
    "started": "2026-12-03"
   },
   "https://intel.wd1.myworkdayjobs.com/External": {
-   "fails": 3,
+   "fails": 4,
    "seen": {
     "/job/Canada-Toronto/GPU-Validation-Engineer_JR0287993": "2026-12-03",
     "/job/Canada-Toronto/Marketing-Campaign-Specialist--Global-Consumer-and-Gaming_JR0288371": "2026-12-03",
@@ -7833,7 +7846,7 @@
     "8015504": "2026-12-05",
     "8015543": "2026-12-05",
     "8016626": "2026-12-05",
-    "8016642": "2026-12-03",
+    "8016642": "2026-12-05",
     "8016646": "2026-12-05",
     "8027430": "2026-12-05",
     "8046838": "2026-12-05",
@@ -7943,7 +7956,9 @@
     "8414366": "2026-12-05",
     "8414600": "2026-12-05",
     "8430190": "2026-12-05",
-    "8442775": "2026-12-05"
+    "8442775": "2026-12-05",
+    "8450284": "2026-12-05",
+    "8450299": "2026-12-05"
    },
    "started": "2026-12-03"
   },
@@ -9299,6 +9314,7 @@
     "114438210": "2026-12-05",
     "114438211": "2026-12-05",
     "114438212": "2026-12-05",
+    "114438216": "2026-12-05",
     "114438218": "2026-12-05",
     "114438219": "2026-12-05",
     "114438225": "2026-12-05",
@@ -10322,10 +10338,12 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Entra-ID-Engineer-KA-560066/1391361700/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Facilities-Engineer-Advanced-KA-560066/1447136700/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Instrumentation-&-Controls-Engineer-KA-560066/1390912000/": "2026-12-05",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Intelligence-Advisor-KA-560066/1448419800/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Lean-Advisor-KA-560066/1455488200/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Legal-Counsel-KA-560066/1455066000/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Oilfield-Chemicals-Engineer-Advanced-KA-560066/1455458300/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-OpenText-Content-Server-Specialist-KA-560048/1391410500/": "2026-12-05",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Operations-Research-Engineer-Advanced-KA-560066/1408170200/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Organizational-Design-&-Effectiveness-Advisor-KA-560066/1437130000/": "2026-12-04",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Print-Service-Engineer-KA-560066/1427700300/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Product-Development-Advisor-Finished-Lubricants-Technology-KA-560066/1390939900/": "2026-12-05",
@@ -10335,6 +10353,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Quality-Engineer-KA-560066/1382887300/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Reliability-&-Maintenance-Engineer-Tanks-KA-560066/1447601100/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Reliability-Engineer-KA-560066/1390907700/": "2026-12-05",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Reservoir-Engineer-Technology-Development-KA-560066/1428059200/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Reservoir-Engineer-Technology-Development-KA-560066/1455875900/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Static-Equipment-Engineer-Piping-and-Valves-KA-560066/1390917900/": "2026-12-04",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Static-Equipment-Engineer-Pressure-Vessel-and-Heat-Exchanger-KA-560066/1390917000/": "2026-12-04",
@@ -10347,6 +10366,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Process-Engineer-TX-77520/1455340000/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Venture-Planning-Advisor-TX-77520/1455324600/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Beaumont-Chemical-Composition-Technician-TX-77701/1456104800/": "2026-12-05",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Beaumont-Economic-Optimization-Coordinator-TX-77701/1433495500/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Beaumont-Environmental-Coordinator-TX-77701/1407491600/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Employee-Services-Advisor-Associate-Capi-C1107CBE/1455248500/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Employee-Services-Advisor-Associate-Capi-C1107CBE/1455263100/": "2026-12-03",
@@ -10354,6 +10374,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Integrated-Talent-Insights-Sr_-Advisor-1-Capi-C1107CBE/1455269700/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Product-Control-Analyst-Capi-C1001ADA/1427490500/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Site-Reliability-Engineer-%28IT-Platform%29-Capi-C1107CBE/1414521800/": "2026-12-05",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Carlsbad-Field-Trainer-NM-88220/1438019300/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Channahon-Senior-Advisor%2C-State-Government-Relations-IL-60410/1427728300/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Ciudad-de-M%C3%A9xico-Operador-de-L%C3%ADnea-de-Empacado-Ciud-2300/1436707200/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Ciudad-de-M%C3%A9xico-Operador-de-Montacargas-Ciud-2300/1436715000/": "2026-12-03",
@@ -10369,21 +10390,29 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-KLGBC-Information-Technology-Internship-Program-Fede-50088/1407531400/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Polymer-Account-Manager-Fede-50088/1448115100/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/London-Power-Originator-LND/1391239000/": "2026-12-03",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/London-Power-Portfolio-Originator-LND/1391239000/": "2026-12-04",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/London-Power-Portfolio-Originator-LND/1391239000/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/London-Trading-Market-Risk-Advisor-EAME-Crude-LND/1417603800/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Midland-Lease-Operator-%28Midland%2C-TX%29-TX-79706/1433528600/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Port-Allen-Project-Management-Engineer-LA-70767/1456108300/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Port-Allen-Reliability-Engineer-LA-70767/1456063100/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Praha-Finished-Lubricants-Technology-Solution-Professional-Prah-13000/1406220500/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Riverton-Field-Operator-%28Riverton%2C-WY%29-WY-82501/1447415000/": "2026-12-03",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Rotterdam-Internship-Engineer-Netherlands-ZH-3197-KA/1438129000/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-AP-Mobility-Market-Developer-SH-200241/1390928700/": "2026-12-05",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2026-Inexperienced-Hire-HR-Professional-98633/1399280500/": "2026-12-05",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2027-Internship-Combined-Manufacturing-Engineering-%281H2027%29-627596/1427845900/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Industrial-Hygiene-Advisor-Associate-628498/1437658200/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Process-Technician-%28Work-Study-Diploma-Program%29-1-627596/1455045900/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Rotating-Equipment-Engineer-Advanced-627596/1447586100/": "2026-12-05",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-2026USH-Geology-Specialist-TX-77389/1418426300/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-2027USH-Exploration-Geoscientist-Advanced-TX-77389/1455273400/": "2026-12-03",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Bio-Feedstock-Trader-TX-77389/1379500800/": "2026-12-05",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Electrical-Engineer-Advanced-TX-77389/1418139400/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Environmental-Coordinator-TX-77389/1407493500/": "2026-12-03",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Market-Development-Manager-High-Performance-Polymers-&-Composites-TX-77389/1411706200/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Market-Risk-Analyst-Crude-&-Freight-TX-77389/1384683000/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Material-&-Catalyst-Testing-Technologist-TX-77389/1447961300/": "2026-12-05",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Natural-Gas-Scheduler-TX-77389/1383463600/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Physical-&-Elemental-Properties-Technologist-TX-77389/1437544000/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Sales-Development-Manager%2C-Battery-Anode-Material-TX-77389/1391619300/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Specialized-Testing%2C-Emerging-Energy-Technologist-TX-77389/1447941800/": "2026-12-05",
@@ -10787,7 +10816,14 @@
     "744000165320269": "2026-12-05",
     "744000165325344": "2026-12-05",
     "744000165325709": "2026-12-05",
-    "744000165327119": "2026-12-05"
+    "744000165327119": "2026-12-05",
+    "744000165380118": "2026-12-05",
+    "744000165386804": "2026-12-05",
+    "744000165387539": "2026-12-05",
+    "744000165387829": "2026-12-05",
+    "744000165388000": "2026-12-05",
+    "744000165388469": "2026-12-05",
+    "744000165389449": "2026-12-05"
    },
    "started": "2026-12-03"
   },
@@ -10829,6 +10865,7 @@
     "303536": "2026-12-03",
     "303569": "2026-12-05",
     "303705": "2026-12-05",
+    "303754": "2026-12-05",
     "303831": "2026-12-05",
     "303908": "2026-12-05",
     "303929": "2026-12-05",
@@ -11194,6 +11231,7 @@
     "210806758": "2026-12-05",
     "210806945": "2026-12-04",
     "210807106": "2026-12-05",
+    "210807224": "2026-12-05",
     "210807258": "2026-12-04",
     "210807292": "2026-12-04",
     "210807297": "2026-12-04",
@@ -11210,6 +11248,7 @@
     "210808544": "2026-12-04",
     "210808631": "2026-12-04",
     "210808787": "2026-12-03",
+    "210809278": "2026-12-05",
     "210809559": "2026-12-03",
     "210809936": "2026-12-05",
     "210810004": "2026-12-03",
@@ -11357,15 +11396,16 @@
     "210814253": "2026-12-05",
     "210814271": "2026-12-04",
     "210814273": "2026-12-05",
-    "210814292": "2026-12-04"
+    "210814292": "2026-12-04",
+    "210814634": "2026-12-05"
    },
    "started": "2026-12-03"
   },
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": {
-   "fails": 9
+   "fails": 10
   },
   "https://micron.wd1.myworkdayjobs.com/External": {
-   "fails": 3,
+   "fails": 4,
    "seen": {
     "/job/Bengaluru-India/MTS-HBM-DESIGN-ARCHITECTURE_JR117820": "2026-12-03",
     "/job/Boise-ID---ID1/Sem-Classifier---RDA-Process-Tech_JR117474": "2026-12-03",
@@ -11501,7 +11541,7 @@
    "started": "2026-12-03"
   },
   "https://ms.wd5.myworkdayjobs.com/External": {
-   "fails": 4,
+   "fails": 5,
    "seen": {
     "/job/1-New-York-Plaza/VP--Department-Manager--Client-Onboarding_PT-JR046231-2": "2026-12-03",
     "/job/750-Seventh-Ave--NY/Engineering-Lead---Equities-Derivatives-Technology---Executive-Director_PT-JR037125": "2026-12-03",
@@ -11588,7 +11628,7 @@
    "started": "2026-12-03"
   },
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": {
-   "fails": 4,
+   "fails": 5,
    "seen": {
     "/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214": "2026-12-03",
     "/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1": "2026-12-03",
@@ -11674,7 +11714,7 @@
    "started": "2026-12-03"
   },
   "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers": {
-   "fails": 4,
+   "fails": 5,
    "seen": {
     "/job/Berlin-Germany/Major-Account-Manager---Public-Sector-Federal--Ministry-of-Digitization-_JR-019165": "2026-12-03",
     "/job/Berlin-Germany/Regional-Sales-Manager-Healthcare_JR-024624": "2026-12-03",
@@ -11760,7 +11800,7 @@
    "started": "2026-12-03"
   },
   "https://philips.wd3.myworkdayjobs.com/jobs-and-careers": {
-   "fails": 2,
+   "fails": 3,
    "seen": {
     "/job/Amsterdam/HRBP-Integrated-Supply-Chain-Personal-Health_595262-2": "2026-12-04",
     "/job/Amsterdam/Internship--Sales---TikTok-Shop-Western-Europe_596049": "2026-12-04",
@@ -11853,7 +11893,7 @@
    "started": "2026-12-03"
   },
   "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation": {
-   "fails": 9
+   "fails": 10
   },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site": {
    "fails": 0,
@@ -11945,6 +11985,7 @@
     "/job/India---Bangalore/Business-Development-Representative_JR362074": "2026-12-04",
     "/job/India---Bangalore/Business-Development-Representative_JR367354": "2026-12-03",
     "/job/India---Bangalore/Business-Development-Representative_JR370485": "2026-12-05",
+    "/job/India---Bangalore/Salesforce-Experience-Architect_JR367123": "2026-12-05",
     "/job/India---Bangalore/Senior-Technical-Consultant---Salesforce-Revenue-Cloud---CPQ-Experience-Mandatory_JR370076": "2026-12-03",
     "/job/India---Bangalore/Software-Engineering-LMTS_JR338174": "2026-12-03",
     "/job/India---Bangalore/Strategic-Builder_JR362385-1": "2026-12-03",
@@ -11953,6 +11994,7 @@
     "/job/India---Hyderabad/Customer-Success-Manager--Tableau-Exp-Mandatory--AMER-Shift_JR365355": "2026-12-03",
     "/job/India---Hyderabad/Director--Enterprise-Data-Platform-Reliability--Triage-and-Sev-0-1-_JR368837": "2026-12-03",
     "/job/India---Hyderabad/Director--Technical-Consulting---Life-Sciences_JR370480": "2026-12-05",
+    "/job/India---Hyderabad/Manager--Technical-Consulting--Salesforce-Lifesciences-exp-mandatory-_JR361157": "2026-12-05",
     "/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576": "2026-12-03",
     "/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514": "2026-12-03",
     "/job/India---Hyderabad/Salesforce-Senior-Architect_JR322959": "2026-12-03",
@@ -12050,7 +12092,7 @@
    "started": "2026-12-03"
   },
   "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs": {
-   "fails": 2,
+   "fails": 3,
    "seen": {
     "/job/ANDOVER-MN/Branch-Manager-North-Twin-Cities_R-590437": "2026-12-04",
     "/job/ANKENY-IA/Teller-Part-Time-Ankeny_R-587455": "2026-12-04",
@@ -12927,7 +12969,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=139190": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=139256": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=139330": "2026-12-04",
-    "https://careers.ibm.com/careers/JobDetail?jobId=139335": "2026-12-04",
+    "https://careers.ibm.com/careers/JobDetail?jobId=139335": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=139354": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=139453": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=139774": "2026-12-03",
@@ -12943,11 +12985,13 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=140411": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=140417": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=140525": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140536": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=140580": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=140745": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=140842": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=140851": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=140953": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=141016": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=141078": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=141277": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=141284": "2026-12-04",
@@ -12992,6 +13036,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=141744": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=141745": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=141939": "2026-12-04",
+    "https://careers.ibm.com/careers/JobDetail?jobId=142075": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=142093": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=142109": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=142113": "2026-12-04",
@@ -13032,6 +13077,9 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=143092": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=143285": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=143332": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=143401": "2026-12-05",
+    "https://careers.ibm.com/careers/JobDetail?jobId=143403": "2026-12-05",
+    "https://careers.ibm.com/careers/JobDetail?jobId=143417": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=143430": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=143432": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=143558": "2026-12-03",
@@ -13092,6 +13140,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=144093": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=144094": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=144098": "2026-12-05",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144113": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=144159": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=144160": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=144169": "2026-12-05",
@@ -13105,6 +13154,8 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=144272": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=144279": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=144284": "2026-12-05",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144307": "2026-12-05",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144311": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=144315": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=144390": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=144394": "2026-12-05",
@@ -13114,10 +13165,22 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=144473": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=144477": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=144483": "2026-12-04",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144560": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=144576": "2026-12-04",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144579": "2026-12-05",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144581": "2026-12-05",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144583": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=144630": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144690": "2026-12-05",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144691": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=144729": "2026-12-04",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144733": "2026-12-05",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144734": "2026-12-05",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144735": "2026-12-05",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144736": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=144775": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144789": "2026-12-05",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144790": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=144810": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=144948": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=144952": "2026-12-05",
@@ -13244,7 +13307,8 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=148129": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=148156": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=148170": "2026-12-04",
-    "https://careers.ibm.com/careers/JobDetail?jobId=148172": "2026-12-04"
+    "https://careers.ibm.com/careers/JobDetail?jobId=148172": "2026-12-04",
+    "https://careers.ibm.com/careers/JobDetail?jobId=148185": "2026-12-05"
    },
    "started": "2026-12-03"
   }
