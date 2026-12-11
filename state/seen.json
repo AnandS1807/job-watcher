@@ -1,10 +1,10 @@
 {
  "companies": {
   "https://accenture.wd103.myworkdayjobs.com/AccentureCareers": {
-   "fails": 1
+   "fails": 2
   },
   "https://adobe.wd5.myworkdayjobs.com/external_experienced": {
-   "fails": 4,
+   "fails": 5,
    "seen": {
     "/job/Bangalore/Accountant-3_R173919": "2026-12-08",
     "/job/Bangalore/Accountant3_R172584-1": "2026-12-07",
@@ -131,7 +131,7 @@
    "started": "2026-12-03"
   },
   "https://airproducts.wd5.myworkdayjobs.com/AP0001": {
-   "fails": 4,
+   "fails": 5,
    "seen": {
     "/job/Allentown-Pennsylvania/Manager-of-Information-Technology_JR-2026-22940": "2026-12-08",
     "/job/Allentown-Pennsylvania/Pr-Spec---Piping-Design---Layout_JR-2026-23056": "2026-12-08",
@@ -237,7 +237,7 @@
    "started": "2026-12-04"
   },
   "https://alfalaval.wd3.myworkdayjobs.com/Alfa_Laval_jobs": {
-   "fails": 6,
+   "fails": 7,
    "seen": {
     "/job/Aalborg/AI---Digital-Transformation-intern---Engineering---Market-Support_JR0049836": "2026-12-08",
     "/job/Aalborg/Global-Health---Safety-Manager_JR0048014": "2026-12-08",
@@ -323,7 +323,7 @@
    "started": "2026-12-08"
   },
   "https://amat.wd1.myworkdayjobs.com/External": {
-   "fails": 0,
+   "fails": 1,
    "seen": {
     "/job/AllenTX/Customer-Engineer-IV_R2616500-1": "2026-12-11",
     "/job/AustinTX/Administrative-Assistant-Support-III----T3-_R2635253": "2026-12-11",
@@ -409,11 +409,10 @@
    "started": "2026-12-11"
   },
   "https://analogdevices.wd1.myworkdayjobs.com/External": {
-   "fails": 1
+   "fails": 2
   },
   "https://apply.careers.microsoft.com/careers": {
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "fails": 1,
    "seen": {
     "1970393556753209": "2026-12-07",
     "1970393556753211": "2026-12-06",
@@ -923,6 +922,7 @@
    "started": "2026-12-03"
   },
   "https://apply.workable.com/innovaccer-analytics/": {
+   "count": 74,
    "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-11",
@@ -1003,16 +1003,16 @@
    "started": "2026-12-11"
   },
   "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays": {
-   "fails": 22
+   "fails": 23
   },
   "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional": {
-   "fails": 1
+   "fails": 2
   },
   "https://bpinternational.wd3.myworkdayjobs.com/bpCareers": {
-   "fails": 22
+   "fails": 23
   },
   "https://broadcom.wd1.myworkdayjobs.com/External_Career": {
-   "fails": 8,
+   "fails": 9,
    "seen": {
     "/job/ARE-Dubai-Business-Central-Tower/Senior-Technical-Adoption-Manager_R027613": "2026-12-07",
     "/job/AUS-Sydney--Pitt-St/Commercial-Account-Executive--Australia--NSW--Remote-_R027387-1": "2026-12-03",
@@ -1124,10 +1124,10 @@
    "started": "2026-12-03"
   },
   "https://browserstack.wd3.myworkdayjobs.com/External": {
-   "fails": 1
+   "fails": 2
   },
   "https://cadence.wd1.myworkdayjobs.com/External_Careers": {
-   "fails": 3,
+   "fails": 4,
    "seen": {
     "/job/AUSTIN/DFT-Design-Engineer_R55131": "2026-12-09",
     "/job/AUSTIN/Lead-Design-Engineer_R57322-1": "2026-12-09",
@@ -1213,6 +1213,7 @@
    "started": "2026-12-09"
   },
   "https://careers.amd.com/careers-home/jobs": {
+   "count": 50,
    "fails": 0,
    "feed": "jibe:[\"https://careers.amd.com\", \"https://careers.amd.com/careers-home/jobs\"]",
    "seen": {
@@ -1249,7 +1250,7 @@
     "102462": "2026-12-08",
     "102463": "2026-12-08",
     "102464": "2026-12-11",
-    "102465": "2026-12-08",
+    "102465": "2026-12-11",
     "102468": "2026-12-09",
     "102495": "2026-12-08",
     "102561": "2026-12-10",
@@ -1322,6 +1323,7 @@
     "105665": "2026-12-11",
     "105697": "2026-12-08",
     "105698": "2026-12-04",
+    "105700": "2026-12-11",
     "105762": "2026-12-09",
     "105828": "2026-12-03",
     "105927": "2026-12-03",
@@ -1382,6 +1384,7 @@
     "108634": "2026-12-09",
     "108699": "2026-12-11",
     "108930": "2026-12-08",
+    "109128": "2026-12-11",
     "109227": "2026-12-11",
     "109263": "2026-12-09",
     "109392": "2026-12-09",
@@ -1430,6 +1433,8 @@
     "93699": "2026-12-04",
     "93707": "2026-12-07",
     "93811": "2026-12-04",
+    "93836": "2026-12-11",
+    "93906": "2026-12-11",
     "94297": "2026-12-08",
     "94475": "2026-12-07",
     "96088": "2026-12-07",
@@ -1463,6 +1468,7 @@
    "started": "2026-12-03"
   },
   "https://careers.bcg.com/global/en/search-results": {
+   "count": 962,
    "fails": 0,
    "feed": "phenom:[\"https://careers.bcg.com\", \"BCG1US\", \"en_global\", \"global\", \"page17\"]",
    "seen": {
@@ -2439,6 +2445,7 @@
     "BCG1US70739EXTERNALENGLOBAL": "2026-12-11",
     "BCG1US70838EXTERNALENGLOBAL": "2026-12-11",
     "BCG1US70871EXTERNALENGLOBAL": "2026-12-11",
+    "BCG1US70937EXTERNALENGLOBAL": "2026-12-11",
     "BCG1US711EXTERNALENGLOBAL": "2026-12-11",
     "BCG1US712EXTERNALENGLOBAL": "2026-12-11",
     "BCG1US738EXTERNALENGLOBAL": "2026-12-11",
@@ -2492,6 +2499,7 @@
    "started": "2026-12-03"
   },
   "https://careers.ey.com/ey/search/": {
+   "count": 50,
    "fails": 0,
    "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
@@ -3061,6 +3069,7 @@
    "started": "2026-12-03"
   },
   "https://careers.honeywell.com/en/sites/Honeywell/jobs": {
+   "count": 100,
    "fails": 0,
    "feed": "oracle:[\"ibqbjb.fa.ocs.oraclecloud.com\", \"CX_1\"]",
    "seen": {
@@ -3221,6 +3230,7 @@
     "162762": "2026-12-11",
     "162766": "2026-12-07",
     "162771": "2026-12-11",
+    "162772": "2026-12-11",
     "162773": "2026-12-10",
     "162775": "2026-12-08",
     "162807": "2026-12-11",
@@ -3264,6 +3274,7 @@
     "163038": "2026-12-10",
     "163039": "2026-12-11",
     "163043": "2026-12-08",
+    "163050": "2026-12-11",
     "163057": "2026-12-11",
     "163058": "2026-12-10",
     "163061": "2026-12-10",
@@ -3298,6 +3309,7 @@
     "163182": "2026-12-10",
     "163186": "2026-12-07",
     "163200": "2026-12-07",
+    "163201": "2026-12-11",
     "163209": "2026-12-11",
     "163211": "2026-12-03",
     "163214": "2026-12-11",
@@ -3339,6 +3351,7 @@
     "163298": "2026-12-11",
     "163299": "2026-12-11",
     "163301": "2026-12-10",
+    "163306": "2026-12-11",
     "163308": "2026-12-04",
     "163309": "2026-12-07",
     "163317": "2026-12-10",
@@ -3388,6 +3401,7 @@
     "163492": "2026-12-10",
     "163493": "2026-12-08",
     "163496": "2026-12-10",
+    "163533": "2026-12-11",
     "163536": "2026-12-09",
     "163537": "2026-12-09",
     "163541": "2026-12-10",
@@ -3411,6 +3425,7 @@
     "163675": "2026-12-11",
     "163676": "2026-12-11",
     "163685": "2026-12-10",
+    "163686": "2026-12-11",
     "163691": "2026-12-09",
     "163703": "2026-12-11",
     "163718": "2026-12-10",
@@ -3439,6 +3454,7 @@
    "started": "2026-12-03"
   },
   "https://careers.oracle.com/en/sites/jobsearch": {
+   "count": 100,
    "fails": 0,
    "feed": "oracle:[\"eeho.fa.us2.oraclecloud.com\", \"CX_45001\"]",
    "seen": {
@@ -3674,6 +3690,7 @@
     "351313": "2026-12-07",
     "351315": "2026-12-07",
     "351337": "2026-12-08",
+    "351338": "2026-12-11",
     "351366": "2026-12-09",
     "351374": "2026-12-04",
     "351386": "2026-12-09",
@@ -3727,6 +3744,7 @@
     "352000": "2026-12-04",
     "352013": "2026-12-08",
     "352026": "2026-12-08",
+    "352042": "2026-12-11",
     "352058": "2026-12-09",
     "352060": "2026-12-07",
     "352069": "2026-12-10",
@@ -4026,8 +4044,7 @@
    "started": "2026-12-03"
   },
   "https://careers.qualcomm.com/careers": {
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "fails": 1,
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -4353,6 +4370,7 @@
    "started": "2026-12-03"
   },
   "https://careers.se.com/jobs": {
+   "count": 50,
    "fails": 0,
    "feed": "jibe:[\"https://careers.se.com\", \"https://careers.se.com/jobs\"]",
    "seen": {
@@ -4525,6 +4543,7 @@
     "141207": "2026-12-04",
     "141308": "2026-12-03",
     "141333": "2026-12-07",
+    "141410": "2026-12-11",
     "141449": "2026-12-03",
     "141495": "2026-12-04",
     "141565": "2026-12-07",
@@ -4539,12 +4558,14 @@
     "142002": "2026-12-04",
     "142027": "2026-12-10",
     "142032": "2026-12-04",
+    "142143": "2026-12-11",
     "142247": "2026-12-08",
     "142285": "2026-12-08",
     "142293": "2026-12-08",
     "142307": "2026-12-09",
     "142331": "2026-12-09",
     "142336": "2026-12-11",
+    "142406": "2026-12-11",
     "142415": "2026-12-08",
     "142432": "2026-12-08",
     "142482": "2026-12-09",
@@ -4568,6 +4589,7 @@
     "144187": "2026-12-04",
     "144190": "2026-12-09",
     "144197": "2026-12-09",
+    "144293": "2026-12-11",
     "144311": "2026-12-03",
     "144326": "2026-12-09",
     "144331": "2026-12-10",
@@ -4703,6 +4725,7 @@
     "151480": "2026-12-08",
     "151481": "2026-12-08",
     "151482": "2026-12-04",
+    "151577": "2026-12-11",
     "151611": "2026-12-03",
     "151676": "2026-12-04",
     "151742": "2026-12-04",
@@ -4770,6 +4793,7 @@
     "153031": "2026-12-08",
     "153096": "2026-12-03",
     "153161": "2026-12-04",
+    "153194": "2026-12-11",
     "153227": "2026-12-03",
     "153294": "2026-12-04",
     "153360": "2026-12-08",
@@ -4814,6 +4838,7 @@
     "154387": "2026-12-07",
     "154388": "2026-12-03",
     "154390": "2026-12-03",
+    "154405": "2026-12-11",
     "154412": "2026-12-03",
     "154415": "2026-12-08",
     "154417": "2026-12-08",
@@ -4891,6 +4916,7 @@
     "156778": "2026-12-08",
     "156788": "2026-12-10",
     "156794": "2026-12-09",
+    "156808": "2026-12-11",
     "156822": "2026-12-09",
     "156836": "2026-12-08",
     "156838": "2026-12-08",
@@ -4933,14 +4959,19 @@
     "158207": "2026-12-10",
     "158217": "2026-12-10",
     "158327": "2026-12-09",
+    "158837": "2026-12-11",
     "158912": "2026-12-11",
     "158957": "2026-12-10",
     "159203": "2026-12-11",
+    "159464": "2026-12-11",
+    "159465": "2026-12-11",
+    "159497": "2026-12-11",
     "95258": "2026-12-04"
    },
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/BoschGroup": {
+   "count": 1000,
    "fails": 0,
    "seen": {
     "744000162341720": "2026-12-03",
@@ -6585,11 +6616,21 @@
     "744000166575789": "2026-12-11",
     "744000166575859": "2026-12-11",
     "744000166576869": "2026-12-11",
-    "744000166579619": "2026-12-11"
+    "744000166579619": "2026-12-11",
+    "744000166583489": "2026-12-11",
+    "744000166586099": "2026-12-11",
+    "744000166586579": "2026-12-11",
+    "744000166586869": "2026-12-11",
+    "744000166588722": "2026-12-11",
+    "744000166589299": "2026-12-11",
+    "744000166589389": "2026-12-11",
+    "744000166590389": "2026-12-11",
+    "744000166590619": "2026-12-11"
    },
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/akersolutions": {
+   "count": 1,
    "fails": 0,
    "seen": {
     "743999652454153": "2026-12-11"
@@ -6597,6 +6638,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/aliensgroup": {
+   "count": 1,
    "fails": 0,
    "seen": {
     "743999664954267": "2026-12-11"
@@ -6604,6 +6646,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/aristanetworks": {
+   "count": 227,
    "fails": 0,
    "seen": {
     "743999993629460": "2026-12-11",
@@ -6856,6 +6899,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/atidantechnologies": {
+   "count": 2,
    "fails": 0,
    "seen": {
     "743999712196563": "2026-12-11",
@@ -6864,6 +6908,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/averydennison": {
+   "count": 427,
    "fails": 0,
    "seen": {
     "743999878030532": "2026-12-11",
@@ -7389,6 +7434,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/procdna": {
+   "count": 1,
    "fails": 0,
    "seen": {
     "743999738938617": "2026-12-11"
@@ -7396,6 +7442,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/saintgobain": {
+   "count": 18,
    "fails": 0,
    "seen": {
     "743999673930601": "2026-12-11",
@@ -7420,6 +7467,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/turtlemint": {
+   "count": 1,
    "fails": 0,
    "seen": {
     "743999777021127": "2026-12-11"
@@ -7427,6 +7475,7 @@
    "started": "2026-12-03"
   },
   "https://careers.ti.com/en/sites/CX/jobs": {
+   "count": 100,
    "fails": 0,
    "feed": "oracle:[\"edbz.fa.us2.oraclecloud.com\", \"CX\"]",
    "seen": {
@@ -7480,7 +7529,7 @@
     "25017992": "2026-12-11",
     "25018067": "2026-12-11",
     "25018081": "2026-12-11",
-    "25018183": "2026-12-10",
+    "25018183": "2026-12-11",
     "25018226": "2026-12-11",
     "25018432": "2026-12-11",
     "25018462": "2026-12-11",
@@ -7526,6 +7575,7 @@
     "25020346": "2026-12-11",
     "25020352": "2026-12-07",
     "25020358": "2026-12-07",
+    "25020378": "2026-12-11",
     "25020389": "2026-12-07",
     "25020410": "2026-12-11",
     "25020413": "2026-12-11",
@@ -7560,6 +7610,7 @@
     "25020525": "2026-12-11",
     "25020527": "2026-12-11",
     "25020528": "2026-12-11",
+    "25020529": "2026-12-11",
     "25020530": "2026-12-11",
     "25020541": "2026-12-11",
     "25020544": "2026-12-11",
@@ -7595,7 +7646,7 @@
    "started": "2026-12-03"
   },
   "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers": {
-   "fails": 4,
+   "fails": 5,
    "seen": {
     "/job/Akashi-Hyogo/---Fixed-term-0301_R0000405603": "2026-12-03",
     "/job/Akashi-Hyogo/-Fixed-term-0301_R0000405439": "2026-12-03",
@@ -7761,10 +7812,94 @@
    "started": "2026-12-03"
   },
   "https://ciena.wd5.myworkdayjobs.com/Careers": {
-   "fails": 1
+   "count": 80,
+   "fails": 0,
+   "seen": {
+    "/job/Atlanta/Senior-Software-Engineer_R030779": "2026-12-11",
+    "/job/Baltimore/Executive-Technology---Service-Enablement-Associate_R031969": "2026-12-11",
+    "/job/Baltimore/Legal-Project-Manager_R031899": "2026-12-11",
+    "/job/Baltimore/Senior-Corporate-Counsel--Global-Employment_R032158": "2026-12-11",
+    "/job/Baltimore/Senior-Director--Finance---ERP-Business-Technology-Leader_R032074": "2026-12-11",
+    "/job/Baltimore/Senior-Director--Global-Tax-Planning---Strategy_R031147": "2026-12-11",
+    "/job/Baltimore/Senior-Treasury-Risk-Management-Analyst_R032064": "2026-12-11",
+    "/job/Baltimore/Vendor-Manager--Repair-Operations_R031933": "2026-12-11",
+    "/job/Bangkok/Supply-Chain-Planning-Analyst_R032107": "2026-12-11",
+    "/job/Belgium-Brussels-Regus/High-Speed-Optoelectronic-Devices---Process-Integration_R031788": "2026-12-11",
+    "/job/Buenos-Aires/Advisor--Commercial-Management_R031859": "2026-12-11",
+    "/job/Buenos-Aires/Commercial-Analyst--onsite-in-Argentina_R032048": "2026-12-11",
+    "/job/Buenos-Aires/Senior-Analyst--Treasury-Operations_R032086": "2026-12-11",
+    "/job/Buenos-Aires/Software-Quote-Tooling-and-Analyst_R032139": "2026-12-11",
+    "/job/Buenos-Aires/Software-Services-Quoting-Specialist_R032138": "2026-12-11",
+    "/job/Germany--Braunschweig/Braunschweig---Bonding-2026-Applications_R031174": "2026-12-11",
+    "/job/Guadalajara/Senior-Mechanical-Engineer_R032133": "2026-12-11",
+    "/job/Gurugram/AI-Engineer-Cyber-Security-Transformation_R031817": "2026-12-11",
+    "/job/Gurugram/Analyst--Treasury-Operations_R032085": "2026-12-11",
+    "/job/Gurugram/Talent-Sourcer_R031904": "2026-12-11",
+    "/job/Japan--Tokyo--Marunouchi/Project-Manager_R029802": "2026-12-11",
+    "/job/Korea--Gangnam-gu--Keungil-677-Seoul/Sales-Leader---Neoscalers---Data-Center-Solutions_R032122": "2026-12-11",
+    "/job/Milan/Project-Program-Engineer_R032109": "2026-12-11",
+    "/job/Milan/Senior-Photonics-Packaging-Engineer_R032111": "2026-12-11",
+    "/job/Mumbai/Senior-Systems-Engineer_R031621": "2026-12-11",
+    "/job/New-Providence---NJ/Optical-System-Architect_R030379": "2026-12-11",
+    "/job/Ottawa/AI-ML-Layout-Engineering-Intern--Winter-2027-_R032102": "2026-12-11",
+    "/job/Ottawa/ASIC-Mix-Signal-Production-Test-Development-Engineer--On-site-Ottawa_R032208-1": "2026-12-11",
+    "/job/Ottawa/Advisor--PLM-Business-Operations_R032245-1": "2026-12-11",
+    "/job/Ottawa/Analog-Layout-Engineer_R032187": "2026-12-11",
+    "/job/Ottawa/Director--Advanced-Network-Planning_R031626": "2026-12-11",
+    "/job/Ottawa/Director-Supply-Chain-Strategy_R032050": "2026-12-11",
+    "/job/Ottawa/Electro-Optics-Hardware-Designer_R032077": "2026-12-11",
+    "/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147": "2026-12-11",
+    "/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032090-1": "2026-12-11",
+    "/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032175": "2026-12-11",
+    "/job/Ottawa/Experienced-Photonic-Card-Software-Developer_R031379": "2026-12-11",
+    "/job/Ottawa/Hardware-Systems-Architect--Optical-Networking-_R030537-1": "2026-12-11",
+    "/job/Ottawa/Integration-Project-Manager_R032162": "2026-12-11",
+    "/job/Ottawa/Lab-Purchasing-Support-Specialist_R032124": "2026-12-11",
+    "/job/Ottawa/Layout-Design-Co-op--Winter-2027-_R032103": "2026-12-11",
+    "/job/Ottawa/NPI-Optical-Test-Engineer_R031476": "2026-12-11",
+    "/job/Ottawa/Optical-AI-Product-Line-Manager_R031882": "2026-12-11",
+    "/job/Ottawa/Optical-Engineer---New-Grad_R032146": "2026-12-11",
+    "/job/Ottawa/Optical-Networks-Product-Security-Architect_R032057": "2026-12-11",
+    "/job/Ottawa/Photonics-RLS-Senior-Engineer_R031706": "2026-12-11",
+    "/job/Ottawa/Photonics-Test-and-Measurement-Engineer--onsite-Lab-role_R032142": "2026-12-11",
+    "/job/Ottawa/SME-Product-Engineer_R031961-1": "2026-12-11",
+    "/job/Ottawa/SVT-PV-Automation-Framework-1---New-Grad_R032236": "2026-12-11",
+    "/job/Ottawa/Senior-Analog-Hardware-Design-Engineer--onsite-Kanata_R031320": "2026-12-11",
+    "/job/Ottawa/Senior-Analog-Layout-Engineer_R032189": "2026-12-11",
+    "/job/Ottawa/Senior-Analog-Signal-Processing-Engineer_R030726": "2026-12-11",
+    "/job/Ottawa/Senior-Manager--FP-A-Process-and-Insights_R032112": "2026-12-11",
+    "/job/Ottawa/Solutions-Engineering---Introduction---New-Grad_R032118": "2026-12-11",
+    "/job/Ottawa/Vice-President-of-Interconnects-Product-Line-Management_R032174": "2026-12-11",
+    "/job/Pathum-Tani/Executive-Assistant---Thailand_R032081": "2026-12-11",
+    "/job/Pattaya/Senior-Mechanical-Engineer_R032134-1": "2026-12-11",
+    "/job/Quebec/Technicien-Technologue-de-laboratoire---Lab-Technician-Technologist---onsite-in-Quebec-City_R032192": "2026-12-11",
+    "/job/Quebec/WaveLogic-Modem-Program-Manager_R032143": "2026-12-11",
+    "/job/Remote-Belgium/Director--European-Government-Relations-and-Public-Policy_R032165": "2026-12-11",
+    "/job/Remote-Canada/Strategic-Component-Manager---Inventory---Supply-Optimisation_R032033": "2026-12-11",
+    "/job/Remote-Philippines/Compliance-Operations---Technology-Analyst_R031880": "2026-12-11",
+    "/job/Remote-Philippines/Insider-Risk-Senior-Associate--Corporate-Security-_R032136": "2026-12-11",
+    "/job/Remote-Philippines/Insider-Risk-Specialist--Corporate-Security-_R032135": "2026-12-11",
+    "/job/Remote-Singapore/Senior-consultant--Strategic-Accounts_R032121": "2026-12-11",
+    "/job/Remote-UK-Zone-2/Advisor--Regional-Services-Product-Line-Management--EMEA_R031999": "2026-12-11",
+    "/job/Remote-US/Deployment-Engineer_R032148": "2026-12-11",
+    "/job/Remote-US/Director--Government-Relations---National-Security-and-Economic-Security-Policy_R031949": "2026-12-11",
+    "/job/Remote-US/Director--Service-Operations-Repair-Engineering_R031959": "2026-12-11",
+    "/job/Remote-US/Network-Solutions-Engineer--On-site--Schriever-Space-Force-Base--CO_R032154": "2026-12-11",
+    "/job/Remote-US/Resident-Engineer--On-site-LA-California_R032129": "2026-12-11",
+    "/job/Remote-US/Service-Operations-Evolution-Project-Manager_R031963-1": "2026-12-11",
+    "/job/San-Jose/Account-Manager--Strategic-Accounts---Meta_R032106": "2026-12-11",
+    "/job/Thailand-Celestica/Partner-Delivery-Project-Manager_R031901-1": "2026-12-11",
+    "/job/Tokyo/Commercial-Management--Japan_R032094": "2026-12-11",
+    "/job/Tokyo/Customer-Technical-Advocate-Manager-for-Japan_R032206": "2026-12-11",
+    "/job/Tokyo/Customer-Technical-Support-Engineer--EIC---Early-in-career-_R032205": "2026-12-11",
+    "/job/UK--Belfast--87-Park-House/Analyst-Commercial-Management_R032214": "2026-12-11",
+    "/job/UK--Belfast--87-Park-House/Services-Project-Manager_R030875": "2026-12-11",
+    "/job/UK--Edinburgh---19A-Canning-St/Software-Engineering-Internship--Summer-2027-_R032286": "2026-12-11"
+   },
+   "started": "2026-12-11"
   },
   "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers": {
-   "fails": 0,
+   "fails": 1,
    "seen": {
     "/job/Armenia/Analog-Custom-Layout-Engineer_2033013-1": "2026-12-11",
     "/job/Armenia/Analog-Custom-Layout-Engineer_2033019": "2026-12-11",
@@ -7850,7 +7985,7 @@
    "started": "2026-12-11"
   },
   "https://citi.wd5.myworkdayjobs.com/2": {
-   "fails": 3,
+   "fails": 4,
    "seen": {
     "/job/1124-SHIVAJI-GARDENS-MOONLI/Apigee-API-Platform-Engineer_261010601": "2026-12-04",
     "/job/1124-SHIVAJI-GARDENS-MOONLI/Manual-Testing-Analyst_261009341": "2026-12-09",
@@ -8013,6 +8148,7 @@
    "started": "2026-12-04"
   },
   "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers": {
+   "count": 80,
    "fails": 0,
    "seen": {
     "/job/CA---Virtual---E/Advertising-Account-Executive_R450201": "2026-12-11",
@@ -8036,6 +8172,9 @@
     "/job/Great-Britain---Virtual---London/Project-Manager-3_R450238": "2026-12-11",
     "/job/IL---Chicago-350-N-Orleans-St-1300N/Software-Engineer--GoLang--Python--or-Scala---Onsite-2-Days-X-Week--Chicago--IL--FreeWheel_R445434": "2026-12-11",
     "/job/IN---Indianapolis-4225-East-82nd-St---Retail-XFR1707/Xfinity-Retail-Assistant-Store-Manager_R447896": "2026-12-11",
+    "/job/India---Chennai-Comcast-India-Engineering-Cent/Coordinator-1---Advertising-Sales-Support---Analysis_R446483": "2026-12-11",
+    "/job/India---Chennai-Comcast-India-Engineering-Cent/Coordinator-1---Advertising-Sales-Support---Analysis_R446490": "2026-12-11",
+    "/job/India---Chennai-Comcast-India-Engineering-Cent/Coordinator-1---Advertising-Sales-Support---Analysis_R446491": "2026-12-11",
     "/job/India---Chennai-Comcast-India-Engineering-Cent/Development-Engineer-2_R444280": "2026-12-11",
     "/job/India---Chennai-Comcast-India-Engineering-Cent/Engineer-3---Site-Reliability-Engineering_R449384-1": "2026-12-11",
     "/job/LA---Monroe-4279-Pecanland-Mall-Drive---Retail-XFR1149/Xfinity-Retail-Sales-Consultant_R450587": "2026-12-11",
@@ -8099,12 +8238,13 @@
    "started": "2026-12-11"
   },
   "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers": {
-   "fails": 1
+   "fails": 2
   },
   "https://ebay.wd5.myworkdayjobs.com/apply": {
-   "fails": 1
+   "fails": 2
   },
   "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs": {
+   "count": 100,
    "fails": 0,
    "seen": {
     "68659": "2026-12-04",
@@ -8313,7 +8453,7 @@
     "84123": "2026-12-10",
     "84169": "2026-12-11",
     "84171": "2026-12-11",
-    "84185": "2026-12-10",
+    "84185": "2026-12-11",
     "84212": "2026-12-08",
     "84214": "2026-12-03",
     "84216": "2026-12-08",
@@ -8372,7 +8512,7 @@
    "started": "2026-12-03"
   },
   "https://equifax.wd5.myworkdayjobs.com/External": {
-   "fails": 0,
+   "fails": 1,
    "seen": {
     "/job/ARG---Buenos-Aires---Alem/Account-Manager---Specialist--Banca-_J00180476": "2026-12-11",
     "/job/ARG---Buenos-Aires---Alem/Analista-BI-de-Operaciones-y-Facturacin_J00180088-1": "2026-12-11",
@@ -8500,6 +8640,7 @@
    "started": "2026-12-04"
   },
   "https://expedia.wd108.myworkdayjobs.com/search": {
+   "count": 80,
    "fails": 0,
    "seen": {
     "/job/Austin-Domain-11---HomeAway/Commercial-Sales---Account-Management-Graduate---2027---Austin_R-110390": "2026-12-11",
@@ -8519,8 +8660,10 @@
     "/job/Czech-Republic---Prague/Sourcing-Analyst---Sourcing-Operations_R-111742": "2026-12-11",
     "/job/India---Bangalore/Data-Scientist-II--Artificial-Intelligence_R-111736": "2026-12-11",
     "/job/India---Gurgaon/Data-Scientist-III---Product-Analytics--Payments--Orders---Reservations_R-111402-1": "2026-12-11",
+    "/job/India---Gurgaon/Director--Product-Management_R-111385": "2026-12-11",
     "/job/India---Gurgaon/Oracle-Cloud-EPM-TRCS-Engineer_R-111464-1": "2026-12-11",
     "/job/India---Gurgaon/Security-Engineer-II_R-110931": "2026-12-11",
+    "/job/India---Gurgaon/Senior-Product-manager_R-110203": "2026-12-11",
     "/job/India---Gurgaon/Senior-Software-Development-Engineer_R-111465": "2026-12-11",
     "/job/India---Gurgaon/Software-Development-Engineer-II----Backend-_R-111652": "2026-12-11",
     "/job/India---Gurgaon/Software-Development-Engineer-II_R-111497": "2026-12-11",
@@ -8586,6 +8729,7 @@
    "started": "2026-12-11"
   },
   "https://explore.jobs.netflix.net/careers": {
+   "count": 60,
    "fails": 0,
    "feed": "eightfold:[\"explore.jobs.netflix.net\", \"netflix.net\"]",
    "seen": {
@@ -8669,10 +8813,10 @@
    "started": "2026-12-03"
   },
   "https://ffive.wd5.myworkdayjobs.com/f5jobs": {
-   "fails": 1
+   "fails": 2
   },
   "https://fil.wd3.myworkdayjobs.com/001": {
-   "fails": 0,
+   "fails": 1,
    "seen": {
     "/job/Cannon-Street-Office/Credit-Research-Analyst--IG-Corporates_J64354": "2026-12-11",
     "/job/Cannon-Street-Office/Head-of-ETF-Growth-Marketing-EMEA_J73385-1": "2026-12-11",
@@ -8736,137 +8880,149 @@
    "started": "2026-12-11"
   },
   "https://fis.wd5.myworkdayjobs.com/SearchJobs": {
-   "fails": 1,
+   "count": 80,
+   "fails": 0,
    "seen": {
     "/job/AUS-MLBN-Virtual/Cybersecurity-Analyst-Lead---HSM---Cryptographic-Key-Management_JR0310397": "2026-12-03",
     "/job/AUS-MLBN-Virtual/Forward-Deployed-Engineer_JR0309019-1": "2026-12-03",
-    "/job/AUS-SYDN-55/Senior-Client-Success-Manager---Core-Banking_JR0311458": "2026-12-10",
+    "/job/AUS-SYDN-55/Senior-Client-Success-Manager---Core-Banking_JR0311458": "2026-12-11",
     "/job/CAN-MARK-125-STE-100/Sales-Representative-Sales-Executive-II--Direct-New-Sales_JR0310698": "2026-12-03",
+    "/job/CAN-ON-TRNT-181-Flr5-Client/Consultant-Principal--Professional-Services_JR0310439": "2026-12-11",
     "/job/CAN-TRNT-Virtual/Engineer-Sr-Lead--Software_JR0311515": "2026-12-08",
-    "/job/CYP-NICO-4-FLR-1/Technical-Product-Manager_JR0311526": "2026-12-10",
-    "/job/DEU-FRAN-60547-Virtual/Sales-Representative---Sales-Executive-Senior--Direct-New-Sales_JR0311552": "2026-12-10",
+    "/job/CYP-NICO-4-FLR-1/Technical-Product-Manager_JR0311526": "2026-12-11",
+    "/job/DEU-FRAN-60547-Virtual/Sales-Representative---Sales-Executive-Senior--Direct-New-Sales_JR0311552": "2026-12-11",
     "/job/DEU-FRKF-18-FL6-BLDG-E/Consultant-Lead---Professional-Services--m-w-d-_JR0311454": "2026-12-03",
-    "/job/Dubai-UAE/Project-Manager-Senior-Lead---Professional-Services_JR0309348-1": "2026-12-10",
-    "/job/ESP-MADR-132-FLR9/Analyst-Sr-Lead--Client-Services_JR0311571": "2026-12-10",
+    "/job/Dubai-UAE/Project-Manager-Senior-Lead---Professional-Services_JR0309348-1": "2026-12-11",
+    "/job/ESP-MADR-132-FLR9/Analyst-Sr-Lead--Client-Services_JR0311571": "2026-12-11",
     "/job/ESP-MADR-132-FLR9/Sales-Executive-Senior-Lead---Insurance-Solutions--Southern-Europe_JR0311349": "2026-12-03",
-    "/job/GBR-KNRB-ST-JAMES/Administrator-Senior--Systems_JR0310766-1": "2026-12-10",
-    "/job/GBR-KNRB-ST-JAMES/Administrator-Senior--Systems_JR0310770-1": "2026-12-10",
-    "/job/GBR-KNRB-ST-JAMES/Engineer-II--Cloud_JR0310750": "2026-12-10",
+    "/job/GBR-KNRB-ST-JAMES/Administrator-Senior--Systems_JR0310766-1": "2026-12-11",
+    "/job/GBR-KNRB-ST-JAMES/Administrator-Senior--Systems_JR0310770-1": "2026-12-11",
+    "/job/GBR-KNRB-ST-JAMES/Engineer-II--Cloud_JR0310750": "2026-12-11",
     "/job/GBR-LNDN-Virtual/Presales-Consultant-Lead---Fraud-Solutions_JR0311256": "2026-12-03",
-    "/job/GBR-MLTN-120/Customer-Service-Representative_JR0304181": "2026-12-10",
+    "/job/GBR-MLTN-120/Customer-Service-Representative_JR0304181": "2026-12-11",
     "/job/HGK-HGKG-50-13-F-STE1301/Client-Associate--Fund-Management_JR0311395-1": "2026-12-03",
-    "/job/IND-BNGL-FL2-3-TWR-3/AWS-Cloud-Engineer-Senior-Lead--Development-Experience-Required-_JR0310508": "2026-12-10",
-    "/job/IND-BNGL-FL2-3-TWR-3/AWS-Cloud-Engineer-Senior-Lead_JR0306433": "2026-12-10",
-    "/job/IND-BNGL-FL2-3-TWR-3/Analyst-Lead--Recovery-Management_JR0311608": "2026-12-10",
+    "/job/IND-BNGL-FL2-3-TWR-3/AWS-Cloud-Engineer-Senior-Lead--Development-Experience-Required-_JR0310508": "2026-12-11",
+    "/job/IND-BNGL-FL2-3-TWR-3/AWS-Cloud-Engineer-Senior-Lead_JR0306433": "2026-12-11",
+    "/job/IND-BNGL-FL2-3-TWR-3/Analyst-Lead--Cybersecurity--SAST--DAST--Threat-Modelling---SCA-_JR0310391": "2026-12-11",
+    "/job/IND-BNGL-FL2-3-TWR-3/Analyst-Lead--Recovery-Management_JR0311608": "2026-12-11",
     "/job/IND-BNGL-FL2-3-TWR-3/Cloud-Engineer---Azure-AWS---with-Terraform--4-6-Years---Weekend-Support_JR0311433": "2026-12-08",
-    "/job/IND-BNGL-FL2-3-TWR-3/Engineer-Senior--Site-Reliability--4-to-7-Years_JR0311403": "2026-12-10",
+    "/job/IND-BNGL-FL2-3-TWR-3/Engineer-Senior--Site-Reliability--4-to-7-Years_JR0311403": "2026-12-11",
     "/job/IND-BNGL-FL2-3-TWR-3/Engineer-Senior--Software---Net--C---CI-CD-_JR0309794": "2026-12-03",
-    "/job/IND-BNGL-FL2-3-TWR-3/Java-Production-Support_JR0308492": "2026-12-10",
+    "/job/IND-BNGL-FL2-3-TWR-3/Java-Production-Support_JR0308492": "2026-12-11",
     "/job/IND-BNGL-FL2-3-TWR-3/Platform-Enablement-Engineer_JR0310656": "2026-12-08",
     "/job/IND-BNGL-FL2-3-TWR-3/Pricing-Analyst--CPQ-_JR0311146": "2026-12-03",
     "/job/IND-BNGL-FL2-3-TWR-3/Project-Manager-Senior_JR0310981": "2026-12-08",
     "/job/IND-BNGL-FL2-3-TWR-3/Quality-Assurance---Payments-Application-QA---Test-Automation--2-to-4-Years_JR0311230": "2026-12-08",
-    "/job/IND-BNGL-FL2-3-TWR-3/Site-reliability-engineer--Java-Unix-Dynatrace-and-Splunk-_JR0311460": "2026-12-10",
+    "/job/IND-BNGL-FL2-3-TWR-3/Site-reliability-engineer--Java-Unix-Dynatrace-and-Splunk-_JR0311460": "2026-12-11",
     "/job/IND-CHNN-32-AB-3FL-STE-C-D/C-C---Developer-3-5-year--Payment-domain-_JR0311029": "2026-12-08",
     "/job/IND-CHNN-32-AB-3FL-STE-C-D/Consultant-Senior--Professional-Services_JR0311022": "2026-12-03",
-    "/job/IND-CHNN-32-AB-3FL-STE-C-D/Implementation-Analyst--3--years--Payment-Domain-only-_JR0311185": "2026-12-10",
-    "/job/IND-CHNN-32-AB-3FL-STE-C-D/Implementation-Analyst-Senior--Prepaid--Banking-and-Payments-Domain-Mandatory-_JR0308201": "2026-12-10",
-    "/job/IND-CHNN-32-AB-3FL-STE-C-D/Implementation-Conversion-Analyst-II_JR0311173": "2026-12-10",
+    "/job/IND-CHNN-32-AB-3FL-STE-C-D/Implementation-Analyst--3--years--Payment-Domain-only-_JR0311185": "2026-12-11",
+    "/job/IND-CHNN-32-AB-3FL-STE-C-D/Implementation-Analyst-Senior--Prepaid--Banking-and-Payments-Domain-Mandatory-_JR0308201": "2026-12-11",
+    "/job/IND-CHNN-32-AB-3FL-STE-C-D/Implementation-Conversion-Analyst-II_JR0311173": "2026-12-11",
     "/job/IND-CHNN-32-AB-3FL-STE-C-D/Lead-Java-Developer-Banking-Domain--6-to-10-Years_JR0311231": "2026-12-08",
     "/job/IND-CHNN-32-AB-3FL-STE-C-D/Professional-Services-Consultant-Senior_JR0309347": "2026-12-08",
-    "/job/IND-CHNN-32-AB-3FL-STE-C-D/SRE-Application-Support--Linux-Unix--Splunk--Oracle-SQL-_JR0311404-1": "2026-12-10",
-    "/job/IND-CHNN-32-AB-3FL-STE-C-D/Senior-Implementation-Analyst--Min-6-9-yr--Payment-Domain-_JR0311035": "2026-12-10",
+    "/job/IND-CHNN-32-AB-3FL-STE-C-D/SRE-Application-Support--Linux-Unix--Splunk--Oracle-SQL-_JR0311404-1": "2026-12-11",
+    "/job/IND-CHNN-32-AB-3FL-STE-C-D/Senior-Implementation-Analyst--Min-6-9-yr--Payment-Domain-_JR0311035": "2026-12-11",
     "/job/IND-HRYN-402/Associate-II--Client-Contact_JR0311105": "2026-12-03",
     "/job/IND-HRYN-402/Associate-II--Client-Contact_JR0311263": "2026-12-03",
+    "/job/IND-HRYN-402/Associate-II--Client-Contact_JR0311322": "2026-12-11",
     "/job/IND-HRYN-402/Associate-II--Client-Contact_JR0311392": "2026-12-03",
-    "/job/IND-HRYN-402/Informix-DBA-with-Postgres_JR0309789": "2026-12-10",
-    "/job/IND-HRYN-402/Production-Operations---Windows-Analyst-Lead_JR0310744": "2026-12-10",
+    "/job/IND-HRYN-402/Informix-DBA-with-Postgres_JR0309789": "2026-12-11",
+    "/job/IND-HRYN-402/Production-Operations---Windows-Analyst-Lead_JR0310744": "2026-12-11",
     "/job/IND-HRYN-402/Supervisor--Client-Contact_JR0308200": "2026-12-08",
+    "/job/IND-HRYN-402/Workforce-Architect-Analyst-Lead_JR0310668": "2026-12-11",
     "/job/IND-HYDB-18-23-OB3/Associate-I--Securities-Operations--Mutual-fund-and-transfer-agency--_JR0310995": "2026-12-03",
     "/job/IND-HYDB-18-23-OB3/Associate-III--BPS-Business-Risk_JR0311287": "2026-12-03",
-    "/job/IND-MUMB-FL3/Analyst-Senior--Application-Maintenance---Support_JR0311461": "2026-12-10",
-    "/job/IND-MUMB-FL3/Financial-Analyst-Senior-Specialist_JR0311564": "2026-12-10",
+    "/job/IND-MUMB-FL3/Analyst-Senior--Application-Maintenance---Support_JR0311461": "2026-12-11",
+    "/job/IND-MUMB-FL3/Financial-Analyst-Senior-Specialist_JR0311564": "2026-12-11",
     "/job/IND-MUMB-FL3/Sales-Executive-Lead---Cards---Payments_JR0309525": "2026-12-03",
     "/job/IND-PUNE-FL2/Analyst-Lead--DevOps_JR0310845": "2026-12-03",
-    "/job/IND-PUNE-FL2/Senior-Full-Stack-UI-Engineer--5--Years-in-Reactjs--TypeScript-JavaScript-and-RESTful-APIs-_JR0307890": "2026-12-10",
+    "/job/IND-PUNE-FL2/Senior-Full-Stack-UI-Engineer--5--Years-in-Reactjs--TypeScript-JavaScript-and-RESTful-APIs-_JR0307890": "2026-12-11",
     "/job/IND-PUNE-FL7/AI-and-Automation-Engineer--Lead_JR0310817": "2026-12-03",
-    "/job/IND-PUNE-FL7/ATL-Knowledge-Engineer_JR0309004": "2026-12-10",
-    "/job/IND-PUNE-FL7/Analyst-Lead--Testing_JR0311410": "2026-12-10",
+    "/job/IND-PUNE-FL7/ATL-Knowledge-Engineer_JR0309004": "2026-12-11",
+    "/job/IND-PUNE-FL7/Analyst-Lead--Testing_JR0311410": "2026-12-11",
     "/job/IND-PUNE-FL7/Analyst-Sr-Lead--Business-Systems-Analysis---Asset-and-Liability-Management---10--Years-of-experience_JR0311414": "2026-12-03",
     "/job/IND-PUNE-FL7/Associate-II--Benefits---Wellbeing_JR0311450": "2026-12-03",
     "/job/IND-PUNE-FL7/Associate-II--Client-Contact--Transfer-Agency--Blended-Process-_JR0310617": "2026-12-03",
     "/job/IND-PUNE-FL7/Data-Engineer---Analytics-Engineering--DBT--Airflow--AWS---SQL-_JR0310491": "2026-12-03",
     "/job/IND-PUNE-FL7/Engineer-Lead--Artificial-Intelligence--Agentic-AI--Python--LLM--8-to-10-Years--Pune--Bangalore_JR0310815": "2026-12-03",
-    "/job/IND-PUNE-FL7/Engineer-Principal--Artificial-Intelligence--14--Years--Pune_JR0311493": "2026-12-10",
+    "/job/IND-PUNE-FL7/Engineer-Principal--Artificial-Intelligence--14--Years--Pune_JR0311493": "2026-12-11",
     "/job/IND-PUNE-FL7/Engineer-Senior--Artificial-Intelligence--Agentic-AI--Python--LLM---5-to-8-Years--Pune--Bangalore_JR0310812": "2026-12-03",
-    "/job/IND-PUNE-FL7/Full-Stack-Developer-Parsing-Engineer-_JR0309003": "2026-12-10",
+    "/job/IND-PUNE-FL7/Full-Stack-Developer-Parsing-Engineer-_JR0309003": "2026-12-11",
     "/job/IND-PUNE-FL7/Java-Backend-Developer-Senior--Spring-Boot--AWS---AI-_JR0311408": "2026-12-03",
-    "/job/IND-PUNE-FL7/Manager--Securities-Operations--Transfer-Agency-Mutual-Funds-_JR0311455": "2026-12-10",
+    "/job/IND-PUNE-FL7/Manager--Securities-Operations--Transfer-Agency-Mutual-Funds-_JR0311455": "2026-12-11",
     "/job/IND-PUNE-FL7/Production-Application-Support-Analyst--Payment-Domain--2-to-4-Years_JR0311232": "2026-12-08",
-    "/job/IND-PUNE-FL7/Project-Manager-Senior_JR0310981": "2026-12-10",
+    "/job/IND-PUNE-FL7/Project-Manager-Senior_JR0310981": "2026-12-11",
     "/job/IND-PUNE-FL7/Senior-Cloud-Engineer---AWS-Platform_JR0310523": "2026-12-08",
     "/job/IND-PUNE-FL7/Sr-Lead-AI-Engineer--10--Years_JR0311492-1": "2026-12-08",
-    "/job/IND-PUNE-FL7/Treasury--Payment-Application-Support---Swift-TRAX-Quantum---3-6-Yrs---24-5-Rotational-Shift---Pune_JR0309771": "2026-12-10",
-    "/job/MYS-KUAL-STE1003/Sales-Executive-Senior-Lead---Key-Accounts_JR0311471": "2026-12-10",
+    "/job/IND-PUNE-FL7/Treasury--Payment-Application-Support---Swift-TRAX-Quantum---3-6-Yrs---24-5-Rotational-Shift---Pune_JR0309771": "2026-12-11",
+    "/job/MYS-KUAL-STE1003/Sales-Executive-Senior-Lead---Key-Accounts_JR0311471": "2026-12-11",
     "/job/PHL-MANI-2305/Product-Technical-Support-Analyst--Spanish-Bilingual-_JR0311462": "2026-12-03",
-    "/job/POL-WRSW-94/Business-Systems-Analysis-Analyst-II--US-shift-_JR0305589": "2026-12-10",
+    "/job/POL-WRSW-94/Business-Systems-Analysis-Analyst-II--US-shift-_JR0305589": "2026-12-11",
+    "/job/SGP-SING-8/Commercial-Product-Manager-Sr-Lead--Lending_JR0311490": "2026-12-11",
     "/job/SGP-SING-8/Solutions-Specialist--Risk-Solutions_JR0311505": "2026-12-03",
-    "/job/SRB-BELG-136B-FLR2/DevOps-Engineer_JR0311602": "2026-12-10",
-    "/job/SRB-BELG-136B-FLR2/Technology-Business-Consultant_JR0309363-1": "2026-12-10",
+    "/job/SRB-BELG-136B-FLR2/DevOps-Engineer_JR0311602": "2026-12-11",
+    "/job/SRB-BELG-136B-FLR2/Technology-Business-Consultant_JR0309363-1": "2026-12-11",
     "/job/TUN-ARIA-150/Product-Technical-Support-Analyst-II_JR0311466": "2026-12-08",
-    "/job/US-AR-LIT-4001/Software-Engineer-Lead_JR0310446-1": "2026-12-10",
+    "/job/US-AR-LIT-4001/Software-Engineer-Lead_JR0310446-1": "2026-12-11",
     "/job/US-AR-LIT-4001/Software-Engineer-Lead_JR0310777": "2026-12-03",
     "/job/US-AR-LIT-4001/Systematics-Software-Engineer-Lead_JR0311144": "2026-12-03",
     "/job/US-Anywhere/Consultant-Sr-Lead--Integrity--TMS-_JR0309063": "2026-12-08",
-    "/job/US-Anywhere/Managing-Director--Strategic-Accounts_JR0311343": "2026-12-10",
+    "/job/US-Anywhere/Managing-Director--Strategic-Accounts_JR0311343": "2026-12-11",
     "/job/US-Anywhere/Principal-Cybersecurity-Architect_JR0310975": "2026-12-08",
-    "/job/US-Anywhere/Sales-Executive-Senior-Lead---Open-OS-Ledger_JR0311150": "2026-12-10",
+    "/job/US-Anywhere/Sales-Executive-Senior-Lead---Open-OS-Ledger_JR0311150": "2026-12-11",
     "/job/US-CA-SFO-Virtual/Consultant-Senior--Professional-Services_JR0311190": "2026-12-08",
     "/job/US-FL-JAX-347/Agile-Product-Owner-Senior--Investment-Accounting-Value-Stream-Innovation-Product-Owners_JR0311562": "2026-12-10",
-    "/job/US-FL-JAX-347/Analyst-Sr-Lead--Managed-Service_JR0310418": "2026-12-10",
+    "/job/US-FL-JAX-347/Analyst-Sr-Lead--Implementation_JR0310428": "2026-12-11",
+    "/job/US-FL-JAX-347/Analyst-Sr-Lead--Managed-Service_JR0310418": "2026-12-11",
     "/job/US-FL-JAX-347/Analyst-Sr-Lead--Product-Technical-Support_JR0309944": "2026-12-03",
-    "/job/US-FL-JAX-347/Commercial-Product-Manager--Community-Core_JR0311084": "2026-12-10",
+    "/job/US-FL-JAX-347/Business-Analyst-I_JR0310692": "2026-12-11",
+    "/job/US-FL-JAX-347/Commercial-Product-Manager--Community-Core_JR0311084": "2026-12-11",
     "/job/US-FL-JAX-347/Commercial-Product-Manager--Senior-Lead---Horizon_JR0310066": "2026-12-08",
     "/job/US-FL-JAX-347/Consultant-Lead--Professional-Services_JR0310468": "2026-12-03",
-    "/job/US-FL-JAX-347/Consultant-Senior-Lead--Professional-Services_JR0310436": "2026-12-10",
-    "/job/US-FL-JAX-347/Engineer-Lead--Artificial-Intelligence---Machine-Learning_JR0310955": "2026-12-10",
-    "/job/US-FL-JAX-347/Engineer-Principal--Artificial-Intelligence---Machine-Learning_JR0310012": "2026-12-10",
-    "/job/US-FL-JAX-347/Engineer-Senior--Artificial-Intelligence---Machine-Learning_JR0310453": "2026-12-10",
-    "/job/US-FL-JAX-347/Engineer-Senior--Software_JR0311510": "2026-12-10",
-    "/job/US-FL-JAX-347/Legal-Operations---Services-Analyst-II_JR0311205-1": "2026-12-10",
+    "/job/US-FL-JAX-347/Consultant-Senior-Lead--Professional-Services_JR0310436": "2026-12-11",
+    "/job/US-FL-JAX-347/Engineer-Lead--Artificial-Intelligence---Machine-Learning_JR0310955": "2026-12-11",
+    "/job/US-FL-JAX-347/Engineer-Principal--Artificial-Intelligence---Machine-Learning_JR0310012": "2026-12-11",
+    "/job/US-FL-JAX-347/Engineer-Senior--Artificial-Intelligence---Machine-Learning_JR0310453": "2026-12-11",
+    "/job/US-FL-JAX-347/Engineer-Senior--Software_JR0311510": "2026-12-11",
+    "/job/US-FL-JAX-347/Legal-Operations---Services-Analyst-II_JR0311205-1": "2026-12-11",
     "/job/US-FL-JAX-347/Manager--Implementation_JR0311009": "2026-12-10",
     "/job/US-FL-JAX-347/Manager--Professional-Services_JR0310964": "2026-12-03",
-    "/job/US-FL-JAX-347/Pre-Sales-Representative-Sr-Lead--Solutions-Specialist_JR0311089": "2026-12-10",
+    "/job/US-FL-JAX-347/Pre-Sales-Representative-Sr-Lead--Solutions-Specialist_JR0311089": "2026-12-11",
     "/job/US-FL-JAX-347/Principal-AI-Engineer--cross-stream-lead-_JR0310701": "2026-12-03",
     "/job/US-FL-JAX-347/Principal-Software-Engineer--Mobile-Platform_JR0308585": "2026-12-10",
-    "/job/US-FL-JAX-347/Principal-Software-Engineer--Platform-Adoption-and-Migration_JR0308584": "2026-12-10",
-    "/job/US-FL-JAX-347/Product-Manager-II--Commercial_JR0310225-1": "2026-12-10",
+    "/job/US-FL-JAX-347/Principal-Software-Engineer--Platform-Adoption-and-Migration_JR0308584": "2026-12-11",
+    "/job/US-FL-JAX-347/Product-Manager-II--Commercial_JR0310225-1": "2026-12-11",
     "/job/US-FL-JAX-347/Project-Manager-Lead_JR0309941": "2026-12-08",
     "/job/US-FL-JAX-347/Receptionist_JR0311402": "2026-12-08",
-    "/job/US-FL-JAX-347/Representative-Senior--Fund-Accounting_JR0311162": "2026-12-10",
+    "/job/US-FL-JAX-347/Representative-Senior--Fund-Accounting_JR0311162": "2026-12-11",
     "/job/US-FL-JAX-347/Sales-Business-Development-Representative_JR0311524": "2026-12-08",
+    "/job/US-FL-JAX-347/Sales-Enablement-Analyst_JR0311399": "2026-12-11",
     "/job/US-FL-JAX-347/Sales-Executive--Direct-New-Sales_JR0311257": "2026-12-03",
-    "/job/US-FL-JAX-347/Senior-Manager--Retirement-Transaction-Processing_JR0311072": "2026-12-10",
+    "/job/US-FL-JAX-347/Senior-Lead--Sourcing_JR0311581": "2026-12-11",
+    "/job/US-FL-JAX-347/Senior-Manager--Retirement-Transaction-Processing_JR0311072": "2026-12-11",
     "/job/US-FL-JAX-347/Senior-PRIME-Platform-Technical-Sales-Advisors--LATAM_JR0311560": "2026-12-10",
     "/job/US-FL-JAX-347/Senior-SRE-Engineers_JR0311558": "2026-12-10",
     "/job/US-FL-JAX-347/Site-Reliability-Engineer--Sr-Lead_JR0310014": "2026-12-03",
-    "/job/US-FL-JAX-347/Systematics-Engineer-II_JR0311172": "2026-12-10",
+    "/job/US-FL-JAX-347/Systematics-Engineer-II_JR0311172": "2026-12-11",
     "/job/US-FL-JAX-347/Technology-Strategy-Analyst--Senior-Lead_JR0308960": "2026-12-10",
     "/job/US-FL-JAX-347/Workforce-Architect-Principal_JR0310174": "2026-12-03",
     "/job/US-FL-MIA-12496-Client/Engineer-Lead--Cloud-5--Years--Cloud-Architecture--Microsoft-Azure-and-or-AWS-_JR0309869": "2026-12-03",
     "/job/US-Florida-Virtual/Analyst-II--Product-Technical-Support_JR0309197": "2026-12-03",
-    "/job/US-GA-ATL-201-STE-900/Commercial-Principal-Product-Manager_JR0310107": "2026-12-10",
+    "/job/US-GA-ATL-201-STE-900/Commercial-Principal-Product-Manager_JR0310107": "2026-12-11",
     "/job/US-GA-ATL-201-STE-900/Commercial-Strategic-Account-Manager_JR0309569-1": "2026-12-03",
     "/job/US-GA-CMH-7101-BLDG-100-300/Production-Operations-Associate-I_JR0308736": "2026-12-08",
     "/job/US-GA-CMH-ONE-RIVERFRONT/Analyst-I--Client-Services_JR0310641": "2026-12-03",
     "/job/US-GA-CMH-ONE-RIVERFRONT/Analyst-I--Client-Services_JR0311355": "2026-12-03",
     "/job/US-GA-CMH-ONE-RIVERFRONT/Analyst-I--Client-Services_JR0311434": "2026-12-10",
-    "/job/US-GA-CMH-ONE-RIVERFRONT/Analyst-Lead--Service-Delivery-Management_JR0310476": "2026-12-10",
+    "/job/US-GA-CMH-ONE-RIVERFRONT/Analyst-Lead--Service-Delivery-Management_JR0310476": "2026-12-11",
     "/job/US-GA-CMH-ONE-RIVERFRONT/Mainframe-Software-Engineer-Lead_JR0310927": "2026-12-03",
+    "/job/US-GA-CMH-ONE-RIVERFRONT/Manager--Product-Technical-Support_JR0311436": "2026-12-11",
     "/job/US-GA-CMH-ONE-RIVERFRONT/Program-Manager-Senior_JR0310478": "2026-12-10",
-    "/job/US-GA-Virtual/Mainframe-DB2-Database-Administrator_JR0309836": "2026-12-10",
+    "/job/US-GA-Virtual/Mainframe-DB2-Database-Administrator_JR0309836": "2026-12-11",
     "/job/US-GA-Virtual/Pre-Sales-Representative-Sr-Lead--Solutions-Specialist_JR0311089": "2026-12-08",
     "/job/US-GA-Virtual/Pre-Sales-Solutions-Specialist-II--Customer-Engagement_JR0310606": "2026-12-08",
+    "/job/US-HI-HON-2339-Client/Analyst-Senior--Managed-Service_JR0311470": "2026-12-11",
     "/job/US-IL-BOL-270-SteA/Associate-Advanced--Production-Operations_JR0310327": "2026-12-08",
     "/job/US-IL-BOL-270-SteA/Associate-I--Production-Operations_JR0309407": "2026-12-08",
     "/job/US-IL-BOL-270-SteA/Associate-I--Production-Operations_JR0310058-1": "2026-12-08",
@@ -8876,42 +9032,44 @@
     "/job/US-IL-CHI-222-STE-1700/Software--Engineer-II_JR0308355": "2026-12-10",
     "/job/US-MA-CAT-10/Associate-Advanced--Production-Operations_JR0311291": "2026-12-08",
     "/job/US-MA-CAT-10/Associate-I--Production-Operations_JR0309879": "2026-12-03",
-    "/job/US-MA-CAT-10/Associate-I--Production-Operations_JR0309888": "2026-12-10",
+    "/job/US-MA-CAT-10/Associate-I--Production-Operations_JR0309888": "2026-12-11",
     "/job/US-MA-CAT-10/Associate-I--Production-Operations_JR0310062": "2026-12-03",
     "/job/US-MA-CAT-10/Remittance-Processing-Associate-I_JR0310888": "2026-12-08",
-    "/job/US-MA-CAT-10/Statement-Processing-Associate-I_JR0310693": "2026-12-10",
+    "/job/US-MA-CAT-10/Statement-Processing-Associate-I_JR0310693": "2026-12-11",
     "/job/US-NY-NYC-Virtual/Analyst-Lead--Media---Industry_JR0310414": "2026-12-10",
     "/job/US-OH-CMH-1500/Associate-Advanced--Production-Operations_JR0311258": "2026-12-03",
     "/job/US-OH-CMH-1500/Associate-I--Production-Operations_JR0308773": "2026-12-03",
     "/job/US-OH-CMH-1500/Associate-I--Production-Operations_JR0308774": "2026-12-03",
-    "/job/US-OH-CMH-1500/Associate-I--Production-Operations_JR0311005-1": "2026-12-10",
+    "/job/US-OH-CMH-1500/Associate-I--Production-Operations_JR0311005-1": "2026-12-11",
     "/job/US-OH-CMH-1500/Associate-II--Production-Operations_JR0311259": "2026-12-03",
     "/job/US-OH-CMH-1500/Associate-III--Machine-Operator_JR0311204-1": "2026-12-03",
     "/job/US-OH-CMH-1500/Production-Control-Specialist---Production-Operations-Associate-III_JR0308132": "2026-12-03",
     "/job/US-OH-CMH-1500/Production-Operations-Associate-II---Quality-II_JR0308668": "2026-12-03",
     "/job/US-OH-CMH-1500/Production-Service-Technician-III---Associate-III--Production-Support_JR0308770": "2026-12-03",
-    "/job/US-OH-CMH-4249-STE400/Associate-II--Securities-Operations_JR0310614": "2026-12-10",
+    "/job/US-OH-CMH-4249-STE400/Associate-II--Securities-Operations_JR0310614": "2026-12-11",
     "/job/US-TX-HOU-Virtual/Associate-III--BPS-Settlements_JR0311513": "2026-12-03",
-    "/job/US-TX-HOU-Virtual/Representative-Sr-Lead--Investor-Services_JR0311170": "2026-12-10",
-    "/job/US-TX-SAT-6550/Card-Production-Associate---Night-Shift_JR0311625": "2026-12-10",
-    "/job/US-TX-SAT-6550/Card-Production-Associate_JR0311616": "2026-12-10",
+    "/job/US-TX-HOU-Virtual/Representative-Sr-Lead--Investor-Services_JR0311170": "2026-12-11",
+    "/job/US-TX-SAT-6550/Associate-Advanced--Production-Operations_JR0307688": "2026-12-11",
+    "/job/US-TX-SAT-6550/Card-Production-Associate---Night-Shift_JR0311625": "2026-12-11",
+    "/job/US-TX-SAT-6550/Card-Production-Associate_JR0311616": "2026-12-11",
     "/job/US-TX-SAT-8151/Associate-I--Production-Operations_JR0311037": "2026-12-03",
-    "/job/US-WI-MKE-4900/Account-Manager-II--Client-Success--Wealth-_JR0305228": "2026-12-10",
-    "/job/US-WI-MKE-4900/Analyst-Senior--Product-Technical-Support_JR0309965": "2026-12-10",
+    "/job/US-WI-MKE-4900/Account-Manager-II--Client-Success--Wealth-_JR0305228": "2026-12-11",
+    "/job/US-WI-MKE-4900/Analyst-Senior--Product-Technical-Support_JR0309965": "2026-12-11",
     "/job/US-WI-MKE-4900/Consultant-Lead---Safe-Deposit-Box--CIS--CTR_JR0308365": "2026-12-03",
     "/job/US-WI-MKE-4900/Consultant-Lead--Professional-Services_JR0310988": "2026-12-03",
     "/job/US-WI-MKE-4900/Engineer-Lead--Professional-Services_JR0310963": "2026-12-10",
-    "/job/US-WI-MKE-4900/Fraud-Support-Associate-I_JR0311610": "2026-12-10",
+    "/job/US-WI-MKE-4900/Fraud-Support-Associate-I_JR0311610": "2026-12-11",
+    "/job/US-WI-MKE-4900/Manager--Professional-Services_JR0311187": "2026-12-11",
     "/job/US-WI-MKE-4900/Professional-Services-Consultant-Lead---Card-Conversion-and-Development_JR0311028": "2026-12-08",
-    "/job/US-WI-MKE-Virtual/Commercial-Leader--Enterprise-Payments_JR0311093": "2026-12-10"
+    "/job/US-WI-MKE-Virtual/Commercial-Leader--Enterprise-Payments_JR0311093": "2026-12-11"
    },
    "started": "2026-12-03"
   },
   "https://fmr.wd1.myworkdayjobs.com/FidelityCareers": {
-   "fails": 1
+   "fails": 2
   },
   "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite": {
-   "fails": 0,
+   "fails": 1,
    "seen": {
     "/job/Bangkok/Applications-Specialist---Molecular-Imaging_R4050786-1": "2026-12-11",
     "/job/BeiJing/Senior-Sales-Specialist--NKA_R4047977-1": "2026-12-11",
@@ -8997,6 +9155,7 @@
    "started": "2026-12-11"
   },
   "https://higher.gs.com/results": {
+   "count": 100,
    "fails": 0,
    "seen": {
     "113300_GS_MID_CAREER": "2026-12-09",
@@ -9256,22 +9415,108 @@
    "started": "2026-12-03"
   },
   "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite": {
-   "fails": 1
+   "count": 80,
+   "fails": 0,
+   "seen": {
+    "/job/All-Cities-Alabama-United-States-of-America/Account-Executive_3168152-1": "2026-12-11",
+    "/job/All-Cities-California-United-States-of-America/Account-Executive--AE----Enterprise_3171658-1": "2026-12-11",
+    "/job/All-Cities-California-United-States-of-America/Large-Format-Printer--Field-Service-Engineer_3164884-1": "2026-12-11",
+    "/job/All-Cities-California-United-States-of-America/Workstations-Sales-Specialist---State--Local---Education_3171806-1": "2026-12-11",
+    "/job/All-Cities-Florida-United-States-of-America/District-Sales-Manager_3171209": "2026-12-11",
+    "/job/All-Cities-Georgia-United-States-of-America/Account-Executive_3168159-1": "2026-12-11",
+    "/job/All-Cities-New-Jersey-United-States-of-America/Outside-Sales-Rep_3163590-2": "2026-12-11",
+    "/job/All-Cities-New-York-United-States-of-America/Account-Executive--AE----Enterprise_3171776-1": "2026-12-11",
+    "/job/All-Cities-New-York-United-States-of-America/Print-Sales-Specialist---Public-Sector_3171702": "2026-12-11",
+    "/job/All-Cities-Ontario-Canada/Job-Customer-Service-Project-Program-Management_3170315-1": "2026-12-11",
+    "/job/All-Cities-Tennessee-United-States-of-America/Account-Executive_3168157-1": "2026-12-11",
+    "/job/All-Cities-Virginia-United-States-of-America/End-User-Sales-Specialist---Wide-Format_3167666-2": "2026-12-11",
+    "/job/All-Cities-Washington-United-States-of-America/Commercial-Account-Manager-4_3171760-2": "2026-12-11",
+    "/job/Alpharetta-Georgia-United-States-of-America/Advanced-Technical-Support--ATS--Engineer_3171058-1": "2026-12-11",
+    "/job/Alpharetta-Georgia-United-States-of-America/Advanced-Technical-Support--ATS--Engineer_3171060-1": "2026-12-11",
+    "/job/Bengaluru-Karnataka-India/AI---Ml-Engineer_3171743-1": "2026-12-11",
+    "/job/Bengaluru-Karnataka-India/AI---Ml-Engineer_3171744-1": "2026-12-11",
+    "/job/Bengaluru-Karnataka-India/AI---Ml-Engineer_3171746-1": "2026-12-11",
+    "/job/Bengaluru-Karnataka-India/AI---Ml-Engineer_3171748-1": "2026-12-11",
+    "/job/Bengaluru-Karnataka-India/AI---Ml-Engineer_3171749-1": "2026-12-11",
+    "/job/Bengaluru-Karnataka-India/AI-and-Ml-Engineer_3171747-1": "2026-12-11",
+    "/job/Bengaluru-Karnataka-India/Financial-Analyst-Cost-Accounting_3167495-1": "2026-12-11",
+    "/job/Bengaluru-Karnataka-India/Global-Service-Desk-Lead---APJ-Contractual-Operation-Manager_3164029-1": "2026-12-11",
+    "/job/Bengaluru-Karnataka-India/Key-Account-Manager---Ecom_3171589-2": "2026-12-11",
+    "/job/Bengaluru-Karnataka-India/Machine-Learning-Engineer_3171719-1": "2026-12-11",
+    "/job/Bengaluru-Karnataka-India/Machine-Learning-Engineer_3171722-1": "2026-12-11",
+    "/job/Bengaluru-Karnataka-India/Machine-Learning-Engineer_3171725": "2026-12-11",
+    "/job/Bengaluru-Karnataka-India/Machine-Learning-Engineer_3171728-1": "2026-12-11",
+    "/job/Bengaluru-Karnataka-India/Machine-Learning-Engineer_3171731-1": "2026-12-11",
+    "/job/Bengaluru-Karnataka-India/Machine-Learning-Engineer_3171733-1": "2026-12-11",
+    "/job/Bengaluru-Karnataka-India/Machine-Learning-Engineer_3171734-1": "2026-12-11",
+    "/job/Bengaluru-Karnataka-India/Machine-Learning-Engineer_3171735-1": "2026-12-11",
+    "/job/Bengaluru-Karnataka-India/Machine-Learning-Engineer_3171736-1": "2026-12-11",
+    "/job/Bengaluru-Karnataka-India/Machine-Learning-Engineer_3171737-1": "2026-12-11",
+    "/job/Bengaluru-Karnataka-India/Machine-Learning-Engineer_3171740": "2026-12-11",
+    "/job/Bengaluru-Karnataka-India/SAP-Signavio---Business-Process---Lead_3165932-1": "2026-12-11",
+    "/job/Bengaluru-Karnataka-India/Technology-Lead_3170884": "2026-12-11",
+    "/job/Boeblingen-Baden-Wurttemberg-Germany/Inside-Account-Representative--m-f-d-_3171844-2": "2026-12-11",
+    "/job/Boeblingen-Baden-Wurttemberg-Germany/Inside-Account-Representative--m-f-d-_3171846-1": "2026-12-11",
+    "/job/Cambridgeshire-Cambridgeshire-United-Kingdom/Windows-UI-Endpoint-Developer_3164742-1": "2026-12-11",
+    "/job/Dalian-Liaoning-China/Print-Service-Desk-Technical-Customer-Support-Engineer---Level-4_3164195": "2026-12-11",
+    "/job/Fort-Collins-Colorado-United-States-of-America/AI-Automation-Architect_3170748-1": "2026-12-11",
+    "/job/Heredia-Heredia-Costa-Rica/Customer-Delivery-Manager_3171338-1": "2026-12-11",
+    "/job/Las-Rozas-Madrid-Spain/End-User-Account-Manager---Public-Sector-Defence_3170086": "2026-12-11",
+    "/job/Las-Rozas-Madrid-Spain/Inside-Sales---Public-Sector_3171107-1": "2026-12-11",
+    "/job/Meudon-Hauts-de-Seine-France/Field-Support-Engineer-Indigo-Digital-Presses-h-f_3170107-1": "2026-12-11",
+    "/job/Porto-Alegre-Rio-Grande-do-Sul-Brazil/Senior-Software-Engineer_3170300-1": "2026-12-11",
+    "/job/Rio-Rancho-New-Mexico-United-States-of-America/Inside-Sales--ISR-4_3170904-1": "2026-12-11",
+    "/job/Rio-Rancho-New-Mexico-United-States-of-America/Inside-Sales-Representative---Graduate-Evergreen_3167640-1": "2026-12-11",
+    "/job/Rio-Rancho-New-Mexico-United-States-of-America/Inside-Sales-Representative_3171812-1": "2026-12-11",
+    "/job/San-Diego-California-United-States-of-America/Research-and-Development-Ink-Chemist_3169959-1": "2026-12-11",
+    "/job/Sant-Cugat-del-Valles-Barcelona-Spain/Commercial-Inside-Account-Executive---German-Speaking_3168602-1": "2026-12-11",
+    "/job/Sant-Cugat-del-Valles-Barcelona-Spain/Desktop-Workstation-Lifecycle-Manager--LCM----EMEA-Region_3171395-2": "2026-12-11",
+    "/job/Sant-Cugat-del-Valles-Barcelona-Spain/Edge-AI---Advanced-Compute-Practice---Inside-Solution-Engineer_3170294-1": "2026-12-11",
+    "/job/Sant-Cugat-del-Valles-Barcelona-Spain/GSS-Iberia---Inside-Software-Specialists_3167788-1": "2026-12-11",
+    "/job/Sant-Cugat-del-Valles-Barcelona-Spain/Inside-Advanced-Compute-Solutions-Sales-Consultant---German-Speaking_IST0094-1": "2026-12-11",
+    "/job/Sant-Cugat-del-Valles-Barcelona-Spain/Inside-Presales-Collaboration-Tech-Consultant-with-Italian_3166535-1": "2026-12-11",
+    "/job/Sant-Cugat-del-Valles-Barcelona-Spain/Inside-SW-Tech-Advisor-with-Italian-language_3166532-1": "2026-12-11",
+    "/job/Sant-Cugat-del-Valles-Barcelona-Spain/Inside-Sales-Consultant-ACS---Collaboration-Spain_JET0010-1": "2026-12-11",
+    "/job/Sant-Cugat-del-Valles-Barcelona-Spain/Inside-Sales-Representative_3167611-1": "2026-12-11",
+    "/job/Sant-Cugat-del-Valles-Barcelona-Spain/Medium-Business-Inside-Sales-Manager----German-Speaking_3168608-1": "2026-12-11",
+    "/job/Shenzhen-Guangdong-China/Commercial-account-manager_3153063-1": "2026-12-11",
+    "/job/Singapore-South-West-Singapore/Manufacturing-Development-Engineer_3171180": "2026-12-11",
+    "/job/Singapore-South-West-Singapore/Responsible-Sourcing-Project-Manager_3170313": "2026-12-11",
+    "/job/Spring-Texas-United-States-of-America/Enterprise-Technology-Costing-Architect_3170073-1": "2026-12-11",
+    "/job/Spring-Texas-United-States-of-America/Executive-Communications---Marketing---Corporate-Affairs_3171371-1": "2026-12-11",
+    "/job/Spring-Texas-United-States-of-America/Finance-Costing-COE--Centre-of-Excellence--Transformation-Expert_3170207-1": "2026-12-11",
+    "/job/Spring-Texas-United-States-of-America/Global-Product-Stewardship---Sustainability-Manager_3171964": "2026-12-11",
+    "/job/Spring-Texas-United-States-of-America/Principal-Technical-Product-Manager--Agentic-Computing-Foundation_3168638": "2026-12-11",
+    "/job/Spring-Texas-United-States-of-America/Strategy-Intern_UNI4673-1": "2026-12-11",
+    "/job/Taipei-Taipei-City-Taiwan-Region/Senior-Software-Engineer--Consumer-Personal-Systems-and-Gaming-3_3168442-2": "2026-12-11",
+    "/job/Taipei-Taipei-City-Taiwan-Region/XMLNAME--Agentic-AI--Technical-Delivery---Platform-Experience--TPM---QE---Data---UX-_3169207-1": "2026-12-11",
+    "/job/Tlaquepaque-Jalisco-Mexico/Inside-Presales-Technical-Consultant---Collaboration_3166485-2": "2026-12-11",
+    "/job/Tlaquepaque-Jalisco-Mexico/Latin-America-Market-Finance-Analyst_3170266-2": "2026-12-11",
+    "/job/Tlaquepaque-Jalisco-Mexico/WW-Finance-COS-Inventory-Lead_3168330-1": "2026-12-11",
+    "/job/Tlaquepaque-Jalisco-Mexico/WW-Planning-Finance-Lead_3168326": "2026-12-11",
+    "/job/Vancouver-Washington-United-States-of-America/Data-Scientist_3166863-1": "2026-12-11",
+    "/job/Vancouver-Washington-United-States-of-America/HP-Personal-Systems-Global-Business-Unit-Financial-Analystg_3171328-2": "2026-12-11",
+    "/job/Vancouver-Washington-United-States-of-America/Manufacturing-Engineering-Intern_UNI4603-1": "2026-12-11",
+    "/job/Vancouver-Washington-United-States-of-America/PSS-Life-Cycle-Marketing-Professional_UNI4597-1": "2026-12-11"
+   },
+   "started": "2026-12-11"
   },
   "https://hpe.wd5.myworkdayjobs.com/Jobsathpe": {
-   "fails": 1
+   "fails": 2
   },
   "https://intel.wd1.myworkdayjobs.com/External": {
-   "fails": 1,
+   "count": 80,
+   "fails": 0,
    "seen": {
     "/job/Canada-Toronto/GPU-Validation-Engineer_JR0287979-1": "2026-12-08",
     "/job/Canada-Toronto/GPU-Validation-Engineer_JR0287993": "2026-12-03",
     "/job/Canada-Toronto/Marketing-Campaign-Specialist--Global-Consumer-and-Gaming_JR0288371": "2026-12-03",
     "/job/Canada-Toronto/Pre-Si-Validation-Engineer_JR0287982": "2026-12-10",
     "/job/Canada-Toronto/Senior-Compiler-Engineer---Triton-and-DSLs_JR0288438": "2026-12-03",
+    "/job/Costa-Rica-San-Jose/AI-Platforms-Engineer_JR0289991": "2026-12-11",
     "/job/Costa-Rica-San-Jose/Analog-Circuit-Design-Engineering-Student-Worker_JR0289963": "2026-12-10",
     "/job/Costa-Rica-San-Jose/ECC-Infrastructure-and-DevOps-Engineer_JR0289996": "2026-12-10",
-    "/job/Costa-Rica-San-Jose/GPU-Design-Integration-Student-Worker_JR0289487": "2026-12-08",
+    "/job/Costa-Rica-San-Jose/GPU-Design-Integration-Student-Worker_JR0289487": "2026-12-11",
     "/job/Costa-Rica-San-Jose/GPU-Pre-SIlicon-Performance-Validation-Student-Worker_JR0289480": "2026-12-08",
     "/job/Costa-Rica-San-Jose/GPU-Pre-SIlicon-Validation-Intern_JR0289484-1": "2026-12-03",
     "/job/Costa-Rica-San-Jose/GPU-Software-Development-Student-Worker_JR0289482": "2026-12-03",
@@ -9279,55 +9524,56 @@
     "/job/Costa-Rica-San-Jose/Logic-Design-Engineering_JR0289964-1": "2026-12-10",
     "/job/Costa-Rica-San-Jose/Logic-Design-Engineering_JR0289965": "2026-12-10",
     "/job/Costa-Rica-San-Jose/Software-Application-Development-Engineer_JR0287586-1": "2026-12-08",
-    "/job/Germany-Munich/Lab-Operations-Manager--f-m-d-_JR0288047-1": "2026-12-10",
+    "/job/Germany-Munich/Lab-Operations-Manager--f-m-d-_JR0288047-1": "2026-12-11",
     "/job/India-Bangalore/BT-System-Integration-Engineer_JR0289488": "2026-12-03",
-    "/job/India-Bangalore/CPU-Low-Power-Signoff-Engineer_JR0290008": "2026-12-10",
-    "/job/India-Bangalore/CPU-Physical-Design-Engineer_JR0288387-1": "2026-12-10",
+    "/job/India-Bangalore/CPU-Low-Power-Signoff-Engineer_JR0290008": "2026-12-11",
+    "/job/India-Bangalore/CPU-Physical-Design-Engineer_JR0288387-1": "2026-12-11",
     "/job/India-Bangalore/Circuit-Design-Engineer_JR0289634": "2026-12-03",
     "/job/India-Bangalore/College-Graduate-Engineer_JR0278171": "2026-12-08",
     "/job/India-Bangalore/DFT-Design-Engineer_JR0289703": "2026-12-03",
-    "/job/India-Bangalore/Data-Platform-Capability-Engineer_JR0289992": "2026-12-10",
+    "/job/India-Bangalore/Data-Platform-Capability-Engineer_JR0289992": "2026-12-11",
     "/job/India-Bangalore/Intel-Foundry-Logic-Technology-Development-Yield-Engineer_JR0289040": "2026-12-03",
-    "/job/India-Bangalore/Lab-Engineer_JR0289394-1": "2026-12-10",
+    "/job/India-Bangalore/Lab-Engineer_JR0289394-1": "2026-12-11",
     "/job/India-Bangalore/Physical-Design-Automation-Engineer_JR0288534": "2026-12-03",
     "/job/India-Bangalore/Physical-Design-Engineer_JR0289722": "2026-12-04",
     "/job/India-Bangalore/Platform-Hardware-Design-Engineer_JR0287602": "2026-12-10",
     "/job/India-Bangalore/Pre-Silicon-Verification---Emulation-Engineer_JR0289719": "2026-12-03",
     "/job/India-Bangalore/Senior-Physical-Design-Engineer_JR0289738": "2026-12-04",
     "/job/India-Bangalore/Senior-Physical-Design-Timing-Engineer_JR0289721": "2026-12-04",
-    "/job/Ireland-Leixlip/Defect-Metrology-Engineer_JR0284843": "2026-12-10",
-    "/job/Ireland-Leixlip/Manufacturing-Technician_JR0284021": "2026-12-10",
-    "/job/Ireland-Leixlip/Manufacturing-Technician_JR0284458": "2026-12-10",
+    "/job/Ireland-Leixlip/Defect-Metrology-Engineer_JR0284843": "2026-12-11",
+    "/job/Ireland-Leixlip/Manufacturing-Technician_JR0284021": "2026-12-11",
+    "/job/Ireland-Leixlip/Manufacturing-Technician_JR0284458": "2026-12-11",
     "/job/Ireland-Leixlip/Manufacturing-Training-Technician_JR0289240": "2026-12-08",
     "/job/Ireland-Leixlip/Mechanical-Facilities-Engineer_JR0289892": "2026-12-08",
     "/job/Ireland-Leixlip/Module-Engineer_JR0288659": "2026-12-08",
-    "/job/Ireland-Leixlip/SoC-Compute-Memory-Subsystem-Architect_JR0284570": "2026-12-10",
+    "/job/Ireland-Leixlip/SoC-Compute-Memory-Subsystem-Architect_JR0284570": "2026-12-11",
     "/job/Ireland-Leixlip/WPM-Supply-Planning-Analyst_JR0289879": "2026-12-10",
     "/job/Israel-Haifa/CPU-Physical-Design-Engineer_JR0289420": "2026-12-03",
     "/job/Israel-Haifa/Font-End-RTL-experience-Design-Engineer-for-the-MSID-Team_JR0289256-1": "2026-12-03",
-    "/job/Israel-Haifa/Layout-Student_JR0289701": "2026-12-10",
+    "/job/Israel-Haifa/Layout-Student_JR0289701": "2026-12-11",
     "/job/Israel-Jerusalem/Silicon-Validation-Engineering-Manager_JR0289545": "2026-12-10",
     "/job/Israel-Kiryat-Gat/Construction-Project-Manager_JR0287282": "2026-12-03",
-    "/job/Israel-Kiryat-Gat/FAB-28-Capital-Strategic-Planning-data-analyst---Msc-Student-position_JR0289839": "2026-12-10",
+    "/job/Israel-Kiryat-Gat/FAB-28-Capital-Strategic-Planning-data-analyst---Msc-Student-position_JR0289839": "2026-12-11",
     "/job/Israel-Kiryat-Gat/Manufacturing-Technician-for-Intel-Kiryat-Gat_JR0288605": "2026-12-08",
     "/job/Japan-Tokyo/Edge-Ecosystem-Market-Development-Manager_JR0289608": "2026-12-03",
     "/job/Malaysia-Kulim/Manufacturing-Quality-and-Reliability-Engineer_JR0289860": "2026-12-04",
     "/job/Malaysia-Kulim/Module-Equipment-Technician--Contract-_JR0283406": "2026-12-04",
-    "/job/Malaysia-Kulim/Module-Equipment-Technician--Contract-_JR0289901": "2026-12-10",
+    "/job/Malaysia-Kulim/Module-Equipment-Technician--Contract-_JR0289901": "2026-12-11",
     "/job/Malaysia-Kulim/Package-Failure-Analysis-Engineer_JR0289630": "2026-12-03",
     "/job/Malaysia-Kulim/Process-and-Equipment-Engineer_JR0285998": "2026-12-03",
     "/job/Malaysia-Kulim/Process-and-Equipment-Engineer_JR0289082": "2026-12-03",
-    "/job/Malaysia-Kulim/Process-and-Equipment-Engineer_JR0289902": "2026-12-10",
+    "/job/Malaysia-Kulim/Process-and-Equipment-Engineer_JR0289902": "2026-12-11",
     "/job/Malaysia-Kulim/Senior-Quality-Engineer---Process-Control_JR0289588": "2026-12-03",
-    "/job/Malaysia-Kulim/Yield-Analytics-Engineer_JR0289819-1": "2026-12-10",
-    "/job/Malaysia-Kulim/Yield-Analytics-Engineer_JR0289821": "2026-12-10",
-    "/job/Malaysia-Penang/APAC-Test-Quality-and-Reliability-Engineer_JR0289857": "2026-12-10",
+    "/job/Malaysia-Kulim/Yield-Analytics-Engineer_JR0289819-1": "2026-12-11",
+    "/job/Malaysia-Kulim/Yield-Analytics-Engineer_JR0289821": "2026-12-11",
+    "/job/Malaysia-Penang/APAC-Test-Quality-and-Reliability-Engineer_JR0289857": "2026-12-11",
     "/job/Malaysia-Penang/Defect-Review-Technician_JR0288380": "2026-12-08",
     "/job/Malaysia-Penang/FPGA-Prototyping-Engineer_JR0289727": "2026-12-03",
     "/job/Malaysia-Penang/Mechanical-Engineer_JR0288319": "2026-12-08",
-    "/job/Malaysia-Penang/Module-Equipment-Technician--Contract-_JR0289905": "2026-12-10",
+    "/job/Malaysia-Penang/Module-Equipment-Technician--Contract-_JR0289905": "2026-12-11",
     "/job/Malaysia-Penang/Module-Equipment-Technician_JR0289907": "2026-12-08",
-    "/job/Malaysia-Penang/Platform-Hardware-Design-Engineer_JR0288401": "2026-12-10",
+    "/job/Malaysia-Penang/Platform-Hardware-Design-Engineer_JR0288401": "2026-12-11",
+    "/job/Malaysia-Penang/Product-Quality-and-Reliability-Senior-Manager_JR0289774": "2026-12-11",
     "/job/Malaysia-Penang/Quality-and-Reliability-Engineer--Advance-Packaging---Assembly-_JR0287361": "2026-12-03",
     "/job/Malaysia-Penang/Remote-Operations-Center-Manufacturing-Technician--Contract-_JR0288384": "2026-12-08",
     "/job/Malaysia-Penang/Senior-Physical-Design-Engineer_JR0289767-1": "2026-12-03",
@@ -9336,12 +9582,13 @@
     "/job/Malaysia-Penang/System-Software-Validation-Engineer_JR0289766": "2026-12-03",
     "/job/Malaysia-Penang/TEG-Equipment-Engineer--Contract-_JR0289908": "2026-12-08",
     "/job/Malaysia-Penang/Yield-Development-Engineer_JR0289864": "2026-12-10",
+    "/job/Mexico-Guadalajara/CPU-Power-and-Performance-Debug-Validation-Engineer_JR0289771": "2026-12-11",
     "/job/Mexico-Guadalajara/JR0289685-SoC-PTP-Val-and-Opt-Engineer--Temporary-position-_JR0289685": "2026-12-10",
     "/job/PRC-Beijing/Environmental--Health-and-Safety-Engineer_JR0288993": "2026-12-04",
     "/job/PRC-Beijing/Senior-Legal-Counsel--China_JR0289530-1": "2026-12-04",
-    "/job/PRC-Beijing/Software-Solutions-Engineering-Intern_JR0289838": "2026-12-10",
+    "/job/PRC-Beijing/Software-Solutions-Engineering-Intern_JR0289838": "2026-12-11",
     "/job/PRC-Chengdu/Assembly-Test-Senior-Foundry-Commercial-Operations-Manager_JR0289591": "2026-12-04",
-    "/job/PRC-Chengdu/Director--Government-Affairs_JR0289740-1": "2026-12-10",
+    "/job/PRC-Chengdu/Director--Government-Affairs_JR0289740-1": "2026-12-11",
     "/job/PRC-Chengdu/Foundry-Program-Manager--Service-Operations-and-Program-Management_JR0287147-1": "2026-12-04",
     "/job/PRC-Chengdu/Module-Engineer_JR0289085": "2026-12-04",
     "/job/PRC-Chengdu/Module-Engineer_JR0289088-1": "2026-12-04",
@@ -9373,7 +9620,7 @@
     "/job/PRC-Shanghai/System-Debug-Software-Engineer_JR0289339": "2026-12-04",
     "/job/PRC-Shanghai/System-Firmware-Engineer_JR0289346": "2026-12-04",
     "/job/PRC-Shanghai/Thermal-Engineer--Robotics-_JR0289336": "2026-12-04",
-    "/job/PRC-Shenzhen/AI-intern_JR0289828": "2026-12-10",
+    "/job/PRC-Shenzhen/AI-intern_JR0289828": "2026-12-11",
     "/job/PRC-Shenzhen/Customer-Sales-Analyst_JR0289389": "2026-12-04",
     "/job/PRC-Shenzhen/Customer-Sales-Analyst_JR0289823": "2026-12-03",
     "/job/Poland-Gdansk/GPU-Design-Verification-Engineer_JR0289704": "2026-12-03",
@@ -9382,22 +9629,23 @@
     "/job/South-Korea-Seoul/Software-Enabling-and-Optimization-Engineer_JR0288353": "2026-12-08",
     "/job/Taiwan-Hsinchu/Foundry-Business-Development-Director_JR0289848": "2026-12-08",
     "/job/Taiwan-Taipei/Engineering-Commodity-Manager_JR0289854": "2026-12-08",
-    "/job/Taiwan-Taipei/Physical-AI---Robotics-Hardware-Design-Engineer_JR0289768": "2026-12-10",
+    "/job/Taiwan-Taipei/Physical-AI---Robotics-Hardware-Design-Engineer_JR0289768": "2026-12-11",
     "/job/Taiwan-Taipei/Physical-AI---Robotics-Power-Design-Engineer_JR0289776": "2026-12-08",
     "/job/Taiwan-Taipei/Physical-AI---Robotics-Thermal-Design-Engineer_JR0289765": "2026-12-08",
     "/job/Taiwan-Taipei/Physical-AI-Camera-Vision-Hardware-Engineer_JR0289764": "2026-12-08",
     "/job/Taiwan-Taipei/Physical-AI-Robotics-Mechanical-Design-Engineer_JR0289763": "2026-12-08",
     "/job/Taiwan-Taipei/Physical-AI-Sensor-HW-design-and-Integration-Engineer_JR0289769": "2026-12-08",
     "/job/Taiwan-Taipei/Physical-AI-System-Architect_JR0289387": "2026-12-04",
-    "/job/Taiwan-Taipei/Robot-FuSa-Design-and-HW-integration-Engineer_JR0289789": "2026-12-10",
+    "/job/Taiwan-Taipei/Robot-FuSa-Design-and-HW-integration-Engineer_JR0289789": "2026-12-11",
     "/job/Taiwan-Taipei/Senior-RF-PCB-Layout-Engineer_JR0288980": "2026-12-08",
     "/job/US-Arizona-Phoenix/AI-Developer-Relations---Docs-and-Learning-Experience_JR0288049": "2026-12-08",
+    "/job/US-Arizona-Phoenix/AMHS-Equipment-Technician---Day-Shift-5_JR0288273": "2026-12-11",
     "/job/US-Arizona-Phoenix/Advanced-Packaging-Reliability-Lab-Engineer_JR0289861": "2026-12-10",
     "/job/US-Arizona-Phoenix/Automation-and-ServiceNow---Intern_JR0286938": "2026-12-03",
-    "/job/US-Arizona-Phoenix/Construction-Contracts-Manager_JR0289853-1": "2026-12-10",
-    "/job/US-Arizona-Phoenix/Construction-Project-Engineer--Civil--Structural--Architectural-_JR0287556": "2026-12-10",
+    "/job/US-Arizona-Phoenix/Construction-Contracts-Manager_JR0289853-1": "2026-12-11",
+    "/job/US-Arizona-Phoenix/Construction-Project-Engineer--Civil--Structural--Architectural-_JR0287556": "2026-12-11",
     "/job/US-Arizona-Phoenix/Construction-Supply-Chain-Manager_JR0289856": "2026-12-10",
-    "/job/US-Arizona-Phoenix/Database-Administrator-PL-SQL-Developer_JR0286800": "2026-12-10",
+    "/job/US-Arizona-Phoenix/Database-Administrator-PL-SQL-Developer_JR0286800": "2026-12-11",
     "/job/US-Arizona-Phoenix/Dedicated-Emergency-Response-Team--DERT--Module-Equipment-Technician_JR0289455": "2026-12-03",
     "/job/US-Arizona-Phoenix/Facilities-Mechanical-Technician_JR0289643": "2026-12-08",
     "/job/US-Arizona-Phoenix/Facilities-Water-Waste-Treatment-Engineer-IWS-_JR0288812": "2026-12-04",
@@ -9406,23 +9654,31 @@
     "/job/US-Arizona-Phoenix/Foundry-Test-Engineering-Manager_JR0289711": "2026-12-08",
     "/job/US-Arizona-Phoenix/Manager---Global-Network-Operations-and-Service-Delivery_JR0289712": "2026-12-03",
     "/job/US-Arizona-Phoenix/Manufacturing-Technician-Night-Shift-4_JR0289364": "2026-12-03",
+    "/job/US-Arizona-Phoenix/Manufacturing-Technician-Night-Shift-6_JR0289934": "2026-12-11",
     "/job/US-Arizona-Phoenix/Ocotillo-Technology-Fabrication-Module-Engineer_JR0289822": "2026-12-04",
     "/job/US-Arizona-Phoenix/Packaging-Module-Development-Engineer_JR0289830": "2026-12-08",
     "/job/US-Arizona-Phoenix/Packaging-Module-Process-Development-Engineer_JR0289940": "2026-12-10",
+    "/job/US-Arizona-Phoenix/Packaging-Research-and-Development-Engineer_JR0289938": "2026-12-11",
+    "/job/US-Arizona-Phoenix/Quantum-Software-Engineer_JR0289979": "2026-12-11",
     "/job/US-Arizona-Phoenix/Semiconductor-Packaging-Research-Engineer_JR0286871": "2026-12-08",
     "/job/US-Arizona-Phoenix/Senior-AI-Developer-Relations-Advocate---Agentic-Applications_JR0288040": "2026-12-08",
     "/job/US-Arizona-Phoenix/Senior-AI-Developer-Relations-Advocate---Rack-Scale_JR0288044": "2026-12-08",
-    "/job/US-Arizona-Phoenix/Senior-DFT-Logic-Design-Engineer_JR0287131": "2026-12-10",
+    "/job/US-Arizona-Phoenix/Senior-DFT-Logic-Design-Engineer_JR0287131": "2026-12-11",
+    "/job/US-Arizona-Phoenix/Senior-Risk-Manager_JR0290002": "2026-12-11",
+    "/job/US-Arizona-Phoenix/Senior-Supply-Chain-Analyst_JR0287747": "2026-12-11",
     "/job/US-Arizona-Phoenix/Silicon-Packaging-Design-Architect_JR0287863": "2026-12-04",
     "/job/US-Arizona-Phoenix/Silicon-Packaging-Design-Engineer_JR0289142": "2026-12-08",
-    "/job/US-Arizona-Phoenix/Software-Application-Development-Engineer-Grade_JR0283627": "2026-12-10",
+    "/job/US-Arizona-Phoenix/Software-Application-Development-Engineer-Grade_JR0283627": "2026-12-11",
+    "/job/US-Arizona-Phoenix/Supply-Chain-Planning-Manager_JR0289869": "2026-12-11",
     "/job/US-Arizona-Phoenix/TCM-Module-Engineer_JR0289599": "2026-12-04",
     "/job/US-Arizona-Phoenix/Vacuum-Systems-Group-Shift-Group-Leader_JR0289890": "2026-12-08",
+    "/job/US-California-Folsom/AI-Platforms-Engineer_JR0289990": "2026-12-11",
     "/job/US-California-Folsom/EDA-Tools-Software-Engineer--AI-enablement-_JR0289629": "2026-12-10",
     "/job/US-California-Folsom/Financial-Reporting-Analyst--Accounts-Receivable-_JR0289380": "2026-12-04",
     "/job/US-California-Folsom/GPU-Design-Verification-Engineer_JR0289761": "2026-12-03",
     "/job/US-California-Folsom/Mixed-Signal-Validation-Engineer-IOs_JR0289831": "2026-12-10",
     "/job/US-California-Folsom/SCPO-Supply-Chain-Planning-and-AI-Intern_JR0288879": "2026-12-08",
+    "/job/US-California-Folsom/Sales-Operations-Analyst_JR0286075": "2026-12-11",
     "/job/US-California-Folsom/Senior-DFT-Design-Engineer_JR0288696-1": "2026-12-10",
     "/job/US-California-Folsom/Senior-Memory-Characterization---Reliability-Engineer_JR0288555": "2026-12-03",
     "/job/US-California-Santa-Clara/AI-RnD-Engineer--XeSS-and-Neural-Graphics_JR0288912": "2026-12-03",
@@ -9430,18 +9686,20 @@
     "/job/US-California-Santa-Clara/Analog-Circuit-Design-Engineer_JR0285532": "2026-12-08",
     "/job/US-California-Santa-Clara/Design-Verification-Engineer_JR0288494": "2026-12-03",
     "/job/US-California-Santa-Clara/Design-Verification-Engineer_JR0288930": "2026-12-08",
+    "/job/US-California-Santa-Clara/Director---Foundry-Business-Development_JR0287066": "2026-12-11",
     "/job/US-California-Santa-Clara/Discoverability-Lead--GEO-AEO-SEO-_JR0287634": "2026-12-04",
     "/job/US-California-Santa-Clara/Event-Operations-and-Content-Manager_JR0289390": "2026-12-03",
     "/job/US-California-Santa-Clara/SOC-Design-Verification-Intern--2026-intern-_JR0287640": "2026-12-03",
     "/job/US-California-Santa-Clara/Senior-Analog-Design-Engineer_JR0287127": "2026-12-03",
     "/job/US-California-Santa-Clara/Senior-Analog-Design-Engineer_JR0287142": "2026-12-03",
+    "/job/US-California-Santa-Clara/Senior-Director--End-to-End-Supply-Chain-Planning-and-Inventory-Optimization_JR0289973": "2026-12-11",
     "/job/US-California-Santa-Clara/Senior-Photonic-Integrated-Circuit-Integration-Engineer_JR0286238": "2026-12-03",
     "/job/US-California-Santa-Clara/Supply-Chain-Technical-Analyst_JR0287197": "2026-12-08",
     "/job/US-New-Mexico-Albuquerque/Advanced-Packaging-Quality-and-Reliability-Engineer_JR0289133-1": "2026-12-10",
     "/job/US-New-Mexico-Albuquerque/Die-Sort-Module-Engineer_JR0288382": "2026-12-08",
-    "/job/US-New-Mexico-Albuquerque/Foundry-Counstruction--Supply-Chain-and-Sourcing-Intern---Graduate_JR0289659": "2026-12-03",
-    "/job/US-New-Mexico-Albuquerque/IFA-NM-Operations-Manager_JR0289881": "2026-12-10",
-    "/job/US-New-Mexico-Albuquerque/Module-Engineering-Technician_JR0289955": "2026-12-10",
+    "/job/US-New-Mexico-Albuquerque/Foundry-Counstruction--Supply-Chain-and-Sourcing-Intern---Graduate_JR0289659": "2026-12-11",
+    "/job/US-New-Mexico-Albuquerque/IFA-NM-Operations-Manager_JR0289881": "2026-12-11",
+    "/job/US-New-Mexico-Albuquerque/Module-Engineering-Technician_JR0289955": "2026-12-11",
     "/job/US-New-Mexico-Albuquerque/NM-Die-Sort-Module-Equipment-Contract-Technician_JR0289664": "2026-12-03",
     "/job/US-New-Mexico-Albuquerque/NM-Die-Sort-Module-Equipment-Technician_JR0289666": "2026-12-03",
     "/job/US-New-Mexico-Albuquerque/NMSI-F11X-Thin-Films-Module-Engineer-Technologist_JR0287015": "2026-12-10",
@@ -9450,69 +9708,77 @@
     "/job/US-New-Mexico-Albuquerque/Supply-Chain-Program-Manager--Contract-_JR0287771": "2026-12-04",
     "/job/US-New-Mexico-Albuquerque/WPM-Die-Sort-Probe-Card-Maintenance-Technician_JR0289834": "2026-12-04",
     "/job/US-New-Mexico-Albuquerque/WPM-NM-Die-Sort-Probe-Card-Maintenance-Technician_JR0289663": "2026-12-03",
-    "/job/US-New-Mexico-Albuquerque/Wafer-Sort-Contract-Module-Equipment-Technician_JR0289950": "2026-12-10",
-    "/job/US-Oregon-Hillsboro/AI-Applied-Research-Scientist_JR0289877": "2026-12-10",
+    "/job/US-New-Mexico-Albuquerque/Wafer-Sort-Contract-Module-Equipment-Technician_JR0289950": "2026-12-11",
+    "/job/US-New-Mexico-Albuquerque/Wafer-Sort-Module-Engineer_JR0289953": "2026-12-11",
+    "/job/US-New-Mexico-Albuquerque/Wafer-Sort-Module-Equipment-Technician_JR0289957": "2026-12-11",
+    "/job/US-Oregon-Hillsboro/AI-Applied-Research-Scientist_JR0289877": "2026-12-11",
     "/job/US-Oregon-Hillsboro/AMHS-Equipment-Engineer_JR0287565": "2026-12-08",
-    "/job/US-Oregon-Hillsboro/AMHS-Intelligent-Systems-Engineer_JR0288539": "2026-12-10",
+    "/job/US-Oregon-Hillsboro/AMHS-Intelligent-Systems-Engineer_JR0288539": "2026-12-11",
     "/job/US-Oregon-Hillsboro/Circuit-Design-Engineer_JR0289627": "2026-12-03",
     "/job/US-Oregon-Hillsboro/Co-Packaged-Optics-Module-Development-Engineer_JR0289915": "2026-12-08",
+    "/job/US-Oregon-Hillsboro/Configuration-Transfer-Engineer---Contract_JR0289855": "2026-12-11",
     "/job/US-Oregon-Hillsboro/EDA-Tools-Software-Engineer_JR0289632": "2026-12-04",
     "/job/US-Oregon-Hillsboro/Fab-Material-Metrology-Lab-Engineer_JR0289865": "2026-12-08",
     "/job/US-Oregon-Hillsboro/Industrial-Engineer_JR0289928-1": "2026-12-10",
     "/job/US-Oregon-Hillsboro/Intel-Foundry-Senior-Customer-Quality-Engineer---Early-Engagement_JR0289866": "2026-12-10",
     "/job/US-Oregon-Hillsboro/LTD-Product-Development-Engineer_JR0289895": "2026-12-10",
-    "/job/US-Oregon-Hillsboro/LTD-RET-Software-Research-Engineer_JR0289893": "2026-12-10",
-    "/job/US-Oregon-Hillsboro/LTD-RET-Software-Research-Engineer_JR0289897": "2026-12-10",
+    "/job/US-Oregon-Hillsboro/LTD-RET-Software-Research-Engineer_JR0289893": "2026-12-11",
+    "/job/US-Oregon-Hillsboro/LTD-RET-Software-Research-Engineer_JR0289897": "2026-12-11",
     "/job/US-Oregon-Hillsboro/MDCE-Defect-Metrology-Engineer_JR0289638": "2026-12-03",
     "/job/US-Oregon-Hillsboro/Mixed-Signal-Design-Verification-Engineer_JR0289539": "2026-12-04",
     "/job/US-Oregon-Hillsboro/Module-Development-Engineer_JR0289899": "2026-12-08",
-    "/job/US-Oregon-Hillsboro/Process-Integration-Development-Engineer_JR0289896-1": "2026-12-10",
-    "/job/US-Oregon-Hillsboro/Process-Integration-Development-Engineer_JR0289944-1": "2026-12-10",
-    "/job/US-Oregon-Hillsboro/Process-Integration-Development-Engineer_JR0289945": "2026-12-10",
-    "/job/US-Oregon-Hillsboro/RF-Lab-Engineer_JR0288778": "2026-12-10",
-    "/job/US-Oregon-Hillsboro/Semiconductor-Packaging-Research-Engineer_JR0290001": "2026-12-10",
-    "/job/US-Oregon-Hillsboro/Senior-AI-Software-Development-Engineer_JR0289966": "2026-12-10",
-    "/job/US-Oregon-Hillsboro/Senior-Analog-and-Mixed-Signal-Design-Engineer_JR0288356": "2026-12-10",
+    "/job/US-Oregon-Hillsboro/Process-Integration-Development-Engineer_JR0289896-1": "2026-12-11",
+    "/job/US-Oregon-Hillsboro/Process-Integration-Development-Engineer_JR0289944-1": "2026-12-11",
+    "/job/US-Oregon-Hillsboro/Process-Integration-Development-Engineer_JR0289945": "2026-12-11",
+    "/job/US-Oregon-Hillsboro/Process-Integration-and-Yield-Technician_JR0289641-1": "2026-12-11",
+    "/job/US-Oregon-Hillsboro/Quantum-Packaging-Thermal-Architect_JR0289977": "2026-12-11",
+    "/job/US-Oregon-Hillsboro/RF-Lab-Engineer_JR0288778": "2026-12-11",
+    "/job/US-Oregon-Hillsboro/Semiconductor-Packaging-Research-Engineer_JR0290001": "2026-12-11",
+    "/job/US-Oregon-Hillsboro/Senior-AI-Software-Development-Engineer_JR0289966": "2026-12-11",
+    "/job/US-Oregon-Hillsboro/Senior-Analog-and-Mixed-Signal-Design-Engineer_JR0288356": "2026-12-11",
     "/job/US-Oregon-Hillsboro/Senior-Computational-Lithography-Engineer---Stochastic_JR0288563": "2026-12-03",
     "/job/US-Oregon-Hillsboro/Senior-Computational-Lithography-Engineer-SMO_JR0288575": "2026-12-03",
     "/job/US-Oregon-Hillsboro/Senior-F5-Application-Delivery-Network-Engineer_JR0288829": "2026-12-08",
-    "/job/US-Oregon-Hillsboro/Senior-Middleware-Software-Development-Engineer_JR0286296": "2026-12-10",
+    "/job/US-Oregon-Hillsboro/Senior-Middleware-Software-Development-Engineer_JR0286296": "2026-12-11",
     "/job/US-Oregon-Hillsboro/Senior-Module-Technologist--Co-Packaged-Optics_JR0289910": "2026-12-08",
     "/job/US-Oregon-Hillsboro/Senior-RET-Software-Research-Engineer-Scientist_JR0289035": "2026-12-03",
-    "/job/US-Oregon-Hillsboro/Senior-Staff-Foundry-Customer-Engineer_JR0289642": "2026-12-10",
+    "/job/US-Oregon-Hillsboro/Senior-Staff-Foundry-Customer-Engineer_JR0289642": "2026-12-11",
     "/job/US-Oregon-Hillsboro/Senior-Technical-Leader--Wet-Etch---Cleans--Logic-Technology-Development---Intel-Foundry_JR0289939": "2026-12-08",
-    "/job/US-Oregon-Hillsboro/Senior-Wet-Etch-Manufacturing-Development-Engineer_JR0282069-1": "2026-12-10",
-    "/job/US-Oregon-Hillsboro/Software-Application-Development-Engineer_JR0289878": "2026-12-10",
-    "/job/US-Oregon-Hillsboro/Software-Application-Development-Engineer_JR0289887": "2026-12-10",
-    "/job/US-Oregon-Hillsboro/Staff-Chemical-Mechanical-Planarization--CMP--Engineer_JR0285228": "2026-12-10",
-    "/job/US-Oregon-Hillsboro/Staff-Thin-Films-Engineer_JR0289475": "2026-12-10",
+    "/job/US-Oregon-Hillsboro/Senior-Wet-Etch-Manufacturing-Development-Engineer_JR0282069-1": "2026-12-11",
+    "/job/US-Oregon-Hillsboro/Software-Application-Development-Engineer_JR0289878": "2026-12-11",
+    "/job/US-Oregon-Hillsboro/Software-Application-Development-Engineer_JR0289887": "2026-12-11",
+    "/job/US-Oregon-Hillsboro/Staff-Chemical-Mechanical-Planarization--CMP--Engineer_JR0285228": "2026-12-11",
+    "/job/US-Oregon-Hillsboro/Staff-Thin-Films-Engineer_JR0289475": "2026-12-11",
     "/job/US-Oregon-Hillsboro/Supplier-Quality-and-Reliability-Engineering-Manager_JR0289460": "2026-12-03",
     "/job/US-Oregon-Hillsboro/Thin-Films-Module-Development-Engineer_JR0288039": "2026-12-04",
     "/job/US-Oregon-Hillsboro/WPM-Supply-Planning-Analyst_JR0289884-1": "2026-12-08",
     "/job/US-Oregon-Hillsboro/XMLNAME-3DIC-Defect-Metrology-Shift-Engineer_JR0289564": "2026-12-03",
-    "/job/US-Oregon-Hillsboro/XMLNAME-3DIC-Device-Development-Engineer_JR0289044-1": "2026-12-10",
+    "/job/US-Oregon-Hillsboro/XMLNAME-3DIC-Device-Development-Engineer_JR0289044-1": "2026-12-11",
     "/job/US-Oregon-Hillsboro/Yield-Development-Engineer_JR0289248": "2026-12-04",
-    "/job/US-Oregon-Hillsboro/Yield-Product-Development-Engineer_JR0288027": "2026-12-10",
+    "/job/US-Oregon-Hillsboro/Yield-Product-Development-Engineer_JR0288027": "2026-12-11",
     "/job/US-Texas-Austin/CAD-Engineer---Physical-Design-Methodology-and-View-Generation_JR0289622": "2026-12-03",
-    "/job/US-Texas-Austin/Memory-IP-Architect_JR0289008": "2026-12-10",
+    "/job/US-Texas-Austin/CPU-Physical-Design-Engineer_JR0288756-1": "2026-12-11",
+    "/job/US-Texas-Austin/Memory-IP-Architect_JR0289008": "2026-12-11",
     "/job/US-Texas-Austin/Pre-si-Power-and-Performance-System-Validation-Engineer_JR0287296": "2026-12-10",
-    "/job/US-Texas-Austin/Senior-CPU-Front-End-Methodology-Engineer_JR0286460-1": "2026-12-10",
-    "/job/US-Texas-Austin/Senior-CPU-Performance-Architect_JR0282127": "2026-12-10",
+    "/job/US-Texas-Austin/Senior-CPU-Front-End-Methodology-Engineer_JR0286460-1": "2026-12-11",
+    "/job/US-Texas-Austin/Senior-CPU-Performance-Architect_JR0282127": "2026-12-11",
     "/job/US-Texas-Austin/Senior-CPU-RTL-Design-Engineer_JR0286459": "2026-12-04",
-    "/job/US-Texas-Austin/Senior-Out-of-Order-CPU-Architect_JR0282126": "2026-12-10",
+    "/job/US-Texas-Austin/Senior-IP-Design-Verification-Engineer_JR0289882": "2026-12-11",
+    "/job/US-Texas-Austin/Senior-Out-of-Order-CPU-Architect_JR0282126": "2026-12-11",
     "/job/US-Texas-Austin/SoC-Verification-Engineer_JR0286864": "2026-12-10",
-    "/job/US-Washington-DC/Senior-Business-Development-Manager_JR0287384": "2026-12-10",
+    "/job/US-Washington-DC/Senior-Business-Development-Manager_JR0287384": "2026-12-11",
     "/job/Vietnam-Ho_Chi_Minh_City/Logistics-Operations-Manager_JR0289880": "2026-12-08",
     "/job/Vietnam-Ho_Chi_Minh_City/Module-Engineer-for-Assembly-Department_JR0289912": "2026-12-08",
     "/job/Vietnam-Ho_Chi_Minh_City/Senior-Quality-Engineer---Process-Control--FMEA-_JR0289586": "2026-12-03",
     "/job/Virtual-China/Substrates-Material-Engineer_JR0288962": "2026-12-04",
-    "/job/Virtual-Germany/Account-Executive-Deutsche-Telekom-AG--f-m-d-_JR0289573": "2026-12-10",
+    "/job/Virtual-Germany/Account-Executive-Deutsche-Telekom-AG--f-m-d-_JR0289573": "2026-12-11",
     "/job/Virtual-South-Korea/Sr-Substrate-Supplier-Engineering-and-Operations-Lead_JR0288015": "2026-12-03",
     "/job/Virtual-US/Research-Scientist-Intern---Graphics--ML_JR0287525": "2026-12-03"
    },
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
+   "count": 308,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-11",
@@ -9822,11 +10088,14 @@
     "8467266": "2026-12-11",
     "8467605": "2026-12-11",
     "8471969": "2026-12-11",
-    "8472710": "2026-12-11"
+    "8472710": "2026-12-11",
+    "8475875": "2026-12-11",
+    "8475884": "2026-12-11"
    },
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/airbnb": {
+   "count": 178,
    "fails": 0,
    "seen": {
     "6757302": "2026-12-11",
@@ -10046,6 +10315,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/algolia": {
+   "count": 24,
    "fails": 0,
    "seen": {
     "5256159004": "2026-12-11",
@@ -10084,6 +10354,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
+   "count": 706,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-11",
@@ -10796,6 +11067,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/arcesiumllc": {
+   "count": 40,
    "fails": 0,
    "seen": {
     "4325356007": "2026-12-11",
@@ -10848,6 +11120,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/block": {
+   "count": 183,
    "fails": 0,
    "seen": {
     "4901418008": "2026-12-11",
@@ -11056,6 +11329,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/cloudflare": {
+   "count": 551,
    "fails": 0,
    "seen": {
     "5390243": "2026-12-11",
@@ -11273,6 +11547,7 @@
     "8229998": "2026-12-11",
     "8231630": "2026-12-11",
     "8233344": "2026-12-11",
+    "8234073": "2026-12-11",
     "8234130": "2026-12-11",
     "8234270": "2026-12-11",
     "8237382": "2026-12-11",
@@ -11601,6 +11876,11 @@
     "8462429": "2026-12-11",
     "8462535": "2026-12-11",
     "8465758": "2026-12-11",
+    "8466331": "2026-12-11",
+    "8466366": "2026-12-11",
+    "8466374": "2026-12-11",
+    "8466464": "2026-12-11",
+    "8466471": "2026-12-11",
     "8467602": "2026-12-11",
     "8470305": "2026-12-11",
     "8472724": "2026-12-11"
@@ -11608,6 +11888,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/coinbase": {
+   "count": 251,
    "fails": 0,
    "seen": {
     "6784618": "2026-12-11",
@@ -11905,6 +12186,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/commvault": {
+   "count": 63,
    "fails": 0,
    "seen": {
     "4609213008": "2026-12-11",
@@ -11959,7 +12241,7 @@
     "5484997008": "2026-12-07",
     "5485420008": "2026-12-11",
     "5485453008": "2026-12-11",
-    "5486347008": "2026-12-07",
+    "5486347008": "2026-12-11",
     "5491491008": "2026-12-05",
     "5491866008": "2026-12-11",
     "5491869008": "2026-12-11",
@@ -11985,6 +12267,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
+   "count": 819,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-11",
@@ -12566,6 +12849,8 @@
     "8878066002": "2026-12-11",
     "8878095002": "2026-12-11",
     "8878722002": "2026-12-11",
+    "8878948002": "2026-12-11",
+    "8878949002": "2026-12-11",
     "8880398002": "2026-12-11",
     "8880400002": "2026-12-11",
     "8880406002": "2026-12-11",
@@ -12809,6 +13094,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/datadog": {
+   "count": 383,
    "fails": 0,
    "seen": {
     "1497543": "2026-12-11",
@@ -13248,6 +13534,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/discord": {
+   "count": 31,
    "fails": 0,
    "seen": {
     "8299493002": "2026-12-11",
@@ -13285,6 +13572,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashindia": {
+   "count": 13,
    "fails": 0,
    "seen": {
     "5803440": "2026-12-11",
@@ -13304,6 +13592,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashusa": {
+   "count": 408,
    "fails": 0,
    "seen": {
     "3623888": "2026-12-11",
@@ -13737,15 +14026,19 @@
     "8465245": "2026-12-11",
     "8465402": "2026-12-11",
     "8467172": "2026-12-11",
+    "8468082": "2026-12-11",
     "8471550": "2026-12-11",
     "8471575": "2026-12-11",
     "8472859": "2026-12-11",
     "8473322": "2026-12-11",
-    "8474647": "2026-12-11"
+    "8473961": "2026-12-11",
+    "8474647": "2026-12-11",
+    "8475888": "2026-12-11"
    },
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/dropbox": {
+   "count": 93,
    "fails": 0,
    "seen": {
     "6330333": "2026-12-11",
@@ -13848,6 +14141,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/druva": {
+   "count": 18,
    "fails": 0,
    "seen": {
     "7679725002": "2026-12-11",
@@ -13872,6 +14166,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/elastic": {
+   "count": 339,
    "fails": 0,
    "seen": {
     "7349982": "2026-12-11",
@@ -14211,11 +14506,13 @@
     "8464079": "2026-12-11",
     "8464080": "2026-12-11",
     "8464361": "2026-12-11",
-    "8468827": "2026-12-11"
+    "8468827": "2026-12-11",
+    "8472881": "2026-12-11"
    },
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/figma": {
+   "count": 150,
    "fails": 0,
    "seen": {
     "5364702004": "2026-12-11",
@@ -14291,6 +14588,7 @@
     "6216211004": "2026-12-11",
     "6223657004": "2026-12-11",
     "6223693004": "2026-12-11",
+    "6223879004": "2026-12-11",
     "6224085004": "2026-12-11",
     "6224661004": "2026-12-11",
     "6225172004": "2026-12-11",
@@ -14371,6 +14669,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/gitlab": {
+   "count": 233,
    "fails": 0,
    "seen": {
     "8478405002": "2026-12-11",
@@ -14658,6 +14957,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/gleanwork": {
+   "count": 109,
    "fails": 0,
    "seen": {
     "4006731005": "2026-12-11",
@@ -14773,6 +15073,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/groww": {
+   "count": 11,
    "fails": 0,
    "seen": {
     "4528370101": "2026-12-07",
@@ -14791,6 +15092,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/harnessinc": {
+   "count": 62,
    "fails": 0,
    "seen": {
     "4587663007": "2026-12-11",
@@ -14859,6 +15161,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/hasbro": {
+   "count": 91,
    "fails": 0,
    "seen": {
     "4293782009": "2026-12-11",
@@ -14973,6 +15276,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/highradius": {
+   "count": 63,
    "fails": 0,
    "seen": {
     "5808173003": "2026-12-11",
@@ -15042,6 +15346,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/inmobi": {
+   "count": 68,
    "fails": 0,
    "seen": {
     "6898755": "2026-12-11",
@@ -15116,6 +15421,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/instacart": {
+   "count": 111,
    "fails": 0,
    "seen": {
     "6819435": "2026-12-11",
@@ -15248,6 +15554,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/lgelectronics": {
+   "count": 117,
    "fails": 0,
    "seen": {
     "4957810008": "2026-12-11",
@@ -15390,6 +15697,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
+   "count": 442,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-11",
@@ -15808,7 +16116,9 @@
     "8457358": "2026-12-11",
     "8457368": "2026-12-11",
     "8458372": "2026-12-11",
+    "8461060": "2026-12-11",
     "8461650": "2026-12-11",
+    "8461651": "2026-12-11",
     "8462604": "2026-12-11",
     "8462703": "2026-12-11",
     "8462940": "2026-12-11",
@@ -15836,6 +16146,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/okta": {
+   "count": 342,
    "fails": 0,
    "seen": {
     "6671260": "2026-12-11",
@@ -16185,6 +16496,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/pagerduty": {
+   "count": 53,
    "fails": 0,
    "seen": {
     "5707881004": "2026-12-11",
@@ -16247,6 +16559,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/pinterest": {
+   "count": 131,
    "fails": 0,
    "seen": {
     "5691478": "2026-12-11",
@@ -16424,6 +16737,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited": {
+   "count": 20,
    "fails": 0,
    "seen": {
     "4715389005": "2026-12-11",
@@ -16453,6 +16767,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/reddit": {
+   "count": 176,
    "fails": 0,
    "seen": {
     "6469397": "2026-12-11",
@@ -16656,6 +16971,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/robinhood": {
+   "count": 188,
    "fails": 0,
    "seen": {
     "5616144": "2026-12-11",
@@ -16850,6 +17166,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/rubrik": {
+   "count": 234,
    "fails": 0,
    "seen": {
     "2146030": "2026-12-11",
@@ -17091,6 +17408,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/scaleai": {
+   "count": 161,
    "fails": 0,
    "seen": {
     "4282118005": "2026-12-11",
@@ -17265,6 +17583,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
+   "count": 726,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-11",
@@ -18104,6 +18423,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/towerresearchcapital": {
+   "count": 89,
    "fails": 0,
    "seen": {
     "16619": "2026-12-11",
@@ -18199,6 +18519,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/twilio": {
+   "count": 107,
    "fails": 0,
    "seen": {
     "6372770": "2026-12-11",
@@ -18351,6 +18672,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/twitch": {
+   "count": 50,
    "fails": 0,
    "seen": {
     "8590495002": "2026-12-11",
@@ -18413,6 +18735,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/zscaler": {
+   "count": 353,
    "fails": 0,
    "seen": {
     "4656399007": "2026-12-11",
@@ -18773,6 +19096,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.apple.com/en-us/search": {
+   "count": 60,
    "fails": 0,
    "seen": {
     "114437988": "2026-12-11",
@@ -18845,6 +19169,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/atlan": {
+   "count": 9,
    "fails": 0,
    "seen": {
     "20fe5046-b287-40f6-990f-842ad75526e5": "2026-12-11",
@@ -18860,6 +19185,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/notion": {
+   "count": 172,
    "fails": 0,
    "seen": {
     "00960f3c-46b6-4ad5-ae6b-4175035b3cb9": "2026-12-11",
@@ -19038,6 +19364,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
+   "count": 901,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-11",
@@ -20015,6 +20342,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/plaid": {
+   "count": 142,
    "fails": 0,
    "seen": {
     "027e260d-230b-4f7c-b145-dfade9d49bd6": "2026-12-11",
@@ -20163,6 +20491,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/replit": {
+   "count": 36,
    "fails": 0,
    "seen": {
     "0170f630-f7c9-4471-8d2f-8c55fb184206": "2026-12-10",
@@ -20211,6 +20540,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/snowflake": {
+   "count": 408,
    "fails": 0,
    "seen": {
     "02e9f023-ffc7-408e-b602-eb852a5a8e2e": "2026-12-11",
@@ -20625,6 +20955,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/zapier": {
+   "count": 6,
    "fails": 0,
    "seen": {
     "45b2c110-f8e0-497a-914c-72fddf447ed0": "2026-12-04",
@@ -20640,6 +20971,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.booking.com": {
+   "count": 50,
    "fails": 0,
    "feed": "jibe:[\"https://jobs.booking.com\", \"https://jobs.booking.com/booking/jobs\"]",
    "seen": {
@@ -20697,6 +21029,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.chargebee.com/": {
+   "count": 1,
    "fails": 0,
    "feed": "successfactors:[\"https://jobs.chargebee.com/search/\"]",
    "seen": {
@@ -20705,6 +21038,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.exxonmobil.com/search/": {
+   "count": 50,
    "fails": 0,
    "feed": "successfactors:[\"https://jobs.exxonmobil.com/search/\"]",
    "seen": {
@@ -20893,6 +21227,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.jobvite.com/nutanix/jobs": {
+   "count": 132,
    "fails": 0,
    "seen": {
     "https://jobs.jobvite.com/nutanix/job/o0h7AfwI": "2026-12-11",
@@ -20953,6 +21288,7 @@
     "https://jobs.jobvite.com/nutanix/job/oO81Afwh": "2026-12-11",
     "https://jobs.jobvite.com/nutanix/job/oOVcBfwg": "2026-12-11",
     "https://jobs.jobvite.com/nutanix/job/oOv8AfwL": "2026-12-11",
+    "https://jobs.jobvite.com/nutanix/job/oPVJAfwN": "2026-12-11",
     "https://jobs.jobvite.com/nutanix/job/oQLOAfwJ": "2026-12-11",
     "https://jobs.jobvite.com/nutanix/job/oQx4AfwL": "2026-12-11",
     "https://jobs.jobvite.com/nutanix/job/oRCHAfwu": "2026-12-11",
@@ -21031,6 +21367,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.lever.co/cred": {
+   "count": 7,
    "fails": 0,
    "seen": {
     "224c14b0-0317-4512-b380-60c8acb2d4c2": "2026-12-11",
@@ -21044,6 +21381,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.lever.co/entrata": {
+   "count": 35,
    "fails": 0,
    "seen": {
     "0402d7e4-15e8-4160-9445-c0e34fced898": "2026-12-11",
@@ -21088,6 +21426,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.lever.co/meesho": {
+   "count": 62,
    "fails": 0,
    "seen": {
     "00ce22b9-5185-4b21-a3c0-172a3fd74a30": "2026-12-11",
@@ -21162,6 +21501,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.lever.co/mindtickle": {
+   "count": 17,
    "fails": 0,
    "seen": {
     "166a3fea-6a19-48da-9a7d-bbff7d3c2f95": "2026-12-11",
@@ -21186,6 +21526,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.lever.co/palantir": {
+   "count": 309,
    "fails": 0,
    "seen": {
     "00c2c97b-8514-4617-9883-e53e486b6dcd": "2026-12-11",
@@ -21501,6 +21842,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.lever.co/pattern": {
+   "count": 85,
    "fails": 0,
    "seen": {
     "03f7f302-c31f-460b-a09d-ed0847524b20": "2026-12-11",
@@ -21604,6 +21946,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.lever.co/paytm": {
+   "count": 189,
    "fails": 0,
    "seen": {
     "0110fe33-f00f-409b-bf8d-bd6486419077": "2026-12-11",
@@ -21799,6 +22142,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.sap.com/en/jobs/": {
+   "count": 48,
    "fails": 0,
    "seen": {
     "744000164869179": "2026-12-03",
@@ -22235,11 +22579,16 @@
     "744000166573729": "2026-12-11",
     "744000166574589": "2026-12-11",
     "744000166574739": "2026-12-11",
-    "744000166574769": "2026-12-11"
+    "744000166574769": "2026-12-11",
+    "744000166582529": "2026-12-11",
+    "744000166583169": "2026-12-11",
+    "744000166585759": "2026-12-11",
+    "744000166586449": "2026-12-11"
    },
    "started": "2026-12-03"
   },
   "https://jobs.smartrecruiters.com/PHONEPELIMITED": {
+   "count": 179,
    "fails": 0,
    "seen": {
     "1000000000001173": "2026-12-11",
@@ -22419,11 +22768,13 @@
     "1000000000008419": "2026-12-11",
     "1000000000008442": "2026-12-11",
     "1000000000008455": "2026-12-11",
-    "1000000000008477": "2026-12-11"
+    "1000000000008477": "2026-12-11",
+    "1000000000008530": "2026-12-11"
    },
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/freshworks": {
+   "count": 110,
    "fails": 0,
    "seen": {
     "744000121531857": "2026-12-11",
@@ -22534,11 +22885,14 @@
     "744000165908179": "2026-12-11",
     "744000166052299": "2026-12-11",
     "744000166313949": "2026-12-11",
-    "744000166538199": "2026-12-11"
+    "744000166538199": "2026-12-11",
+    "744000166589249": "2026-12-11",
+    "744000166591009": "2026-12-11"
    },
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
+   "count": 423,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-11",
@@ -22964,11 +23318,15 @@
     "744000166576579": "2026-12-11",
     "744000166576699": "2026-12-11",
     "744000166577229": "2026-12-11",
-    "744000166578119": "2026-12-11"
+    "744000166578119": "2026-12-11",
+    "744000166579809": "2026-12-11",
+    "744000166586979": "2026-12-11",
+    "744000166587029": "2026-12-11"
    },
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
+   "count": 131,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-11",
@@ -23100,11 +23458,15 @@
     "6000000001642851": "2026-12-11",
     "6000000001642874": "2026-12-11",
     "6000000001643039": "2026-12-11",
-    "6000000001643045": "2026-12-11"
+    "6000000001643045": "2026-12-11",
+    "6000000001645223": "2026-12-11",
+    "6000000001645344": "2026-12-11",
+    "6000000001645461": "2026-12-11"
    },
    "started": "2026-12-11"
   },
   "https://jobs.uber.com/en/jobs/": {
+   "count": 100,
    "fails": 0,
    "feed": "oracle:[\"iaziqy.fa.ocs.oraclecloud.com\", \"CX_1\"]",
    "seen": {
@@ -23124,6 +23486,7 @@
     "301094": "2026-12-10",
     "301103": "2026-12-11",
     "301831": "2026-12-09",
+    "301920": "2026-12-11",
     "302073": "2026-12-04",
     "302365": "2026-12-11",
     "302398": "2026-12-10",
@@ -23217,6 +23580,7 @@
     "304682": "2026-12-08",
     "304684": "2026-12-08",
     "304689": "2026-12-11",
+    "304697": "2026-12-11",
     "304714": "2026-12-10",
     "304742": "2026-12-09",
     "304798": "2026-12-08",
@@ -23380,6 +23744,7 @@
     "305922": "2026-12-09",
     "305926": "2026-12-11",
     "305942": "2026-12-11",
+    "305943": "2026-12-11",
     "305949": "2026-12-10",
     "305979": "2026-12-11",
     "305985": "2026-12-11",
@@ -23393,6 +23758,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.zs.com/jobs": {
+   "count": 50,
    "fails": 0,
    "feed": "jibe:[\"https://jobs.zs.com\", \"https://jobs.zs.com/jobs\"]",
    "seen": {
@@ -23494,6 +23860,7 @@
    "started": "2026-12-03"
   },
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
+   "count": 100,
    "fails": 0,
    "seen": {
     "210574371": "2026-12-07",
@@ -23716,6 +24083,7 @@
     "210788042": "2026-12-11",
     "210788143": "2026-12-10",
     "210788157": "2026-12-11",
+    "210788161": "2026-12-11",
     "210788302": "2026-12-07",
     "210788451": "2026-12-10",
     "210788525": "2026-12-07",
@@ -23944,6 +24312,7 @@
     "210806781": "2026-12-07",
     "210806940": "2026-12-08",
     "210806945": "2026-12-04",
+    "210806952": "2026-12-11",
     "210807106": "2026-12-07",
     "210807210": "2026-12-09",
     "210807224": "2026-12-07",
@@ -23952,6 +24321,7 @@
     "210807297": "2026-12-04",
     "210807322": "2026-12-09",
     "210807361": "2026-12-04",
+    "210807410": "2026-12-11",
     "210807486": "2026-12-09",
     "210807543": "2026-12-09",
     "210807599": "2026-12-07",
@@ -24096,7 +24466,7 @@
     "210811817": "2026-12-05",
     "210811826": "2026-12-03",
     "210811850": "2026-12-05",
-    "210811905": "2026-12-08",
+    "210811905": "2026-12-11",
     "210811918": "2026-12-08",
     "210811930": "2026-12-03",
     "210811943": "2026-12-11",
@@ -24268,11 +24638,14 @@
     "210814083": "2026-12-08",
     "210814096": "2026-12-08",
     "210814186": "2026-12-08",
+    "210814188": "2026-12-11",
     "210814210": "2026-12-09",
     "210814253": "2026-12-07",
     "210814271": "2026-12-04",
     "210814272": "2026-12-07",
     "210814273": "2026-12-07",
+    "210814286": "2026-12-11",
+    "210814289": "2026-12-11",
     "210814290": "2026-12-07",
     "210814291": "2026-12-07",
     "210814292": "2026-12-04",
@@ -24291,6 +24664,7 @@
     "210814706": "2026-12-08",
     "210814707": "2026-12-11",
     "210814710": "2026-12-08",
+    "210814713": "2026-12-11",
     "210814714": "2026-12-08",
     "210814727": "2026-12-08",
     "210814729": "2026-12-08",
@@ -24316,9 +24690,10 @@
    "started": "2026-12-03"
   },
   "https://kla.wd1.myworkdayjobs.com/Search": {
-   "fails": 1
+   "fails": 2
   },
   "https://lenskartcareers.recruitee.com": {
+   "count": 87,
    "fails": 0,
    "seen": {
     "2290882": "2026-12-11",
@@ -24412,15 +24787,16 @@
    "started": "2026-12-11"
   },
   "https://lseg.wd3.myworkdayjobs.com/Careers": {
-   "fails": 1
+   "fails": 2
   },
   "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers": {
-   "fails": 1
+   "fails": 2
   },
   "https://marvell.wd1.myworkdayjobs.com/MarvellCareers": {
-   "fails": 1
+   "fails": 2
   },
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": {
+   "count": 80,
    "fails": 0,
    "seen": {
     "/job/1-Toronto-Street/Director--Specialist-Sales--Canada_R-294384": "2026-12-11",
@@ -24430,6 +24806,7 @@
     "/job/Arlington-Virginia/Senior-Managing-Consultant--Advisors---Consulting-Services--Strategy---Transformation---P-L-Optimization-SME_R-279185": "2026-12-07",
     "/job/Arlington-Virginia/Specialist--Product-Management_R-293100": "2026-12-11",
     "/job/Belgrade-Serbia/Senior-Managing-Consultant--Advisors---Consulting-Services---Strategy---Transformation_R-288760": "2026-12-07",
+    "/job/Besiktas-Istanbul-Turkey/Director--B2B-Services-Development_R-294167": "2026-12-11",
     "/job/Besiktas-Istanbul-Turkey/Director--Commercialization--Security-Solutions_R-295215": "2026-12-07",
     "/job/Besiktas-Istanbul-Turkey/Director--SME_R-288602": "2026-12-07",
     "/job/Besiktas-Istanbul-Turkey/Manager--Product-Management_R-292672": "2026-12-07",
@@ -24443,6 +24820,7 @@
     "/job/Caracas-Venezuela/Director-PMO-Market-Transformation_R-295969": "2026-12-11",
     "/job/Colombo-Sri-Lanka/Manager-Managing-Consultant---Services-Business-Development--Sri-Lanka-and-Maldives-_R-275112": "2026-12-11",
     "/job/Copenhagen-Denmark-Arne-Jacobsens/Senior-Analyst--Analytics---Metrics_R-281522-1": "2026-12-11",
+    "/job/Dubai-United-Arab-Emirates/Director--East-Arabia-Division-Lead---Security-Solutions_R-294321": "2026-12-11",
     "/job/Dubai-United-Arab-Emirates/Director--Specialist-Sales---SIP---IC_R-295416": "2026-12-11",
     "/job/Dublin-Ireland-One-South-CountyInactive/Lead--Customer-Performance_R-293890": "2026-12-07",
     "/job/Dublin-Ireland-One-South-CountyInactive/Principal--Platform-Architecture_R-295475": "2026-12-07",
@@ -24460,7 +24838,9 @@
     "/job/Guatemala/Account-Management-Manager_R-294556": "2026-12-11",
     "/job/Gurgaon-India/Creative-Director--Senior-Managing-Consultant-_R-292225": "2026-12-11",
     "/job/Gurgaon-India/Director-Expenses---Global-Markets_R-296332": "2026-12-11",
+    "/job/Gurgaon-India/Lead-Data-Scientist_R-293062": "2026-12-11",
     "/job/Gurgaon-India/Principal-AI-Engineer_R-293551-1": "2026-12-07",
+    "/job/Gurgaon-India/Senior-Data-Scientist_R-293061": "2026-12-11",
     "/job/Gurgaon-India/Senior-Motion-Designer--Associate-Managing-Consultant-_R-294070": "2026-12-11",
     "/job/Gurgaon-India/Senior-Specialist--Strategy-Pricing---Interchange_R-292842": "2026-12-07",
     "/job/Gurgaon-India/Specialist--Strategy-Pricing---Interchange_R-296154": "2026-12-11",
@@ -24549,6 +24929,7 @@
     "/job/Purchase-New-York/Vice-President--Financial-Planning---Analysis_R-295140": "2026-12-07",
     "/job/Ramat-Gan-Israel/Associate-Managing-Consultant--Client-Advisory_R-296175": "2026-12-11",
     "/job/Remote---Pennsylvania/Associate-Managing-Consultant--Services-Business-Development_R-295332": "2026-12-11",
+    "/job/Riyadh-Saudi-Arabia/Product-Management-Intern--Summer-2027---Saudi-Arabia_R-287595-1": "2026-12-11",
     "/job/Rome-Italy/Senior-Specialist--B-MI-Product-Management_R-293631": "2026-12-11",
     "/job/San-Francisco-California/Sales---Senior-Managing-Consultant--Retail_R-295471": "2026-12-11",
     "/job/San-Francisco-California/Vice-President--Product-Development--Digital-Commerce-Services_R-294031": "2026-12-11",
@@ -24563,6 +24944,7 @@
     "/job/Sao-Paulo-Brazil/Senior-Specialist--Product-Management_R-295719": "2026-12-11",
     "/job/Singapore/Senior-Accountant_R-292269": "2026-12-11",
     "/job/Singapore/Senior-Vice-President--Consumer-Products--Asia-Pacific_R-294928-2": "2026-12-11",
+    "/job/Taipei-Taiwan/Consultant--Client-Deployment--Merchant-Partnerships---Operations_R-293758": "2026-12-11",
     "/job/Taipei-Taiwan/Managing-Consultant--Client-Deployment--Merchant-Partnerships---Loyalty_R-294582-1": "2026-12-07",
     "/job/Tokyo-Japan/Product-Innovation-Manager--Product-Strategist---Facilitator_R-287032": "2026-12-11",
     "/job/Toronto-Canada-Ethoca/Manager--Product-Management_R-295343": "2026-12-11",
@@ -24585,7 +24967,7 @@
    "started": "2026-12-07"
   },
   "https://micron.wd1.myworkdayjobs.com/External": {
-   "fails": 4,
+   "fails": 5,
    "seen": {
     "/job/Bengaluru-India/MTS-HBM-DESIGN-ARCHITECTURE_JR117820": "2026-12-03",
     "/job/Bengaluru-India/Security-Engineer--System-Architecture_JR118337": "2026-12-08",
@@ -24875,6 +25257,7 @@
    "started": "2026-12-03"
   },
   "https://moengage.hire.trakstar.com/": {
+   "count": 3,
    "fails": 0,
    "seen": {
     "https://moengage.hire.trakstar.com/jobs/fk0ss6a/": "2026-12-11",
@@ -24884,7 +25267,7 @@
    "started": "2026-12-11"
   },
   "https://ms.wd5.myworkdayjobs.com/External": {
-   "fails": 3,
+   "fails": 4,
    "seen": {
     "/job/1-New-York-Plaza/VP--Department-Manager--Client-Onboarding_PT-JR046231-2": "2026-12-09",
     "/job/750-Seventh-Ave--NY/Engineering-Lead---Equities-Derivatives-Technology---Executive-Director_PT-JR037125": "2026-12-09",
@@ -25038,7 +25421,7 @@
    "started": "2026-12-03"
   },
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": {
-   "fails": 0,
+   "fails": 1,
    "seen": {
     "/job/Australia-Remote/Senior-Solutions-Architect--Infiniband-and-Networking-Ethernet---NVIS_JR2030837": "2026-12-11",
     "/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214": "2026-12-03",
@@ -25366,7 +25749,7 @@
    "started": "2026-12-03"
   },
   "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers": {
-   "fails": 0,
+   "fails": 1,
    "seen": {
     "/job/Austin-United-States-of-America/Manager--MSIAM-SOC-Engineering_JR-020844": "2026-12-11",
     "/job/Berlin-Germany/Domain-Consultant-2_JR-022595-1": "2026-12-11",
@@ -25600,10 +25983,10 @@
    "started": "2026-12-03"
   },
   "https://paypal.wd1.myworkdayjobs.com/jobs": {
-   "fails": 1
+   "fails": 2
   },
   "https://philips.wd3.myworkdayjobs.com/jobs-and-careers": {
-   "fails": 15,
+   "fails": 16,
    "seen": {
     "/job/Amsterdam/HRBP-Integrated-Supply-Chain-Personal-Health_595262-2": "2026-12-04",
     "/job/Amsterdam/Internship--Sales---TikTok-Shop-Western-Europe_596049": "2026-12-04",
@@ -25689,6 +26072,7 @@
    "started": "2026-12-04"
   },
   "https://postman.wd108.myworkdayjobs.com/careers": {
+   "count": 51,
    "fails": 0,
    "seen": {
     "/job/Austin-TX-US/Account-Executive_JR1000091": "2026-12-11",
@@ -25746,6 +26130,7 @@
    "started": "2026-12-11"
   },
   "https://quant.dolatcapital.com/careers/": {
+   "count": 1,
    "fails": 0,
    "seen": {
     "https://quant.dolatcapital.com/careers/quantitative-researcher/": "2026-12-11"
@@ -25753,7 +26138,7 @@
    "started": "2026-12-03"
   },
   "https://redhat.wd5.myworkdayjobs.com/Jobs": {
-   "fails": 0,
+   "fails": 1,
    "seen": {
     "/job/Bogota/Cloud-Services-Intern_R-059094": "2026-12-11",
     "/job/Bogota/Tech-Sales-Intern_R-059095-1": "2026-12-11",
@@ -25839,7 +26224,7 @@
    "started": "2026-12-11"
   },
   "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation": {
-   "fails": 3,
+   "fails": 4,
    "seen": {
     "/job/Abu-Dhabi-United-Arab-Emirates/Manager-Consultant_R26-5661": "2026-12-09",
     "/job/Artegna-Italy/HR-Generalist_R26-6907-1": "2026-12-09",
@@ -25963,6 +26348,7 @@
    "started": "2026-12-07"
   },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site": {
+   "count": 80,
    "fails": 0,
    "seen": {
     "/job/Argentina---Buenos-Aires/Senior-Software-Engineering---Industry---Emerging-Solutions_JR368821": "2026-12-07",
@@ -26151,6 +26537,7 @@
     "/job/Illinois---Remote/Software-Engineering-Architect_JR371363-1": "2026-12-10",
     "/job/India---Bangalore/Business-Development-Representative_JR362074": "2026-12-04",
     "/job/India---Bangalore/Business-Development-Representative_JR367354": "2026-12-03",
+    "/job/India---Bangalore/Business-Development-Representative_JR368325": "2026-12-11",
     "/job/India---Bangalore/Business-Development-Representative_JR370485": "2026-12-09",
     "/job/India---Bangalore/Director--Technical-Consulting---FSC-Cloud-and--Financial-Services_JR371259": "2026-12-10",
     "/job/India---Bangalore/Field-Marketing-Analyst--India_JR369669": "2026-12-07",
@@ -26163,7 +26550,7 @@
     "/job/India---Bangalore/Senior-Salesforce-Developer-Consultant--Health-Cloud-_JR370474": "2026-12-08",
     "/job/India---Bangalore/Senior-Technical-Consultant---Salesforce-Revenue-Cloud---CPQ-Experience-Mandatory_JR370076": "2026-12-03",
     "/job/India---Bangalore/Software-Engineering-AMTS_JR307116": "2026-12-08",
-    "/job/India---Bangalore/Software-Engineering-LMTS_JR338174": "2026-12-10",
+    "/job/India---Bangalore/Software-Engineering-LMTS_JR338174": "2026-12-11",
     "/job/India---Bangalore/Solution-Builder--Technical-Builder-_JR363804": "2026-12-11",
     "/job/India---Bangalore/Solution-Builder--Technical-Builder-_JR370375": "2026-12-07",
     "/job/India---Bangalore/Strategic-Builder_JR362385-1": "2026-12-11",
@@ -26214,6 +26601,7 @@
     "/job/Indiana---Indianapolis/Field-Service-Readiness-Architect_JR365129": "2026-12-03",
     "/job/Indiana---Indianapolis/Lead-Program-Manager--Research---Insights_JR369214": "2026-12-09",
     "/job/Indiana---Indianapolis/Manager--Global-P2C-Change-Strategy---Program-Delivery_JR362026": "2026-12-08",
+    "/job/Indiana---Indianapolis/Senior-Manager--SOX360_JR371635": "2026-12-11",
     "/job/Indiana---Indianapolis/Senior-Manager--Software-Engineering_JR370182": "2026-12-08",
     "/job/Indiana---Indianapolis/Service-Cloud-Readiness-Architect--Director_JR369355": "2026-12-11",
     "/job/Indiana---Indianapolis/Software-Engineer--Data---Observability-Platforms---MTS-SMTS_JR360029": "2026-12-08",
@@ -26267,6 +26655,7 @@
     "/job/Japan---Tokyo/Data---Insights---Senior-Lead-Analyst_JR369948": "2026-12-09",
     "/job/Japan---Tokyo/Deal-Desk-Manager_JR353297": "2026-12-03",
     "/job/Japan---Tokyo/Engagement-Manager--Financial-Services_JR370061-1": "2026-12-04",
+    "/job/Japan---Tokyo/Operations-Senior-Manager--Deal-Risk-Management--Professional-Services-_JR356510": "2026-12-11",
     "/job/Korea-Republic-of---Seoul/Customer-Success-Manager_JR369591": "2026-12-04",
     "/job/Mexico---Mexico-City/Customer-Success-Manager---Marketing-Cloud_JR369631": "2026-12-10",
     "/job/Mexico---Mexico-City/Customer-Success-Manager---Markting-Cloud_JR368844": "2026-12-11",
@@ -26287,6 +26676,7 @@
     "/job/New-York---New-York/Consumption-Lead--Data-Cloud--Marketing-Cloud-_JR264438-1": "2026-12-07",
     "/job/New-York---New-York/Enterprise-Account-Executive---Apromore---Regrello_JR370514": "2026-12-07",
     "/job/New-York---New-York/Portfolio-Delivery-Leader---Technology--Media-and-Telco--TMT-_JR370559": "2026-12-08",
+    "/job/New-York---New-York/Senior-Software-Engineer--Endpoint-Security_JR371711": "2026-12-11",
     "/job/New-York---Remote/Digital-Account-Executive---Public-Sector_JR361078": "2026-12-08",
     "/job/New-York---Remote/Principal--Specialist-SE_JR368676-1": "2026-12-04",
     "/job/Norway---Oslo/Prime-Named-Account-Executive---Analytics---Oslo_JR369714": "2026-12-10",
@@ -26294,14 +26684,16 @@
     "/job/Philippines---Metro-Manila/Cloud-Account-Executive_JR370361": "2026-12-04",
     "/job/Philippines---Metro-Manila/New-Markets-Account-Executive--Enterprise---Philippines_JR370626": "2026-12-11",
     "/job/Saudi-Arabia---Riyadh/Enterprise-Account-Executive---KSA_JR370633": "2026-12-09",
+    "/job/Singapore---Singapore/Cloud-Account-Executive----Public-Sector_JR368522": "2026-12-11",
     "/job/Singapore---Singapore/Customer-Success-Manager--Senior-Manager_JR369468-1": "2026-12-03",
     "/job/Singapore---Singapore/Customer-Success-Manager_JR355098": "2026-12-09",
     "/job/Singapore---Singapore/Deployment-Strategist_JR369574": "2026-12-07",
     "/job/Singapore---Singapore/Enterprise-Account-Executive--Mulesoft---Singapore_JR370734": "2026-12-11",
     "/job/Singapore---Singapore/Named-Account-Executive---Mid-Market--Singapore_JR370609": "2026-12-10",
     "/job/Singapore---Singapore/Named-Account-Executive--Enterprise---Retail---Consumer-Goods--Singapore-_JR370618-1": "2026-12-11",
+    "/job/Singapore---Singapore/Named-Account-Executive--Financial-Services---Singapore_JR370602": "2026-12-11",
     "/job/Singapore---Singapore/Named-Account-Executive--General-Business---Singapore_JR370598": "2026-12-08",
-    "/job/Singapore---Singapore/Named-Account-Executive--General-Business---Singapore_JR370600": "2026-12-08",
+    "/job/Singapore---Singapore/Named-Account-Executive--General-Business---Singapore_JR370600": "2026-12-11",
     "/job/Singapore---Singapore/Named-Account-Executive--General-Business---Singapore_JR370601": "2026-12-08",
     "/job/Singapore---Singapore/Named-Account-Executive--Malaysia-Market_JR370503-1": "2026-12-08",
     "/job/Singapore---Singapore/REWS-Business-Partner-Director_JR369618": "2026-12-11",
@@ -26387,12 +26779,13 @@
    "started": "2026-12-03"
   },
   "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers": {
-   "fails": 1
+   "fails": 2
   },
   "https://sprinklr.wd1.myworkdayjobs.com/careers": {
-   "fails": 1
+   "fails": 2
   },
   "https://statestreet.wd1.myworkdayjobs.com/Global": {
+   "count": 80,
    "fails": 0,
    "seen": {
     "/job/Atlanta-Georgia/Real-Assets--Treasury-Officer_R-800160-4": "2026-12-11",
@@ -26446,10 +26839,21 @@
     "/job/Hangzhou-China/Alternative-Ops-Fund-Accounting--Senior-Associate_R-799365": "2026-12-11",
     "/job/Hangzhou-China/Alternative-Ops-Fund-Accounting--Senior-Associate_R-799459": "2026-12-11",
     "/job/Hangzhou-China/IM-Data-Operations_R-802138": "2026-12-11",
+    "/job/Hangzhou-China/Software-Engineering---Development--SrAssc_R-800732": "2026-12-11",
     "/job/Hyderabad-India/Cloud-Platform-Engineering---Azure-Security--AVP_R-798939": "2026-12-11",
+    "/job/Hyderabad-India/Database-E2E-Analyst--Officer_R-796078": "2026-12-11",
+    "/job/Hyderabad-India/Global-AML-Center--GAC--Operations---CAO---Vice-President_R-800860-1": "2026-12-11",
     "/job/Hyderabad-India/Global-Time-Management---Associate-2_R-801838-2": "2026-12-11",
+    "/job/Hyderabad-India/Principal-Software-Engineer---Full-Stack---Java--AVP_R-795723": "2026-12-11",
+    "/job/Hyderabad-India/Principal-Software-Engineer---Java-Backend--AVP_R-792705-1": "2026-12-11",
     "/job/Hyderabad-India/Reference-Data-Management--Senior-Associate_R-795928": "2026-12-11",
     "/job/Hyderabad-India/Senior-Software-Engineer---Data-Integration--Officer_R-798055": "2026-12-11",
+    "/job/Hyderabad-India/Senior-Software-Engineer---Java--Officer_R-798048": "2026-12-11",
+    "/job/Hyderabad-India/Senior-Software-Engineer--AVP_R-796502": "2026-12-11",
+    "/job/Hyderabad-India/Senior-Software-Engineer--Java-Officer_R-787544": "2026-12-11",
+    "/job/Hyderabad-India/Technical-Manager--Vice-President_R-798066": "2026-12-11",
+    "/job/Hyderabad-India/Technical-Product-Manager---Platform-UI--Officer_R-801050": "2026-12-11",
+    "/job/Hyderabad-India/Telemetry-E2E-Analyst--Officer_R-796079": "2026-12-11",
     "/job/Hyderabad-India/XMLNAME-002539---300---Application--Infrastructure---Service-Management--SrAssc_R-802063": "2026-12-11",
     "/job/Kilkenny-Ireland/Staff-Perimeter-Defense-Engineer_R-794119": "2026-12-11",
     "/job/Krakow-Poland/Alpha-Data-Operations-Senior-Specialist---Senior-Associate_R-801185-1": "2026-12-11",
@@ -26474,11 +26878,13 @@
     "/job/Sacramento-California/Alpha-Portfolio-Readiness--Associate-2_R-795660-1": "2026-12-11",
     "/job/Sacramento-California/Alpha-Portfolio-Readiness--Associate-2_R-795661-1": "2026-12-11",
     "/job/Sacramento-California/Sales-and-Service-Client-Services--VP_R-802176-5": "2026-12-11",
+    "/job/Singapore-Singapore/Senior-Audit-Manager--Vice-President_R-790988": "2026-12-11",
     "/job/Tokyo-Japan/Fund-Connect-Client-Service-and-Production-Support-Specialist--Officer_R-800285": "2026-12-11"
    },
    "started": "2026-12-11"
   },
   "https://talent.lowes.com/in/en": {
+   "count": 41,
    "fails": 0,
    "feed": "phenom:[\"https://talent.lowes.com\", \"LOWEUS\", \"en_in\", \"in\", \"page13\"]",
    "seen": {
@@ -26511,6 +26917,7 @@
     "LOWEUSJR02703400EXTERNALENIN": "2026-12-11",
     "LOWEUSJR02706147EXTERNALENIN": "2026-12-11",
     "LOWEUSJR02708554EXTERNALENIN": "2026-12-11",
+    "LOWEUSJR02708842EXTERNALENIN": "2026-12-11",
     "LOWEUSJR02709232EXTERNALENIN": "2026-12-11",
     "LOWEUSJR02711458EXTERNALENIN": "2026-12-11",
     "LOWEUSJR02711561EXTERNALENIN": "2026-12-11",
@@ -26526,7 +26933,7 @@
    "started": "2026-12-11"
   },
   "https://target.wd5.myworkdayjobs.com/targetcareers": {
-   "fails": 0,
+   "fails": 1,
    "seen": {
     "/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Lead-UX-Designer---Inspire---Motivate_R0000477622-1": "2026-12-11",
     "/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Senior-UX-Designer---Guest_R0000481677": "2026-12-11",
@@ -26612,12 +27019,97 @@
    "started": "2026-12-11"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site": {
-   "fails": 1
+   "fails": 2
   },
   "https://transunion.wd5.myworkdayjobs.com/TransUnion": {
-   "fails": 1
+   "count": 80,
+   "fails": 0,
+   "seen": {
+    "/job/Boca-Raton-Florida/Business-Development-Representative---College-Recruitment_19043263": "2026-12-11",
+    "/job/Bogota/Analyst--Talent-Acquisition_19043744": "2026-12-11",
+    "/job/Bogota/Assoc-Engineer--IT-Support_19043527": "2026-12-11",
+    "/job/Bogota/Sr-third-party-risk-analyst_19042075": "2026-12-11",
+    "/job/Burlington-Canada/Client-Experience-Specialist_19043720-1": "2026-12-11",
+    "/job/Burlington-Canada/Procurement-Consultant--Buyer-_19041426": "2026-12-11",
+    "/job/Burlington-Canada/Senior-Legal-Counsel--6-Month-Maternity-Leave-Contract-_19043266": "2026-12-11",
+    "/job/Burlington-Canada/Sr-Consultant--Systems-Engineer_19041075": "2026-12-11",
+    "/job/Chicago---555-West-Adams-St/Account-Manager---Property---Casualty-Insurance_19043191": "2026-12-11",
+    "/job/Chicago---555-West-Adams-St/Client-Executive_19043296": "2026-12-11",
+    "/job/Chicago---555-West-Adams-St/Vice-President--Artificial-Intelligence-Research---Development_19042485": "2026-12-11",
+    "/job/Chicago-Illinois/Account-Manager----Financial-Services-Channel-Sales_19043729": "2026-12-11",
+    "/job/Chicago-Illinois/Account-Manager---Life-Insurance_19043153": "2026-12-11",
+    "/job/Chicago-Illinois/Client-Value-Executive---Fraud-Solutions_19043460": "2026-12-11",
+    "/job/Chicago-Illinois/Client-Value-Executive---Fraud_19043765": "2026-12-11",
+    "/job/Chicago-Illinois/Client-Value-Executive---Media---Entertainment_19043668": "2026-12-11",
+    "/job/Chicago-Illinois/Client-Value-Executive---Tenant-Screening_19043723": "2026-12-11",
+    "/job/Chicago-Illinois/Client-Value-Executive_19043764": "2026-12-11",
+    "/job/Chicago-Illinois/Data-Scientist_19043674": "2026-12-11",
+    "/job/Chicago-Illinois/Diversified-Markets---Senior-Industry-Executive_19043258": "2026-12-11",
+    "/job/Chicago-Illinois/Event-and-Experiences-Planner_19043395": "2026-12-11",
+    "/job/Chicago-Illinois/Global-Fraud-Solution-Customer-Engagement-Manager_19042967-1": "2026-12-11",
+    "/job/Chicago-Illinois/Industry-Executive---Community-Financial-Institutions---Mountain_19042535-1": "2026-12-11",
+    "/job/Chicago-Illinois/Industry-Executive---Fraud-Solutions---Financial-Services_19043730": "2026-12-11",
+    "/job/Chicago-Illinois/Partner-Account-Manager_19043098": "2026-12-11",
+    "/job/Chicago-Illinois/Principal-Security-Architect_19043224": "2026-12-11",
+    "/job/Chicago-Illinois/Sales-Director---Marketing-Solutions---Diversified-Markets_19043483": "2026-12-11",
+    "/job/Chicago-Illinois/Sales-Success-Specialist_19043643": "2026-12-11",
+    "/job/Chicago-Illinois/Security-Automation-Engineer_19043675": "2026-12-11",
+    "/job/Chicago-Illinois/Senior-Advisor--Compliance-Advisory---Monevo_19043394": "2026-12-11",
+    "/job/Chicago-Illinois/Senior-Consultant--US-Privacy-Operations_19043167": "2026-12-11",
+    "/job/Chicago-Illinois/Senior-Director--Global-Tax-Operations_19043133-1": "2026-12-11",
+    "/job/Chicago-Illinois/Senior-Director--Head-of-Commercial-Success---US-Consumer-Solutions_19043425": "2026-12-11",
+    "/job/Chicago-Illinois/Senior-Executive-Assistant_19043361": "2026-12-11",
+    "/job/Chicago-Illinois/Senior-Manager--Corporate-Development---Strategy_19042218-1": "2026-12-11",
+    "/job/Chicago-Illinois/Senior-Vice-President--Corporate-Strategy_19043360": "2026-12-11",
+    "/job/Chicago-Illinois/Supplier-Inclusion-Lead_19043305-1": "2026-12-11",
+    "/job/Chicago-Illinois/Vice-President--Analytics-Consulting_19043525": "2026-12-11",
+    "/job/Hong-Kong/Sales-Manager_19043600": "2026-12-11",
+    "/job/Hyderabad/Sr-Developer--Application-Development--Java-Full-Stack-_19043123": "2026-12-11",
+    "/job/Lagunilla-de-Heredia/Analyst---Treasury--Capital-Markets---FX_19043163-1": "2026-12-11",
+    "/job/Lagunilla-de-Heredia/Product-Advisor_19041225": "2026-12-11",
+    "/job/Lagunilla-de-Heredia/Product-Manager-Identity-Data-Solutions_19043365": "2026-12-11",
+    "/job/Lagunilla-de-Heredia/Product-Owner--Consumer-Solutions--Direct_19042969": "2026-12-11",
+    "/job/Lagunilla-de-Heredia/Product-Owner_19043276": "2026-12-11",
+    "/job/Lagunilla-de-Heredia/Program-Manager---Global-Fraud-Solutions_19043039": "2026-12-11",
+    "/job/Lagunilla-de-Heredia/Technical-Platform-Manager_19043232": "2026-12-11",
+    "/job/Leeds-United-Kingdom/Data---Product-Governance-Analyst_19043351": "2026-12-11",
+    "/job/Leeds-United-Kingdom/FP-A-Director---Revenue_19043495-1": "2026-12-11",
+    "/job/Leeds-United-Kingdom/Fraud-Analyst--12-month-FTC-_19043256": "2026-12-11",
+    "/job/Leeds-United-Kingdom/Key-Account-Manager_19043582": "2026-12-11",
+    "/job/Makati-City/Relationship-Manager_19042828": "2026-12-11",
+    "/job/Makati-City/Relationship-Manager_19042829": "2026-12-11",
+    "/job/Makati-City/Senior-Finance-Manager_19043250": "2026-12-11",
+    "/job/Mexico-City-Mexico/Advisor--Pre-Sale-Technical-Consulting_19041853": "2026-12-11",
+    "/job/Mexico-City-Mexico/Analyst--Consumer-Operations-Support--Analista-de-Atencin-UEBC-_19043485": "2026-12-11",
+    "/job/Mexico-City-Mexico/Core-Products---Product-Manager-MX_19039963": "2026-12-11",
+    "/job/Mexico-City-Mexico/Fraud-Product-Delivery--Product-Owner--MX_19039967": "2026-12-11",
+    "/job/Mexico-City-Mexico/I2C-Business-Partner_19042465": "2026-12-11",
+    "/job/Mexico-City-Mexico/MAE--Fintech-_19042081": "2026-12-11",
+    "/job/Mexico-City-Mexico/MAE-II--Fraud-Sales-Specialist-_19042082": "2026-12-11",
+    "/job/Mexico-City-Mexico/MAEII--Credit-Sales-Specialist-_19042077": "2026-12-11",
+    "/job/Mexico-City-Mexico/Major-Account-Executive-Banking_19041739": "2026-12-11",
+    "/job/Mexico-City-Mexico/PeopleSoft-BAU-Resource_19039933": "2026-12-11",
+    "/job/Mexico-City-Mexico/Senior-Product-Management_19040774": "2026-12-11",
+    "/job/Mexico-City-Mexico/Sr-Advisor--Market-Development-Insurance---LATAM_19041495": "2026-12-11",
+    "/job/Mexico-City-Mexico/Sr-Advisor--Solutions-Consulting_19041857": "2026-12-11",
+    "/job/Mexico-City-Mexico/Sr-Consultant--Sales-Enablement_19039962": "2026-12-11",
+    "/job/Mumbai---INDAS/EUC-Onsite-Support-Engineer_19043202": "2026-12-11",
+    "/job/Mumbai---One-World-Center/DVP---Application-Support_19043536-1": "2026-12-11",
+    "/job/Pune/Associate-Data-Engineer_19043015": "2026-12-11",
+    "/job/Remote---Ontario/Incident-Coordinator--English-Spanish-_19043457-1": "2026-12-11",
+    "/job/Remote-United-Kingdom/Account-Director---Partnerships_19043611": "2026-12-11",
+    "/job/So-Paulo/Banco-de-Talentos---Pessoas-Com-Deficincia--PcD-_19043666": "2026-12-11",
+    "/job/So-Paulo/Cientista-de-Dados-Snior--Desenvolvimento-de-Produtos-_19043387": "2026-12-11",
+    "/job/So-Paulo/Cientista-de-Dados-Snior--Seguros-_19043254": "2026-12-11",
+    "/job/So-Paulo/Jovem-Aprendiz-em-Customer-Support_19043298": "2026-12-11",
+    "/job/TUM---DF-Del-Miguel-Hidalgo/Account-Based-Marketing-Advisor_19043653": "2026-12-11",
+    "/job/TUM---DF-Del-Miguel-Hidalgo/Advisor--Solutions-Consulting_19043595-1": "2026-12-11",
+    "/job/TUM---DF-Del-Miguel-Hidalgo/Sr-Director--Product-Management---Mexico-Credit-Risk-Solutions_19040159": "2026-12-11"
+   },
+   "started": "2026-12-11"
   },
   "https://uniphore.wd503.myworkdayjobs.com/Uniphore": {
+   "count": 40,
    "fails": 0,
    "seen": {
     "/job/India---Bangalore/Director--Security-Engineering--Application---Cloud-Security-_JR101213": "2026-12-11",
@@ -26664,9 +27156,10 @@
    "started": "2026-12-11"
   },
   "https://visa.wd5.myworkdayjobs.com/Visa": {
-   "fails": 1
+   "fails": 2
   },
   "https://walmart.wd504.myworkdayjobs.com/WalmartExternal": {
+   "count": 80,
    "fails": 0,
    "seen": {
     "/job/Avon-CO/XMLNAME--USA--Digital-Coach_R-2729762": "2026-12-11",
@@ -26753,7 +27246,7 @@
    "started": "2026-12-11"
   },
   "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs": {
-   "fails": 0,
+   "fails": 1,
    "seen": {
     "/job/ALEXANDRIA-MN/Teller-Alexandria_R-583685": "2026-12-09",
     "/job/ALEXANDRIA-VA/Associate-Roving-Personal-Banker-Kings-Crossing_R-592115": "2026-12-11",
@@ -27077,9 +27570,10 @@
    "started": "2026-12-03"
   },
   "https://workday.wd5.myworkdayjobs.com/Workday": {
-   "fails": 1
+   "fails": 2
   },
   "https://www.amazon.jobs/en/": {
+   "count": 200,
    "fails": 0,
    "seen": {
     "10617981": "2026-12-03",
@@ -28088,11 +28582,18 @@
     "10626574": "2026-12-11",
     "10626588": "2026-12-11",
     "10626613": "2026-12-11",
+    "10626631": "2026-12-11",
+    "10626637": "2026-12-11",
+    "10626646": "2026-12-11",
+    "10626647": "2026-12-11",
+    "10626652": "2026-12-11",
+    "10626662": "2026-12-11",
     "SF260126689": "2026-12-03"
    },
    "started": "2026-12-03"
   },
   "https://www.atlassian.com/company/careers/all-jobs": {
+   "count": 218,
    "fails": 0,
    "seen": {
     "https://www.atlassian.com/company/careers/details/24831": "2026-12-11",
@@ -28317,6 +28818,7 @@
    "started": "2026-12-11"
   },
   "https://www.deshawindia.com/careers": {
+   "count": 80,
    "fails": 0,
    "seen": {
     "https://www.deshaw.com/careers/choose-your-path": "2026-12-11",
@@ -28403,6 +28905,7 @@
    "started": "2026-12-11"
   },
   "https://www.google.com/about/careers/applications/jobs/results": {
+   "count": 60,
    "fails": 0,
    "seen": {
     "100052441377972934": "2026-12-08",
@@ -28476,7 +28979,7 @@
     "105950496627270342": "2026-12-08",
     "106092127468823238": "2026-12-09",
     "106094601369985734": "2026-12-11",
-    "106408237061808838": "2026-12-10",
+    "106408237061808838": "2026-12-11",
     "106511049988940486": "2026-12-07",
     "106531038766736070": "2026-12-08",
     "106584365080683206": "2026-12-09",
@@ -28555,6 +29058,7 @@
     "113322515933078214": "2026-12-09",
     "113497827908166342": "2026-12-03",
     "113520634184508102": "2026-12-08",
+    "113546043211031238": "2026-12-11",
     "113576159521710790": "2026-12-08",
     "113615810659787462": "2026-12-11",
     "113837577001149126": "2026-12-10",
@@ -28682,6 +29186,7 @@
     "127969041607205574": "2026-12-08",
     "128140084384801478": "2026-12-11",
     "128145521813398214": "2026-12-03",
+    "128318806563922630": "2026-12-11",
     "128318969772679878": "2026-12-03",
     "128359643112972998": "2026-12-08",
     "128404207693636294": "2026-12-08",
@@ -28702,6 +29207,7 @@
     "131584545076978374": "2026-12-07",
     "131700509193970374": "2026-12-08",
     "131890183539696326": "2026-12-03",
+    "131962862976279238": "2026-12-11",
     "131989130996261574": "2026-12-08",
     "132326689655923398": "2026-12-03",
     "132626031696585414": "2026-12-03",
@@ -28735,6 +29241,7 @@
     "136656489136693958": "2026-12-09",
     "136669348268778182": "2026-12-03",
     "136842375321264838": "2026-12-08",
+    "136893897748947654": "2026-12-11",
     "136940034287641286": "2026-12-07",
     "136998720720773830": "2026-12-04",
     "137073204043621062": "2026-12-09",
@@ -28742,6 +29249,7 @@
     "137282523569758918": "2026-12-10",
     "137374827785659078": "2026-12-08",
     "137393574244164294": "2026-12-10",
+    "137519519865152198": "2026-12-11",
     "137563647432893126": "2026-12-08",
     "137715731151102662": "2026-12-10",
     "137794629700330182": "2026-12-07",
@@ -28769,8 +29277,10 @@
     "140214646203130566": "2026-12-11",
     "140219044249641670": "2026-12-11",
     "140322956688401094": "2026-12-07",
+    "140457689812476614": "2026-12-11",
     "140519082075005638": "2026-12-07",
     "140710259659285190": "2026-12-07",
+    "140940100539163334": "2026-12-11",
     "140949601006822086": "2026-12-08",
     "141468689680474822": "2026-12-08",
     "141493043218784966": "2026-12-04",
@@ -28840,6 +29350,7 @@
     "75103981377856198": "2026-12-08",
     "75235639305347782": "2026-12-08",
     "75377129486721734": "2026-12-08",
+    "75602721570202310": "2026-12-11",
     "75746362456449734": "2026-12-09",
     "75761274582901446": "2026-12-11",
     "75825879480967878": "2026-12-08",
@@ -28960,7 +29471,7 @@
     "90409595553358534": "2026-12-04",
     "90410351467602630": "2026-12-07",
     "90574316139094726": "2026-12-04",
-    "90598024358568646": "2026-12-03",
+    "90598024358568646": "2026-12-11",
     "90710174544601798": "2026-12-03",
     "90749885812220614": "2026-12-07",
     "90956525278765766": "2026-12-11",
@@ -29011,6 +29522,7 @@
     "95697963015119558": "2026-12-09",
     "95711706910466758": "2026-12-07",
     "95837119955509958": "2026-12-09",
+    "95934065957315270": "2026-12-11",
     "95949141292524230": "2026-12-07",
     "95959303185146566": "2026-12-11",
     "96135164647613126": "2026-12-10",
@@ -29027,6 +29539,7 @@
     "97224772349240006": "2026-12-08",
     "97229178985685702": "2026-12-03",
     "97229385144115910": "2026-12-04",
+    "97260901614133958": "2026-12-11",
     "97459970127078086": "2026-12-08",
     "97559023884083910": "2026-12-08",
     "97807390031651526": "2026-12-08",
@@ -29053,11 +29566,19 @@
    "started": "2026-12-03"
   },
   "https://www.ibm.com/careers/search": {
+   "count": 100,
    "fails": 0,
    "seen": {
     "https://careers.ibm.com/careers/JobDetail?jobId=103465": "2026-12-04",
+    "https://careers.ibm.com/careers/JobDetail?jobId=116130": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=120562": "2026-12-07",
+    "https://careers.ibm.com/careers/JobDetail?jobId=121847": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=121860": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=121862": "2026-12-10",
+    "https://careers.ibm.com/careers/JobDetail?jobId=123853": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=123854": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=123861": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=124118": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=125774": "2026-12-10",
     "https://careers.ibm.com/careers/JobDetail?jobId=128341": "2026-12-10",
     "https://careers.ibm.com/careers/JobDetail?jobId=129774": "2026-12-03",
@@ -29067,6 +29588,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=130285": "2026-12-10",
     "https://careers.ibm.com/careers/JobDetail?jobId=130335": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=130493": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=130567": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=131437": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=131731": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=131935": "2026-12-07",
@@ -29118,6 +29640,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=136887": "2026-12-10",
     "https://careers.ibm.com/careers/JobDetail?jobId=137035": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=137127": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=137189": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=137210": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=137254": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=137328": "2026-12-09",
@@ -29147,6 +29670,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=138579": "2026-12-09",
     "https://careers.ibm.com/careers/JobDetail?jobId=138585": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=138649": "2026-12-09",
+    "https://careers.ibm.com/careers/JobDetail?jobId=138664": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=138670": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=138687": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=138716": "2026-12-07",
@@ -29163,6 +29687,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=138903": "2026-12-09",
     "https://careers.ibm.com/careers/JobDetail?jobId=138943": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=139000": "2026-12-10",
+    "https://careers.ibm.com/careers/JobDetail?jobId=139108": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=139148": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=139159": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=139160": "2026-12-03",
@@ -29200,14 +29725,34 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=140154": "2026-12-09",
     "https://careers.ibm.com/careers/JobDetail?jobId=140192": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=140202": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140221": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140225": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140230": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=140249": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=140253": "2026-12-04",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140254": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140258": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140262": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140265": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140268": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140272": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=140280": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=140288": "2026-12-04",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140304": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=140305": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=140308": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140320": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140373": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140374": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140387": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140388": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140389": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140392": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140396": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=140397": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=140400": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140401": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140404": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=140405": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=140411": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=140413": "2026-12-09",
@@ -29222,6 +29767,8 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=140614": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=140616": "2026-12-10",
     "https://careers.ibm.com/careers/JobDetail?jobId=140657": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140688": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140691": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=140742": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=140745": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=140842": "2026-12-03",
@@ -29250,6 +29797,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=141125": "2026-12-09",
     "https://careers.ibm.com/careers/JobDetail?jobId=141187": "2026-12-09",
     "https://careers.ibm.com/careers/JobDetail?jobId=141196": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=141216": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=141268": "2026-12-10",
     "https://careers.ibm.com/careers/JobDetail?jobId=141277": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=141284": "2026-12-04",
@@ -29294,7 +29842,9 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=141505": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=141530": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=141545": "2026-12-07",
+    "https://careers.ibm.com/careers/JobDetail?jobId=141549": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=141552": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=141554": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=141555": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=141576": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=141577": "2026-12-07",
@@ -29322,6 +29872,10 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=141744": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=141745": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=141886": "2026-12-08",
+    "https://careers.ibm.com/careers/JobDetail?jobId=141913": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=141922": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=141924": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=141928": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=141939": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=141993": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=142075": "2026-12-07",
@@ -29339,17 +29893,24 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=142178": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=142179": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=142200": "2026-12-04",
+    "https://careers.ibm.com/careers/JobDetail?jobId=142209": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=142210": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=142212": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=142213": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=142227": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=142253": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=142323": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=142324": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=142326": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=142332": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=142348": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=142351": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=142360": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=142367": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=142372": "2026-12-09",
     "https://careers.ibm.com/careers/JobDetail?jobId=142397": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=142418": "2026-12-09",
+    "https://careers.ibm.com/careers/JobDetail?jobId=142444": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=142447": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=142450": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=142451": "2026-12-07",
@@ -29396,6 +29957,8 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=143297": "2026-12-10",
     "https://careers.ibm.com/careers/JobDetail?jobId=143332": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=143352": "2026-12-08",
+    "https://careers.ibm.com/careers/JobDetail?jobId=143366": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=143368": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=143401": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=143403": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=143417": "2026-12-07",
@@ -29529,11 +30092,16 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=144704": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=144709": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=144710": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144726": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144727": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144728": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=144729": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=144733": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=144734": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=144735": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=144736": "2026-12-07",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144737": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144738": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=144775": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=144789": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=144790": "2026-12-07",
@@ -29567,6 +30135,10 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=145557": "2026-12-09",
     "https://careers.ibm.com/careers/JobDetail?jobId=145592": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=145600": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=145603": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=145605": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=145606": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=145611": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=145654": "2026-12-09",
     "https://careers.ibm.com/careers/JobDetail?jobId=145671": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=145738": "2026-12-03",
@@ -29599,6 +30171,8 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=146033": "2026-12-10",
     "https://careers.ibm.com/careers/JobDetail?jobId=146091": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=146098": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=146118": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=146122": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=146133": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=146137": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=146161": "2026-12-10",
@@ -29690,6 +30264,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=147391": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=147415": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=147419": "2026-12-09",
+    "https://careers.ibm.com/careers/JobDetail?jobId=147420": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=147425": "2026-12-10",
     "https://careers.ibm.com/careers/JobDetail?jobId=147433": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=147434": "2026-12-03",
@@ -29808,6 +30383,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=147821": "2026-12-09",
     "https://careers.ibm.com/careers/JobDetail?jobId=147827": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=147834": "2026-12-04",
+    "https://careers.ibm.com/careers/JobDetail?jobId=147838": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=147845": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=147850": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=147851": "2026-12-04",
@@ -29897,8 +30473,10 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=148394": "2026-12-09",
     "https://careers.ibm.com/careers/JobDetail?jobId=148397": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=148402": "2026-12-09",
+    "https://careers.ibm.com/careers/JobDetail?jobId=148412": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=148414": "2026-12-10",
     "https://careers.ibm.com/careers/JobDetail?jobId=148417": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=148418": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=148420": "2026-12-10",
     "https://careers.ibm.com/careers/JobDetail?jobId=148426": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=148451": "2026-12-09",
@@ -29922,6 +30500,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=148605": "2026-12-09",
     "https://careers.ibm.com/careers/JobDetail?jobId=148612": "2026-12-09",
     "https://careers.ibm.com/careers/JobDetail?jobId=148614": "2026-12-10",
+    "https://careers.ibm.com/careers/JobDetail?jobId=148621": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=148643": "2026-12-09",
     "https://careers.ibm.com/careers/JobDetail?jobId=148646": "2026-12-10",
     "https://careers.ibm.com/careers/JobDetail?jobId=148654": "2026-12-10",
@@ -29936,11 +30515,14 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=148800": "2026-12-10",
     "https://careers.ibm.com/careers/JobDetail?jobId=148808": "2026-12-10",
     "https://careers.ibm.com/careers/JobDetail?jobId=148885": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=148918": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=148920": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=148940": "2026-12-11"
    },
    "started": "2026-12-03"
   }
  },
+ "outbox": [],
  "prefs": {
   "exclude": [],
   "keywords": [
@@ -29950,8 +30532,12 @@
    "support"
   ],
   "locations": [
+   "india",
+   "bengaluru",
+   "hyderabad",
+   "pune",
    "remote"
   ]
  },
- "tg_offset": 127012682
+ "tg_offset": 127012685
 }
