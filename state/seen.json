@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556753209": "2026-12-07",
     "1970393556753211": "2026-12-06",
@@ -688,6 +688,7 @@
     "1970393557070148": "2026-12-08",
     "1970393557070176": "2026-12-08",
     "1970393557070230": "2026-12-03",
+    "1970393557070391": "2026-12-11",
     "1970393557070557": "2026-12-04",
     "1970393557070622": "2026-12-05",
     "1970393557070630": "2026-12-03",
@@ -1066,7 +1067,8 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 74,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
+   "fails": 1,
    "seen": {
     "040BAFB8BE": "2026-12-11",
     "05306D3DE2": "2026-12-11",
@@ -4252,8 +4254,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -4737,6 +4739,7 @@
     "138356": "2026-12-11",
     "138498": "2026-12-07",
     "138505": "2026-12-08",
+    "138537": "2026-12-11",
     "138541": "2026-12-09",
     "138554": "2026-12-07",
     "138570": "2026-12-07",
@@ -7908,6 +7911,7 @@
     "25018226": "2026-12-11",
     "25018432": "2026-12-11",
     "25018462": "2026-12-11",
+    "25018474": "2026-12-11",
     "25018479": "2026-12-08",
     "25018507": "2026-12-11",
     "25018532": "2026-12-08",
@@ -10830,7 +10834,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 709,
+   "count": 708,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-11",
@@ -17715,7 +17719,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/rubrik": {
-   "count": 231,
+   "count": 230,
    "fails": 0,
    "seen": {
     "2146030": "2026-12-11",
@@ -19927,7 +19931,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 904,
+   "count": 905,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-11",
@@ -20190,6 +20194,7 @@
     "40ed6975-ef61-4807-b748-37c2fa2b76c7": "2026-12-11",
     "40f2f959-20f8-40ca-8b8c-154b6774193a": "2026-12-11",
     "417f06ec-a0fb-4041-a9f4-5f312155ef4c": "2026-12-11",
+    "42adb9a6-d2c0-4cf6-b493-44adf04cbf73": "2026-12-11",
     "4311ea62-f628-4689-bec5-de886bb1f191": "2026-12-11",
     "4341f6dd-925a-43da-8c19-5195ef8b990c": "2026-12-11",
     "4349f80b-3518-4e4d-b9eb-3e5e9b490cc7": "2026-12-11",
@@ -27803,7 +27808,7 @@
    "started": "2026-12-11"
   },
   "https://talent.lowes.com/in/en": {
-   "count": 41,
+   "count": 42,
    "fails": 0,
    "feed": "phenom:[\"https://talent.lowes.com\", \"LOWEUS\", \"en_in\", \"in\", \"page13\"]",
    "seen": {
@@ -27851,7 +27856,8 @@
     "LOWEUSJR02723435EXTERNALENIN": "2026-12-11",
     "LOWEUSJR02723436EXTERNALENIN": "2026-12-11",
     "LOWEUSJR02723440EXTERNALENIN": "2026-12-11",
-    "LOWEUSJR02724110EXTERNALENIN": "2026-12-11"
+    "LOWEUSJR02724110EXTERNALENIN": "2026-12-11",
+    "LOWEUSJR02726105EXTERNALENIN": "2026-12-11"
    },
    "started": "2026-12-11"
   },
@@ -29640,6 +29646,7 @@
     "10626927": "2026-12-11",
     "10626930": "2026-12-11",
     "10626932": "2026-12-11",
+    "10626984": "2026-12-11",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-11",
     "SF260126882": "2026-12-11"
