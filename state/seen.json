@@ -1,10 +1,10 @@
 {
  "companies": {
   "https://accenture.wd103.myworkdayjobs.com/AccentureCareers": {
-   "fails": 3
+   "fails": 4
   },
   "https://adobe.wd5.myworkdayjobs.com/external_experienced": {
-   "fails": 6,
+   "fails": 7,
    "seen": {
     "/job/Bangalore/Accountant-3_R173919": "2026-12-08",
     "/job/Bangalore/Accountant3_R172584-1": "2026-12-07",
@@ -131,7 +131,7 @@
    "started": "2026-12-03"
   },
   "https://airproducts.wd5.myworkdayjobs.com/AP0001": {
-   "fails": 6,
+   "fails": 7,
    "seen": {
     "/job/Allentown-Pennsylvania/Manager-of-Information-Technology_JR-2026-22940": "2026-12-08",
     "/job/Allentown-Pennsylvania/Pr-Spec---Piping-Design---Layout_JR-2026-23056": "2026-12-08",
@@ -237,7 +237,7 @@
    "started": "2026-12-04"
   },
   "https://alfalaval.wd3.myworkdayjobs.com/Alfa_Laval_jobs": {
-   "fails": 8,
+   "fails": 9,
    "seen": {
     "/job/Aalborg/AI---Digital-Transformation-intern---Engineering---Market-Support_JR0049836": "2026-12-08",
     "/job/Aalborg/Global-Health---Safety-Manager_JR0048014": "2026-12-08",
@@ -323,7 +323,7 @@
    "started": "2026-12-08"
   },
   "https://amat.wd1.myworkdayjobs.com/External": {
-   "fails": 2,
+   "fails": 3,
    "seen": {
     "/job/AllenTX/Customer-Engineer-IV_R2616500-1": "2026-12-11",
     "/job/AustinTX/Administrative-Assistant-Support-III----T3-_R2635253": "2026-12-11",
@@ -410,7 +410,7 @@
   },
   "https://analogdevices.wd1.myworkdayjobs.com/External": {
    "count": 80,
-   "fails": 0,
+   "fails": 1,
    "seen": {
     "/job/China-Shanghai-Pudong-ZuChongzhi/Field-Application-Engineer--Automotive-Embedded-Software-_R266496": "2026-12-11",
     "/job/China-Shanghai-Pudong-ZuChongzhi/Senior-Product-Applications-Engineer_R265513": "2026-12-11",
@@ -497,8 +497,7 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "fails": 1,
    "seen": {
     "1970393556753209": "2026-12-07",
     "1970393556753211": "2026-12-06",
@@ -1096,16 +1095,16 @@
    "started": "2026-12-11"
   },
   "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays": {
-   "fails": 24
+   "fails": 25
   },
   "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional": {
-   "fails": 3
+   "fails": 4
   },
   "https://bpinternational.wd3.myworkdayjobs.com/bpCareers": {
-   "fails": 24
+   "fails": 25
   },
   "https://broadcom.wd1.myworkdayjobs.com/External_Career": {
-   "fails": 10,
+   "fails": 11,
    "seen": {
     "/job/ARE-Dubai-Business-Central-Tower/Senior-Technical-Adoption-Manager_R027613": "2026-12-07",
     "/job/AUS-Sydney--Pitt-St/Commercial-Account-Executive--Australia--NSW--Remote-_R027387-1": "2026-12-03",
@@ -1217,10 +1216,10 @@
    "started": "2026-12-03"
   },
   "https://browserstack.wd3.myworkdayjobs.com/External": {
-   "fails": 3
+   "fails": 4
   },
   "https://cadence.wd1.myworkdayjobs.com/External_Careers": {
-   "fails": 5,
+   "fails": 6,
    "seen": {
     "/job/AUSTIN/DFT-Design-Engineer_R55131": "2026-12-09",
     "/job/AUSTIN/Lead-Design-Engineer_R57322-1": "2026-12-09",
@@ -4139,8 +4138,7 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "fails": 1,
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -4606,6 +4604,7 @@
     "138855": "2026-12-04",
     "138861": "2026-12-09",
     "138864": "2026-12-09",
+    "139012": "2026-12-11",
     "139144": "2026-12-07",
     "139195": "2026-12-04",
     "139256": "2026-12-08",
@@ -4619,6 +4618,7 @@
     "139565": "2026-12-10",
     "139776": "2026-12-10",
     "139816": "2026-12-11",
+    "139854": "2026-12-11",
     "139925": "2026-12-08",
     "139993": "2026-12-08",
     "140048": "2026-12-03",
@@ -4994,6 +4994,7 @@
     "156649": "2026-12-09",
     "156653": "2026-12-09",
     "156654": "2026-12-09",
+    "156656": "2026-12-11",
     "156657": "2026-12-09",
     "156658": "2026-12-07",
     "156699": "2026-12-11",
@@ -5046,6 +5047,7 @@
     "157521": "2026-12-10",
     "157531": "2026-12-08",
     "157537": "2026-12-09",
+    "157539": "2026-12-11",
     "157597": "2026-12-11",
     "157661": "2026-12-09",
     "157663": "2026-12-09",
@@ -7750,7 +7752,7 @@
    "started": "2026-12-03"
   },
   "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers": {
-   "fails": 6,
+   "fails": 7,
    "seen": {
     "/job/Akashi-Hyogo/---Fixed-term-0301_R0000405603": "2026-12-03",
     "/job/Akashi-Hyogo/-Fixed-term-0301_R0000405439": "2026-12-03",
@@ -7917,7 +7919,7 @@
   },
   "https://ciena.wd5.myworkdayjobs.com/Careers": {
    "count": 80,
-   "fails": 1,
+   "fails": 2,
    "seen": {
     "/job/Atlanta/Senior-Software-Engineer_R030779": "2026-12-11",
     "/job/Baltimore/Executive-Technology---Service-Enablement-Associate_R031969": "2026-12-11",
@@ -8003,7 +8005,7 @@
    "started": "2026-12-11"
   },
   "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers": {
-   "fails": 2,
+   "fails": 3,
    "seen": {
     "/job/Armenia/Analog-Custom-Layout-Engineer_2033013-1": "2026-12-11",
     "/job/Armenia/Analog-Custom-Layout-Engineer_2033019": "2026-12-11",
@@ -8089,7 +8091,7 @@
    "started": "2026-12-11"
   },
   "https://citi.wd5.myworkdayjobs.com/2": {
-   "fails": 5,
+   "fails": 6,
    "seen": {
     "/job/1124-SHIVAJI-GARDENS-MOONLI/Apigee-API-Platform-Engineer_261010601": "2026-12-04",
     "/job/1124-SHIVAJI-GARDENS-MOONLI/Manual-Testing-Analyst_261009341": "2026-12-09",
@@ -8253,7 +8255,7 @@
   },
   "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers": {
    "count": 80,
-   "fails": 0,
+   "fails": 1,
    "seen": {
     "/job/CA---Virtual---E/Advertising-Account-Executive_R450201": "2026-12-11",
     "/job/CO---Denver-8000-E-Iliff-Ave/Supervisor--Enterprise-Service-Assurance---Managed-Services_R447250": "2026-12-11",
@@ -8342,10 +8344,10 @@
    "started": "2026-12-11"
   },
   "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers": {
-   "fails": 3
+   "fails": 4
   },
   "https://ebay.wd5.myworkdayjobs.com/apply": {
-   "fails": 3
+   "fails": 4
   },
   "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs": {
    "count": 100,
@@ -8616,7 +8618,7 @@
    "started": "2026-12-03"
   },
   "https://equifax.wd5.myworkdayjobs.com/External": {
-   "fails": 2,
+   "fails": 3,
    "seen": {
     "/job/ARG---Buenos-Aires---Alem/Account-Manager---Specialist--Banca-_J00180476": "2026-12-11",
     "/job/ARG---Buenos-Aires---Alem/Analista-BI-de-Operaciones-y-Facturacin_J00180088-1": "2026-12-11",
@@ -8917,10 +8919,10 @@
    "started": "2026-12-03"
   },
   "https://ffive.wd5.myworkdayjobs.com/f5jobs": {
-   "fails": 3
+   "fails": 4
   },
   "https://fil.wd3.myworkdayjobs.com/001": {
-   "fails": 2,
+   "fails": 3,
    "seen": {
     "/job/Cannon-Street-Office/Credit-Research-Analyst--IG-Corporates_J64354": "2026-12-11",
     "/job/Cannon-Street-Office/Head-of-ETF-Growth-Marketing-EMEA_J73385-1": "2026-12-11",
@@ -8985,7 +8987,7 @@
   },
   "https://fis.wd5.myworkdayjobs.com/SearchJobs": {
    "count": 80,
-   "fails": 1,
+   "fails": 2,
    "seen": {
     "/job/AUS-MLBN-Virtual/Cybersecurity-Analyst-Lead---HSM---Cryptographic-Key-Management_JR0310397": "2026-12-03",
     "/job/AUS-MLBN-Virtual/Forward-Deployed-Engineer_JR0309019-1": "2026-12-03",
@@ -9170,10 +9172,10 @@
    "started": "2026-12-03"
   },
   "https://fmr.wd1.myworkdayjobs.com/FidelityCareers": {
-   "fails": 3
+   "fails": 4
   },
   "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite": {
-   "fails": 2,
+   "fails": 3,
    "seen": {
     "/job/Bangkok/Applications-Specialist---Molecular-Imaging_R4050786-1": "2026-12-11",
     "/job/BeiJing/Senior-Sales-Specialist--NKA_R4047977-1": "2026-12-11",
@@ -9520,7 +9522,7 @@
   },
   "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite": {
    "count": 80,
-   "fails": 1,
+   "fails": 2,
    "seen": {
     "/job/All-Cities-Alabama-United-States-of-America/Account-Executive_3168152-1": "2026-12-11",
     "/job/All-Cities-California-United-States-of-America/Account-Executive--AE----Enterprise_3171658-1": "2026-12-11",
@@ -9606,11 +9608,11 @@
    "started": "2026-12-11"
   },
   "https://hpe.wd5.myworkdayjobs.com/Jobsathpe": {
-   "fails": 3
+   "fails": 4
   },
   "https://intel.wd1.myworkdayjobs.com/External": {
    "count": 80,
-   "fails": 1,
+   "fails": 2,
    "seen": {
     "/job/Canada-Toronto/GPU-Validation-Engineer_JR0287979-1": "2026-12-08",
     "/job/Canada-Toronto/GPU-Validation-Engineer_JR0287993": "2026-12-03",
@@ -13204,7 +13206,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/datadog": {
-   "count": 383,
+   "count": 385,
    "fails": 0,
    "seen": {
     "1497543": "2026-12-11",
@@ -13635,6 +13637,8 @@
     "8455016": "2026-12-10",
     "8456955": "2026-12-11",
     "8457140": "2026-12-11",
+    "8458692": "2026-12-11",
+    "8458694": "2026-12-11",
     "8460719": "2026-12-11",
     "8462830": "2026-12-11",
     "8471144": "2026-12-11",
@@ -18631,7 +18635,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/twilio": {
-   "count": 107,
+   "count": 108,
    "fails": 0,
    "seen": {
     "6372770": "2026-12-11",
@@ -18777,6 +18781,7 @@
     "8458308": "2026-12-11",
     "8460569": "2026-12-11",
     "8464885": "2026-12-11",
+    "8469228": "2026-12-11",
     "8469295": "2026-12-10",
     "8469581": "2026-12-11",
     "8470849": "2026-12-11"
@@ -19241,7 +19246,7 @@
     "114438209": "2026-12-11",
     "114438210": "2026-12-11",
     "114438211": "2026-12-11",
-    "114438212": "2026-12-05",
+    "114438212": "2026-12-11",
     "114438216": "2026-12-11",
     "114438218": "2026-12-05",
     "114438219": "2026-12-10",
@@ -19252,7 +19257,7 @@
     "114438252": "2026-12-11",
     "114438255": "2026-12-11",
     "114438282": "2026-12-11",
-    "114438307": "2026-12-10",
+    "114438307": "2026-12-11",
     "114438311": "2026-12-11",
     "114438340": "2026-12-11",
     "114438346": "2026-12-11",
@@ -24804,7 +24809,7 @@
    "started": "2026-12-03"
   },
   "https://kla.wd1.myworkdayjobs.com/Search": {
-   "fails": 3
+   "fails": 4
   },
   "https://lenskartcareers.recruitee.com": {
    "count": 87,
@@ -24901,17 +24906,17 @@
    "started": "2026-12-11"
   },
   "https://lseg.wd3.myworkdayjobs.com/Careers": {
-   "fails": 3
+   "fails": 4
   },
   "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers": {
-   "fails": 3
+   "fails": 4
   },
   "https://marvell.wd1.myworkdayjobs.com/MarvellCareers": {
-   "fails": 3
+   "fails": 4
   },
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": {
    "count": 80,
-   "fails": 0,
+   "fails": 1,
    "seen": {
     "/job/1-Toronto-Street/Director--Specialist-Sales--Canada_R-294384": "2026-12-11",
     "/job/Amsterdam-Netherlands/Director--Services-Business-Development_R-296368": "2026-12-11",
@@ -25082,7 +25087,7 @@
    "started": "2026-12-07"
   },
   "https://micron.wd1.myworkdayjobs.com/External": {
-   "fails": 6,
+   "fails": 7,
    "seen": {
     "/job/Bengaluru-India/MTS-HBM-DESIGN-ARCHITECTURE_JR117820": "2026-12-03",
     "/job/Bengaluru-India/Security-Engineer--System-Architecture_JR118337": "2026-12-08",
@@ -25382,7 +25387,7 @@
    "started": "2026-12-11"
   },
   "https://ms.wd5.myworkdayjobs.com/External": {
-   "fails": 5,
+   "fails": 6,
    "seen": {
     "/job/1-New-York-Plaza/VP--Department-Manager--Client-Onboarding_PT-JR046231-2": "2026-12-09",
     "/job/750-Seventh-Ave--NY/Engineering-Lead---Equities-Derivatives-Technology---Executive-Director_PT-JR037125": "2026-12-09",
@@ -25536,7 +25541,7 @@
    "started": "2026-12-03"
   },
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": {
-   "fails": 2,
+   "fails": 3,
    "seen": {
     "/job/Australia-Remote/Senior-Solutions-Architect--Infiniband-and-Networking-Ethernet---NVIS_JR2030837": "2026-12-11",
     "/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214": "2026-12-03",
@@ -25864,7 +25869,7 @@
    "started": "2026-12-03"
   },
   "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers": {
-   "fails": 2,
+   "fails": 3,
    "seen": {
     "/job/Austin-United-States-of-America/Manager--MSIAM-SOC-Engineering_JR-020844": "2026-12-11",
     "/job/Berlin-Germany/Domain-Consultant-2_JR-022595-1": "2026-12-11",
@@ -26098,10 +26103,10 @@
    "started": "2026-12-03"
   },
   "https://paypal.wd1.myworkdayjobs.com/jobs": {
-   "fails": 3
+   "fails": 4
   },
   "https://philips.wd3.myworkdayjobs.com/jobs-and-careers": {
-   "fails": 17,
+   "fails": 18,
    "seen": {
     "/job/Amsterdam/HRBP-Integrated-Supply-Chain-Personal-Health_595262-2": "2026-12-04",
     "/job/Amsterdam/Internship--Sales---TikTok-Shop-Western-Europe_596049": "2026-12-04",
@@ -26253,7 +26258,7 @@
    "started": "2026-12-03"
   },
   "https://redhat.wd5.myworkdayjobs.com/Jobs": {
-   "fails": 2,
+   "fails": 3,
    "seen": {
     "/job/Bogota/Cloud-Services-Intern_R-059094": "2026-12-11",
     "/job/Bogota/Tech-Sales-Intern_R-059095-1": "2026-12-11",
@@ -26339,7 +26344,7 @@
    "started": "2026-12-11"
   },
   "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation": {
-   "fails": 5,
+   "fails": 6,
    "seen": {
     "/job/Abu-Dhabi-United-Arab-Emirates/Manager-Consultant_R26-5661": "2026-12-09",
     "/job/Artegna-Italy/HR-Generalist_R26-6907-1": "2026-12-09",
@@ -26475,6 +26480,7 @@
     "/job/Australia---Sydney/Commercial-Account-Executive---Slack_JR365872-1": "2026-12-09",
     "/job/Australia---Sydney/Commercial-Account-Executive---Tableau---Analytics_JR355515": "2026-12-08",
     "/job/Australia---Sydney/Customer-Success-Manager_JR370327": "2026-12-09",
+    "/job/Australia---Sydney/Graduate-Builder_JR367714": "2026-12-11",
     "/job/Australia---Sydney/Public-Sector-Account-Executive---Service-Cloud--Enterprise-Services-_JR370736": "2026-12-09",
     "/job/Australia---Sydney/Senior-Customer-Success-Manager---Hong-Kong--Macao--and-Mainland-China_JR369052-1": "2026-12-07",
     "/job/Belgium---Brussels/Forward-Deployed-Engineer_JR368808": "2026-12-11",
@@ -26895,7 +26901,7 @@
   },
   "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers": {
    "count": 80,
-   "fails": 0,
+   "fails": 1,
    "seen": {
     "/job/Ahmedabad-Gujarat/Apprentice--Insurance-Client-Services_332883-1": "2026-12-11",
     "/job/Ahmedabad-Gujarat/Associate--Insurance-Client-Services_333149-1": "2026-12-11",
@@ -26982,7 +26988,7 @@
   },
   "https://sprinklr.wd1.myworkdayjobs.com/careers": {
    "count": 61,
-   "fails": 0,
+   "fails": 1,
    "seen": {
     "/job/Australia---Sydney/Lead-Customer-Success-Manager_113646-JOB-1": "2026-12-11",
     "/job/Germany---Hamburg/Director--Solutions-Consultants_113397-JOB": "2026-12-11",
@@ -27050,7 +27056,7 @@
   },
   "https://statestreet.wd1.myworkdayjobs.com/Global": {
    "count": 80,
-   "fails": 1,
+   "fails": 2,
    "seen": {
     "/job/Atlanta-Georgia/Real-Assets--Treasury-Officer_R-800160-4": "2026-12-11",
     "/job/Austin-Texas/Business-Anlayst--Assistant-Vice-President_R-799110": "2026-12-11",
@@ -27197,7 +27203,7 @@
    "started": "2026-12-11"
   },
   "https://target.wd5.myworkdayjobs.com/targetcareers": {
-   "fails": 2,
+   "fails": 3,
    "seen": {
     "/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Lead-UX-Designer---Inspire---Motivate_R0000477622-1": "2026-12-11",
     "/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Senior-UX-Designer---Guest_R0000481677": "2026-12-11",
@@ -27283,11 +27289,11 @@
    "started": "2026-12-11"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site": {
-   "fails": 3
+   "fails": 4
   },
   "https://transunion.wd5.myworkdayjobs.com/TransUnion": {
    "count": 80,
-   "fails": 1,
+   "fails": 2,
    "seen": {
     "/job/Boca-Raton-Florida/Business-Development-Representative---College-Recruitment_19043263": "2026-12-11",
     "/job/Bogota/Analyst--Talent-Acquisition_19043744": "2026-12-11",
@@ -27374,7 +27380,7 @@
   },
   "https://uniphore.wd503.myworkdayjobs.com/Uniphore": {
    "count": 40,
-   "fails": 0,
+   "fails": 1,
    "seen": {
     "/job/India---Bangalore/Director--Security-Engineering--Application---Cloud-Security-_JR101213": "2026-12-11",
     "/job/India---Bangalore/Principal-Security-Engineer-V--Incident-Response---Operations_JR100694": "2026-12-11",
@@ -27421,7 +27427,7 @@
   },
   "https://visa.wd5.myworkdayjobs.com/Visa": {
    "count": 80,
-   "fails": 0,
+   "fails": 1,
    "seen": {
     "/job/AE---Dubai-United-Arab-Emirates/Associate_REF091304W-1": "2026-12-11",
     "/job/AE---Dubai-United-Arab-Emirates/Business-Analyst_REF091310W": "2026-12-11",
@@ -27508,7 +27514,7 @@
   },
   "https://walmart.wd504.myworkdayjobs.com/WalmartExternal": {
    "count": 80,
-   "fails": 0,
+   "fails": 1,
    "seen": {
     "/job/Avon-CO/XMLNAME--USA--Digital-Coach_R-2729762": "2026-12-11",
     "/job/Brooks-AB/XMLNAME--CAN--Staff-Pharmacist_R-2693651": "2026-12-11",
@@ -27594,7 +27600,7 @@
    "started": "2026-12-11"
   },
   "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs": {
-   "fails": 2,
+   "fails": 3,
    "seen": {
     "/job/ALEXANDRIA-MN/Teller-Alexandria_R-583685": "2026-12-09",
     "/job/ALEXANDRIA-VA/Associate-Roving-Personal-Banker-Kings-Crossing_R-592115": "2026-12-11",
@@ -27918,7 +27924,7 @@
    "started": "2026-12-03"
   },
   "https://workday.wd5.myworkdayjobs.com/Workday": {
-   "fails": 3
+   "fails": 4
   },
   "https://www.amazon.jobs/en/": {
    "count": 200,
@@ -29319,7 +29325,7 @@
     "105807010359845574": "2026-12-09",
     "105837796685423302": "2026-12-08",
     "105838380800975558": "2026-12-07",
-    "105842675768271558": "2026-12-09",
+    "105842675768271558": "2026-12-11",
     "105901087323497158": "2026-12-11",
     "105902126705582790": "2026-12-03",
     "105905347931054790": "2026-12-09",
@@ -29547,6 +29553,7 @@
     "129149161181192902": "2026-12-11",
     "129486092775629510": "2026-12-09",
     "129684004868629190": "2026-12-09",
+    "129897705261408966": "2026-12-11",
     "130041250584634054": "2026-12-08",
     "130145388509176518": "2026-12-09",
     "130863780845232838": "2026-12-09",
@@ -29613,6 +29620,7 @@
     "139048201805013702": "2026-12-09",
     "139145311015576262": "2026-12-04",
     "139193680937263814": "2026-12-09",
+    "139208369725416134": "2026-12-11",
     "139513157784609478": "2026-12-11",
     "139516387600016070": "2026-12-08",
     "139521816438678214": "2026-12-10",
@@ -29630,7 +29638,7 @@
     "140710259659285190": "2026-12-07",
     "140940100539163334": "2026-12-11",
     "140949601006822086": "2026-12-08",
-    "141468689680474822": "2026-12-08",
+    "141468689680474822": "2026-12-11",
     "141493043218784966": "2026-12-04",
     "141503007542911686": "2026-12-07",
     "141613706029998790": "2026-12-10",
@@ -29651,6 +29659,7 @@
     "142582934119817926": "2026-12-03",
     "142677552249348806": "2026-12-11",
     "142852649476072134": "2026-12-10",
+    "142875241004049094": "2026-12-11",
     "142928240900481734": "2026-12-11",
     "142978749715882694": "2026-12-08",
     "143024035851051718": "2026-12-09",
@@ -29689,7 +29698,7 @@
     "74349441523294918": "2026-12-03",
     "74636955224023750": "2026-12-09",
     "74788352821207750": "2026-12-04",
-    "74795078739993286": "2026-12-10",
+    "74795078739993286": "2026-12-11",
     "74951209391137478": "2026-12-11",
     "74959146490700486": "2026-12-07",
     "74993755337171654": "2026-12-03",
@@ -29707,6 +29716,7 @@
     "76004197933163206": "2026-12-08",
     "76052900446380742": "2026-12-10",
     "76087769406808774": "2026-12-03",
+    "76105198384095942": "2026-12-11",
     "76153190348661446": "2026-12-04",
     "76502826456359622": "2026-12-09",
     "76672219966513862": "2026-12-11",
@@ -29743,6 +29753,7 @@
     "80362112269853382": "2026-12-08",
     "80470448524927686": "2026-12-07",
     "80647444127195846": "2026-12-03",
+    "80661574569599686": "2026-12-11",
     "80661737778356934": "2026-12-03",
     "80673213930971846": "2026-12-04",
     "80869536886072006": "2026-12-08",
@@ -29778,6 +29789,7 @@
     "84950649170469574": "2026-12-08",
     "85091661536731846": "2026-12-08",
     "85200856785265350": "2026-12-10",
+    "85348792638808774": "2026-12-11",
     "85584826861527750": "2026-12-07",
     "85623069250331334": "2026-12-10",
     "85643006488519366": "2026-12-04",
@@ -29852,6 +29864,7 @@
     "93653842050065094": "2026-12-03",
     "93848630628098758": "2026-12-08",
     "93849271651967686": "2026-12-08",
+    "93868908242444998": "2026-12-11",
     "93914142838006470": "2026-12-08",
     "94133426688271046": "2026-12-09",
     "94165415604691654": "2026-12-07",
