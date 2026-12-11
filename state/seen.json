@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556753209": "2026-12-07",
     "1970393556753211": "2026-12-06",
@@ -3497,6 +3497,7 @@
     "163306": "2026-12-11",
     "163308": "2026-12-04",
     "163309": "2026-12-07",
+    "163313": "2026-12-11",
     "163317": "2026-12-10",
     "163318": "2026-12-10",
     "163319": "2026-12-04",
@@ -4208,8 +4209,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -16546,7 +16547,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/okta": {
-   "count": 340,
+   "count": 339,
    "fails": 0,
    "seen": {
     "6671260": "2026-12-11",
@@ -23067,7 +23068,16 @@
     "744000166637809": "2026-12-11",
     "744000166638535": "2026-12-11",
     "744000166643339": "2026-12-11",
-    "744000166644479": "2026-12-11"
+    "744000166644479": "2026-12-11",
+    "744000166648262": "2026-12-11",
+    "744000166652074": "2026-12-11",
+    "744000166653167": "2026-12-11",
+    "744000166653900": "2026-12-11",
+    "744000166654919": "2026-12-11",
+    "744000166655079": "2026-12-11",
+    "744000166655159": "2026-12-11",
+    "744000166655240": "2026-12-11",
+    "744000166655469": "2026-12-11"
    },
    "started": "2026-12-03"
   },
