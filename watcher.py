@@ -5,6 +5,8 @@ matching job appears.
     python watcher.py --check          test companies.xlsx: what was found per company, no alerts
     python watcher.py --dry-run        full run, prints alerts instead of sending, saves nothing
     python watcher.py --telegram-setup find your Telegram chat id (needs TELEGRAM_BOT_TOKEN)
+    python watcher.py --skip-workday   all sites except Workday's (GitHub: Workday refuses its servers)
+    python watcher.py --pc             only Workday's sites (your PC, every 15 minutes: see pc-task.ps1)
 """
 
 from __future__ import annotations
@@ -13,6 +15,7 @@ import argparse
 import json
 import os
 import re
+import subprocess
 import sys
 import threading
 import time
@@ -30,6 +33,8 @@ from openpyxl import load_workbook
 ROOT = Path(__file__).resolve().parent
 EXCEL = ROOT / "companies.xlsx"
 STATE_FILE = ROOT / "state" / "seen.json"
+PC_STATE = ROOT / "state" / "workday.json"  # what the PC has seen; stays on the PC
+PC_LOG = ROOT / "state" / "workday.log"
 PROFILES = ROOT / "profiles.json"  # starting profiles, read only while the saved state has none
 
 TIMEOUT = 25
@@ -1075,8 +1080,8 @@ def search_hits(terms: list[str], results: list, profile: dict) -> list[tuple[Co
             if (k := matched_keyword(Company(c.name, c.url, [], c.locations, c.exclude), j, wanted))]
 
 
-def search_message(name: str, terms: list[str], found: list[tuple[Company, Job, str]], limit: int = 40) -> str:
-    what = f"👤 {escape(name)} · 🔎 <b>{escape(', '.join(terms[:4]))}{'…' if len(terms) > 4 else ''}</b>"
+def search_message(name: str, terms: list[str], found: list[tuple[Company, Job, str]], where: str = "", limit: int = 40) -> str:
+    what = f"👤 {escape(name)} · 🔎 <b>{escape(', '.join(terms[:4]))}{'…' if len(terms) > 4 else ''}</b>{where}"
     if not found:
         return f"{what}: no open jobs right now among your companies. I'll alert you when one appears."
     lines = [f"{what}: {len(found)} open now"]
@@ -1091,17 +1096,59 @@ def search_message(name: str, terms: list[str], found: list[tuple[Company, Job, 
     return "\n".join(lines)
 
 
-def load_state() -> dict:
-    if STATE_FILE.exists():
-        return json.loads(STATE_FILE.read_text(encoding="utf-8"))
+def load_state(path: Path | None = None) -> dict:
+    path = path or STATE_FILE
+    if path.exists():
+        return json.loads(path.read_text(encoding="utf-8"))
     return {"companies": {}}
 
 
-def save_state(state: dict) -> None:
-    STATE_FILE.parent.mkdir(exist_ok=True)
-    tmp = STATE_FILE.with_suffix(".tmp")
+def save_state(state: dict, path: Path | None = None) -> None:
+    path = path or STATE_FILE
+    path.parent.mkdir(exist_ok=True)
+    tmp = path.with_suffix(".tmp")
     tmp.write_text(json.dumps(state, indent=1, sort_keys=True), encoding="utf-8")
-    tmp.replace(STATE_FILE)
+    tmp.replace(path)
+
+
+def on_workday(c: Company) -> bool:
+    return (detect_ats(c.url) or [""])[0] == "workday"
+
+
+def _git(*args: str) -> str | None:
+    """Output of a git command, or None if it failed. Never opens a window or asks for a password."""
+    try:
+        done = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", timeout=120,
+                              stdin=subprocess.DEVNULL, env={**os.environ, "GIT_TERMINAL_PROMPT": "0"},
+                              creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+        return done.stdout if done.returncode == 0 else None
+    except (OSError, subprocess.TimeoutExpired):
+        return None
+
+
+def load_pc_state() -> tuple[dict, dict] | None:
+    """(what this PC has seen, GitHub's latest state), or None when offline. Telegram commands are
+    handled on GitHub, so the profiles come from there."""
+    if _git("fetch", "-q", "origin") is None:
+        return None
+    _git("merge", "--ff-only", "-q", "origin/main")  # newer code and company list, for the next run
+    shared = json.loads(_git("show", "origin/main:state/seen.json") or "{}")
+    if not shared.get("companies"):
+        return None
+    state = load_state(PC_STATE)
+    if not PC_STATE.exists():  # first time: start from what GitHub had already seen
+        state["companies"] = {url: {**st, "fails": 0} for url, st in shared["companies"].items()}
+        state["searched"] = time.time()
+    return state, shared
+
+
+def read_env_file() -> None:
+    """Settings from the git-ignored .env file, for runs on your PC."""
+    env = ROOT / ".env"
+    for line in env.read_text(encoding="utf-8-sig").splitlines() if env.exists() else []:
+        m = re.match(r"\s*(?:\$env:|export\s+)?(TELEGRAM_\w+)\s*=\s*(.*?)\s*$", line, re.I)
+        if m and m.group(2).strip("\"' "):
+            os.environ.setdefault(m.group(1).upper(), m.group(2).strip("\"' "))
 
 
 def _fetch(c: Company, st: dict) -> tuple[Company, list[Job] | None, str, str | None]:
@@ -1113,39 +1160,53 @@ def _fetch(c: Company, st: dict) -> tuple[Company, list[Job] | None, str, str | 
         return c, None, f"{type(e).__name__}: {str(e)[:160]}", None
 
 
-def run(check: bool, dry_run: bool) -> int:
+def run(check: bool, dry_run: bool, skip_workday: bool = False, pc: bool = False) -> int:
     if not (check or dry_run):
         missing = [v for v in ("TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID") if not os.environ.get(v)]
         if missing:
-            sys.exit(f"Missing {', '.join(missing)} (GitHub repo secrets). Use --dry-run to test without them.")
+            sys.exit(f"Missing {', '.join(missing)} ({'.env file' if pc else 'GitHub repo secrets'}). Use --dry-run to test without them.")
 
     companies = read_companies()
-    state = load_state()
+    all_urls = {c.url for c in companies}
+    if skip_workday or pc:
+        companies = [c for c in companies if on_workday(c) == pc]
+    if pc:
+        loaded = load_pc_state()
+        if not loaded:
+            print("offline: GitHub can't be reached, trying again next time")
+            return 0
+        state, shared = loaded
+    else:
+        state = shared = load_state()
     seen_all: dict = state.setdefault("companies", {})
     today = date.today().isoformat()
     forget_before = (date.today() - timedelta(days=FORGET_AFTER_DAYS)).isoformat()
-    profiles = load_profiles(state)
+    profiles = load_profiles(shared)
 
     tg_send = Sender(state, dry_run)
     searches: list[tuple[str, list[str]]] = []
     if not (check or dry_run):
         tg_send.flush()
+    if pc:  # searches asked on Telegram since the last run here; GitHub noted them
+        asked = [s for s in shared.get("searches", []) if s["at"] > state.get("searched", 0) and s["profile"] in profiles]
+        searches = [(s["profile"], s["terms"]) for s in asked]
+        state["searched"] = max([s["at"] for s in asked], default=state.get("searched", 0))
+    elif not (check or dry_run):
         try:
             searches = [s for s in apply_commands(read_commands(state), profiles, tg_send) if s[0] in profiles]
         except Exception as e:  # never let a Telegram hiccup stop the job check
             print(f"[warn] could not read Telegram commands: {type(e).__name__}")
+        recent = [s for s in state.get("searches", []) if s["at"] > time.time() - 86400]
+        state["searches"] = recent + [{"at": time.time(), "profile": name, "terms": terms} for name, terms in searches]
 
     for c in companies:
         c.known = frozenset(seen_all.get(c.url, {}).get("seen", {}))
         c.search = tuple(dict.fromkeys(term.replace(" + ", " ") for _, terms in searches for term in terms))
     # Workday sites wait for each other, so they get their own workers; those that failed last time go first.
-    def is_workday(c: Company) -> bool:
-        return (detect_ats(c.url) or [""])[0] == "workday" or seen_all.get(c.url, {}).get("feed", "").startswith("workday:")
-
     _Workday.start()
     order = sorted(companies, key=lambda c: -seen_all.get(c.url, {}).get("fails", 0))
     with ThreadPoolExecutor(WORKERS) as pool, ThreadPoolExecutor(3) as workday_pool:
-        jobs_by_url = {c.url: (workday_pool if is_workday(c) else pool).submit(_fetch, c, seen_all.get(c.url, {})) for c in order}
+        jobs_by_url = {c.url: (workday_pool if on_workday(c) else pool).submit(_fetch, c, seen_all.get(c.url, {})) for c in order}
         results = [jobs_by_url[c.url].result() for c in companies]
 
     if check:
@@ -1225,7 +1286,9 @@ def run(check: bool, dry_run: bool) -> int:
             tg_send("\n".join(lines))
 
     for name, terms in searches:
-        tg_send(search_message(name, terms, search_hits(terms, results, profiles[name])))
+        found = search_hits(terms, results, profiles[name])
+        if found or not pc:
+            tg_send(search_message(name, terms, found, " (Workday companies)" if pc else ""))
     if started:
         tip = "" if any(p["keywords"] for p in profiles.values()) else "\n\nNo job titles set yet. Send /help to start alerts."
         tg_send("👀 <b>Now watching</b> (current jobs saved, you'll hear about new ones):\n" + "\n".join(started) + tip)
@@ -1236,10 +1299,10 @@ def run(check: bool, dry_run: bool) -> int:
 
     # Forget companies removed from the Excel.
     for url in list(seen_all):
-        if url not in {c.url for c in companies}:
+        if url not in all_urls or (pc and url not in {c.url for c in companies}):
             del seen_all[url]
     if not dry_run:
-        save_state(state)
+        save_state(state, PC_STATE if pc else None)
     print(f"done: {len(companies)} companies, {alerts} new matching jobs alerted")
     if tg_send.failed:  # state is saved; the red run makes GitHub email you
         print(f"[warn] {len(tg_send.outbox)} Telegram messages waiting for the next run")
@@ -1252,12 +1315,22 @@ def main() -> None:
     ap.add_argument("--check", action="store_true", help="test the company list, no alerts, no saving")
     ap.add_argument("--dry-run", action="store_true", help="print alerts instead of sending; save nothing")
     ap.add_argument("--telegram-setup", action="store_true", help="print your Telegram chat id")
+    ap.add_argument("--skip-workday", action="store_true", help="leave out Workday sites (the PC checks them)")
+    ap.add_argument("--pc", action="store_true", help="only Workday sites, remembered in state/workday.json")
     args = ap.parse_args()
+    if args.pc or args.telegram_setup:
+        read_env_file()
+    if args.pc:
+        if sys.stdout is None:  # started by the scheduled task, without a window
+            PC_LOG.parent.mkdir(exist_ok=True)
+            big = PC_LOG.exists() and PC_LOG.stat().st_size > 1_000_000
+            sys.stdout = sys.stderr = open(PC_LOG, "w" if big else "a", encoding="utf-8", buffering=1)
+            print(f"\n=== {time.strftime('%Y-%m-%d %H:%M:%S')}")
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")  # emoji on Windows consoles
     if args.telegram_setup:
         telegram_setup()
         return
-    sys.exit(run(args.check, args.dry_run))
+    sys.exit(run(args.check, args.dry_run, args.skip_workday, args.pc))
 
 
 if __name__ == "__main__":

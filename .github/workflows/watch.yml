@@ -31,7 +31,7 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Check career pages
-        run: python watcher.py
+        run: python watcher.py --skip-workday   # Workday refuses GitHub's servers: your PC checks it (pc-task.ps1)
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

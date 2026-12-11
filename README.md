@@ -98,6 +98,26 @@ git init; git add .; git commit -m "Job watcher"; git branch -M main; git remote
 4. **Actions** tab → *watch-jobs* → **Run workflow** to start it now. You should get the
    "Now watching" message on Telegram.
 
+## 4. Workday companies: checked from your PC
+
+Workday (Citi, Visa, Cisco, NVIDIA, ...) refuses requests from GitHub's servers, so GitHub skips those sites and
+your PC checks them every 15 minutes while you are signed in. Put the bot token and chat id in a file named
+`.env` in this folder (git ignores it):
+
+```
+TELEGRAM_BOT_TOKEN=...
+TELEGRAM_CHAT_ID=...
+```
+
+Then create the scheduled task:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File pc-task.ps1
+```
+
+Profiles and commands still work only through Telegram. After the PC was off, it catches up on jobs posted in the
+last 3 days. `state/workday.log` shows what each check did; add `-Remove` to the command to delete the task.
+
 ## Changing the list later
 
 Edit `companies.xlsx` and push it again (or upload it on github.com). New companies are picked up

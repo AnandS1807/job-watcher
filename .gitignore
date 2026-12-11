@@ -4,3 +4,5 @@ __pycache__/
 ~$*.xlsx
 
 .env
+state/workday.json
+state/workday.log
