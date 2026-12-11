@@ -9419,7 +9419,8 @@
     "790320009803": "2026-12-11",
     "790320013406": "2026-12-11",
     "790320016826": "2026-12-11",
-    "790320031797": "2026-12-11"
+    "790320031797": "2026-12-11",
+    "790320034283": "2026-12-11"
    },
    "started": "2026-12-03"
   },
@@ -24865,7 +24866,8 @@
   },
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
-   "fails": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionLis",
+   "fails": 1,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -30048,6 +30050,7 @@
     "10627371": "2026-12-11",
     "10627390": "2026-12-11",
     "10627393": "2026-12-11",
+    "10627401": "2026-12-11",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-11",
     "SF260126882": "2026-12-11"
@@ -32251,6 +32254,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=148948": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=148993": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=149053": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=149103": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=149130": "2026-12-11"
    },
    "started": "2026-12-03"
