@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-11",
     "1970393556753209": "2026-12-07",
@@ -4346,8 +4346,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -16894,7 +16894,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/okta": {
-   "count": 342,
+   "count": 344,
    "fails": 0,
    "seen": {
     "6671260": "2026-12-11",
@@ -17242,6 +17242,8 @@
     "8464067": "2026-12-11",
     "8464073": "2026-12-11",
     "8464418": "2026-12-11",
+    "8464946": "2026-12-11",
+    "8465389": "2026-12-11",
     "8465834": "2026-12-11",
     "8469066": "2026-12-11",
     "8469071": "2026-12-11",
@@ -20154,7 +20156,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 906,
+   "count": 908,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-11",
@@ -20179,6 +20181,7 @@
     "07153f7c-7e8b-4283-a879-cb07a224e083": "2026-12-11",
     "0728d036-6057-4194-942f-34254610c18f": "2026-12-08",
     "079ba35a-b4fa-42a3-92bb-dc31de99d9e3": "2026-12-11",
+    "07a194d1-c682-4159-90a7-d203caf0b9f1": "2026-12-11",
     "07fddd60-30a7-45fb-8564-f0ad1cd75716": "2026-12-07",
     "082f4d82-499f-4150-892f-0b0d1105fffe": "2026-12-11",
     "08e8d03a-df94-46af-8664-cd9aab1af445": "2026-12-11",
@@ -20455,6 +20458,7 @@
     "4d1ede8c-3d4c-4503-8408-81e4b68c5c91": "2026-12-11",
     "4d6a5951-9838-434c-830a-22cb938ea228": "2026-12-11",
     "4d7145cf-ef4e-4a39-b1ef-b58e4e5c06d2": "2026-12-11",
+    "4dbef746-0bbc-44b6-bf99-fca3cafb4bd7": "2026-12-11",
     "4e51e1ac-3fe0-46b5-b036-6143826ecfa5": "2026-12-11",
     "4ef5bf23-cf0e-4b97-a639-11f963c99b88": "2026-12-11",
     "4f0d64b8-bfa7-4c30-9972-a10d74b49075": "2026-12-11",
@@ -21342,7 +21346,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/snowflake": {
-   "count": 411,
+   "count": 410,
    "fails": 0,
    "seen": {
     "02e9f023-ffc7-408e-b602-eb852a5a8e2e": "2026-12-11",
@@ -30010,6 +30014,7 @@
     "10627340": "2026-12-11",
     "10627352": "2026-12-11",
     "10627361": "2026-12-11",
+    "10627366": "2026-12-11",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-11",
     "SF260126882": "2026-12-11"
