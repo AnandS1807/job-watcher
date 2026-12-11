@@ -19,7 +19,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from datetime import date, timedelta
-from html import escape
+from html import escape, unescape
 from pathlib import Path
 from urllib.parse import quote, unquote, urljoin, urlparse
 
@@ -30,13 +30,14 @@ from openpyxl import load_workbook
 ROOT = Path(__file__).resolve().parent
 EXCEL = ROOT / "companies.xlsx"
 STATE_FILE = ROOT / "state" / "seen.json"
+PROFILES = ROOT / "profiles.json"  # starting profiles, read only while the saved state has none
 
 TIMEOUT = 25
 WORKERS = 12
 FAIL_WARN_AFTER = 6  # consecutive failed runs before a Telegram warning (~1 hour at 10 min)
 FORGET_AFTER_DAYS = 90  # drop remembered jobs not listed for this long
 MAX_JOBS_PER_ALERT = 15
-MAX_LOCATION_LOOKUPS = 150  # job detail pages opened per run to learn the real locations
+MAX_LOOKUPS = 150  # job detail pages opened per run, to learn real locations and experience asked
 OUTBOX_LIMIT = 200  # undelivered Telegram messages kept for the next run
 
 SESSION = requests.Session()
@@ -71,7 +72,9 @@ class Job:
     location: str
     url: str
     fresh: bool = True  # False when the site says it was posted long ago
-    detail: str = ""  # Workday: where to read the job's full location list
+    detail: str = ""  # JSON address of the full posting, where the site has one
+    text: str = ""  # the description, where the list already includes it
+    years: int | None = None  # minimum years of experience asked, once known
 
 
 def _split(value: object) -> list[str]:
@@ -130,17 +133,80 @@ def read_companies(path: Path = EXCEL) -> list[Company]:
 
 
 def _first_hit(words: list[str], text: str) -> str | None:
-    """Words match at the start of a word: 'engineer' matches 'Engineering', 'ai' doesn't match 'maintain'."""
+    """Words match at the start of a word: 'engineer' matches 'Engineering', 'ai' doesn't match 'maintain'.
+    Words of up to 4 letters must match whole: 'java' isn't 'JavaScript', 'ai' isn't 'Airport'.
+    'ai + engineer' needs both, in any order: 'Software Engineer, AI Platform'."""
     text = text.lower()
-    for w in words:
-        if re.search(r"(?<![a-z0-9])" + re.escape(w), text):
-            return w
-    return None
+
+    def has(part: str) -> bool:
+        end = r"(?:s)?(?![a-z0-9])" if len(part) <= 4 else ""
+        return bool(re.search(r"(?<![a-z0-9])" + re.escape(part) + end, text))
+
+    return next((w for w in words if all(has(p.strip()) for p in re.split(r"\s\+\s", w))), None)
 
 
-def title_keyword(c: Company, job: Job, prefs: dict | None = None) -> str | None:
-    """The keyword this job's title matches (ignoring its location), or None."""
-    prefs = prefs or {}
+_INDIA = re.compile(
+    r"\bindia\b|\b(?:bengaluru|bangalore|hyderabad|pune|mumbai|delhi|gurgaon|gurugram|noida|chennai|kolkata|ahmedabad|"
+    r"kochi|cochin|trivandrum|thiruvananthapuram|coimbatore|jaipur|indore|chandigarh|mohali|nagpur|vadodara|mysore|mysuru|"
+    r"mangalore|bhubaneswar|visakhapatnam|vizag|lucknow|karn[aā]taka|maharashtra|telangana|tamil nadu|haryana|"
+    r"uttar pradesh|gujarat|kerala)\b|(?<![a-z])ind(?=[-\d ,])", re.I)
+
+
+def _location_hit(locations: list[str], text: str) -> bool:
+    """'india' also knows Indian cities; 'remote' (or 'remote-all') is remote anywhere; 'remote-india' needs both."""
+    for loc in locations:
+        name = re.sub(r"[\s–-]+", " ", loc).strip()
+        if name == "india":
+            hit = bool(_INDIA.search(text))
+        elif name == "remote india":
+            hit = any("remote" in part.lower() and _INDIA.search(part) for part in text.split(";"))
+        elif name in ("remote", "remote all", "remote anywhere"):
+            hit = "remote" in text.lower()
+        else:
+            hit = bool(_first_hit([loc], text))
+        if hit:
+            return True
+    return False
+
+
+_NUMBERS = {w: str(i) for i, w in enumerate("zero one two three four five six seven eight nine ten".split())}
+_YEARS = re.compile(
+    r"(?<![\d.])(\d{1,2})(?:\.\d)?\)?\s*(\+|plus\b)?\s*((?:years?|yrs?)?\s*(?:-|–|—|to)\s*\d{1,2}(?:\.\d)?\s*\+?\s*)?"
+    r"(?:years?|yrs?)\b(?!\s*(?:old|of age))", re.I)
+_OPTIONAL = r"prefer|nice to have|bonus|a plus\b|ideal|desired"
+
+
+def asked_years(text: str) -> int | None:
+    """The minimum years of experience a description asks for, or None if it doesn't say."""
+    asked = []
+    for s in re.split(r"[\n•;]|(?<=[.!?])\s+", text):
+        s = re.sub(r"\b(" + "|".join(_NUMBERS) + r")\b(?=[\s(+-])", lambda m: _NUMBERS[m.group(1).lower()], s, flags=re.I)
+        found = []
+        for m in _YEARS.finditer(s):
+            before, after = s[:m.start()], s[m.end():]
+            if int(m.group(1)) > 15 or re.search(_OPTIONAL + r"|founded|history|(?:last|past) $", before, re.I):
+                continue
+            # "5 years of Java preferred" is optional; "5 years of Java, ideally at a bank" is not.
+            if re.match(rf"[^,;()]*(?:{_OPTIONAL})", after, re.I):
+                continue
+            if m.group(2) or m.group(3) or re.search(r"experien|minimum|at least", s, re.I):
+                found.append(int(m.group(1)))
+        if found:  # "Bachelor's and 4 years, or Master's and 2 years": the easier one counts
+            asked.append(min(found) if re.search(r"\bor\b", s) and re.search(r"degree|bachelor|master|ph\.?d", s, re.I) else max(found))
+    return max(asked, default=None)
+
+
+def needed_years(job: Job) -> int | None:
+    """Years asked in the description, else a guess from a senior title, else None."""
+    if job.years is not None:
+        return job.years
+    if re.search(r"\b(staff|principal|architect|director|head of|vp|vice president|distinguished)\b", job.title, re.I):
+        return 8
+    return 4 if re.search(r"\b(senior|sr|lead)\b", job.title, re.I) else None
+
+
+def title_keyword(c: Company, job: Job, prefs: dict) -> str | None:
+    """The keyword this job's title matches (ignoring location and experience), or None."""
     if _first_hit(c.exclude + prefs.get("exclude", []), job.title):
         return None
     return _first_hit(c.keywords or prefs.get("keywords", []), job.title)
@@ -150,18 +216,21 @@ def _location_unknown(job: Job) -> bool:
     return not job.location or bool(re.fullmatch(r"\d+ locations?", job.location.strip(), re.I))
 
 
-def matched_keyword(c: Company, job: Job, prefs: dict | None = None) -> str | None:
-    """The keyword this job matches, or None. Your Telegram settings (prefs) apply to every
-    company; a company's own Keywords/Locations cells in the Excel override them for that row."""
+def location_ok(c: Company, job: Job, prefs: dict) -> bool:
+    locations = c.locations or prefs.get("locations", [])
+    return not locations or _location_unknown(job) or _location_hit(locations, job.location)  # unknown never blocks
+
+
+def matched_keyword(c: Company, job: Job, prefs: dict) -> str | None:
+    """The keyword this job matches for one profile, or None. A company's own Keywords/Locations
+    cells in the Excel override the profile's for that row."""
     hit = title_keyword(c, job, prefs)
-    locations = c.locations or (prefs or {}).get("locations", [])
-    if hit and locations and not _location_unknown(job) and not _first_hit(locations, job.location):
-        return None  # an unknown location never blocks
+    if not hit or not location_ok(c, job, prefs):
+        return None
+    has, needs = prefs.get("experience"), needed_years(job)
+    if has is not None and needs is not None and needs > has + 1:  # 1 year short is still worth a look
+        return None
     return hit
-
-
-def matches(c: Company, job: Job, prefs: dict | None = None) -> bool:
-    return matched_keyword(c, job, prefs) is not None
 
 
 # --------------------------------------------------------------------------- ATS detection
@@ -213,10 +282,24 @@ def _place(*parts: object) -> str:
     return ", ".join(str(p) for p in parts if p)
 
 
+def _places(places: list, remote: object = False) -> str:
+    out = "; ".join(dict.fromkeys(p for p in places if p))
+    return f"Remote, {out}".rstrip(", ") if remote and "remote" not in out.lower() else out
+
+
+def _plain(html: str) -> str:
+    """HTML to text, one line per paragraph or bullet."""
+    html = unescape(html) if "&lt;" in html else html
+    html = re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", html)
+    html = re.sub(r"(?i)<br\s*/?>|</(?:li|p|div|h\d|ul|ol|tr)>", "\n", html)
+    return unescape(re.sub(r"<[^>]+>", " ", html)).replace("\xa0", " ")
+
+
 def fetch_greenhouse(board: str) -> list[Job]:
     data = _get_json(f"https://boards-api.greenhouse.io/v1/boards/{board}/jobs")
     return [
-        Job(str(j["id"]), j["title"], (j.get("location") or {}).get("name", ""), j["absolute_url"])
+        Job(str(j["id"]), j["title"], (j.get("location") or {}).get("name", ""), j["absolute_url"],
+            detail=f"https://boards-api.greenhouse.io/v1/boards/{board}/jobs/{j['id']}")
         for j in data.get("jobs", [])
     ]
 
@@ -224,16 +307,21 @@ def fetch_greenhouse(board: str) -> list[Job]:
 def fetch_lever(eu: str, slug: str) -> list[Job]:
     host = "api.eu.lever.co" if eu else "api.lever.co"
     data = _get_json(f"https://{host}/v0/postings/{slug}", params={"mode": "json"})
-    return [
-        Job(j["id"], j["text"], (j.get("categories") or {}).get("location", "") or "", j["hostedUrl"])
-        for j in data
-    ]
+    jobs = []
+    for j in data:
+        cat = j.get("categories") or {}
+        places = cat.get("allLocations") or [cat.get("location")]
+        text = "\n".join([j.get("description") or "", *(x.get("content") or "" for x in j.get("lists") or []), j.get("additional") or ""])
+        jobs.append(Job(j["id"], j["text"], _places(places, j.get("workplaceType") == "remote"), j["hostedUrl"], text=_plain(text)))
+    return jobs
 
 
 def fetch_ashby(slug: str) -> list[Job]:
     data = _get_json(f"https://api.ashbyhq.com/posting-api/job-board/{unquote(slug)}")
     return [
-        Job(j["id"], j["title"], j.get("location", "") or "", j.get("jobUrl", ""))
+        Job(j["id"], j["title"], _places([j.get("location"), *(x.get("location") for x in j.get("secondaryLocations") or [])], 
+                                         j["workplaceType"] == "Remote" if j.get("workplaceType") else j.get("isRemote")),
+            j.get("jobUrl", ""), text=_plain(j.get("descriptionHtml") or ""))
         for j in data.get("jobs", [])
         if j.get("isListed", True)
     ]
@@ -258,11 +346,12 @@ class _Workday:
     ready = 0.0  # no request before this moment
     deadline = 0.0
     requests = limited = 0
+    asked = ""  # the last Retry-After, kept in the state to see how long Workday wants us away
 
     @classmethod
     def start(cls) -> None:
         cls.gap, cls.ready, cls.deadline = 0.4, 0.0, time.monotonic() + cls.BUDGET
-        cls.requests = cls.limited = 0
+        cls.requests, cls.limited, cls.asked = 0, 0, ""
 
     @classmethod
     def call(cls, method: str, url: str, **kw) -> dict:
@@ -285,8 +374,9 @@ class _Workday:
             asked = r.headers.get("Retry-After", "")
             with cls.lock:
                 cls.limited += 1
+                cls.asked = asked
                 cls.gap = min(cls.gap * 2, 3)
-                cls.ready = max(cls.ready, time.monotonic() + (min(int(asked), 120) if asked.isdigit() else 30))
+                cls.ready = max(cls.ready, time.monotonic() + (int(asked) if asked.isdigit() else 30))
         if r is None:
             raise RuntimeError("Workday asked us to slow down (429)")
         r.raise_for_status()
@@ -331,25 +421,41 @@ def fetch_workday(tenant: str, wd: str, site: str, known: frozenset[str] = froze
     return list(jobs.values())
 
 
-def resolve_locations(jobs: list[Job]) -> None:
-    """Workday lists often say just "2 Locations", or a city without its country. Fill in the full
-    list from each job's own page. If that fails the job keeps its text, and "unknown" never blocks."""
+def read_details(jobs: list[Job], limit: int = MAX_LOOKUPS) -> None:
+    """Open each job's full posting to learn the years of experience asked and, on Workday, the real
+    location: its lists often say just "2 Locations", or a city without its country. If that fails the
+    job stays as it was, and what is unknown never blocks an alert."""
+    def strings(x: object):
+        if isinstance(x, str):
+            yield x
+        elif isinstance(x, (dict, list)):
+            for v in x.values() if isinstance(x, dict) else x:
+                yield from strings(v)
+
     def one(j: Job) -> None:
         try:
-            info = _Workday.call("GET", j.detail)["jobPostingInfo"]
-            places = [info.get("location"), *(info.get("additionalLocations") or [])]
-            country = (info.get("country") or {}).get("descriptor")
-            if country and not any(country.lower() in (p or "").lower() for p in places):
-                places.append(country)
-            j.location = "; ".join(dict.fromkeys(p for p in places if p)) or j.location
+            if "/wday/cxs/" in j.detail:
+                info = _Workday.call("GET", j.detail)["jobPostingInfo"]
+                places = [info.get("location"), *(info.get("additionalLocations") or [])]
+                country = (info.get("country") or {}).get("descriptor")
+                if country and not any(country.lower() in (p or "").lower() for p in places):
+                    places.append(country)
+                j.location = _places(places) or j.location
+                j.text = _plain(info.get("jobDescription") or "")
+            elif not j.text and j.detail:
+                j.text = _plain("\n".join(strings(_get_json(j.detail))))
+            elif not j.text:
+                r = SESSION.get(j.url, timeout=TIMEOUT)
+                r.raise_for_status()
+                j.text = _plain(r.text)
+            j.years = asked_years(j.text)
         except Exception as e:
-            print(f"[warn] no location details for {j.title[:60]}: {type(e).__name__}")
+            print(f"[warn] no details for {j.title[:60]}: {type(e).__name__}")
 
-    todo = [j for j in jobs if j.detail]
-    if len(todo) > MAX_LOCATION_LOOKUPS:
-        print(f"[warn] {len(todo)} jobs need a location lookup, doing the first {MAX_LOCATION_LOOKUPS}")
-    with ThreadPoolExecutor(3) as pool:
-        list(pool.map(one, todo[:MAX_LOCATION_LOOKUPS]))
+    if len(jobs) > limit:
+        print(f"[warn] {len(jobs)} jobs need details, reading the first {limit}")
+    with ThreadPoolExecutor(6) as pool:
+        list(pool.map(one, jobs[:limit]))
 
 
 def fetch_smartrecruiters(slug: str) -> list[Job]:
@@ -361,8 +467,10 @@ def fetch_smartrecruiters(slug: str) -> list[Job]:
         )
         for j in data.get("content", []):
             loc = j.get("location") or {}
-            where = "Remote" if loc.get("remote") else _place(loc.get("city"), loc.get("country"))
-            jobs.append(Job(str(j["id"]), j["name"], where, f"https://jobs.smartrecruiters.com/{slug}/{j['id']}"))
+            country = "India" if loc.get("country") == "in" else loc.get("country")
+            jobs.append(Job(str(j["id"]), j["name"], _places([_place(loc.get("city"), country)], loc.get("remote")),
+                            f"https://jobs.smartrecruiters.com/{slug}/{j['id']}",
+                            detail=f"https://api.smartrecruiters.com/v1/companies/{slug}/postings/{j['id']}"))
         if (page + 1) * 100 >= data.get("totalFound", 0):
             break
     return jobs
@@ -375,7 +483,7 @@ def fetch_workable(slug: str) -> list[Job]:
         data = _post_json(f"https://apply.workable.com/api/v3/accounts/{slug}/jobs", payload)
         for j in data.get("results", []):
             loc = j.get("location") or {}
-            where = "Remote" if j.get("remote") else _place(loc.get("city"), loc.get("country"))
+            where = _places([_place(loc.get("city"), loc.get("country"))], j.get("remote"))
             jobs.append(Job(j["shortcode"], j["title"], where, f"https://apply.workable.com/{slug}/j/{j['shortcode']}/"))
         if not data.get("nextPage"):
             break
@@ -428,7 +536,10 @@ def fetch_oracle(host: str, site: str) -> list[Job]:
                     "finder": f"findReqs;siteNumber={site},facetsList=NONE,limit=25,offset={offset},sortBy=POSTING_DATES_DESC"},
         )
         for q in (data.get("items") or [{}])[0].get("requisitionList", []):
-            jobs.append(Job(str(q["Id"]), q["Title"], q.get("PrimaryLocation", ""), f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{q['Id']}"))
+            places = [q.get("PrimaryLocation"), *(x.get("Name") for x in q.get("secondaryLocations") or [])]
+            jobs.append(Job(str(q["Id"]), q["Title"], _places(places), f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{q['Id']}",
+                            detail=f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true"
+                                   f"&finder=ById;Id=%22{q['Id']}%22,siteNumber={site}"))
     return jobs
 
 
@@ -797,7 +908,9 @@ def job_line(j: Job, keyword: str | None = None) -> str:
     if ref:
         extra.append(f"ID {escape(ref)}")
     if keyword:
-        extra.append(f"#{escape(keyword.replace(' ', '_'))}")
+        extra.append(f"#{escape(re.sub(r'[^a-z0-9]+', '_', keyword).strip('_'))}")
+    if j.years is not None:
+        extra.append(f"asks {j.years}+ yrs" if j.years else "no experience needed")
     tail = f"\n   <i>{' · '.join(extra)}</i>" if extra else ""
     return f'• <a href="{escape(j.url, quote=True)}">{escape(" ".join(j.title.split()))}</a>{where}{tail}'
 
@@ -817,29 +930,52 @@ def people_line(c: Company, keywords: list[str]) -> str:
             url = "https://www.linkedin.com/search/results/people/?keywords=" + quote(f'"{name}" {role}')
         return f'<a href="{escape(url, quote=True)}">{escape(role)}</a>'
 
-    return "👥 People there: " + " · ".join(link(r) for r in dict.fromkeys(["recruiter", *keywords]))
+    return "👥 People there: " + " · ".join(link(r.replace(" + ", " ")) for r in list(dict.fromkeys(["recruiter", *keywords]))[:5])
 
 
 # --------------------------------------------------------------------------- telegram commands
 
 HELP = """<b>Job watcher commands</b>
-/add software engineer, ai engineer — start alerts for these job titles
-/remove ai engineer — stop alerts for a title
-/clear — remove all titles (alerts pause)
-/search it support — list jobs open right now, without saving it
-/location india, bengaluru, remote — only these places (/location any to reset)
-/exclude senior, director — never alert for these words (/exclude none to reset)
-/list — show your current settings
+Each profile has its own job titles, places and experience. Start with the profile's name and a colon:
 
-Commas separate several. Matching ignores capitals; 'engineer' also matches 'Engineering'.
+/add A: it support, customer success — start alerts for these job titles
+/remove A: customer success — stop alerts for a title
+/location A: india, remote — only these places (any = reset)
+/experience A: 4 — your years; hides jobs asking for over 1 year more (any = reset)
+/exclude A: director, intern — never alert for these words (none = reset)
+/search A: data analyst — open jobs right now, without saving the title
+/search A — everything open now for that profile
+/clear A — remove all its titles (its alerts pause)
+/list — show all profiles
+/newprofile C · /deleteprofile C
+
+Commas separate several. 'engineer' also matches 'Engineering'; 'ai + engineer' needs both words, in any order.
+Places: 'india' includes its cities, 'remote' is remote anywhere, 'remote-india' is remote in India.
 Commands are read on the next check (every ~10 min), so replies can take a few minutes."""
 
 
-def describe_prefs(p: dict) -> str:
+def new_profile(**values) -> dict:
+    return {"keywords": [], "locations": [], "exclude": [], "experience": None, **values}
+
+
+def load_profiles(state: dict) -> dict[str, dict]:
+    """The saved profiles. The first time: those in profiles.json, else one made of the old single settings."""
+    if not state.get("profiles"):
+        old = state.get("prefs", {})
+        start = json.loads(PROFILES.read_text(encoding="utf-8")) if PROFILES.exists() else {"A": old}
+        state["profiles"] = {name: new_profile(**p) for name, p in start.items()}
+    state.pop("prefs", None)
+    return state["profiles"]
+
+
+def describe_profile(name: str, p: dict) -> str:
     def show(xs: list[str], empty: str) -> str:
         return ", ".join(escape(x) for x in xs) if xs else f"<i>{empty}</i>"
-    return (f"🔎 Titles: {show(p['keywords'], 'none: alerts paused, use /add')}\n"
+    years = p.get("experience")
+    return (f"👤 <b>Profile {escape(name)}</b>\n"
+            f"🔎 Titles: {show(p['keywords'], 'none: alerts paused, use /add')}\n"
             f"📍 Locations: {show(p['locations'], 'anywhere')}\n"
+            f"🎓 Experience: {'<i>any</i>' if years is None else f'{years} years (shows jobs asking up to {years + 1})'}\n"
             f"🚫 Exclude: {show(p['exclude'], 'nothing')}")
 
 
@@ -860,56 +996,98 @@ def read_commands(state: dict) -> list[str]:
     return texts
 
 
-def apply_commands(texts: list[str], prefs: dict, send) -> list[str]:
-    """Update prefs from your commands, reply to each, and return terms to search right away."""
-    search_now: list[str] = []
+def apply_commands(texts: list[str], profiles: dict[str, dict], send) -> list[tuple[str, list[str]]]:
+    """Update the profiles from your commands, reply to each, and return (profile, titles) to search right away."""
+    searches: list[tuple[str, list[str]]] = []
+
+    def find(name: str) -> str | None:
+        name = re.sub(r"^profile\s+", "", name.strip(), flags=re.I).lower()
+        return next((p for p in profiles if p.lower() == name), None)
+
     for text in texts:
-        cmd, _, arg = text.partition(" ")
-        cmd = cmd.split("@")[0].lower()
-        items = _split(arg)
+        cmd, _, arg = text.replace("\n", " ", 1).partition(" ") if "\n" in text.split(" ")[0] else text.partition(" ")
+        cmd, arg = cmd.split("@")[0].lower(), arg.strip()
+        if cmd in ("/list", "/settings", "/keywords", "/status", "/profiles", "/profile"):
+            send("\n\n".join(describe_profile(n, p) for n, p in profiles.items()))
+            continue
+        if cmd in ("/newprofile", "/deleteprofile"):
+            name = find(arg)
+            if cmd == "/deleteprofile" and name and len(profiles) > 1:
+                del profiles[name]
+                send(f"🗑 Profile {escape(name)} deleted.")
+            elif cmd == "/newprofile" and not name and re.fullmatch(r"[\w-]{1,20}", arg):
+                profiles[arg] = new_profile()
+                send(f"✅ Profile {escape(arg)} created. Next: /add {escape(arg)}: software engineer")
+            else:
+                send("Usage: /newprofile C (one short new name), or /deleteprofile C. The last profile can't be deleted.")
+            continue
+        if cmd not in ("/add", "/watch", "/remove", "/stop", "/delete", "/clear", "/search", "/location", "/locations", "/exclude", "/experience"):
+            send(HELP)  # /start, /help, or anything else
+            continue
+
+        before, colon, after = arg.partition(":")
+        name, value = (find(before), after) if colon else (find(arg), "")
+        if not name and not colon and len(profiles) == 1:
+            name, value = next(iter(profiles)), arg
+        if not name:
+            send(f"Which profile? Put its name and a colon first, like:\n{escape(cmd)} {escape(next(iter(profiles)))}: {escape((after if colon else arg).strip()) or '…'}"
+                 f"\nProfiles: {escape(', '.join(profiles))}")
+            continue
+        p, items = profiles[name], _split(value)
+
         if cmd in ("/add", "/watch"):
-            new = [k for k in items if k not in prefs["keywords"]]
-            prefs["keywords"] += new
-            search_now += new
-            send(f"✅ Added: {escape(', '.join(items)) or '(nothing)'}\nI'll send what's open right now, then alert on new ones.\n\n" + describe_prefs(prefs))
+            new = [k for k in dict.fromkeys(items) if k not in p["keywords"]]
+            p["keywords"] += new
+            if new:
+                searches.append((name, new))
+            send(f"✅ Added: {escape(', '.join(items)) or '(nothing)'}\nI'll send what's open right now, then alert on new ones.\n\n" + describe_profile(name, p))
         elif cmd in ("/remove", "/stop", "/delete"):
-            prefs["keywords"] = [k for k in prefs["keywords"] if k not in items]
-            send("🗑 Removed.\n\n" + describe_prefs(prefs))
+            p["keywords"] = [k for k in p["keywords"] if k not in items]
+            send("🗑 Removed.\n\n" + describe_profile(name, p))
         elif cmd == "/clear":
-            prefs["keywords"] = []
-            send("⏸ All titles removed, alerts paused.\n\n" + describe_prefs(prefs))
+            p["keywords"] = []
+            send("⏸ All titles removed, alerts paused.\n\n" + describe_profile(name, p))
         elif cmd == "/search":
-            search_now += items
-            send(f"🔎 Searching open jobs for: {escape(', '.join(items))}…\n<i>For big companies this covers their newest 50–200 jobs, "
-                 "plus the best matches on Workday sites.</i>" if items else "Usage: /search data analyst")
+            terms = items or p["keywords"]
+            if terms:
+                searches.append((name, terms))
+            send(f"🔎 Searching open jobs for profile {escape(name)}…\n<i>For big companies this covers their newest 20–200 jobs, "
+                 "plus the best matches on Workday sites.</i>" if terms else f"Usage: /search {escape(name)}: data analyst")
+        elif cmd == "/experience":
+            m = re.search(r"\d+", value)
+            if m or value.strip().lower() in ("", "any", "none"):
+                p["experience"] = min(int(m.group()), 50) if m else None
+                send("🎓 Updated.\n\n" + describe_profile(name, p))
+            else:
+                send(f"Usage: /experience {escape(name)}: 4")
         elif cmd in ("/location", "/locations"):
-            prefs["locations"] = [] if items in ([], ["any"], ["anywhere"], ["clear"]) else items
-            send("📍 Updated.\n\n" + describe_prefs(prefs))
-        elif cmd == "/exclude":
-            prefs["exclude"] = [] if items in ([], ["none"], ["clear"]) else items
-            send("🚫 Updated.\n\n" + describe_prefs(prefs))
-        elif cmd in ("/list", "/settings", "/keywords", "/status"):
-            send(describe_prefs(prefs))
-        else:  # /start, /help, or anything else
-            send(HELP + "\n\n" + describe_prefs(prefs))
-    return search_now
+            p["locations"] = [] if items in ([], ["any"], ["anywhere"], ["clear"]) else items
+            send("📍 Updated.\n\n" + describe_profile(name, p))
+        else:
+            p["exclude"] = [] if items in ([], ["none"], ["clear"]) else items
+            send("🚫 Updated.\n\n" + describe_profile(name, p))
+    return searches
 
 
-def search_message(term: str, results: list, prefs: dict, limit: int = 40) -> str:
-    one = {**prefs, "keywords": [term]}
-    found = [(c, j) for c, jobs, _, _ in results if jobs for j in jobs
-             if matched_keyword(Company(c.name, c.url, [], c.locations, c.exclude), j, one)]
+def search_hits(terms: list[str], results: list, profile: dict) -> list[tuple[Company, Job, str]]:
+    wanted = {**profile, "keywords": terms}
+    return [(c, j, k) for c, jobs, _, _ in results for j in jobs or []
+            if (k := matched_keyword(Company(c.name, c.url, [], c.locations, c.exclude), j, wanted))]
+
+
+def search_message(name: str, terms: list[str], found: list[tuple[Company, Job, str]], limit: int = 40) -> str:
+    what = f"👤 {escape(name)} · 🔎 <b>{escape(', '.join(terms[:4]))}{'…' if len(terms) > 4 else ''}</b>"
     if not found:
-        return f"🔎 <b>{escape(term)}</b>: no open jobs right now among your companies. I'll alert you when one appears."
-    lines = [f"🔎 <b>{escape(term)}</b>: {len(found)} open now"]
+        return f"{what}: no open jobs right now among your companies. I'll alert you when one appears."
+    lines = [f"{what}: {len(found)} open now"]
     last = None
-    for c, j in found[:limit]:
+    for c, j, k in found[:limit]:
         if c.name != last:
             lines.append(f"\n<b>{escape(c.name)}</b>")
             last = c.name
-        lines.append(job_line(j))
+        lines.append(job_line(j, k))
     if len(found) > limit:
-        lines.append(f"\n…and {len(found) - limit} more. Add /location or /exclude to narrow it down.")
+        lines.append(f"\n…and {len(found) - limit} more. Use /location, /experience or /exclude to narrow it down.")
     return "\n".join(lines)
 
 
@@ -946,22 +1124,20 @@ def run(check: bool, dry_run: bool) -> int:
     seen_all: dict = state.setdefault("companies", {})
     today = date.today().isoformat()
     forget_before = (date.today() - timedelta(days=FORGET_AFTER_DAYS)).isoformat()
-    prefs: dict = state.setdefault("prefs", {})
-    for k in ("keywords", "locations", "exclude"):
-        prefs.setdefault(k, [])
+    profiles = load_profiles(state)
 
     tg_send = Sender(state, dry_run)
-    search_now: list[str] = []
+    searches: list[tuple[str, list[str]]] = []
     if not (check or dry_run):
         tg_send.flush()
         try:
-            search_now = apply_commands(read_commands(state), prefs, tg_send)
+            searches = [s for s in apply_commands(read_commands(state), profiles, tg_send) if s[0] in profiles]
         except Exception as e:  # never let a Telegram hiccup stop the job check
             print(f"[warn] could not read Telegram commands: {type(e).__name__}")
 
     for c in companies:
         c.known = frozenset(seen_all.get(c.url, {}).get("seen", {}))
-        c.search = tuple(dict.fromkeys(search_now))
+        c.search = tuple(dict.fromkeys(term.replace(" + ", " ") for _, terms in searches for term in terms))
     # Workday sites wait for each other, so they get their own workers; those that failed last time go first.
     def is_workday(c: Company) -> bool:
         return (detect_ats(c.url) or [""])[0] == "workday" or seen_all.get(c.url, {}).get("feed", "").startswith("workday:")
@@ -978,23 +1154,25 @@ def run(check: bool, dry_run: bool) -> int:
             if jobs is None:
                 print(f"{c.name[:28]:28} {'ERROR':28} {'':>5} {'':>6}  {source}")
                 continue
-            n_match = sum(matches(c, j, prefs) for j in jobs)
+            hits = [j for j in jobs if any(matched_keyword(c, j, p) for p in profiles.values())]
             note = "0 jobs: page probably needs a browser, send me the URL" if not jobs else ""
-            print(f"{c.name[:28]:28} {source[:28]:28} {len(jobs):>5} {n_match:>6}  {note}")
-            for j in [j for j in jobs if matches(c, j, prefs)][:3]:
+            print(f"{c.name[:28]:28} {source[:28]:28} {len(jobs):>5} {len(hits):>6}  {note}")
+            for j in hits[:3]:
                 print(f"{'':30}e.g. {j.title[:70]}  [{j.location[:30]}]")
         return 0
 
-    # Learn the real locations of the jobs you may be alerted about, then of those a search may list.
-    lookup = [j for c, jobs, _, _ in results if "started" in seen_all.get(c.url, {}) for j in jobs or []
-              if j.id not in c.known and j.fresh and title_keyword(c, j, prefs)]
-    if search_now and prefs["locations"]:
-        wanted = {**prefs, "keywords": search_now}
-        lookup += [j for c, jobs, _, _ in results for j in jobs or []
-                   if _location_unknown(j) and title_keyword(Company(c.name, c.url, [], [], c.exclude), j, wanted)]
-    resolve_locations(list({id(j): j for j in lookup}.values()))
+    # Read the full posting of jobs somebody may be alerted about. Workday's listed place can't be
+    # trusted yet, so there the title decides; elsewhere title, place and seniority already narrow it down.
+    def maybe(c: Company, j: Job, p: dict) -> bool:
+        return bool(title_keyword(c, j, p) if "/wday/cxs/" in j.detail else matched_keyword(c, j, p))
+
+    read_details([j for c, jobs, _, _ in results if "started" in seen_all.get(c.url, {}) for j in jobs or []
+                  if j.id not in c.known and j.fresh and any(maybe(c, j, p) for p in profiles.values())])
+    # Then of those a search will list: enough to fill its message.
+    for name, terms in searches:
+        read_details([j for _, j, _ in search_hits(terms, results, profiles[name]) if not j.years and not (j.text and j.detail)][:80])
     print(f"[info] Workday: {_Workday.requests} requests, {_Workday.limited} rate-limited")
-    state["workday"] = {"requests": _Workday.requests, "rate_limited": _Workday.limited}
+    state["workday"] = {"requests": _Workday.requests, "rate_limited": _Workday.limited, "retry_after": _Workday.asked}
 
     started, failing, recovered = [], [], []
     alerts = 0
@@ -1033,20 +1211,23 @@ def run(check: bool, dry_run: bool) -> int:
                 started[-1] += " ⚠️ found nothing, the page may need a browser"
             continue
 
-        hits = [(j, k) for j in new if j.fresh and (k := matched_keyword(c, j, prefs))]
-        if hits:
+        for name, p in profiles.items():
+            hits = [(j, k) for j in new if j.fresh and (k := matched_keyword(c, j, p))]
+            if not hits:
+                continue
             alerts += len(hits)
-            lines = [f"🆕 <b>{escape(c.name)}</b>: {len(hits)} new job{'s' if len(hits) > 1 else ''}"]
+            who = f" · 👤 {escape(name)}" if len(profiles) > 1 else ""
+            lines = [f"🆕 <b>{escape(c.name)}</b>{who}: {len(hits)} new job{'s' if len(hits) > 1 else ''}"]
             lines += [job_line(j, k) for j, k in hits[:MAX_JOBS_PER_ALERT]]
             if len(hits) > MAX_JOBS_PER_ALERT:
                 lines.append(f'…and {len(hits) - MAX_JOBS_PER_ALERT} more: <a href="{escape(c.url, quote=True)}">careers page</a>')
             lines.append("\n" + people_line(c, [k for _, k in hits]))
             tg_send("\n".join(lines))
 
-    for term in dict.fromkeys(search_now):
-        tg_send(search_message(term, results, prefs))
+    for name, terms in searches:
+        tg_send(search_message(name, terms, search_hits(terms, results, profiles[name])))
     if started:
-        tip = "" if prefs["keywords"] else "\n\nNo job titles set yet. Send /add software engineer (or /help) to start alerts."
+        tip = "" if any(p["keywords"] for p in profiles.values()) else "\n\nNo job titles set yet. Send /help to start alerts."
         tg_send("👀 <b>Now watching</b> (current jobs saved, you'll hear about new ones):\n" + "\n".join(started) + tip)
     if failing:
         tg_send("⚠️ <b>Can't read these career pages</b> (failing for a while):\n" + "\n".join(failing))

@@ -1,0 +1,79 @@
+{
+  "A": {
+    "keywords": [
+      "it support",
+      "technical support",
+      "tech support",
+      "support engineer",
+      "support specialist",
+      "support analyst",
+      "support associate",
+      "support executive",
+      "support representative",
+      "support manager",
+      "application support",
+      "production support",
+      "product support",
+      "customer support",
+      "desktop support",
+      "cloud support",
+      "service desk",
+      "help desk",
+      "helpdesk",
+      "service delivery",
+      "customer success",
+      "customer experience",
+      "technical account manager"
+    ],
+    "locations": [
+      "india",
+      "remote-all",
+      "remote-india",
+      "pune"
+    ],
+    "exclude": [
+      "internship",
+      "trainee"
+    ],
+    "experience": 4
+  },
+  "B": {
+    "keywords": [
+      "backend",
+      "back end",
+      "back-end",
+      "python",
+      "java",
+      "node",
+      "nodejs",
+      "software engineer",
+      "full stack + engineer",
+      "ai + engineer",
+      "ai + developer",
+      "ai + scientist",
+      "ml + engineer",
+      "machine learning",
+      "deep learning",
+      "generative ai",
+      "genai",
+      "llm",
+      "mlops",
+      "nlp",
+      "agentic"
+    ],
+    "locations": [
+      "india",
+      "remote-all",
+      "remote-india",
+      "pune"
+    ],
+    "exclude": [
+      "support",
+      "sales",
+      "account executive",
+      "physical design",
+      "manager"
+    ],
+    "experience": 1
+  }
+}

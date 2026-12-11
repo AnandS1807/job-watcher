@@ -17,21 +17,33 @@ working while your computer is off.
 The first time it sees a company it saves the jobs already listed **without alerting** (you get one
 "Now watching" summary instead). After that you're alerted only for jobs that are new.
 
-## Choosing what to look for: from Telegram, any time
+## Choosing what to look for: profiles, from Telegram, any time
 
-You don't set job titles in the Excel. Message your bot instead, and change them whenever you like:
+Each person (or each kind of job) gets a **profile** with its own titles, places and experience, and
+alerts say which profile they are for. Start every command with the profile's name and a colon:
 
 | Send | What happens |
 |---|---|
-| `/add software engineer, ai engineer` | alerts for these titles, plus a list of matching jobs open right now |
-| `/remove ai engineer` | stop alerts for that title |
-| `/search it support` | one-off list of matching open jobs, nothing saved |
-| `/location india, bengaluru, remote` | only these places (`/location any` resets) |
-| `/exclude senior, director` | never alert on these words (`/exclude none` resets) |
-| `/clear` | remove all titles; alerts pause |
-| `/list` | show current settings · `/help` shows this list |
+| `/add A: it support, customer success` | alerts for these titles, plus a list of matching jobs open right now |
+| `/remove A: customer success` | stop alerts for that title |
+| `/location A: india, remote` | only these places (`any` resets) |
+| `/experience A: 4` | your years of experience; hides jobs asking for over 1 year more (`any` resets) |
+| `/exclude A: director, internship` | never alert on these words (`none` resets) |
+| `/search A: data analyst` | one-off list of matching open jobs, nothing saved |
+| `/search A` | everything open now for that profile |
+| `/clear A` | remove all its titles; its alerts pause |
+| `/newprofile C` · `/deleteprofile C` | add or delete a profile |
+| `/list` | show all profiles · `/help` shows this list |
 
-Every alert shows the job title (as a link), location, job ID, and which of your titles it matched.
+- **Titles:** `engineer` also matches `Engineering`. `ai + engineer` needs both words, in any order.
+- **Places:** `india` includes its main cities, `remote` (or `remote-all`) is remote anywhere, `remote-india` is
+  remote in India. A job that doesn't say where it is is always shown.
+- **Experience** is read from the job description. If it gives no number, senior titles are guessed (senior 4 years,
+  staff/principal/director 8) and anything else is shown.
+- `profiles.json` holds the starting profiles. It is read only once; after that Telegram is in charge.
+  If the repo is public, so are the profiles: use short labels, not people's names.
+
+Every alert shows the job title (as a link), location, job ID, which title it matched, and the years asked if found.
 Each alert ends with a **👥 People there** line: LinkedIn searches for recruiters at that company and for
 people in the role that matched (you need to be logged in to LinkedIn). By default it searches by company
 name, so it can include former employees. For current employees only, paste the company's LinkedIn page
@@ -48,7 +60,7 @@ are always caught; old ones deep in a big company's archive may not show up in a
 
 Columns: **Company** and **Career URL** are what matter; rows without a URL are skipped (the
 Status column says why). **Keywords / Locations / Exclude / LinkedIn** cells are optional: fill them only to
-give one company different rules from your Telegram settings.
+give one company different rules from your profiles.
 
 Test it on your computer:
 
