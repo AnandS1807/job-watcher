@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556753209": "2026-12-07",
     "1970393556753211": "2026-12-06",
@@ -607,6 +607,7 @@
     "1970393557041583": "2026-12-08",
     "1970393557041631": "2026-12-03",
     "1970393557042197": "2026-12-03",
+    "1970393557042226": "2026-12-11",
     "1970393557042245": "2026-12-08",
     "1970393557043873": "2026-12-04",
     "1970393557044219": "2026-12-11",
@@ -1004,6 +1005,7 @@
     "1970393557130915": "2026-12-08",
     "1970393557130930": "2026-12-09",
     "1970393557130961": "2026-12-08",
+    "1970393557130965": "2026-12-11",
     "1970393557130971": "2026-12-08",
     "1970393557131006": "2026-12-11",
     "1970393557131046": "2026-12-09",
@@ -3600,6 +3602,7 @@
     "163840": "2026-12-11",
     "163879": "2026-12-10",
     "163881": "2026-12-11",
+    "163920": "2026-12-11",
     "163947": "2026-12-11",
     "163959": "2026-12-11"
    },
@@ -4223,8 +4226,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -6937,7 +6940,8 @@
     "744000166666959": "2026-12-11",
     "744000166668999": "2026-12-11",
     "744000166669955": "2026-12-11",
-    "744000166671033": "2026-12-11"
+    "744000166671033": "2026-12-11",
+    "744000166673829": "2026-12-11"
    },
    "started": "2026-12-03"
   },
@@ -14482,7 +14486,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/dropbox": {
-   "count": 92,
+   "count": 93,
    "fails": 0,
    "seen": {
     "6330333": "2026-12-11",
@@ -14567,6 +14571,7 @@
     "8430013": "2026-12-11",
     "8430025": "2026-12-11",
     "8430026": "2026-12-11",
+    "8430037": "2026-12-11",
     "8430062": "2026-12-11",
     "8430063": "2026-12-11",
     "8430106": "2026-12-11",
@@ -21715,6 +21720,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Zwijndrecht-E&I-Technician-Antwerp-Polymers-Plant-VAN-2070/1382250300/": "2026-12-03",
     "https://jobs.exxonmobil.com/Imperial/job/Calgary-Human-Resources-Labour-Advisor-Edmonton-AB-T2C-5N1/1448163700/": "2026-12-07",
     "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-ElectricianMillwright-Technician-%28Cold-Lake%2C-AB%29-AB-T0A-2E0/1456007300/": "2026-12-06",
+    "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-Field-Operator-%284-Month-Student-Trainee%29-AB-T0A-2E0/1457918000/": "2026-12-11",
     "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-Plant-Operator-Student-%28Cold-Lake%2C-AB%29-AB-T0A-2E0/1456124900/": "2026-12-06",
     "https://jobs.exxonmobil.com/Imperial/job/Edmonton-Business-Planning-and-Performance-Advisor-AB-T6B-2T4/1415444500/": "2026-12-11",
     "https://jobs.exxonmobil.com/Imperial/job/Edmonton-Opportunity-Management-Advisor-Mine-Water-AB-T6B-2T4/1456416600/": "2026-12-09",
@@ -25023,6 +25029,7 @@
     "210811227": "2026-12-11",
     "210811255": "2026-12-09",
     "210811262": "2026-12-07",
+    "210811276": "2026-12-11",
     "210811290": "2026-12-09",
     "210811294": "2026-12-05",
     "210811307": "2026-12-07",
@@ -30749,6 +30756,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=139999": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=140001": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=140006": "2026-12-07",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140023": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=140063": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=140092": "2026-12-09",
     "https://careers.ibm.com/careers/JobDetail?jobId=140154": "2026-12-09",
@@ -31635,7 +31643,8 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=148940": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=148946": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=148948": "2026-12-11",
-    "https://careers.ibm.com/careers/JobDetail?jobId=148993": "2026-12-11"
+    "https://careers.ibm.com/careers/JobDetail?jobId=148993": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=149053": "2026-12-11"
    },
    "started": "2026-12-03"
   }
