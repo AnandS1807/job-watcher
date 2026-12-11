@@ -36,6 +36,8 @@ WORKERS = 12
 FAIL_WARN_AFTER = 6  # consecutive failed runs before a Telegram warning (~1 hour at 10 min)
 FORGET_AFTER_DAYS = 90  # drop remembered jobs not listed for this long
 MAX_JOBS_PER_ALERT = 15
+MAX_LOCATION_LOOKUPS = 150  # job detail pages opened per run to learn the real locations
+OUTBOX_LIMIT = 200  # undelivered Telegram messages kept for the next run
 
 SESSION = requests.Session()
 SESSION.headers.update(
@@ -58,6 +60,8 @@ class Company:
     locations: list[str]
     exclude: list[str]
     linkedin: str = ""  # optional: the company's LinkedIn page, for exact "works there now" links
+    known: frozenset[str] = frozenset()  # set per run: job ids already seen
+    search: tuple[str, ...] = ()  # set per run: titles asked for with /search or /add
 
 
 @dataclass
@@ -67,6 +71,7 @@ class Job:
     location: str
     url: str
     fresh: bool = True  # False when the site says it was posted long ago
+    detail: str = ""  # Workday: where to read the job's full location list
 
 
 def _split(value: object) -> list[str]:
@@ -133,19 +138,25 @@ def _first_hit(words: list[str], text: str) -> str | None:
     return None
 
 
+def title_keyword(c: Company, job: Job, prefs: dict | None = None) -> str | None:
+    """The keyword this job's title matches (ignoring its location), or None."""
+    prefs = prefs or {}
+    if _first_hit(c.exclude + prefs.get("exclude", []), job.title):
+        return None
+    return _first_hit(c.keywords or prefs.get("keywords", []), job.title)
+
+
+def _location_unknown(job: Job) -> bool:
+    return not job.location or bool(re.fullmatch(r"\d+ locations?", job.location.strip(), re.I))
+
+
 def matched_keyword(c: Company, job: Job, prefs: dict | None = None) -> str | None:
     """The keyword this job matches, or None. Your Telegram settings (prefs) apply to every
     company; a company's own Keywords/Locations cells in the Excel override them for that row."""
-    prefs = prefs or {}
-    keywords = c.keywords or prefs.get("keywords", [])
-    locations = c.locations or prefs.get("locations", [])
-    if _first_hit(c.exclude + prefs.get("exclude", []), job.title):
-        return None
-    hit = _first_hit(keywords, job.title)
-    if not hit:
-        return None
-    if locations and job.location and not _first_hit(locations, job.location):  # unknown location never blocks
-        return None
+    hit = title_keyword(c, job, prefs)
+    locations = c.locations or (prefs or {}).get("locations", [])
+    if hit and locations and not _location_unknown(job) and not _first_hit(locations, job.location):
+        return None  # an unknown location never blocks
     return hit
 
 
@@ -239,32 +250,60 @@ def _workday_fresh(posted: str) -> bool:
 _WORKDAY_LOCK = threading.BoundedSemaphore(3)  # at most 3 Workday requests at once
 
 
-def fetch_workday(tenant: str, wd: str, site: str, keywords: list[str]) -> list[Job]:
+def fetch_workday(tenant: str, wd: str, site: str, known: frozenset[str] = frozenset(), search: tuple[str, ...] = ()) -> list[Job]:
     host = f"{tenant}.{wd}.myworkdayjobs.com"
-    api = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
+    api = f"https://{host}/wday/cxs/{tenant}/{site}"
     jobs: dict[str, Job] = {}
-    # Big Workday sites list thousands of jobs; searching your keywords keeps it fast.
-    searches = keywords or [""]
-    max_pages = 2 if keywords else 4
-    for text in searches:
-        for page in range(max_pages):
-            with _WORKDAY_LOCK:  # Workday rate-limits bursts (HTTP 429): few at a time, spaced
-                time.sleep(0.5)
-                data = _post_json(api, {"appliedFacets": {}, "limit": 20, "offset": page * 20, "searchText": text})
-            posts = data.get("jobPostings", [])
-            for p in posts:
-                path = p.get("externalPath")
-                if path and path not in jobs:
-                    jobs[path] = Job(
-                        path,
-                        p.get("title", ""),
-                        p.get("locationsText", ""),
-                        f"https://{host}/{site}{path}",
-                        fresh=_workday_fresh(p.get("postedOn", "")),
-                    )
-            if len(posts) < 20:
+
+    def read(text: str, page: int) -> list[Job]:
+        with _WORKDAY_LOCK:  # Workday rate-limits bursts (HTTP 429): few at a time, spaced
+            time.sleep(0.5)
+            data = _post_json(f"{api}/jobs", {"appliedFacets": {}, "limit": 20, "offset": page * 20, "searchText": text})
+        found = []
+        for p in data.get("jobPostings", []):
+            path = p.get("externalPath")
+            if path:
+                found.append(Job(path, p.get("title") or "", p.get("locationsText") or "", f"https://{host}/{site}{path}",
+                                 fresh=_workday_fresh(p.get("postedOn") or ""), detail=api + path))
+        for j in found:
+            jobs.setdefault(j.id, j)
+        return found
+
+    # Newest first, after a few pinned old ones. Always read 4 pages (80 jobs); on busy sites go on
+    # until a page has nothing new, so a job is not missed when many are posted between two checks.
+    for page in range(40 if known else 4):
+        found = read("", page)
+        if len(found) < 20 or (page >= 3 and not any(j.fresh and j.id not in known for j in found)):
+            break
+    # Workday's own search sorts by relevance, not date: no use for alerts, good for /search and /add.
+    for text in search[:3]:
+        for page in range(2):
+            if len(read(text, page)) < 20:
                 break
     return list(jobs.values())
+
+
+def resolve_locations(jobs: list[Job]) -> None:
+    """Workday lists often say just "2 Locations", or a city without its country. Fill in the full
+    list from each job's own page. If that fails the job keeps its text, and "unknown" never blocks."""
+    def one(j: Job) -> None:
+        try:
+            with _WORKDAY_LOCK:
+                time.sleep(0.3)
+                info = _get_json(j.detail)["jobPostingInfo"]
+            places = [info.get("location"), *(info.get("additionalLocations") or [])]
+            country = (info.get("country") or {}).get("descriptor")
+            if country and not any(country.lower() in (p or "").lower() for p in places):
+                places.append(country)
+            j.location = "; ".join(dict.fromkeys(p for p in places if p)) or j.location
+        except Exception as e:
+            print(f"[warn] no location details for {j.title[:60]}: {type(e).__name__}")
+
+    todo = [j for j in jobs if j.detail]
+    if len(todo) > MAX_LOCATION_LOOKUPS:
+        print(f"[warn] {len(todo)} jobs need a location lookup, doing the first {MAX_LOCATION_LOOKUPS}")
+    with ThreadPoolExecutor(3) as pool:
+        list(pool.map(one, todo[:MAX_LOCATION_LOOKUPS]))
 
 
 def fetch_smartrecruiters(slug: str) -> list[Job]:
@@ -524,7 +563,7 @@ def fetch_ats(kind: str, groups: tuple[str, ...], c: Company) -> list[Job]:
     if kind == "ashby":
         return fetch_ashby(groups[0])
     if kind == "workday":
-        return fetch_workday(*groups, keywords=c.keywords)
+        return fetch_workday(*groups, known=c.known, search=c.search)
     if kind == "smartrecruiters":
         return fetch_smartrecruiters(groups[0])
     if kind == "workable":
@@ -618,31 +657,64 @@ def guess_feed(c: Company, page_jobs: list[Job]) -> tuple[str, tuple[str, ...], 
 # --------------------------------------------------------------------------- telegram
 
 
-def tg_send(text: str, dry_run: bool) -> None:
-    if dry_run:
-        print("\n----- telegram -----\n" + re.sub(r"<[^>]+>", "", text) + "\n--------------------")
-        return
+def _tg_post(text: str) -> None:
     token, chat = os.environ["TELEGRAM_BOT_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]
-    chunks, cur = [], ""
-    for line in text.split("\n"):
-        if len(cur) + len(line) > 3800:
-            chunks.append(cur)
-            cur = ""
-        cur += line + "\n"
-    chunks.append(cur)
-    for chunk in chunks:
-        for attempt in range(3):
-            r = requests.post(
-                f"https://api.telegram.org/bot{token}/sendMessage",
-                data={"chat_id": chat, "text": chunk, "parse_mode": "HTML", "disable_web_page_preview": "true"},
-                timeout=TIMEOUT,
-            )
-            if r.status_code == 429:
-                time.sleep(int(r.json().get("parameters", {}).get("retry_after", 5)) + 1)
-                continue
-            if not r.ok:
-                raise RuntimeError(f"Telegram refused the message: {r.status_code} {r.text[:200]}")
+    data = {"chat_id": chat, "text": text, "parse_mode": "HTML", "disable_web_page_preview": "true"}
+    for _ in range(4):
+        r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage", data=data, timeout=TIMEOUT)
+        if r.ok:
+            return
+        if r.status_code == 429:
+            time.sleep(min(int(r.json().get("parameters", {}).get("retry_after", 5)), 60) + 1)
+        elif r.status_code == 400 and "parse entities" in r.text and "parse_mode" in data:
+            del data["parse_mode"]  # Telegram dislikes the formatting: send it plain rather than not at all
+            data["text"] = re.sub(r"<[^>]+>", "", text)
+        else:
             break
+    raise RuntimeError(f"Telegram refused the message: {r.status_code} {r.text[:200]}")
+
+
+class Sender:
+    """Sends Telegram messages without ever stopping the run. What can't be delivered is kept in the
+    saved state (the outbox) and sent on the next run, so alerts are neither lost nor repeated."""
+
+    def __init__(self, state: dict, dry_run: bool):
+        self.outbox: list[str] = state.setdefault("outbox", [])
+        self.dry_run = dry_run
+        self.down = False  # Telegram unreachable or refusing us: queue the rest without trying
+        self.failed = False
+
+    def __call__(self, text: str) -> None:
+        if self.dry_run:
+            print("\n----- telegram -----\n" + re.sub(r"<[^>]+>", "", text) + "\n--------------------")
+            return
+        chunk = ""
+        for line in text.split("\n"):
+            if chunk and len(chunk) + len(line) > 3800:
+                self._deliver(chunk)
+                chunk = ""
+            chunk += line + "\n"
+        self._deliver(chunk)
+
+    def flush(self) -> None:
+        """Send what an earlier run could not."""
+        waiting = self.outbox[:]
+        self.outbox.clear()
+        for chunk in waiting:
+            self._deliver(chunk)
+
+    def _deliver(self, chunk: str) -> None:
+        if not self.down:
+            try:
+                return _tg_post(chunk)
+            except Exception as e:
+                self.failed = True
+                # A 400 can be about this one message; anything else will hit the others too.
+                self.down = not (isinstance(e, RuntimeError) and " 400 " in str(e))
+                # A network error's text contains the bot token in its URL: print only its type.
+                print(f"[warn] Telegram message kept for the next run: {e if isinstance(e, RuntimeError) else type(e).__name__}")
+        self.outbox.append(chunk)
+        del self.outbox[:-OUTBOX_LIMIT]
 
 
 def telegram_setup() -> None:
@@ -763,7 +835,7 @@ def apply_commands(texts: list[str], prefs: dict, send) -> list[str]:
         elif cmd == "/search":
             search_now += items
             send(f"🔎 Searching open jobs for: {escape(', '.join(items))}…\n<i>For big companies this covers their newest 50–200 jobs, "
-                 "not their whole archive.</i>" if items else "Usage: /search data analyst")
+                 "plus the best matches on Workday sites.</i>" if items else "Usage: /search data analyst")
         elif cmd in ("/location", "/locations"):
             prefs["locations"] = [] if items in ([], ["any"], ["anywhere"], ["clear"]) else items
             send("📍 Updated.\n\n" + describe_prefs(prefs))
@@ -832,13 +904,18 @@ def run(check: bool, dry_run: bool) -> int:
     for k in ("keywords", "locations", "exclude"):
         prefs.setdefault(k, [])
 
+    tg_send = Sender(state, dry_run)
     search_now: list[str] = []
     if not (check or dry_run):
+        tg_send.flush()
         try:
-            search_now = apply_commands(read_commands(state), prefs, lambda m: tg_send(m, dry_run))
+            search_now = apply_commands(read_commands(state), prefs, tg_send)
         except Exception as e:  # never let a Telegram hiccup stop the job check
-            print(f"[warn] could not read Telegram commands: {e}")
+            print(f"[warn] could not read Telegram commands: {type(e).__name__}")
 
+    for c in companies:
+        c.known = frozenset(seen_all.get(c.url, {}).get("seen", {}))
+        c.search = tuple(dict.fromkeys(search_now))
     with ThreadPoolExecutor(WORKERS) as pool:
         results = list(pool.map(lambda c: _fetch(c, seen_all.get(c.url, {})), companies))
 
@@ -855,10 +932,22 @@ def run(check: bool, dry_run: bool) -> int:
                 print(f"{'':30}e.g. {j.title[:70]}  [{j.location[:30]}]")
         return 0
 
+    # Learn the real locations of the jobs you may be alerted about, then of those a search may list.
+    lookup = [j for c, jobs, _, _ in results if "started" in seen_all.get(c.url, {}) for j in jobs or []
+              if j.id not in c.known and j.fresh and title_keyword(c, j, prefs)]
+    if search_now and prefs["locations"]:
+        wanted = {**prefs, "keywords": search_now}
+        lookup += [j for c, jobs, _, _ in results for j in jobs or []
+                   if _location_unknown(j) and title_keyword(Company(c.name, c.url, [], [], c.exclude), j, wanted)]
+    resolve_locations(list({id(j): j for j in lookup}.values()))
+
     started, failing, recovered = [], [], []
     alerts = 0
     for c, jobs, source, feed in results:
         st = seen_all.setdefault(c.url, {})
+        if jobs == [] and st.get("count", 0) >= 5:  # a site that had jobs and now shows none has usually changed
+            jobs, source = None, f"shows 0 jobs now, it had {st['count']} before. The site may have changed"
+            st.pop("feed", None)  # look for its feed again next run
         if jobs is None:
             st["fails"] = st.get("fails", 0) + 1
             print(f"[fail] {c.name}: {source}")
@@ -868,6 +957,7 @@ def run(check: bool, dry_run: bool) -> int:
         if st.get("fails", 0) >= FAIL_WARN_AFTER:
             recovered.append(f"• {escape(c.name)}")
         st["fails"] = 0
+        st["count"] = len(jobs)
         if feed:
             st["feed"] = feed
 
@@ -894,17 +984,17 @@ def run(check: bool, dry_run: bool) -> int:
             if len(hits) > MAX_JOBS_PER_ALERT:
                 lines.append(f'…and {len(hits) - MAX_JOBS_PER_ALERT} more: <a href="{escape(c.url, quote=True)}">careers page</a>')
             lines.append("\n" + people_line(c, [k for _, k in hits]))
-            tg_send("\n".join(lines), dry_run)
+            tg_send("\n".join(lines))
 
     for term in dict.fromkeys(search_now):
-        tg_send(search_message(term, results, prefs), dry_run)
+        tg_send(search_message(term, results, prefs))
     if started:
         tip = "" if prefs["keywords"] else "\n\nNo job titles set yet. Send /add software engineer (or /help) to start alerts."
-        tg_send("👀 <b>Now watching</b> (current jobs saved, you'll hear about new ones):\n" + "\n".join(started) + tip, dry_run)
+        tg_send("👀 <b>Now watching</b> (current jobs saved, you'll hear about new ones):\n" + "\n".join(started) + tip)
     if failing:
-        tg_send("⚠️ <b>Can't read these career pages</b> (failing for a while):\n" + "\n".join(failing), dry_run)
+        tg_send("⚠️ <b>Can't read these career pages</b> (failing for a while):\n" + "\n".join(failing))
     if recovered:
-        tg_send("✅ <b>Working again:</b>\n" + "\n".join(recovered), dry_run)
+        tg_send("✅ <b>Working again:</b>\n" + "\n".join(recovered))
 
     # Forget companies removed from the Excel.
     for url in list(seen_all):
@@ -913,6 +1003,9 @@ def run(check: bool, dry_run: bool) -> int:
     if not dry_run:
         save_state(state)
     print(f"done: {len(companies)} companies, {alerts} new matching jobs alerted")
+    if tg_send.failed:  # state is saved; the red run makes GitHub email you
+        print(f"[warn] {len(tg_send.outbox)} Telegram messages waiting for the next run")
+        return 1
     return 0
 
 

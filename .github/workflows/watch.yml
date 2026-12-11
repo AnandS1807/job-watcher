@@ -19,7 +19,7 @@ concurrency:
 jobs:
   watch:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
 
@@ -37,6 +37,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
 
       - name: Remember the jobs already seen
+        if: ${{ !cancelled() }}   # also when a Telegram message failed: it is saved to be sent next time
         run: |
           git config user.name "job-watcher"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

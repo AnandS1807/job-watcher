@@ -41,7 +41,7 @@ Commands are read at the next check, so replies take up to ~10 minutes (GitHub r
 With no titles set, no alerts are sent.
 
 `/search` and the list after `/add` cover the jobs the watcher reads: everything for smaller boards,
-but only the newest 50–200 for the big companies (Google, Amazon, Workday sites, ...). New postings
+but only the newest 50–200 for the big companies (Google, Amazon, ...), plus the best matches on Workday sites. New postings
 are always caught; old ones deep in a big company's archive may not show up in a search.
 
 ## 1. Company list: `companies.xlsx`
@@ -94,7 +94,8 @@ on the next run. Before you edit, run `git pull` because the watcher commits `st
 ## Good to know
 
 - GitHub's 10-minute schedule is "best effort": runs can start 5–15 minutes late when GitHub is busy.
-- If a page keeps failing for about an hour, you get one ⚠️ message, and a ✅ when it works again.
-- GitHub also emails you if a run itself fails (e.g. a wrong secret).
+- If a page keeps failing, or suddenly shows 0 jobs, for 6 checks in a row (about an hour), you get one ⚠️ message, and a ✅ when it works again.
+- If Telegram can't be reached, messages are kept and sent on the next run. That run shows as failed, so
+  GitHub emails you; it also does for other problems (e.g. a wrong secret).
 - GitHub pauses schedules in repos with no activity for 60 days. The watcher's own commits should
   count as activity, but if alerts stop, check the Actions tab and re-enable the workflow.
