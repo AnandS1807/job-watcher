@@ -2,11 +2,11 @@
  "companies": {
   "https://accenture.wd103.myworkdayjobs.com/AccentureCareers": {
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 6
+   "fails": 7
   },
   "https://adobe.wd5.myworkdayjobs.com/external_experienced": {
    "error": "RuntimeError: Workday asked us to slow down (429)",
-   "fails": 9,
+   "fails": 10,
    "seen": {
     "/job/Bangalore/Accountant-3_R173919": "2026-12-08",
     "/job/Bangalore/Accountant3_R172584-1": "2026-12-07",
@@ -134,7 +134,7 @@
   },
   "https://airproducts.wd5.myworkdayjobs.com/AP0001": {
    "error": "RuntimeError: Workday asked us to slow down (429)",
-   "fails": 9,
+   "fails": 10,
    "seen": {
     "/job/Allentown-Pennsylvania/Manager-of-Information-Technology_JR-2026-22940": "2026-12-08",
     "/job/Allentown-Pennsylvania/Pr-Spec---Piping-Design---Layout_JR-2026-23056": "2026-12-08",
@@ -241,7 +241,7 @@
   },
   "https://alfalaval.wd3.myworkdayjobs.com/Alfa_Laval_jobs": {
    "error": "RuntimeError: Workday asked us to slow down (429)",
-   "fails": 11,
+   "fails": 12,
    "seen": {
     "/job/Aalborg/AI---Digital-Transformation-intern---Engineering---Market-Support_JR0049836": "2026-12-08",
     "/job/Aalborg/Global-Health---Safety-Manager_JR0048014": "2026-12-08",
@@ -328,7 +328,7 @@
   },
   "https://amat.wd1.myworkdayjobs.com/External": {
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 5,
+   "fails": 6,
    "seen": {
     "/job/AllenTX/Customer-Engineer-IV_R2616500-1": "2026-12-11",
     "/job/AustinTX/Administrative-Assistant-Support-III----T3-_R2635253": "2026-12-11",
@@ -416,7 +416,7 @@
   "https://analogdevices.wd1.myworkdayjobs.com/External": {
    "count": 80,
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 3,
+   "fails": 4,
    "seen": {
     "/job/China-Shanghai-Pudong-ZuChongzhi/Field-Application-Engineer--Automotive-Embedded-Software-_R266496": "2026-12-11",
     "/job/China-Shanghai-Pudong-ZuChongzhi/Senior-Product-Applications-Engineer_R265513": "2026-12-11",
@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556753209": "2026-12-07",
     "1970393556753211": "2026-12-06",
@@ -1023,8 +1023,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 74,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-11",
     "05306D3DE2": "2026-12-11",
@@ -1104,20 +1103,20 @@
    "started": "2026-12-11"
   },
   "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays": {
-   "error": "RuntimeError: Workday asked us to slow down (429)",
-   "fails": 27
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/jobs",
+   "fails": 28
   },
   "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional": {
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 6
+   "fails": 7
   },
   "https://bpinternational.wd3.myworkdayjobs.com/bpCareers": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bpinternational.wd3.myworkdayjobs.com/wday/cxs/bpinternational/bpCareers/jobs",
-   "fails": 27
+   "error": "RuntimeError: Workday asked us to slow down (429)",
+   "fails": 28
   },
   "https://broadcom.wd1.myworkdayjobs.com/External_Career": {
    "error": "RuntimeError: Workday asked us to slow down (429)",
-   "fails": 13,
+   "fails": 14,
    "seen": {
     "/job/ARE-Dubai-Business-Central-Tower/Senior-Technical-Adoption-Manager_R027613": "2026-12-07",
     "/job/AUS-Sydney--Pitt-St/Commercial-Account-Executive--Australia--NSW--Remote-_R027387-1": "2026-12-03",
@@ -1230,11 +1229,11 @@
   },
   "https://browserstack.wd3.myworkdayjobs.com/External": {
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 6
+   "fails": 7
   },
   "https://cadence.wd1.myworkdayjobs.com/External_Careers": {
    "error": "RuntimeError: Workday asked us to slow down (429)",
-   "fails": 8,
+   "fails": 9,
    "seen": {
     "/job/AUSTIN/DFT-Design-Engineer_R55131": "2026-12-09",
     "/job/AUSTIN/Lead-Design-Engineer_R57322-1": "2026-12-09",
@@ -4154,8 +4153,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -5082,6 +5081,7 @@
     "158202": "2026-12-10",
     "158207": "2026-12-10",
     "158217": "2026-12-10",
+    "158278": "2026-12-11",
     "158327": "2026-12-09",
     "158837": "2026-12-11",
     "158912": "2026-12-11",
@@ -5091,6 +5091,7 @@
     "159465": "2026-12-11",
     "159497": "2026-12-11",
     "159498": "2026-12-11",
+    "93648": "2026-12-11",
     "95258": "2026-12-04"
    },
    "started": "2026-12-03"
@@ -7776,7 +7777,7 @@
   },
   "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers": {
    "error": "RuntimeError: Workday asked us to slow down (429)",
-   "fails": 9,
+   "fails": 10,
    "seen": {
     "/job/Akashi-Hyogo/---Fixed-term-0301_R0000405603": "2026-12-03",
     "/job/Akashi-Hyogo/-Fixed-term-0301_R0000405439": "2026-12-03",
@@ -7944,7 +7945,7 @@
   "https://ciena.wd5.myworkdayjobs.com/Careers": {
    "count": 80,
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 4,
+   "fails": 5,
    "seen": {
     "/job/Atlanta/Senior-Software-Engineer_R030779": "2026-12-11",
     "/job/Baltimore/Executive-Technology---Service-Enablement-Associate_R031969": "2026-12-11",
@@ -8031,7 +8032,7 @@
   },
   "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers": {
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 5,
+   "fails": 6,
    "seen": {
     "/job/Armenia/Analog-Custom-Layout-Engineer_2033013-1": "2026-12-11",
     "/job/Armenia/Analog-Custom-Layout-Engineer_2033019": "2026-12-11",
@@ -8118,7 +8119,7 @@
   },
   "https://citi.wd5.myworkdayjobs.com/2": {
    "error": "RuntimeError: Workday asked us to slow down (429)",
-   "fails": 8,
+   "fails": 9,
    "seen": {
     "/job/1124-SHIVAJI-GARDENS-MOONLI/Apigee-API-Platform-Engineer_261010601": "2026-12-04",
     "/job/1124-SHIVAJI-GARDENS-MOONLI/Manual-Testing-Analyst_261009341": "2026-12-09",
@@ -8283,7 +8284,7 @@
   "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers": {
    "count": 80,
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 3,
+   "fails": 4,
    "seen": {
     "/job/CA---Virtual---E/Advertising-Account-Executive_R450201": "2026-12-11",
     "/job/CO---Denver-8000-E-Iliff-Ave/Supervisor--Enterprise-Service-Assurance---Managed-Services_R447250": "2026-12-11",
@@ -8373,11 +8374,11 @@
   },
   "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers": {
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 6
+   "fails": 7
   },
   "https://ebay.wd5.myworkdayjobs.com/apply": {
-   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 6
+   "error": "RuntimeError: Workday asked us to slow down (429)",
+   "fails": 7
   },
   "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs": {
    "count": 100,
@@ -8649,7 +8650,7 @@
   },
   "https://equifax.wd5.myworkdayjobs.com/External": {
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 5,
+   "fails": 6,
    "seen": {
     "/job/ARG---Buenos-Aires---Alem/Account-Manager---Specialist--Banca-_J00180476": "2026-12-11",
     "/job/ARG---Buenos-Aires---Alem/Analista-BI-de-Operaciones-y-Facturacin_J00180088-1": "2026-12-11",
@@ -8779,7 +8780,7 @@
   "https://expedia.wd108.myworkdayjobs.com/search": {
    "count": 80,
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 2,
+   "fails": 3,
    "seen": {
     "/job/Austin-Domain-11---HomeAway/Commercial-Sales---Account-Management-Graduate---2027---Austin_R-110390": "2026-12-11",
     "/job/Austin-Domain-11---HomeAway/Consumer-Insights-Manager_R-111164": "2026-12-11",
@@ -8951,12 +8952,12 @@
    "started": "2026-12-03"
   },
   "https://ffive.wd5.myworkdayjobs.com/f5jobs": {
-   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 6
+   "error": "RuntimeError: Workday asked us to slow down (429)",
+   "fails": 7
   },
   "https://fil.wd3.myworkdayjobs.com/001": {
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 5,
+   "fails": 6,
    "seen": {
     "/job/Cannon-Street-Office/Credit-Research-Analyst--IG-Corporates_J64354": "2026-12-11",
     "/job/Cannon-Street-Office/Head-of-ETF-Growth-Marketing-EMEA_J73385-1": "2026-12-11",
@@ -9022,7 +9023,7 @@
   "https://fis.wd5.myworkdayjobs.com/SearchJobs": {
    "count": 80,
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 4,
+   "fails": 5,
    "seen": {
     "/job/AUS-MLBN-Virtual/Cybersecurity-Analyst-Lead---HSM---Cryptographic-Key-Management_JR0310397": "2026-12-03",
     "/job/AUS-MLBN-Virtual/Forward-Deployed-Engineer_JR0309019-1": "2026-12-03",
@@ -9208,11 +9209,11 @@
   },
   "https://fmr.wd1.myworkdayjobs.com/FidelityCareers": {
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 6
+   "fails": 7
   },
   "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite": {
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 5,
+   "fails": 6,
    "seen": {
     "/job/Bangkok/Applications-Specialist---Molecular-Imaging_R4050786-1": "2026-12-11",
     "/job/BeiJing/Senior-Sales-Specialist--NKA_R4047977-1": "2026-12-11",
@@ -9561,7 +9562,7 @@
   "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite": {
    "count": 80,
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 4,
+   "fails": 5,
    "seen": {
     "/job/All-Cities-Alabama-United-States-of-America/Account-Executive_3168152-1": "2026-12-11",
     "/job/All-Cities-California-United-States-of-America/Account-Executive--AE----Enterprise_3171658-1": "2026-12-11",
@@ -9648,12 +9649,12 @@
   },
   "https://hpe.wd5.myworkdayjobs.com/Jobsathpe": {
    "error": "RuntimeError: Workday asked us to slow down (429)",
-   "fails": 6
+   "fails": 7
   },
   "https://intel.wd1.myworkdayjobs.com/External": {
    "count": 80,
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 4,
+   "fails": 5,
    "seen": {
     "/job/Canada-Toronto/GPU-Validation-Engineer_JR0287979-1": "2026-12-08",
     "/job/Canada-Toronto/GPU-Validation-Engineer_JR0287993": "2026-12-03",
@@ -15854,7 +15855,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
-   "count": 442,
+   "count": 443,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-11",
@@ -16293,6 +16294,7 @@
     "8463009": "2026-12-11",
     "8463012": "2026-12-11",
     "8463016": "2026-12-11",
+    "8463916": "2026-12-11",
     "8464509": "2026-12-11",
     "8466524": "2026-12-11",
     "8468225": "2026-12-11",
@@ -16895,7 +16897,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited": {
-   "count": 20,
+   "count": 19,
    "fails": 0,
    "seen": {
     "4715389005": "2026-12-11",
@@ -18677,7 +18679,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/twilio": {
-   "count": 109,
+   "count": 110,
    "fails": 0,
    "seen": {
     "6372770": "2026-12-11",
@@ -18823,6 +18825,7 @@
     "8458308": "2026-12-11",
     "8460569": "2026-12-11",
     "8464885": "2026-12-11",
+    "8469226": "2026-12-11",
     "8469228": "2026-12-11",
     "8469230": "2026-12-11",
     "8469295": "2026-12-10",
@@ -19282,7 +19285,7 @@
     "114438145": "2026-12-11",
     "114438158": "2026-12-11",
     "114438164": "2026-12-11",
-    "114438165": "2026-12-10",
+    "114438165": "2026-12-11",
     "114438204": "2026-12-11",
     "114438205": "2026-12-11",
     "114438207": "2026-12-11",
@@ -19291,7 +19294,7 @@
     "114438211": "2026-12-11",
     "114438212": "2026-12-11",
     "114438216": "2026-12-11",
-    "114438218": "2026-12-05",
+    "114438218": "2026-12-11",
     "114438219": "2026-12-10",
     "114438225": "2026-12-11",
     "114438238": "2026-12-11",
@@ -19524,7 +19527,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 901,
+   "count": 900,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-11",
@@ -21204,9 +21207,12 @@
    "feed": "successfactors:[\"https://jobs.exxonmobil.com/search/\"]",
    "seen": {
     "https://jobs.exxonmobil.com/ExxonMobil/job/Altona-Mobil-Card-Strategy-and-Growth-Manager-VIC-3025/1456672800/": "2026-12-11",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Antwerpen-Process-Operator-Raffinaderij-Antwerpen-VAN-2030/1439930400/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Antwerpen-Senior-Ecotoxicologist-VAN-2030/1429303900/": "2026-12-10",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Analyzer-Engineer-KA-560066/1390915400/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Bangalore-Career-Fair-21&22-November-Business-Compliance-Advisor-KA-560066/1380528300/": "2026-12-05",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Bangalore-Career-Fair-22nd-&-23rd-Nov-26-System-Completion-Engineer-KA-560066/1439881100/": "2026-12-11",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Celonis-Process-Mining-Analyst-KA-560066/1391689100/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Chemical-Products-Contracts-LeadManager-KA-560066/1418524500/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Controls-&-Measurement-Advisor-KA-560066/1399671500/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Corporate-Travel-Operation-KA-560066/1382861800/": "2026-12-07",
@@ -21217,6 +21223,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Digital-Product-Management-Advisor-Advanced-KA-560066/1421835100/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Entra-ID-Engineer-KA-560066/1391361700/": "2026-12-07",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Facilities-Engineer-Advanced-KA-560066/1447136700/": "2026-12-03",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Fired-Equipment-Engineer-KA-560066/1393262900/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Instrumentation-&-Controls-Engineer-KA-560066/1390912000/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Intelligence-Advisor-KA-560066/1448419800/": "2026-12-08",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Lean-Advisor-KA-560066/1455488200/": "2026-12-03",
@@ -21228,6 +21235,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Organizational-Design-&-Effectiveness-Advisor-KA-560066/1437130000/": "2026-12-06",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Polymers-Engineer-KA-560066/1418981300/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Print-Service-Engineer-KA-560066/1427700300/": "2026-12-06",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Process-Control-Applications-Engineer-KA-560066/1450097100/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Product-Development-Advisor-Finished-Lubricants-Technology-KA-560066/1390939900/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Product-Performance-Advisor-KA-560066/1390945900/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Project-Control-Engineer-KA-560066/1382880300/": "2026-12-07",
@@ -21251,6 +21259,9 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Wells-Quality-Engineer-Completions%28INDIA-ONLY%29-KA-560066/1391493300/": "2026-12-07",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Wells-Quality-Engineer-Drilling-Services%28INDIA-ONLY%29-KA-560066/1391501500/": "2026-12-07",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangkok-Junior-Payroll-Advisor-Bang-10500/1449268300/": "2026-12-11",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangkok-Thailand-Campus-Hiring-Finance-Bang-10500/1439871100/": "2026-12-11",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangkok-Thailand-Campus-Hiring-Human-Resources-Bang-10500/1439870700/": "2026-12-11",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangkok-Thailand-Campus-Hiring-Human-Resources-Internship-Bang-10500/1439871200/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baton-Rouge-Turnaround-Planner-%28Baton-Rouge%2C-LA%29-LA-70805/1447456300/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Instrumentation-&-Controls-Engineer-TX-77520/1428278700/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Process-Control-Applications-Engineer-TX-77520/1455338900/": "2026-12-03",
@@ -21268,6 +21279,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Integrated-Talent-Insights-Sr_-Advisor-1-Capi-C1107CBE/1455269700/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Materials-Supply-Coordinator-Capi-C1107CBE/1449832100/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Product-Control-Analyst-Capi-C1001ADA/1427490500/": "2026-12-03",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Production-&-Revenue-Accounting-Analyst-Capi-C1001ADA/1450131900/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Site-Reliability-Engineer-%28IT-Platform%29-Capi-C1107CBE/1414521800/": "2026-12-07",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Tax-Advisory-Specialist-Capi-C1001ADA/1408887300/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Carlsbad-Field-Trainer-NM-88220/1438019300/": "2026-12-09",
@@ -21285,6 +21297,9 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kittanning-Pipeline-Maintenance-Technician-%28Kittanning%2C-PA%29-PA-16201/1447428300/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-2027-KL-Hub-Internship-Program-Mechanical-Engineering-Fede-50088/1447989400/": "2026-12-07",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Artificial-Intelligence-Scientist-Fede-50088/1457077200/": "2026-12-11",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Base-Stocks-Process-Specialist-Fede-50088/1384820600/": "2026-12-11",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Campus-Hire-Mechanical-Integrity-Engineer-Fede-50088/1393249400/": "2026-12-11",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Early-Career-Advanced-Process-Control-Applications-Engineer-Fede-50088/1393239600/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Fluid-Catalytic-Cracking-%28FCC%29-Process-Engineer-Fede-50088/1382452400/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Geoscientist-Fede-50088/1382853400/": "2026-12-08",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Hindsight-Economist-Engineer-Fede-50088/1409595400/": "2026-12-08",
@@ -21292,7 +21307,9 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-IT-Network-Engineer-Associate-Fede-50088/1409032400/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-IT-Platform-Engineer-Fede-50088/1427164100/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Integrity-Engineer-Fede-50088/1401133400/": "2026-12-09",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-KLGBC-Information-Technology-Campus-Hire-Fede-50088/1393240700/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-KLGBC-Information-Technology-Internship-Program-Fede-50088/1407531400/": "2026-12-03",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-KLTC-Internship-Program-Chemical-Engineering-Fede-50088/1393242200/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Mechanical-Integrity-Engineer-Fede-50088/1457452900/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-NDE-&-Inspection-Specialist-Fede-50088/1385598600/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Operations-Research-Engineer-Fede-50088/1457078200/": "2026-12-11",
@@ -21315,6 +21332,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/London-Trading-Regulatory-&-Compliance-Senior-Advisor-LND/1418514500/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Machelen-2027-Research-Lab-Technician-Internship-VBR-1831/1456298300/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Majuro-Terminal-Operator-MAJ-96960/1429470400/": "2026-12-11",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Meerhout-Operator-Meerhout-Polymers-Plant-VAN-2450/1439927200/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Midland-Lease-Operator-%28Midland%2C-TX%29-TX-79706/1433528600/": "2026-12-06",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Port-Allen-Laboratory-Technician-%28Port-Allen%2C-LA%29-LA-70767/1456939100/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Port-Allen-Project-Management-Engineer-LA-70767/1456108300/": "2026-12-06",
@@ -21340,6 +21358,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Bio-Feedstock-Trader-TX-77389/1379500800/": "2026-12-08",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Computational-Scientist-Production-Modeling-&-Optimization-TX-77389/1456494200/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Development-&-Production-Geoscientist-TX-77389/1419220500/": "2026-12-11",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Diesel-and-Jet-Fuel-Trading-Analyst-TX-77389/1440211800/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Electrical-Engineer-Advanced-TX-77389/1418139400/": "2026-12-08",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Environmental-Coordinator-TX-77389/1407493500/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Experienced-Reservoir-Simulation-Engineer-TX-77389/1399964000/": "2026-12-09",
@@ -21359,8 +21378,11 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Power-Regulatory-Advisor-TX-77389/1457578900/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Power-Regulatory-Generalist-Gas-and-Power-Trading-TX-77389/1428810700/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Production-Engineer-Production-Modeling-&-Optimization-TX-77389/1456483900/": "2026-12-11",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Products-Originator-TX-77389/1430361100/": "2026-12-11",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Quantitative-Strategist%2C-Gas-&-Power-TX-77389/1439984600/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Reservoir-Simulation-Engineer-TX-77389/1399957900/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Sales-Development-Manager%2C-Battery-Anode-Material-TX-77389/1391619300/": "2026-12-06",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Senior-Gas-Trading-Analyst-TX-77389/1419962900/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Senior-Sales-Representative-Fluids-&-Chemical-Intermediates-TX-77389/1457832100/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Specialized-Testing%2C-Emerging-Energy-Technologist-TX-77389/1447941800/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Specialized-Testing%2C-Separations-Technologist-TX-77389/1447531000/": "2026-12-03",
@@ -21388,7 +21410,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.jobvite.com/nutanix/jobs": {
-   "count": 132,
+   "count": 131,
    "fails": 0,
    "seen": {
     "https://jobs.jobvite.com/nutanix/job/o0h7AfwI": "2026-12-11",
@@ -23802,6 +23824,7 @@
     "305335": "2026-12-08",
     "305342": "2026-12-11",
     "305346": "2026-12-09",
+    "305348": "2026-12-11",
     "305352": "2026-12-11",
     "305353": "2026-12-08",
     "305363": "2026-12-05",
@@ -24855,7 +24878,7 @@
   },
   "https://kla.wd1.myworkdayjobs.com/Search": {
    "error": "RuntimeError: Workday asked us to slow down (429)",
-   "fails": 6
+   "fails": 7
   },
   "https://lenskartcareers.recruitee.com": {
    "count": 87,
@@ -24953,20 +24976,20 @@
   },
   "https://lseg.wd3.myworkdayjobs.com/Careers": {
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 6
+   "fails": 7
   },
   "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers": {
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 6
+   "fails": 7
   },
   "https://marvell.wd1.myworkdayjobs.com/MarvellCareers": {
    "error": "RuntimeError: Workday asked us to slow down (429)",
-   "fails": 6
+   "fails": 7
   },
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": {
    "count": 80,
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 3,
+   "fails": 4,
    "seen": {
     "/job/1-Toronto-Street/Director--Specialist-Sales--Canada_R-294384": "2026-12-11",
     "/job/Amsterdam-Netherlands/Director--Services-Business-Development_R-296368": "2026-12-11",
@@ -25138,7 +25161,7 @@
   },
   "https://micron.wd1.myworkdayjobs.com/External": {
    "error": "RuntimeError: Workday asked us to slow down (429)",
-   "fails": 9,
+   "fails": 10,
    "seen": {
     "/job/Bengaluru-India/MTS-HBM-DESIGN-ARCHITECTURE_JR117820": "2026-12-03",
     "/job/Bengaluru-India/Security-Engineer--System-Architecture_JR118337": "2026-12-08",
@@ -25439,7 +25462,7 @@
   },
   "https://ms.wd5.myworkdayjobs.com/External": {
    "error": "RuntimeError: Workday asked us to slow down (429)",
-   "fails": 8,
+   "fails": 9,
    "seen": {
     "/job/1-New-York-Plaza/VP--Department-Manager--Client-Onboarding_PT-JR046231-2": "2026-12-09",
     "/job/750-Seventh-Ave--NY/Engineering-Lead---Equities-Derivatives-Technology---Executive-Director_PT-JR037125": "2026-12-09",
@@ -25594,7 +25617,7 @@
   },
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": {
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 5,
+   "fails": 6,
    "seen": {
     "/job/Australia-Remote/Senior-Solutions-Architect--Infiniband-and-Networking-Ethernet---NVIS_JR2030837": "2026-12-11",
     "/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214": "2026-12-03",
@@ -25923,7 +25946,7 @@
   },
   "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers": {
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 5,
+   "fails": 6,
    "seen": {
     "/job/Austin-United-States-of-America/Manager--MSIAM-SOC-Engineering_JR-020844": "2026-12-11",
     "/job/Berlin-Germany/Domain-Consultant-2_JR-022595-1": "2026-12-11",
@@ -26158,11 +26181,11 @@
   },
   "https://paypal.wd1.myworkdayjobs.com/jobs": {
    "error": "RuntimeError: Workday asked us to slow down (429)",
-   "fails": 6
+   "fails": 7
   },
   "https://philips.wd3.myworkdayjobs.com/jobs-and-careers": {
-   "error": "RuntimeError: Workday asked us to slow down (429)",
-   "fails": 20,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/jobs-and-careers/jobs",
+   "fails": 21,
    "seen": {
     "/job/Amsterdam/HRBP-Integrated-Supply-Chain-Personal-Health_595262-2": "2026-12-04",
     "/job/Amsterdam/Internship--Sales---TikTok-Shop-Western-Europe_596049": "2026-12-04",
@@ -26250,7 +26273,7 @@
   "https://postman.wd108.myworkdayjobs.com/careers": {
    "count": 51,
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 2,
+   "fails": 3,
    "seen": {
     "/job/Austin-TX-US/Account-Executive_JR1000091": "2026-12-11",
     "/job/Austin-TX-US/Senior-Fullstack-Engineer---Codegen_JR1000011": "2026-12-11",
@@ -26316,7 +26339,7 @@
   },
   "https://redhat.wd5.myworkdayjobs.com/Jobs": {
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 5,
+   "fails": 6,
    "seen": {
     "/job/Bogota/Cloud-Services-Intern_R-059094": "2026-12-11",
     "/job/Bogota/Tech-Sales-Intern_R-059095-1": "2026-12-11",
@@ -26403,7 +26426,7 @@
   },
   "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation": {
    "error": "RuntimeError: Workday asked us to slow down (429)",
-   "fails": 8,
+   "fails": 9,
    "seen": {
     "/job/Abu-Dhabi-United-Arab-Emirates/Manager-Consultant_R26-5661": "2026-12-09",
     "/job/Artegna-Italy/HR-Generalist_R26-6907-1": "2026-12-09",
@@ -26529,7 +26552,7 @@
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site": {
    "count": 80,
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 2,
+   "fails": 3,
    "seen": {
     "/job/Argentina---Buenos-Aires/Senior-Software-Engineering---Industry---Emerging-Solutions_JR368821": "2026-12-07",
     "/job/Argentina---Buenos-Aires/Software-Engineering---Industry---Emerging-Solutions_JR369844": "2026-12-07",
@@ -26962,7 +26985,7 @@
   "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers": {
    "count": 80,
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 3,
+   "fails": 4,
    "seen": {
     "/job/Ahmedabad-Gujarat/Apprentice--Insurance-Client-Services_332883-1": "2026-12-11",
     "/job/Ahmedabad-Gujarat/Associate--Insurance-Client-Services_333149-1": "2026-12-11",
@@ -27050,7 +27073,7 @@
   "https://sprinklr.wd1.myworkdayjobs.com/careers": {
    "count": 61,
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 3,
+   "fails": 4,
    "seen": {
     "/job/Australia---Sydney/Lead-Customer-Success-Manager_113646-JOB-1": "2026-12-11",
     "/job/Germany---Hamburg/Director--Solutions-Consultants_113397-JOB": "2026-12-11",
@@ -27119,7 +27142,7 @@
   "https://statestreet.wd1.myworkdayjobs.com/Global": {
    "count": 80,
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 4,
+   "fails": 5,
    "seen": {
     "/job/Atlanta-Georgia/Real-Assets--Treasury-Officer_R-800160-4": "2026-12-11",
     "/job/Austin-Texas/Business-Anlayst--Assistant-Vice-President_R-799110": "2026-12-11",
@@ -27267,7 +27290,7 @@
   },
   "https://target.wd5.myworkdayjobs.com/targetcareers": {
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 5,
+   "fails": 6,
    "seen": {
     "/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Lead-UX-Designer---Inspire---Motivate_R0000477622-1": "2026-12-11",
     "/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Senior-UX-Designer---Guest_R0000481677": "2026-12-11",
@@ -27354,12 +27377,12 @@
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site": {
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 6
+   "fails": 7
   },
   "https://transunion.wd5.myworkdayjobs.com/TransUnion": {
    "count": 80,
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 4,
+   "fails": 5,
    "seen": {
     "/job/Boca-Raton-Florida/Business-Development-Representative---College-Recruitment_19043263": "2026-12-11",
     "/job/Bogota/Analyst--Talent-Acquisition_19043744": "2026-12-11",
@@ -27447,7 +27470,7 @@
   "https://uniphore.wd503.myworkdayjobs.com/Uniphore": {
    "count": 40,
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 3,
+   "fails": 4,
    "seen": {
     "/job/India---Bangalore/Director--Security-Engineering--Application---Cloud-Security-_JR101213": "2026-12-11",
     "/job/India---Bangalore/Principal-Security-Engineer-V--Incident-Response---Operations_JR100694": "2026-12-11",
@@ -27495,7 +27518,7 @@
   "https://visa.wd5.myworkdayjobs.com/Visa": {
    "count": 80,
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 3,
+   "fails": 4,
    "seen": {
     "/job/AE---Dubai-United-Arab-Emirates/Associate_REF091304W-1": "2026-12-11",
     "/job/AE---Dubai-United-Arab-Emirates/Business-Analyst_REF091310W": "2026-12-11",
@@ -27583,7 +27606,7 @@
   "https://walmart.wd504.myworkdayjobs.com/WalmartExternal": {
    "count": 80,
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 3,
+   "fails": 4,
    "seen": {
     "/job/Avon-CO/XMLNAME--USA--Digital-Coach_R-2729762": "2026-12-11",
     "/job/Brooks-AB/XMLNAME--CAN--Staff-Pharmacist_R-2693651": "2026-12-11",
@@ -27670,7 +27693,7 @@
   },
   "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs": {
    "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
-   "fails": 5,
+   "fails": 6,
    "seen": {
     "/job/ALEXANDRIA-MN/Teller-Alexandria_R-583685": "2026-12-09",
     "/job/ALEXANDRIA-VA/Associate-Roving-Personal-Banker-Kings-Crossing_R-592115": "2026-12-11",
@@ -27995,7 +28018,7 @@
   },
   "https://workday.wd5.myworkdayjobs.com/Workday": {
    "error": "RuntimeError: Workday asked us to slow down (429)",
-   "fails": 6
+   "fails": 7
   },
   "https://www.amazon.jobs/en/": {
    "count": 200,
@@ -29013,7 +29036,8 @@
     "10626647": "2026-12-11",
     "10626652": "2026-12-11",
     "10626662": "2026-12-11",
-    "SF260126689": "2026-12-03"
+    "SF260126689": "2026-12-03",
+    "SF260126881": "2026-12-11"
    },
    "started": "2026-12-03"
   },
@@ -29362,6 +29386,7 @@
     "102755118268457670": "2026-12-07",
     "102758004486480582": "2026-12-04",
     "102816690919613126": "2026-12-07",
+    "102986058659963590": "2026-12-11",
     "102993368694301382": "2026-12-04",
     "103017033964102342": "2026-12-07",
     "103040913982268102": "2026-12-08",
@@ -29421,9 +29446,11 @@
     "107811213898851014": "2026-12-10",
     "107915942381396678": "2026-12-11",
     "108237489402979014": "2026-12-03",
+    "108458766118068934": "2026-12-11",
     "108662931683451590": "2026-12-04",
     "108704017340605126": "2026-12-10",
     "108758864072975046": "2026-12-04",
+    "108809072240665286": "2026-12-11",
     "108824044496659142": "2026-12-09",
     "108951613615284934": "2026-12-09",
     "109167598930666182": "2026-12-09",
@@ -29458,7 +29485,7 @@
     "111386825712378566": "2026-12-10",
     "111403464415683270": "2026-12-04",
     "111483247728173766": "2026-12-03",
-    "111560884362322630": "2026-12-04",
+    "111560884362322630": "2026-12-11",
     "111668240559547078": "2026-12-03",
     "111685892875133638": "2026-12-10",
     "111835091449062086": "2026-12-03",
@@ -29467,6 +29494,7 @@
     "112052854880903878": "2026-12-11",
     "112087901814039238": "2026-12-09",
     "112240871369253574": "2026-12-11",
+    "112264837286765254": "2026-12-11",
     "112312142056563398": "2026-12-09",
     "112316871889298118": "2026-12-08",
     "112324949649040070": "2026-12-07",
@@ -29485,6 +29513,7 @@
     "113520634184508102": "2026-12-08",
     "113546043211031238": "2026-12-11",
     "113576159521710790": "2026-12-08",
+    "113586450263352006": "2026-12-11",
     "113615810659787462": "2026-12-11",
     "113837577001149126": "2026-12-10",
     "113851518464991942": "2026-12-09",
@@ -29509,6 +29538,7 @@
     "115614971907187398": "2026-12-04",
     "115680143740936902": "2026-12-11",
     "115717527136281286": "2026-12-11",
+    "115745891100304070": "2026-12-11",
     "115756972115927750": "2026-12-09",
     "115874138823762630": "2026-12-09",
     "115929389283058374": "2026-12-08",
@@ -29538,6 +29568,7 @@
     "119623062231360198": "2026-12-08",
     "119659138882904774": "2026-12-09",
     "119826135801307846": "2026-12-07",
+    "119889950425391814": "2026-12-11",
     "120017373515129542": "2026-12-08",
     "120081008824328902": "2026-12-08",
     "120138938269475526": "2026-12-10",
@@ -29609,6 +29640,7 @@
     "127555018571031238": "2026-12-10",
     "127944577473487558": "2026-12-08",
     "127969041607205574": "2026-12-08",
+    "128037331587211974": "2026-12-11",
     "128140084384801478": "2026-12-11",
     "128145521813398214": "2026-12-03",
     "128318806563922630": "2026-12-11",
@@ -29623,6 +29655,7 @@
     "128876482297504454": "2026-12-11",
     "129149161181192902": "2026-12-11",
     "129486092775629510": "2026-12-09",
+    "129512876191687366": "2026-12-11",
     "129684004868629190": "2026-12-09",
     "129897705261408966": "2026-12-11",
     "130041250584634054": "2026-12-08",
@@ -29655,6 +29688,7 @@
     "135234416875053766": "2026-12-07",
     "135261492348887750": "2026-12-04",
     "135262445831627462": "2026-12-11",
+    "135423850702611142": "2026-12-11",
     "135707687911334598": "2026-12-03",
     "136074306319721158": "2026-12-04",
     "136089218446172870": "2026-12-03",
@@ -29680,6 +29714,7 @@
     "137715731151102662": "2026-12-10",
     "137794629700330182": "2026-12-07",
     "137903412632003270": "2026-12-03",
+    "138263889237156550": "2026-12-11",
     "138313736627593926": "2026-12-04",
     "138353834442269382": "2026-12-08",
     "138482881029644998": "2026-12-07",
@@ -29706,6 +29741,7 @@
     "140322956688401094": "2026-12-07",
     "140457689812476614": "2026-12-11",
     "140519082075005638": "2026-12-07",
+    "140592058938073798": "2026-12-11",
     "140710259659285190": "2026-12-07",
     "140940100539163334": "2026-12-11",
     "140949601006822086": "2026-12-08",
@@ -29733,6 +29769,7 @@
     "142875241004049094": "2026-12-11",
     "142928240900481734": "2026-12-11",
     "142978749715882694": "2026-12-08",
+    "143007268298728134": "2026-12-11",
     "143024035851051718": "2026-12-09",
     "143175905894638278": "2026-12-10",
     "143317949053051590": "2026-12-09",
@@ -29759,6 +29796,7 @@
     "73258107513250502": "2026-12-04",
     "73328338818474694": "2026-12-07",
     "73344762773414598": "2026-12-03",
+    "73483962663477958": "2026-12-11",
     "73554829623861958": "2026-12-10",
     "73626538397835974": "2026-12-07",
     "73672202490127046": "2026-12-11",
@@ -29789,6 +29827,7 @@
     "76087769406808774": "2026-12-03",
     "76105198384095942": "2026-12-11",
     "76153190348661446": "2026-12-04",
+    "76236040267801286": "2026-12-11",
     "76502826456359622": "2026-12-09",
     "76672219966513862": "2026-12-11",
     "76713382933078726": "2026-12-09",
@@ -29816,6 +29855,7 @@
     "79555345612972742": "2026-12-08",
     "79674299027202758": "2026-12-09",
     "79690869011030726": "2026-12-03",
+    "79717094081340102": "2026-12-11",
     "79766941471777478": "2026-12-04",
     "79845341804798662": "2026-12-09",
     "79852291061883590": "2026-12-07",
@@ -29881,7 +29921,7 @@
     "86837823440593606": "2026-12-07",
     "86854187265991366": "2026-12-03",
     "87094155678753478": "2026-12-03",
-    "87221346840257222": "2026-12-09",
+    "87221346840257222": "2026-12-11",
     "87401194300809926": "2026-12-08",
     "87545840209404614": "2026-12-11",
     "87879962895229638": "2026-12-04",
@@ -29981,6 +30021,7 @@
     "98077855933440710": "2026-12-07",
     "98201951497265862": "2026-12-09",
     "98221144632369862": "2026-12-04",
+    "98235649810670278": "2026-12-11",
     "98316252388172486": "2026-12-04",
     "98583399353983686": "2026-12-09",
     "98618961683194566": "2026-12-07",
@@ -31034,10 +31075,10 @@
    ]
   }
  },
- "tg_offset": 127012685,
+ "tg_offset": 127012686,
  "workday": {
   "rate_limited": 4,
-  "requests": 4,
+  "requests": 6,
   "retry_after": ""
  }
 }
