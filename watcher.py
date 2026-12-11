@@ -247,7 +247,50 @@ def _workday_fresh(posted: str) -> bool:
     return bool(m) and int(m.group(1)) <= 3 and "+" not in p
 
 
-_WORKDAY_LOCK = threading.BoundedSemaphore(3)  # at most 3 Workday requests at once
+class _Workday:
+    """All Workday sites share one rate limit per visitor address, and GitHub's addresses are shared
+    with many others, so HTTP 429 is common there. Requests go out one at a time, spaced; after a 429
+    everything pauses for as long as asked. When the time for this run is used up, the remaining sites
+    fail quickly and go first on the next run."""
+    BUDGET = 300  # seconds per run
+    lock = threading.Lock()
+    gap = 0.4  # seconds between requests, doubled after each 429
+    ready = 0.0  # no request before this moment
+    deadline = 0.0
+    requests = limited = 0
+
+    @classmethod
+    def start(cls) -> None:
+        cls.gap, cls.ready, cls.deadline = 0.4, 0.0, time.monotonic() + cls.BUDGET
+        cls.requests = cls.limited = 0
+
+    @classmethod
+    def call(cls, method: str, url: str, **kw) -> dict:
+        r = None
+        for _ in range(4):
+            with cls.lock:
+                now = time.monotonic()
+                at = max(now, cls.ready)
+                if cls.deadline and at >= cls.deadline:
+                    raise RuntimeError("Workday asked us to slow down (429), no time left this run")
+                cls.ready = at + cls.gap
+            time.sleep(at - now)
+            with cls.lock:
+                if cls.ready - cls.gap > at + 5:  # another site was told to slow down while we waited
+                    continue
+                cls.requests += 1
+            r = SESSION.request(method, url, timeout=TIMEOUT, headers={"Accept": "application/json"}, **kw)
+            if r.status_code != 429:
+                break
+            asked = r.headers.get("Retry-After", "")
+            with cls.lock:
+                cls.limited += 1
+                cls.gap = min(cls.gap * 2, 3)
+                cls.ready = max(cls.ready, time.monotonic() + (min(int(asked), 120) if asked.isdigit() else 30))
+        if r is None:
+            raise RuntimeError("Workday asked us to slow down (429)")
+        r.raise_for_status()
+        return r.json()
 
 
 def fetch_workday(tenant: str, wd: str, site: str, known: frozenset[str] = frozenset(), search: tuple[str, ...] = ()) -> list[Job]:
@@ -256,9 +299,7 @@ def fetch_workday(tenant: str, wd: str, site: str, known: frozenset[str] = froze
     jobs: dict[str, Job] = {}
 
     def read(text: str, page: int) -> list[Job]:
-        with _WORKDAY_LOCK:  # Workday rate-limits bursts (HTTP 429): few at a time, spaced
-            time.sleep(0.5)
-            data = _post_json(f"{api}/jobs", {"appliedFacets": {}, "limit": 20, "offset": page * 20, "searchText": text})
+        data = _Workday.call("POST", f"{api}/jobs", json={"appliedFacets": {}, "limit": 20, "offset": page * 20, "searchText": text})
         found = []
         for p in data.get("jobPostings", []):
             path = p.get("externalPath")
@@ -269,17 +310,24 @@ def fetch_workday(tenant: str, wd: str, site: str, known: frozenset[str] = froze
             jobs.setdefault(j.id, j)
         return found
 
-    # Newest first, after a few pinned old ones. Always read 4 pages (80 jobs); on busy sites go on
-    # until a page has nothing new, so a job is not missed when many are posted between two checks.
-    for page in range(40 if known else 4):
-        found = read("", page)
-        if len(found) < 20 or (page >= 3 and not any(j.fresh and j.id not in known for j in found)):
+    # Newest first, sometimes after a page of pinned old ones. Read only until a page has recent jobs
+    # and all of them are known: usually 1 page, more when many jobs were posted since the last check.
+    for page in range(15 if known else 4):
+        try:
+            found = read("", page)
+        except Exception:
+            if page < 4:
+                raise  # nothing is remembered, so the next run tries this site again
+            break  # a very busy site: keep the newest 80+ we have
+        recent = [j for j in found if j.fresh]
+        if len(found) < 20 or (known and all(j.id in known for j in recent) and (recent or page)):
             break
     # Workday's own search sorts by relevance, not date: no use for alerts, good for /search and /add.
     for text in search[:3]:
-        for page in range(2):
-            if len(read(text, page)) < 20:
-                break
+        try:
+            read(text, 0)
+        except Exception:
+            break
     return list(jobs.values())
 
 
@@ -288,9 +336,7 @@ def resolve_locations(jobs: list[Job]) -> None:
     list from each job's own page. If that fails the job keeps its text, and "unknown" never blocks."""
     def one(j: Job) -> None:
         try:
-            with _WORKDAY_LOCK:
-                time.sleep(0.3)
-                info = _get_json(j.detail)["jobPostingInfo"]
+            info = _Workday.call("GET", j.detail)["jobPostingInfo"]
             places = [info.get("location"), *(info.get("additionalLocations") or [])]
             country = (info.get("country") or {}).get("descriptor")
             if country and not any(country.lower() in (p or "").lower() for p in places):
@@ -916,8 +962,15 @@ def run(check: bool, dry_run: bool) -> int:
     for c in companies:
         c.known = frozenset(seen_all.get(c.url, {}).get("seen", {}))
         c.search = tuple(dict.fromkeys(search_now))
-    with ThreadPoolExecutor(WORKERS) as pool:
-        results = list(pool.map(lambda c: _fetch(c, seen_all.get(c.url, {})), companies))
+    # Workday sites wait for each other, so they get their own workers; those that failed last time go first.
+    def is_workday(c: Company) -> bool:
+        return (detect_ats(c.url) or [""])[0] == "workday" or seen_all.get(c.url, {}).get("feed", "").startswith("workday:")
+
+    _Workday.start()
+    order = sorted(companies, key=lambda c: -seen_all.get(c.url, {}).get("fails", 0))
+    with ThreadPoolExecutor(WORKERS) as pool, ThreadPoolExecutor(3) as workday_pool:
+        jobs_by_url = {c.url: (workday_pool if is_workday(c) else pool).submit(_fetch, c, seen_all.get(c.url, {})) for c in order}
+        results = [jobs_by_url[c.url].result() for c in companies]
 
     if check:
         print(f"{'Company':28} {'Found via':28} {'Jobs':>5} {'Match':>6}  Note")
@@ -940,6 +993,8 @@ def run(check: bool, dry_run: bool) -> int:
         lookup += [j for c, jobs, _, _ in results for j in jobs or []
                    if _location_unknown(j) and title_keyword(Company(c.name, c.url, [], [], c.exclude), j, wanted)]
     resolve_locations(list({id(j): j for j in lookup}.values()))
+    print(f"[info] Workday: {_Workday.requests} requests, {_Workday.limited} rate-limited")
+    state["workday"] = {"requests": _Workday.requests, "rate_limited": _Workday.limited}
 
     started, failing, recovered = [], [], []
     alerts = 0
@@ -950,6 +1005,7 @@ def run(check: bool, dry_run: bool) -> int:
             st.pop("feed", None)  # look for its feed again next run
         if jobs is None:
             st["fails"] = st.get("fails", 0) + 1
+            st["error"] = source
             print(f"[fail] {c.name}: {source}")
             if st["fails"] == FAIL_WARN_AFTER:
                 failing.append(f"• {escape(c.name)}: {escape(source)}")
@@ -957,6 +1013,7 @@ def run(check: bool, dry_run: bool) -> int:
         if st.get("fails", 0) >= FAIL_WARN_AFTER:
             recovered.append(f"• {escape(c.name)}")
         st["fails"] = 0
+        st.pop("error", None)
         st["count"] = len(jobs)
         if feed:
             st["feed"] = feed

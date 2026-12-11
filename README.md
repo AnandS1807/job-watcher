@@ -41,7 +41,7 @@ Commands are read at the next check, so replies take up to ~10 minutes (GitHub r
 With no titles set, no alerts are sent.
 
 `/search` and the list after `/add` cover the jobs the watcher reads: everything for smaller boards,
-but only the newest 50–200 for the big companies (Google, Amazon, ...), plus the best matches on Workday sites. New postings
+only the newest 50–200 for the big companies (Google, Amazon, ...), and the newest plus the 20 best matches on Workday sites. New postings
 are always caught; old ones deep in a big company's archive may not show up in a search.
 
 ## 1. Company list: `companies.xlsx`
