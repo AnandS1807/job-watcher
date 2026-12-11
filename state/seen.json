@@ -1,10 +1,12 @@
 {
  "companies": {
   "https://accenture.wd103.myworkdayjobs.com/AccentureCareers": {
-   "fails": 4
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 5
   },
   "https://adobe.wd5.myworkdayjobs.com/external_experienced": {
-   "fails": 7,
+   "error": "RuntimeError: Workday asked us to slow down (429)",
+   "fails": 8,
    "seen": {
     "/job/Bangalore/Accountant-3_R173919": "2026-12-08",
     "/job/Bangalore/Accountant3_R172584-1": "2026-12-07",
@@ -131,7 +133,8 @@
    "started": "2026-12-03"
   },
   "https://airproducts.wd5.myworkdayjobs.com/AP0001": {
-   "fails": 7,
+   "error": "RuntimeError: Workday asked us to slow down (429)",
+   "fails": 8,
    "seen": {
     "/job/Allentown-Pennsylvania/Manager-of-Information-Technology_JR-2026-22940": "2026-12-08",
     "/job/Allentown-Pennsylvania/Pr-Spec---Piping-Design---Layout_JR-2026-23056": "2026-12-08",
@@ -237,7 +240,8 @@
    "started": "2026-12-04"
   },
   "https://alfalaval.wd3.myworkdayjobs.com/Alfa_Laval_jobs": {
-   "fails": 9,
+   "error": "RuntimeError: Workday asked us to slow down (429)",
+   "fails": 10,
    "seen": {
     "/job/Aalborg/AI---Digital-Transformation-intern---Engineering---Market-Support_JR0049836": "2026-12-08",
     "/job/Aalborg/Global-Health---Safety-Manager_JR0048014": "2026-12-08",
@@ -323,7 +327,8 @@
    "started": "2026-12-08"
   },
   "https://amat.wd1.myworkdayjobs.com/External": {
-   "fails": 3,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 4,
    "seen": {
     "/job/AllenTX/Customer-Engineer-IV_R2616500-1": "2026-12-11",
     "/job/AustinTX/Administrative-Assistant-Support-III----T3-_R2635253": "2026-12-11",
@@ -410,7 +415,8 @@
   },
   "https://analogdevices.wd1.myworkdayjobs.com/External": {
    "count": 80,
-   "fails": 1,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 2,
    "seen": {
     "/job/China-Shanghai-Pudong-ZuChongzhi/Field-Application-Engineer--Automotive-Embedded-Software-_R266496": "2026-12-11",
     "/job/China-Shanghai-Pudong-ZuChongzhi/Senior-Product-Applications-Engineer_R265513": "2026-12-11",
@@ -497,7 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556753209": "2026-12-07",
     "1970393556753211": "2026-12-06",
@@ -1006,6 +1013,7 @@
     "1970393557132080": "2026-12-11",
     "1970393557132223": "2026-12-11",
     "1970393557132303": "2026-12-11",
+    "1970393557132407": "2026-12-11",
     "1970393557132460": "2026-12-11",
     "1970393557132472": "2026-12-11",
     "1970393557132511": "2026-12-11",
@@ -1095,16 +1103,20 @@
    "started": "2026-12-11"
   },
   "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays": {
-   "fails": 25
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/jobs",
+   "fails": 26
   },
   "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional": {
-   "fails": 4
+   "error": "RuntimeError: Workday asked us to slow down (429)",
+   "fails": 5
   },
   "https://bpinternational.wd3.myworkdayjobs.com/bpCareers": {
-   "fails": 25
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bpinternational.wd3.myworkdayjobs.com/wday/cxs/bpinternational/bpCareers/jobs",
+   "fails": 26
   },
   "https://broadcom.wd1.myworkdayjobs.com/External_Career": {
-   "fails": 11,
+   "error": "RuntimeError: Workday asked us to slow down (429)",
+   "fails": 12,
    "seen": {
     "/job/ARE-Dubai-Business-Central-Tower/Senior-Technical-Adoption-Manager_R027613": "2026-12-07",
     "/job/AUS-Sydney--Pitt-St/Commercial-Account-Executive--Australia--NSW--Remote-_R027387-1": "2026-12-03",
@@ -1216,10 +1228,12 @@
    "started": "2026-12-03"
   },
   "https://browserstack.wd3.myworkdayjobs.com/External": {
-   "fails": 4
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 5
   },
   "https://cadence.wd1.myworkdayjobs.com/External_Careers": {
-   "fails": 6,
+   "error": "RuntimeError: Workday asked us to slow down (429)",
+   "fails": 7,
    "seen": {
     "/job/AUSTIN/DFT-Design-Engineer_R55131": "2026-12-09",
     "/job/AUSTIN/Lead-Design-Engineer_R57322-1": "2026-12-09",
@@ -4138,7 +4152,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -4461,6 +4476,7 @@
     "446722610979": "2026-12-11",
     "446722612246": "2026-12-11",
     "446722620300": "2026-12-11",
+    "446722622400": "2026-12-11",
     "446722624941": "2026-12-11",
     "446722624948": "2026-12-11"
    },
@@ -4920,6 +4936,7 @@
     "153723": "2026-12-08",
     "153755": "2026-12-04",
     "153854": "2026-12-08",
+    "153920": "2026-12-11",
     "153987": "2026-12-04",
     "154019": "2026-12-08",
     "154121": "2026-12-11",
@@ -4986,6 +5003,7 @@
     "156164": "2026-12-08",
     "156197": "2026-12-11",
     "156230": "2026-12-08",
+    "156234": "2026-12-11",
     "156428": "2026-12-11",
     "156429": "2026-12-11",
     "156494": "2026-12-08",
@@ -7752,7 +7770,8 @@
    "started": "2026-12-03"
   },
   "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers": {
-   "fails": 7,
+   "error": "RuntimeError: Workday asked us to slow down (429)",
+   "fails": 8,
    "seen": {
     "/job/Akashi-Hyogo/---Fixed-term-0301_R0000405603": "2026-12-03",
     "/job/Akashi-Hyogo/-Fixed-term-0301_R0000405439": "2026-12-03",
@@ -7919,7 +7938,8 @@
   },
   "https://ciena.wd5.myworkdayjobs.com/Careers": {
    "count": 80,
-   "fails": 2,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 3,
    "seen": {
     "/job/Atlanta/Senior-Software-Engineer_R030779": "2026-12-11",
     "/job/Baltimore/Executive-Technology---Service-Enablement-Associate_R031969": "2026-12-11",
@@ -8005,7 +8025,8 @@
    "started": "2026-12-11"
   },
   "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers": {
-   "fails": 3,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 4,
    "seen": {
     "/job/Armenia/Analog-Custom-Layout-Engineer_2033013-1": "2026-12-11",
     "/job/Armenia/Analog-Custom-Layout-Engineer_2033019": "2026-12-11",
@@ -8091,7 +8112,8 @@
    "started": "2026-12-11"
   },
   "https://citi.wd5.myworkdayjobs.com/2": {
-   "fails": 6,
+   "error": "RuntimeError: Workday asked us to slow down (429)",
+   "fails": 7,
    "seen": {
     "/job/1124-SHIVAJI-GARDENS-MOONLI/Apigee-API-Platform-Engineer_261010601": "2026-12-04",
     "/job/1124-SHIVAJI-GARDENS-MOONLI/Manual-Testing-Analyst_261009341": "2026-12-09",
@@ -8255,7 +8277,8 @@
   },
   "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers": {
    "count": 80,
-   "fails": 1,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 2,
    "seen": {
     "/job/CA---Virtual---E/Advertising-Account-Executive_R450201": "2026-12-11",
     "/job/CO---Denver-8000-E-Iliff-Ave/Supervisor--Enterprise-Service-Assurance---Managed-Services_R447250": "2026-12-11",
@@ -8344,10 +8367,12 @@
    "started": "2026-12-11"
   },
   "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers": {
-   "fails": 4
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 5
   },
   "https://ebay.wd5.myworkdayjobs.com/apply": {
-   "fails": 4
+   "error": "RuntimeError: Workday asked us to slow down (429)",
+   "fails": 5
   },
   "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs": {
    "count": 100,
@@ -8618,7 +8643,8 @@
    "started": "2026-12-03"
   },
   "https://equifax.wd5.myworkdayjobs.com/External": {
-   "fails": 3,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 4,
    "seen": {
     "/job/ARG---Buenos-Aires---Alem/Account-Manager---Specialist--Banca-_J00180476": "2026-12-11",
     "/job/ARG---Buenos-Aires---Alem/Analista-BI-de-Operaciones-y-Facturacin_J00180088-1": "2026-12-11",
@@ -8747,7 +8773,8 @@
   },
   "https://expedia.wd108.myworkdayjobs.com/search": {
    "count": 80,
-   "fails": 0,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 1,
    "seen": {
     "/job/Austin-Domain-11---HomeAway/Commercial-Sales---Account-Management-Graduate---2027---Austin_R-110390": "2026-12-11",
     "/job/Austin-Domain-11---HomeAway/Consumer-Insights-Manager_R-111164": "2026-12-11",
@@ -8919,10 +8946,12 @@
    "started": "2026-12-03"
   },
   "https://ffive.wd5.myworkdayjobs.com/f5jobs": {
-   "fails": 4
+   "error": "RuntimeError: Workday asked us to slow down (429)",
+   "fails": 5
   },
   "https://fil.wd3.myworkdayjobs.com/001": {
-   "fails": 3,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 4,
    "seen": {
     "/job/Cannon-Street-Office/Credit-Research-Analyst--IG-Corporates_J64354": "2026-12-11",
     "/job/Cannon-Street-Office/Head-of-ETF-Growth-Marketing-EMEA_J73385-1": "2026-12-11",
@@ -8987,7 +9016,8 @@
   },
   "https://fis.wd5.myworkdayjobs.com/SearchJobs": {
    "count": 80,
-   "fails": 2,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 3,
    "seen": {
     "/job/AUS-MLBN-Virtual/Cybersecurity-Analyst-Lead---HSM---Cryptographic-Key-Management_JR0310397": "2026-12-03",
     "/job/AUS-MLBN-Virtual/Forward-Deployed-Engineer_JR0309019-1": "2026-12-03",
@@ -9172,10 +9202,12 @@
    "started": "2026-12-03"
   },
   "https://fmr.wd1.myworkdayjobs.com/FidelityCareers": {
-   "fails": 4
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 5
   },
   "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite": {
-   "fails": 3,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 4,
    "seen": {
     "/job/Bangkok/Applications-Specialist---Molecular-Imaging_R4050786-1": "2026-12-11",
     "/job/BeiJing/Senior-Sales-Specialist--NKA_R4047977-1": "2026-12-11",
@@ -9522,7 +9554,8 @@
   },
   "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite": {
    "count": 80,
-   "fails": 2,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 3,
    "seen": {
     "/job/All-Cities-Alabama-United-States-of-America/Account-Executive_3168152-1": "2026-12-11",
     "/job/All-Cities-California-United-States-of-America/Account-Executive--AE----Enterprise_3171658-1": "2026-12-11",
@@ -9608,11 +9641,13 @@
    "started": "2026-12-11"
   },
   "https://hpe.wd5.myworkdayjobs.com/Jobsathpe": {
-   "fails": 4
+   "error": "RuntimeError: Workday asked us to slow down (429)",
+   "fails": 5
   },
   "https://intel.wd1.myworkdayjobs.com/External": {
    "count": 80,
-   "fails": 2,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 3,
    "seen": {
     "/job/Canada-Toronto/GPU-Validation-Engineer_JR0287979-1": "2026-12-08",
     "/job/Canada-Toronto/GPU-Validation-Engineer_JR0287993": "2026-12-03",
@@ -10207,7 +10242,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/airbnb": {
-   "count": 178,
+   "count": 179,
    "fails": 0,
    "seen": {
     "6757302": "2026-12-11",
@@ -10236,6 +10271,7 @@
     "7968034": "2026-12-11",
     "7975743": "2026-12-11",
     "7978040": "2026-12-09",
+    "7998356": "2026-12-11",
     "8024057": "2026-12-11",
     "8024316": "2026-12-11",
     "8053756": "2026-12-11",
@@ -18635,7 +18671,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/twilio": {
-   "count": 108,
+   "count": 109,
    "fails": 0,
    "seen": {
     "6372770": "2026-12-11",
@@ -18782,6 +18818,7 @@
     "8460569": "2026-12-11",
     "8464885": "2026-12-11",
     "8469228": "2026-12-11",
+    "8469230": "2026-12-11",
     "8469295": "2026-12-10",
     "8469581": "2026-12-11",
     "8470849": "2026-12-11"
@@ -21105,6 +21142,7 @@
     "30523": "2026-12-11",
     "30534": "2026-12-11",
     "30538": "2026-12-11",
+    "30583": "2026-12-11",
     "30603": "2026-12-11",
     "30645": "2026-12-11",
     "30653": "2026-12-11",
@@ -24809,7 +24847,8 @@
    "started": "2026-12-03"
   },
   "https://kla.wd1.myworkdayjobs.com/Search": {
-   "fails": 4
+   "error": "RuntimeError: Workday asked us to slow down (429)",
+   "fails": 5
   },
   "https://lenskartcareers.recruitee.com": {
    "count": 87,
@@ -24906,17 +24945,21 @@
    "started": "2026-12-11"
   },
   "https://lseg.wd3.myworkdayjobs.com/Careers": {
-   "fails": 4
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 5
   },
   "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers": {
-   "fails": 4
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 5
   },
   "https://marvell.wd1.myworkdayjobs.com/MarvellCareers": {
-   "fails": 4
+   "error": "RuntimeError: Workday asked us to slow down (429)",
+   "fails": 5
   },
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": {
    "count": 80,
-   "fails": 1,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 2,
    "seen": {
     "/job/1-Toronto-Street/Director--Specialist-Sales--Canada_R-294384": "2026-12-11",
     "/job/Amsterdam-Netherlands/Director--Services-Business-Development_R-296368": "2026-12-11",
@@ -25087,7 +25130,8 @@
    "started": "2026-12-07"
   },
   "https://micron.wd1.myworkdayjobs.com/External": {
-   "fails": 7,
+   "error": "RuntimeError: Workday asked us to slow down (429)",
+   "fails": 8,
    "seen": {
     "/job/Bengaluru-India/MTS-HBM-DESIGN-ARCHITECTURE_JR117820": "2026-12-03",
     "/job/Bengaluru-India/Security-Engineer--System-Architecture_JR118337": "2026-12-08",
@@ -25387,7 +25431,8 @@
    "started": "2026-12-11"
   },
   "https://ms.wd5.myworkdayjobs.com/External": {
-   "fails": 6,
+   "error": "RuntimeError: Workday asked us to slow down (429)",
+   "fails": 7,
    "seen": {
     "/job/1-New-York-Plaza/VP--Department-Manager--Client-Onboarding_PT-JR046231-2": "2026-12-09",
     "/job/750-Seventh-Ave--NY/Engineering-Lead---Equities-Derivatives-Technology---Executive-Director_PT-JR037125": "2026-12-09",
@@ -25541,7 +25586,8 @@
    "started": "2026-12-03"
   },
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": {
-   "fails": 3,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 4,
    "seen": {
     "/job/Australia-Remote/Senior-Solutions-Architect--Infiniband-and-Networking-Ethernet---NVIS_JR2030837": "2026-12-11",
     "/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214": "2026-12-03",
@@ -25869,7 +25915,8 @@
    "started": "2026-12-03"
   },
   "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers": {
-   "fails": 3,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 4,
    "seen": {
     "/job/Austin-United-States-of-America/Manager--MSIAM-SOC-Engineering_JR-020844": "2026-12-11",
     "/job/Berlin-Germany/Domain-Consultant-2_JR-022595-1": "2026-12-11",
@@ -26103,10 +26150,12 @@
    "started": "2026-12-03"
   },
   "https://paypal.wd1.myworkdayjobs.com/jobs": {
-   "fails": 4
+   "error": "RuntimeError: Workday asked us to slow down (429)",
+   "fails": 5
   },
   "https://philips.wd3.myworkdayjobs.com/jobs-and-careers": {
-   "fails": 18,
+   "error": "RuntimeError: Workday asked us to slow down (429)",
+   "fails": 19,
    "seen": {
     "/job/Amsterdam/HRBP-Integrated-Supply-Chain-Personal-Health_595262-2": "2026-12-04",
     "/job/Amsterdam/Internship--Sales---TikTok-Shop-Western-Europe_596049": "2026-12-04",
@@ -26193,7 +26242,8 @@
   },
   "https://postman.wd108.myworkdayjobs.com/careers": {
    "count": 51,
-   "fails": 0,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 1,
    "seen": {
     "/job/Austin-TX-US/Account-Executive_JR1000091": "2026-12-11",
     "/job/Austin-TX-US/Senior-Fullstack-Engineer---Codegen_JR1000011": "2026-12-11",
@@ -26258,7 +26308,8 @@
    "started": "2026-12-03"
   },
   "https://redhat.wd5.myworkdayjobs.com/Jobs": {
-   "fails": 3,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 4,
    "seen": {
     "/job/Bogota/Cloud-Services-Intern_R-059094": "2026-12-11",
     "/job/Bogota/Tech-Sales-Intern_R-059095-1": "2026-12-11",
@@ -26344,7 +26395,8 @@
    "started": "2026-12-11"
   },
   "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation": {
-   "fails": 6,
+   "error": "RuntimeError: Workday asked us to slow down (429)",
+   "fails": 7,
    "seen": {
     "/job/Abu-Dhabi-United-Arab-Emirates/Manager-Consultant_R26-5661": "2026-12-09",
     "/job/Artegna-Italy/HR-Generalist_R26-6907-1": "2026-12-09",
@@ -26469,7 +26521,8 @@
   },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site": {
    "count": 80,
-   "fails": 0,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 1,
    "seen": {
     "/job/Argentina---Buenos-Aires/Senior-Software-Engineering---Industry---Emerging-Solutions_JR368821": "2026-12-07",
     "/job/Argentina---Buenos-Aires/Software-Engineering---Industry---Emerging-Solutions_JR369844": "2026-12-07",
@@ -26901,7 +26954,8 @@
   },
   "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers": {
    "count": 80,
-   "fails": 1,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 2,
    "seen": {
     "/job/Ahmedabad-Gujarat/Apprentice--Insurance-Client-Services_332883-1": "2026-12-11",
     "/job/Ahmedabad-Gujarat/Associate--Insurance-Client-Services_333149-1": "2026-12-11",
@@ -26988,7 +27042,8 @@
   },
   "https://sprinklr.wd1.myworkdayjobs.com/careers": {
    "count": 61,
-   "fails": 1,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 2,
    "seen": {
     "/job/Australia---Sydney/Lead-Customer-Success-Manager_113646-JOB-1": "2026-12-11",
     "/job/Germany---Hamburg/Director--Solutions-Consultants_113397-JOB": "2026-12-11",
@@ -27056,7 +27111,8 @@
   },
   "https://statestreet.wd1.myworkdayjobs.com/Global": {
    "count": 80,
-   "fails": 2,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 3,
    "seen": {
     "/job/Atlanta-Georgia/Real-Assets--Treasury-Officer_R-800160-4": "2026-12-11",
     "/job/Austin-Texas/Business-Anlayst--Assistant-Vice-President_R-799110": "2026-12-11",
@@ -27203,7 +27259,8 @@
    "started": "2026-12-11"
   },
   "https://target.wd5.myworkdayjobs.com/targetcareers": {
-   "fails": 3,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 4,
    "seen": {
     "/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Lead-UX-Designer---Inspire---Motivate_R0000477622-1": "2026-12-11",
     "/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Senior-UX-Designer---Guest_R0000481677": "2026-12-11",
@@ -27289,11 +27346,13 @@
    "started": "2026-12-11"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site": {
-   "fails": 4
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 5
   },
   "https://transunion.wd5.myworkdayjobs.com/TransUnion": {
    "count": 80,
-   "fails": 2,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 3,
    "seen": {
     "/job/Boca-Raton-Florida/Business-Development-Representative---College-Recruitment_19043263": "2026-12-11",
     "/job/Bogota/Analyst--Talent-Acquisition_19043744": "2026-12-11",
@@ -27380,7 +27439,8 @@
   },
   "https://uniphore.wd503.myworkdayjobs.com/Uniphore": {
    "count": 40,
-   "fails": 1,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 2,
    "seen": {
     "/job/India---Bangalore/Director--Security-Engineering--Application---Cloud-Security-_JR101213": "2026-12-11",
     "/job/India---Bangalore/Principal-Security-Engineer-V--Incident-Response---Operations_JR100694": "2026-12-11",
@@ -27427,7 +27487,8 @@
   },
   "https://visa.wd5.myworkdayjobs.com/Visa": {
    "count": 80,
-   "fails": 1,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 2,
    "seen": {
     "/job/AE---Dubai-United-Arab-Emirates/Associate_REF091304W-1": "2026-12-11",
     "/job/AE---Dubai-United-Arab-Emirates/Business-Analyst_REF091310W": "2026-12-11",
@@ -27514,7 +27575,8 @@
   },
   "https://walmart.wd504.myworkdayjobs.com/WalmartExternal": {
    "count": 80,
-   "fails": 1,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 2,
    "seen": {
     "/job/Avon-CO/XMLNAME--USA--Digital-Coach_R-2729762": "2026-12-11",
     "/job/Brooks-AB/XMLNAME--CAN--Staff-Pharmacist_R-2693651": "2026-12-11",
@@ -27600,7 +27662,8 @@
    "started": "2026-12-11"
   },
   "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs": {
-   "fails": 3,
+   "error": "RuntimeError: Workday asked us to slow down (429), no time left this run",
+   "fails": 4,
    "seen": {
     "/job/ALEXANDRIA-MN/Teller-Alexandria_R-583685": "2026-12-09",
     "/job/ALEXANDRIA-VA/Associate-Roving-Personal-Banker-Kings-Crossing_R-592115": "2026-12-11",
@@ -27924,7 +27987,8 @@
    "started": "2026-12-03"
   },
   "https://workday.wd5.myworkdayjobs.com/Workday": {
-   "fails": 4
+   "error": "RuntimeError: Workday asked us to slow down (429)",
+   "fails": 5
   },
   "https://www.amazon.jobs/en/": {
    "count": 200,
@@ -30900,5 +30964,9 @@
    "remote"
   ]
  },
- "tg_offset": 127012685
+ "tg_offset": 127012685,
+ "workday": {
+  "rate_limited": 4,
+  "requests": 4
+ }
 }
