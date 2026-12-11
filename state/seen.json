@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556753209": "2026-12-07",
     "1970393556753211": "2026-12-06",
@@ -4191,14 +4191,15 @@
     "353592": "2026-12-11",
     "353593": "2026-12-11",
     "353626": "2026-12-11",
-    "353651": "2026-12-11"
+    "353651": "2026-12-11",
+    "353653": "2026-12-11"
    },
    "started": "2026-12-03"
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -4731,6 +4732,7 @@
     "142027": "2026-12-10",
     "142032": "2026-12-04",
     "142143": "2026-12-11",
+    "142233": "2026-12-11",
     "142247": "2026-12-08",
     "142285": "2026-12-08",
     "142293": "2026-12-08",
@@ -6879,7 +6881,8 @@
     "744000166641980": "2026-12-11",
     "744000166643353": "2026-12-11",
     "744000166644384": "2026-12-11",
-    "744000166647661": "2026-12-11"
+    "744000166647661": "2026-12-11",
+    "744000166649605": "2026-12-11"
    },
    "started": "2026-12-03"
   },
@@ -9056,7 +9059,7 @@
     "790319425306": "2026-12-08",
     "790319427586": "2026-12-07",
     "790319444236": "2026-12-11",
-    "790319445079": "2026-12-10",
+    "790319445079": "2026-12-11",
     "790319460010": "2026-12-11",
     "790319462718": "2026-12-11",
     "790319479285": "2026-12-11",
@@ -21511,6 +21514,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Employee-Services-Advisor-Associate-Capi-C1107CBE/1455248500/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Employee-Services-Advisor-Associate-Capi-C1107CBE/1455263100/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Exchange-Management-Analyst-Capi-C1001ADA/1427415000/": "2026-12-06",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Financial-Close-Analyst-Capi-C1001ADA/1457871500/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Integrated-Talent-Insights-Sr_-Advisor-1-Capi-C1107CBE/1455269700/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Materials-Supply-Coordinator-Capi-C1107CBE/1449832100/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Product-Control-Analyst-Capi-C1001ADA/1427490500/": "2026-12-03",
