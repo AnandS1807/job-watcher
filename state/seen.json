@@ -503,9 +503,10 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
+    "1970393556639567": "2026-12-11",
     "1970393556753209": "2026-12-07",
     "1970393556753211": "2026-12-06",
     "1970393556860172": "2026-12-07",
@@ -1557,6 +1558,7 @@
     "110580": "2026-12-11",
     "110812": "2026-12-10",
     "111216": "2026-12-11",
+    "111280": "2026-12-11",
     "111282": "2026-12-11",
     "111306": "2026-12-11",
     "111539": "2026-12-11",
@@ -2846,6 +2848,7 @@
     "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-FS-ASU-TR-Technology-Risk-Gurgaon-HR-122003/1454522333/": "2026-12-05",
     "https://careers.ey.com/ey/job/Gurugram-Consultant-TAX-National-TAX-ITTS-Advisory-Gurgaon-HR-122003/1456477033/": "2026-12-10",
     "https://careers.ey.com/ey/job/Gurugram-Manager-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Gurgaon-HR-122003/1464069333/": "2026-12-08",
+    "https://careers.ey.com/ey/job/Gurugram-Project-Analyst-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Gurgaon-HR-122003/1456670633/": "2026-12-11",
     "https://careers.ey.com/ey/job/Gurugram-Senior-Project-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Gurgaon-HR-122003/1435352633/": "2026-12-05",
     "https://careers.ey.com/ey/job/Gurugram-Senior-Project-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Gurgaon-HR-122003/1456192933/": "2026-12-09",
     "https://careers.ey.com/ey/job/Halifax-Tax-Manager-Global-Compliance-and-Reporting-Halifax-Nova-B3J-0C3/1456186133/": "2026-12-09",
@@ -3613,6 +3616,7 @@
     "163703": "2026-12-11",
     "163718": "2026-12-10",
     "163726": "2026-12-09",
+    "163730": "2026-12-11",
     "163750": "2026-12-11",
     "163756": "2026-12-11",
     "163757": "2026-12-10",
@@ -4899,6 +4903,7 @@
     "145816": "2026-12-07",
     "145841": "2026-12-08",
     "145852": "2026-12-07",
+    "145868": "2026-12-11",
     "146000": "2026-12-07",
     "146003": "2026-12-09",
     "146429": "2026-12-11",
@@ -10293,7 +10298,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 312,
+   "count": 313,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-11",
@@ -10613,7 +10618,8 @@
     "8472769": "2026-12-11",
     "8472770": "2026-12-11",
     "8475875": "2026-12-11",
-    "8475884": "2026-12-11"
+    "8475884": "2026-12-11",
+    "8477074": "2026-12-11"
    },
    "started": "2026-12-11"
   },
@@ -11659,7 +11665,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/block": {
-   "count": 183,
+   "count": 182,
    "fails": 0,
    "seen": {
     "4901418008": "2026-12-11",
@@ -16286,7 +16292,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
-   "count": 447,
+   "count": 448,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-11",
@@ -16739,7 +16745,8 @@
     "8469970": "2026-12-11",
     "8472198": "2026-12-11",
     "8472199": "2026-12-11",
-    "8473189": "2026-12-11"
+    "8473189": "2026-12-11",
+    "8473572": "2026-12-11"
    },
    "started": "2026-12-11"
   },
@@ -25500,6 +25507,7 @@
     "210814620": "2026-12-08",
     "210814634": "2026-12-07",
     "210814656": "2026-12-08",
+    "210814679": "2026-12-11",
     "210814699": "2026-12-08",
     "210814704": "2026-12-07",
     "210814706": "2026-12-08",
@@ -29755,6 +29763,7 @@
     "10626984": "2026-12-11",
     "10627002": "2026-12-11",
     "10627018": "2026-12-11",
+    "10627026": "2026-12-11",
     "10627027": "2026-12-11",
     "10627038": "2026-12-11",
     "10627057": "2026-12-11",
@@ -29766,6 +29775,7 @@
     "10627156": "2026-12-11",
     "10627157": "2026-12-11",
     "10627161": "2026-12-11",
+    "10627167": "2026-12-11",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-11",
     "SF260126882": "2026-12-11"
