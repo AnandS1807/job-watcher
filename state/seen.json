@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-11",
     "1970393556753209": "2026-12-07",
@@ -552,6 +552,7 @@
     "1970393556992116": "2026-12-11",
     "1970393556992208": "2026-12-09",
     "1970393556995459": "2026-12-09",
+    "1970393556995522": "2026-12-11",
     "1970393556998407": "2026-12-08",
     "1970393556998522": "2026-12-04",
     "1970393556998598": "2026-12-09",
@@ -964,6 +965,7 @@
     "1970393557114586": "2026-12-07",
     "1970393557114589": "2026-12-04",
     "1970393557114605": "2026-12-04",
+    "1970393557114607": "2026-12-11",
     "1970393557114610": "2026-12-08",
     "1970393557114622": "2026-12-06",
     "1970393557114631": "2026-12-06",
@@ -1034,6 +1036,8 @@
     "1970393557130915": "2026-12-08",
     "1970393557130930": "2026-12-09",
     "1970393557130934": "2026-12-11",
+    "1970393557130949": "2026-12-11",
+    "1970393557130960": "2026-12-11",
     "1970393557130961": "2026-12-08",
     "1970393557130965": "2026-12-11",
     "1970393557130971": "2026-12-08",
@@ -1088,7 +1092,8 @@
     "1970393557135086": "2026-12-11",
     "1970393557135087": "2026-12-11",
     "1970393557135093": "2026-12-11",
-    "1970393557135709": "2026-12-11"
+    "1970393557135709": "2026-12-11",
+    "1970393557136382": "2026-12-11"
    },
    "started": "2026-12-03"
   },
@@ -4313,8 +4318,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -17459,7 +17464,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/reddit": {
-   "count": 181,
+   "count": 180,
    "fails": 0,
    "seen": {
     "6469397": "2026-12-11",
@@ -21991,7 +21996,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.jobvite.com/nutanix/jobs": {
-   "count": 128,
+   "count": 129,
    "fails": 0,
    "seen": {
     "https://jobs.jobvite.com/nutanix/job/o0h7AfwI": "2026-12-11",
@@ -22071,6 +22076,7 @@
     "https://jobs.jobvite.com/nutanix/job/oUQKAfwO": "2026-12-11",
     "https://jobs.jobvite.com/nutanix/job/oUgFAfw9": "2026-12-11",
     "https://jobs.jobvite.com/nutanix/job/oUw7AfwR": "2026-12-11",
+    "https://jobs.jobvite.com/nutanix/job/oW3bBfwv": "2026-12-11",
     "https://jobs.jobvite.com/nutanix/job/oXaFAfw6": "2026-12-11",
     "https://jobs.jobvite.com/nutanix/job/oXr5AfwN": "2026-12-11",
     "https://jobs.jobvite.com/nutanix/job/oY3dBfwz": "2026-12-11",
@@ -22717,7 +22723,8 @@
   },
   "https://jobs.lever.co/paytm": {
    "count": 190,
-   "fails": 0,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "0110fe33-f00f-409b-bf8d-bd6486419077": "2026-12-11",
     "0196d8f3-c3dd-40a0-b2d2-ef364c727733": "2026-12-11",
@@ -29898,6 +29905,10 @@
     "10627228": "2026-12-11",
     "10627232": "2026-12-11",
     "10627240": "2026-12-11",
+    "10627249": "2026-12-11",
+    "10627252": "2026-12-11",
+    "10627253": "2026-12-11",
+    "10627255": "2026-12-11",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-11",
     "SF260126882": "2026-12-11"
