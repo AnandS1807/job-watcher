@@ -21,7 +21,7 @@ from dataclasses import dataclass
 from datetime import date, timedelta
 from html import escape
 from pathlib import Path
-from urllib.parse import unquote, urljoin, urlparse
+from urllib.parse import quote, unquote, urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
@@ -57,6 +57,7 @@ class Company:
     keywords: list[str]
     locations: list[str]
     exclude: list[str]
+    linkedin: str = ""  # optional: the company's LinkedIn page, for exact "works there now" links
 
 
 @dataclass
@@ -95,6 +96,7 @@ def read_companies(path: Path = EXCEL) -> list[Company]:
     c_kw = col("keyword", "title", "role")
     c_loc = col("location", "city", "country")
     c_ex = col("exclude", "skip", "ignore")
+    c_li = col("linkedin")
     if c_name is None or c_url is None:
         sys.exit(f"{path.name}: the first row needs a 'Company' column and a 'Career URL' column.")
 
@@ -116,6 +118,7 @@ def read_companies(path: Path = EXCEL) -> list[Company]:
                 keywords=_split(cell(row, c_kw)),
                 locations=_split(cell(row, c_loc)),
                 exclude=_split(cell(row, c_ex)),
+                linkedin=str(cell(row, c_li) or "").strip(),
             )
         )
     return out
@@ -171,7 +174,9 @@ def detect_ats(text: str) -> tuple[str, tuple[str, ...]] | None:
     for kind, rx in _ATS:
         for m in rx.finditer(text):
             groups = tuple(g or "" for g in m.groups())
-            if groups[-1].lower() in _NOT_A_SLUG:
+            slug = groups[-1].lower()
+            # Workday sites really are named "jobs" or "careers" (paypal.wd1.myworkdayjobs.com/jobs).
+            if slug in _NOT_A_SLUG and not (kind == "workday" and slug in ("jobs", "careers")):
                 continue
             return kind, groups
     return None
@@ -679,6 +684,24 @@ def job_line(j: Job, keyword: str | None = None) -> str:
     return f'• <a href="{escape(j.url, quote=True)}">{escape(" ".join(j.title.split()))}</a>{where}{tail}'
 
 
+def people_line(c: Company, keywords: list[str]) -> str:
+    """Links to LinkedIn's own people search: recruiters there, and people in the matched roles.
+    Links only, on purpose: LinkedIn forbids scraping, and this repo may be public, so no names are collected."""
+    m = re.search(r"linkedin\.com/company/([^/?#\s]+)", c.linkedin, re.I)
+    # "ENTRATA INDIA PVT. LTD" -> "ENTRATA", "LSEG (Graduate)" -> "LSEG"
+    name = re.sub(r"\(.*?\)|\b(?:pvt|ltd|limited|india)\b\.?", " ", c.name, flags=re.I)
+    name = " ".join(name.split()) or c.name
+
+    def link(role: str) -> str:
+        if m:  # the company's own People tab: current employees only
+            url = f"https://www.linkedin.com/company/{m.group(1)}/people/?keywords={quote(role)}"
+        else:
+            url = "https://www.linkedin.com/search/results/people/?keywords=" + quote(f'"{name}" {role}')
+        return f'<a href="{escape(url, quote=True)}">{escape(role)}</a>'
+
+    return "👥 People there: " + " · ".join(link(r) for r in dict.fromkeys(["recruiter", *keywords]))
+
+
 # --------------------------------------------------------------------------- telegram commands
 
 HELP = """<b>Job watcher commands</b>
@@ -870,6 +893,7 @@ def run(check: bool, dry_run: bool) -> int:
             lines += [job_line(j, k) for j, k in hits[:MAX_JOBS_PER_ALERT]]
             if len(hits) > MAX_JOBS_PER_ALERT:
                 lines.append(f'…and {len(hits) - MAX_JOBS_PER_ALERT} more: <a href="{escape(c.url, quote=True)}">careers page</a>')
+            lines.append("\n" + people_line(c, [k for _, k in hits]))
             tg_send("\n".join(lines), dry_run)
 
     for term in dict.fromkeys(search_now):

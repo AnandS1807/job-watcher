@@ -32,6 +32,11 @@ You don't set job titles in the Excel. Message your bot instead, and change them
 | `/list` | show current settings · `/help` shows this list |
 
 Every alert shows the job title (as a link), location, job ID, and which of your titles it matched.
+Each alert ends with a **👥 People there** line: LinkedIn searches for recruiters at that company and for
+people in the role that matched (you need to be logged in to LinkedIn). By default it searches by company
+name, so it can include former employees. For current employees only, paste the company's LinkedIn page
+(e.g. `https://www.linkedin.com/company/stripe`) in the Excel's **LinkedIn** column.
+
 Commands are read at the next check, so replies take up to ~10 minutes (GitHub runs can be late).
 With no titles set, no alerts are sent.
 
@@ -42,7 +47,7 @@ are always caught; old ones deep in a big company's archive may not show up in a
 ## 1. Company list: `companies.xlsx`
 
 Columns: **Company** and **Career URL** are what matter; rows without a URL are skipped (the
-Status column says why). **Keywords / Locations / Exclude** cells are optional: fill them only to
+Status column says why). **Keywords / Locations / Exclude / LinkedIn** cells are optional: fill them only to
 give one company different rules from your Telegram settings.
 
 Test it on your computer:
