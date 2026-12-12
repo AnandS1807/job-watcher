@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-12",
     "1970393556753209": "2026-12-07",
@@ -4475,8 +4475,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -21509,7 +21509,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/snowflake": {
-   "count": 410,
+   "count": 411,
    "fails": 0,
    "seen": {
     "02e9f023-ffc7-408e-b602-eb852a5a8e2e": "2026-12-12",
@@ -21805,6 +21805,7 @@
     "b31da4db-b3a4-4c95-96f3-f82523f9073a": "2026-12-12",
     "b33aa9ae-b4a1-4539-b47b-60517ff9f3d0": "2026-12-12",
     "b3418869-2cbf-4bb0-9286-e25852dc1506": "2026-12-12",
+    "b3d23599-8cd2-48b4-8607-ada1648010fb": "2026-12-12",
     "b3fab313-f31f-44b6-8c32-222084f93259": "2026-12-12",
     "b470bf43-46b4-4a31-a164-7181e7372d29": "2026-12-12",
     "b4ea4160-e57e-4604-9329-5398b94de202": "2026-12-12",
@@ -23689,7 +23690,8 @@
     "744000166751459": "2026-12-12",
     "744000166752359": "2026-12-12",
     "744000166752999": "2026-12-12",
-    "744000166781069": "2026-12-12"
+    "744000166781069": "2026-12-12",
+    "744000166782079": "2026-12-12"
    },
    "started": "2026-12-03"
   },
@@ -30209,6 +30211,7 @@
     "10627441": "2026-12-12",
     "10627449": "2026-12-12",
     "10627470": "2026-12-12",
+    "10627478": "2026-12-12",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-12",
     "SF260126882": "2026-12-12"
