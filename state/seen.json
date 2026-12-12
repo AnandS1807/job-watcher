@@ -1129,7 +1129,8 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 74,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
+   "fails": 1,
    "seen": {
     "040BAFB8BE": "2026-12-12",
     "05306D3DE2": "2026-12-12",
@@ -5093,6 +5094,7 @@
     "144398": "2026-12-08",
     "144402": "2026-12-08",
     "144411": "2026-12-09",
+    "144845": "2026-12-12",
     "145106": "2026-12-03",
     "145113": "2026-12-09",
     "145114": "2026-12-07",
