@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-12",
     "1970393556753209": "2026-12-07",
@@ -709,6 +709,7 @@
     "1970393557070630": "2026-12-03",
     "1970393557070666": "2026-12-04",
     "1970393557070719": "2026-12-11",
+    "1970393557070737": "2026-12-12",
     "1970393557070765": "2026-12-04",
     "1970393557071317": "2026-12-06",
     "1970393557071340": "2026-12-08",
@@ -1426,8 +1427,8 @@
   },
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
-   "fails": 0,
-   "feed": "jibe:[\"https://careers.amd.com\", \"https://careers.amd.com/careers-home/jobs\"]",
+   "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://careers.amd.com/api/jobs?page=1&sortBy=posted_date&descending=true&internal=false",
+   "fails": 1,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
