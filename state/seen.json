@@ -3806,8 +3806,8 @@
   },
   "https://careers.oracle.com/en/sites/jobsearch": {
    "count": 100,
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://eeho.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=",
-   "fails": 1,
+   "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://test.fa.us6.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=req",
+   "fails": 2,
    "seen": {
     "304428": "2026-12-11",
     "310291": "2026-12-06",
@@ -4477,8 +4477,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -25909,8 +25909,8 @@
     "210814978": "2026-12-08",
     "210815005": "2026-12-10",
     "210815014": "2026-12-12",
-    "210815026": "2026-12-11",
-    "210815031": "2026-12-11",
+    "210815026": "2026-12-12",
+    "210815031": "2026-12-12",
     "210815053": "2026-12-10",
     "210815063": "2026-12-10",
     "210815091": "2026-12-10",
