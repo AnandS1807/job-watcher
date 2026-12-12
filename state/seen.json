@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-12",
     "1970393556753209": "2026-12-07",
@@ -1129,8 +1129,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 74,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-12",
     "05306D3DE2": "2026-12-12",
@@ -4600,7 +4599,7 @@
     "446721761067": "2026-12-06",
     "446721803210": "2026-12-08",
     "446721807877": "2026-12-10",
-    "446721829892": "2026-12-11",
+    "446721829892": "2026-12-12",
     "446721834810": "2026-12-08",
     "446721871291": "2026-12-08",
     "446721879374": "2026-12-08",
