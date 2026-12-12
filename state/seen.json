@@ -1427,8 +1427,8 @@
   },
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
-   "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://careers.amd.com/api/jobs?page=1&sortBy=posted_date&descending=true&internal=false",
-   "fails": 1,
+   "fails": 0,
+   "feed": "jibe:[\"https://careers.amd.com\", \"https://careers.amd.com/careers-home/jobs\"]",
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
