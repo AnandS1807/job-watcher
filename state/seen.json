@@ -4363,8 +4363,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -7146,7 +7146,9 @@
     "744000166712189": "2026-12-12",
     "744000166732199": "2026-12-12",
     "744000166739074": "2026-12-12",
-    "744000166746430": "2026-12-12"
+    "744000166746430": "2026-12-12",
+    "744000166757069": "2026-12-12",
+    "744000166757109": "2026-12-12"
    },
    "started": "2026-12-03"
   },
@@ -24880,7 +24882,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 7,
+   "fails": 8,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -30071,6 +30073,7 @@
     "10627430": "2026-12-12",
     "10627432": "2026-12-12",
     "10627436": "2026-12-12",
+    "10627441": "2026-12-12",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-12",
     "SF260126882": "2026-12-12"
