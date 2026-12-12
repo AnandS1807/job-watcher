@@ -1126,7 +1126,8 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 74,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
+   "fails": 1,
    "seen": {
     "040BAFB8BE": "2026-12-12",
     "05306D3DE2": "2026-12-12",
@@ -3738,6 +3739,7 @@
     "163879": "2026-12-10",
     "163881": "2026-12-11",
     "163887": "2026-12-12",
+    "163905": "2026-12-12",
     "163920": "2026-12-12",
     "163922": "2026-12-12",
     "163943": "2026-12-12",
@@ -4409,8 +4411,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -20001,7 +20003,7 @@
     "114438145": "2026-12-12",
     "114438158": "2026-12-12",
     "114438164": "2026-12-12",
-    "114438165": "2026-12-11",
+    "114438165": "2026-12-12",
     "114438204": "2026-12-12",
     "114438205": "2026-12-12",
     "114438207": "2026-12-12",
@@ -20010,7 +20012,7 @@
     "114438211": "2026-12-12",
     "114438212": "2026-12-12",
     "114438216": "2026-12-12",
-    "114438218": "2026-12-11",
+    "114438218": "2026-12-12",
     "114438219": "2026-12-10",
     "114438225": "2026-12-12",
     "114438238": "2026-12-12",
@@ -23081,7 +23083,8 @@
   },
   "https://jobs.sap.com/en/jobs/": {
    "count": 48,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jobs.sap.com/en/jobs/?page=1",
+   "fails": 1,
    "seen": {
     "744000164869179": "2026-12-03",
     "744000164870739": "2026-12-03",
@@ -24932,7 +24935,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 12,
+   "fails": 13,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
