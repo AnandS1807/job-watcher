@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-12",
     "1970393556753209": "2026-12-07",
@@ -4477,8 +4477,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
