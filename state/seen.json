@@ -4776,7 +4776,8 @@
     "446722648303": "2026-12-12",
     "446722650247": "2026-12-12",
     "446722650730": "2026-12-12",
-    "446722651079": "2026-12-12"
+    "446722651079": "2026-12-12",
+    "446722651191": "2026-12-12"
    },
    "started": "2026-12-03"
   },
@@ -14372,7 +14373,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashusa": {
-   "count": 401,
+   "count": 400,
    "fails": 0,
    "seen": {
     "3547547": "2026-12-12",
@@ -24931,7 +24932,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 11,
+   "fails": 12,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
