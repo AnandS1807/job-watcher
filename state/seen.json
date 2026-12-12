@@ -4361,8 +4361,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -4453,7 +4453,7 @@
     "446721159325": "2026-12-03",
     "446721161154": "2026-12-07",
     "446721161408": "2026-12-10",
-    "446721161553": "2026-12-11",
+    "446721161553": "2026-12-12",
     "446721207131": "2026-12-11",
     "446721218104": "2026-12-09",
     "446721218728": "2026-12-06",
@@ -4498,8 +4498,8 @@
     "446721910006": "2026-12-09",
     "446721979863": "2026-12-09",
     "446721996709": "2026-12-06",
-    "446721996779": "2026-12-11",
-    "446721996787": "2026-12-11",
+    "446721996779": "2026-12-12",
+    "446721996787": "2026-12-12",
     "446722007066": "2026-12-08",
     "446722038614": "2026-12-07",
     "446722057312": "2026-12-07",
@@ -17343,7 +17343,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/pinterest": {
-   "count": 130,
+   "count": 131,
    "fails": 0,
    "seen": {
     "5691478": "2026-12-12",
@@ -17513,6 +17513,7 @@
     "8430338": "2026-12-12",
     "8442775": "2026-12-12",
     "8443043": "2026-12-12",
+    "8443069": "2026-12-12",
     "8450284": "2026-12-12",
     "8450299": "2026-12-12",
     "8456541": "2026-12-12",
@@ -22003,7 +22004,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Polymer-Account-Manager-Fede-50088/1448115100/": "2026-12-07",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Process-Safety-Engineer-Fede-50088/1381205200/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Production-Planning-Model-Derivation-Engineer-Associate-Fede-50088/1457061000/": "2026-12-09",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Production-Planning-Model-Derivation-Engineer-Fede-50088/1457061000/": "2026-12-11",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Production-Planning-Model-Derivation-Engineer-Fede-50088/1457061000/": "2026-12-12",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Production-Planning-Model-Validation-Engineer-%28Olefins-Aromatics%29-Fede-50088/1457067500/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Production-Planning-Model-Validation-Engineer-Associate-Fede-50088/1457067500/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Production-Planning-Model-Validation-Engineer-Fede-50088/1457059300/": "2026-12-11",
@@ -22031,7 +22032,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Offer-Management-Advisor-Associate-SH-200241/1457837300/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Research-Scientist-SH-200241/1438944800/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Sales-Representative-Associate-SH-200241/1457838100/": "2026-12-12",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Wage-Laboratory-Technician-SH-200241/1457160800/": "2026-12-11",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Wage-Laboratory-Technician-SH-200241/1457160800/": "2026-12-12",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2026-Inexperienced-Hire-HR-Professional-98633/1399280500/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2027-Campus-Hire-Trader-Development-Program-98633/1400140300/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2027-Internship-Combined-Manufacturing-Engineering-%281H2027%29-627596/1427845900/": "2026-12-08",
@@ -24758,6 +24759,7 @@
     "306010": "2026-12-12",
     "306015": "2026-12-11",
     "306045": "2026-12-12",
+    "306128": "2026-12-12",
     "306132": "2026-12-12",
     "306139": "2026-12-12",
     "306151": "2026-12-12",
@@ -24873,7 +24875,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionLis",
-   "fails": 3,
+   "fails": 4,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -30059,6 +30061,8 @@
     "10627401": "2026-12-12",
     "10627409": "2026-12-12",
     "10627412": "2026-12-12",
+    "10627423": "2026-12-12",
+    "10627426": "2026-12-12",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-12",
     "SF260126882": "2026-12-12"
@@ -30066,7 +30070,7 @@
    "started": "2026-12-03"
   },
   "https://www.atlassian.com/company/careers/all-jobs": {
-   "count": 214,
+   "count": 209,
    "fails": 0,
    "seen": {
     "https://www.atlassian.com/company/careers/details/24831": "2026-12-11",
@@ -30278,6 +30282,7 @@
     "https://www.atlassian.com/company/careers/details/31201": "2026-12-12",
     "https://www.atlassian.com/company/careers/details/31203": "2026-12-12",
     "https://www.atlassian.com/company/careers/details/31205": "2026-12-12",
+    "https://www.atlassian.com/company/careers/details/31233": "2026-12-12",
     "https://www.atlassian.com/company/careers/details/31266": "2026-12-12",
     "https://www.atlassian.com/company/careers/details/31398": "2026-12-12",
     "https://www.atlassian.com/company/careers/details/31926": "2026-12-12",
