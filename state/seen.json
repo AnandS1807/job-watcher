@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-12",
     "1970393556753209": "2026-12-07",
@@ -1127,8 +1127,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 74,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-12",
     "05306D3DE2": "2026-12-12",
@@ -4467,8 +4466,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -11126,7 +11125,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 716,
+   "count": 717,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-12",
@@ -11830,6 +11829,7 @@
     "5506389008": "2026-12-12",
     "5506393008": "2026-12-12",
     "5506813008": "2026-12-12",
+    "5506867008": "2026-12-12",
     "5506885008": "2026-12-12",
     "5506988008": "2026-12-12",
     "5506994008": "2026-12-12",
@@ -12692,7 +12692,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/coinbase": {
-   "count": 244,
+   "count": 243,
    "fails": 0,
    "seen": {
     "6784618": "2026-12-12",
@@ -20071,7 +20071,7 @@
     "114438212": "2026-12-12",
     "114438216": "2026-12-12",
     "114438218": "2026-12-12",
-    "114438219": "2026-12-10",
+    "114438219": "2026-12-12",
     "114438225": "2026-12-12",
     "114438238": "2026-12-12",
     "114438246": "2026-12-12",
@@ -24994,8 +24994,8 @@
   },
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
-   "error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true",
-   "fails": 22,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "fails": 23,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
