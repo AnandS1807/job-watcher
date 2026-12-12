@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-12",
     "1970393556753209": "2026-12-07",
@@ -3806,8 +3806,8 @@
   },
   "https://careers.oracle.com/en/sites/jobsearch": {
    "count": 100,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='test.fa.us6.oraclecloud.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 3,
+   "error": "shows 0 jobs now, it had 100 before. The site may have changed",
+   "fails": 4,
    "seen": {
     "304428": "2026-12-11",
     "310291": "2026-12-06",
