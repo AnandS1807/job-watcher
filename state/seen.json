@@ -24996,7 +24996,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 24,
+   "fails": 25,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
