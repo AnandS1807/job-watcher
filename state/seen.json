@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-12",
     "1970393556753209": "2026-12-07",
@@ -4361,8 +4361,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -5324,6 +5324,7 @@
     "156842": "2026-12-12",
     "156844": "2026-12-12",
     "156864": "2026-12-11",
+    "156890": "2026-12-12",
     "156892": "2026-12-09",
     "156900": "2026-12-08",
     "156902": "2026-12-08",
@@ -24874,8 +24875,8 @@
   },
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionLis",
-   "fails": 4,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "fails": 5,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -30063,6 +30064,9 @@
     "10627412": "2026-12-12",
     "10627423": "2026-12-12",
     "10627426": "2026-12-12",
+    "10627430": "2026-12-12",
+    "10627432": "2026-12-12",
+    "10627436": "2026-12-12",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-12",
     "SF260126882": "2026-12-12"
