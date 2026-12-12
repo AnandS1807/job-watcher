@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-12",
     "1970393556753209": "2026-12-07",
@@ -20339,7 +20339,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 905,
+   "count": 904,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-12",
@@ -23199,7 +23199,8 @@
   },
   "https://jobs.sap.com/en/jobs/": {
    "count": 48,
-   "fails": 0,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='jobs.sap.com', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "744000164869179": "2026-12-03",
     "744000164870739": "2026-12-03",
