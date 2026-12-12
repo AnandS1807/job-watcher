@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-12",
     "1970393556753209": "2026-12-07",
@@ -2727,8 +2727,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "fails": 0,
-   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
+   "fails": 1,
    "seen": {
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
     "https://careers.ey.com/ey/job/%E5%8F%B0%E5%8C%97%E5%B8%82-%E3%80%90%E6%A0%B8%E5%BF%83%E5%8A%9F%E8%83%BD%E6%9C%8D%E5%8B%99%E3%80%91%E8%B2%A1%E5%8B%99%E5%88%86%E6%9E%90%E5%B0%88%E5%93%A1-11012/1456266633/": "2026-12-10",
@@ -4464,8 +4464,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -4832,7 +4832,8 @@
     "446722650247": "2026-12-12",
     "446722650730": "2026-12-12",
     "446722651079": "2026-12-12",
-    "446722651191": "2026-12-12"
+    "446722651191": "2026-12-12",
+    "446722651301": "2026-12-12"
    },
    "started": "2026-12-03"
   },
@@ -24989,7 +24990,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 17,
+   "fails": 18,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -31496,7 +31497,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=140183": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=140192": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=140202": "2026-12-11",
-    "https://careers.ibm.com/careers/JobDetail?jobId=140221": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140221": "2026-12-12",
     "https://careers.ibm.com/careers/JobDetail?jobId=140225": "2026-12-12",
     "https://careers.ibm.com/careers/JobDetail?jobId=140230": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=140249": "2026-12-04",
@@ -31701,6 +31702,8 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=142173": "2026-12-12",
     "https://careers.ibm.com/careers/JobDetail?jobId=142178": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=142179": "2026-12-08",
+    "https://careers.ibm.com/careers/JobDetail?jobId=142194": "2026-12-12",
+    "https://careers.ibm.com/careers/JobDetail?jobId=142196": "2026-12-12",
     "https://careers.ibm.com/careers/JobDetail?jobId=142200": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=142202": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=142205": "2026-12-12",
