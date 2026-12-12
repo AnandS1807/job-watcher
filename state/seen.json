@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-12",
     "1970393556753209": "2026-12-07",
@@ -4478,7 +4478,8 @@
     "353765": "2026-12-12",
     "353766": "2026-12-12",
     "353768": "2026-12-12",
-    "353769": "2026-12-12"
+    "353769": "2026-12-12",
+    "353771": "2026-12-12"
    },
    "started": "2026-12-03"
   },
@@ -12153,7 +12154,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/cloudflare": {
-   "count": 551,
+   "count": 550,
    "fails": 0,
    "seen": {
     "5390243": "2026-12-12",
@@ -18530,7 +18531,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 733,
+   "count": 732,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-12",
