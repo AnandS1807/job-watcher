@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-12",
     "1970393556753209": "2026-12-07",
@@ -1127,7 +1127,8 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 74,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
+   "fails": 1,
    "seen": {
     "040BAFB8BE": "2026-12-12",
     "05306D3DE2": "2026-12-12",
@@ -2856,6 +2857,7 @@
     "https://careers.ey.com/ey/job/CABA-Security-Consultant-EY-Global-Delivery-Services-B-1001/1436199433/": "2026-12-08",
     "https://careers.ey.com/ey/job/CABA-Security-Engineer-EY-Global-Delivery-Services-B-1001/1436201333/": "2026-12-08",
     "https://careers.ey.com/ey/job/CABA-Talent-Ops-SMESMR-Global-Vulnerability-Management-EY-GDS-B-1001/1435035733/": "2026-12-04",
+    "https://careers.ey.com/ey/job/CABA-Talent-Team-Coordinator-Supervising-Associate-EY-GDS-B-1001/1448084033/": "2026-12-12",
     "https://careers.ey.com/ey/job/CABA-Tax-Payroll-Senior-EY-Global-Delivery-Services-B-1001/1454464133/": "2026-12-03",
     "https://careers.ey.com/ey/job/Cairo-Decision-Modeling-and-Economics-Executive-1-%28Government-&-Public-Sector%29-EY-Parthenon-Cairo/1455409633/": "2026-12-08",
     "https://careers.ey.com/ey/job/Cairo-Senior-Associate-Payroll-&-Social-Insurance-Operations-People-Advisory-Services-Cairo/1454295433/": "2026-12-03",
@@ -4730,7 +4732,7 @@
     "446722535554": "2026-12-08",
     "446722535673": "2026-12-08",
     "446722537757": "2026-12-09",
-    "446722543799": "2026-12-11",
+    "446722543799": "2026-12-12",
     "446722543808": "2026-12-08",
     "446722544285": "2026-12-12",
     "446722544427": "2026-12-09",
@@ -4741,7 +4743,7 @@
     "446722545648": "2026-12-09",
     "446722546379": "2026-12-12",
     "446722547427": "2026-12-12",
-    "446722547441": "2026-12-11",
+    "446722547441": "2026-12-12",
     "446722547452": "2026-12-08",
     "446722547790": "2026-12-08",
     "446722548033": "2026-12-08",
@@ -4768,7 +4770,7 @@
     "446722570326": "2026-12-12",
     "446722571793": "2026-12-09",
     "446722572243": "2026-12-09",
-    "446722572456": "2026-12-11",
+    "446722572456": "2026-12-12",
     "446722572680": "2026-12-09",
     "446722572730": "2026-12-09",
     "446722572903": "2026-12-10",
@@ -24993,7 +24995,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true",
-   "fails": 21,
+   "fails": 22,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
