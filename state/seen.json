@@ -4619,8 +4619,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -30478,8 +30478,7 @@
   },
   "https://www.atlassian.com/company/careers/all-jobs": {
    "count": 209,
-   "error": "shows 0 jobs now, it had 209 before. The site may have changed",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "https://www.atlassian.com/company/careers/details/24831": "2026-12-11",
     "https://www.atlassian.com/company/careers/details/24899": "2026-12-13",
