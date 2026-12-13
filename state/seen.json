@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -31530,7 +31530,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=116130": "2026-12-13",
     "https://careers.ibm.com/careers/JobDetail?jobId=120562": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=121847": "2026-12-11",
-    "https://careers.ibm.com/careers/JobDetail?jobId=121860": "2026-12-12",
+    "https://careers.ibm.com/careers/JobDetail?jobId=121860": "2026-12-13",
     "https://careers.ibm.com/careers/JobDetail?jobId=121862": "2026-12-10",
     "https://careers.ibm.com/careers/JobDetail?jobId=123853": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=123854": "2026-12-11",
@@ -32223,7 +32223,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=145942": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=146001": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=146002": "2026-12-11",
-    "https://careers.ibm.com/careers/JobDetail?jobId=146007": "2026-12-12",
+    "https://careers.ibm.com/careers/JobDetail?jobId=146007": "2026-12-13",
     "https://careers.ibm.com/careers/JobDetail?jobId=146010": "2026-12-13",
     "https://careers.ibm.com/careers/JobDetail?jobId=146013": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=146033": "2026-12-10",
