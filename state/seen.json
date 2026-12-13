@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -3525,8 +3525,8 @@
   },
   "https://careers.honeywell.com/en/sites/Honeywell/jobs": {
    "count": 100,
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://ibqbjb.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expan",
-   "fails": 2,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "fails": 3,
    "seen": {
     "143685": "2026-12-09",
     "147267": "2026-12-04",
@@ -8271,7 +8271,7 @@
   "https://careers.ti.com/en/sites/CX/jobs": {
    "count": 100,
    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://careers.ti.com/en/sites/CX/jobs",
-   "fails": 2,
+   "fails": 3,
    "seen": {
     "25002021": "2026-12-13",
     "25004283": "2026-12-11",
@@ -9052,8 +9052,7 @@
   },
   "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs": {
    "count": 100,
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://eofe.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=",
-   "fails": 2,
+   "fails": 0,
    "seen": {
     "68659": "2026-12-04",
     "71894": "2026-12-13",
@@ -24765,8 +24764,8 @@
   },
   "https://jobs.uber.com/en/jobs/": {
    "count": 100,
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://iaziqy.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expan",
-   "fails": 2,
+   "fails": 0,
+   "feed": "oracle:[\"iaziqy.fa.ocs.oraclecloud.com\", \"CX_1\"]",
    "seen": {
     "152551": "2026-12-09",
     "153848": "2026-12-13",
@@ -30384,6 +30383,7 @@
     "10627436": "2026-12-13",
     "10627441": "2026-12-13",
     "10627449": "2026-12-13",
+    "10627464": "2026-12-13",
     "10627470": "2026-12-13",
     "10627478": "2026-12-13",
     "10627487": "2026-12-13",
