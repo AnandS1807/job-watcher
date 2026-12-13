@@ -1135,8 +1135,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 74,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-13",
     "05306D3DE2": "2026-12-13",
@@ -2977,6 +2976,7 @@
     "https://careers.ey.com/ey/job/Gurugram-Associate-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465692833/": "2026-12-13",
     "https://careers.ey.com/ey/job/Gurugram-Associate-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465693033/": "2026-12-13",
     "https://careers.ey.com/ey/job/Gurugram-Associate-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465693233/": "2026-12-13",
+    "https://careers.ey.com/ey/job/Gurugram-Associate-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465693333/": "2026-12-13",
     "https://careers.ey.com/ey/job/Gurugram-Associate-Markets-National-CBS-C&I-MAT-Solution-Activation-Gurgaon-HR-122003/1414717933/": "2026-12-06",
     "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-FS-ASU-TR-Technology-Risk-Gurgaon-HR-122003/1454522333/": "2026-12-05",
     "https://careers.ey.com/ey/job/Gurugram-Consultant-TAX-National-TAX-ITTS-Advisory-Gurgaon-HR-122003/1456477033/": "2026-12-10",
@@ -4547,8 +4547,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -20150,7 +20150,7 @@
     "114438056": "2026-12-13",
     "114438069": "2026-12-13",
     "114438082": "2026-12-13",
-    "114438087": "2026-12-12",
+    "114438087": "2026-12-13",
     "114438095": "2026-12-13",
     "114438102": "2026-12-13",
     "114438107": "2026-12-13",
