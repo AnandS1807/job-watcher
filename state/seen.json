@@ -30478,7 +30478,8 @@
   },
   "https://www.atlassian.com/company/careers/all-jobs": {
    "count": 209,
-   "fails": 0,
+   "error": "shows 0 jobs now, it had 209 before. The site may have changed",
+   "fails": 1,
    "seen": {
     "https://www.atlassian.com/company/careers/details/24831": "2026-12-11",
     "https://www.atlassian.com/company/careers/details/24899": "2026-12-13",
