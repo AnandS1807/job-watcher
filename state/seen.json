@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -25916,6 +25916,7 @@
     "210811961": "2026-12-07",
     "210811972": "2026-12-08",
     "210811996": "2026-12-03",
+    "210812023": "2026-12-13",
     "210812025": "2026-12-03",
     "210812037": "2026-12-03",
     "210812125": "2026-12-05",
