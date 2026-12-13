@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1136,8 +1136,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 74,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 2,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-13",
     "05306D3DE2": "2026-12-13",
@@ -4586,6 +4585,7 @@
     "353640": "2026-12-13",
     "353641": "2026-12-13",
     "353642": "2026-12-13",
+    "353645": "2026-12-13",
     "353648": "2026-12-13",
     "353649": "2026-12-13",
     "353651": "2026-12-13",
@@ -4612,8 +4612,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -4988,8 +4988,8 @@
   },
   "https://careers.se.com/jobs": {
    "count": 50,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.se.com/api/jobs?page=1&sortBy=posted_date&descending=true&internal=false",
-   "fails": 1,
+   "fails": 0,
+   "feed": "jibe:[\"https://careers.se.com\", \"https://careers.se.com/jobs\"]",
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -5211,6 +5211,7 @@
     "142497": "2026-12-08",
     "143031": "2026-12-07",
     "143216": "2026-12-07",
+    "143227": "2026-12-13",
     "143249": "2026-12-04",
     "143284": "2026-12-09",
     "143306": "2026-12-11",
@@ -5637,6 +5638,7 @@
     "158912": "2026-12-11",
     "158957": "2026-12-10",
     "158970": "2026-12-13",
+    "159070": "2026-12-13",
     "159079": "2026-12-11",
     "159112": "2026-12-13",
     "159115": "2026-12-13",
