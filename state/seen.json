@@ -3525,8 +3525,8 @@
   },
   "https://careers.honeywell.com/en/sites/Honeywell/jobs": {
    "count": 100,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 3,
+   "fails": 0,
+   "feed": "oracle:[\"ibqbjb.fa.ocs.oraclecloud.com\", \"CX_1\"]",
    "seen": {
     "143685": "2026-12-09",
     "147267": "2026-12-04",
@@ -8270,8 +8270,8 @@
   },
   "https://careers.ti.com/en/sites/CX/jobs": {
    "count": 100,
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://careers.ti.com/en/sites/CX/jobs",
-   "fails": 3,
+   "fails": 0,
+   "feed": "oracle:[\"edbz.fa.us2.oraclecloud.com\", \"CX\"]",
    "seen": {
     "25002021": "2026-12-13",
     "25004283": "2026-12-11",
