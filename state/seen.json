@@ -4610,8 +4610,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -31822,6 +31822,9 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=141303": "2026-12-09",
     "https://careers.ibm.com/careers/JobDetail?jobId=141305": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=141308": "2026-12-04",
+    "https://careers.ibm.com/careers/JobDetail?jobId=141311": "2026-12-13",
+    "https://careers.ibm.com/careers/JobDetail?jobId=141313": "2026-12-13",
+    "https://careers.ibm.com/careers/JobDetail?jobId=141316": "2026-12-13",
     "https://careers.ibm.com/careers/JobDetail?jobId=141318": "2026-12-10",
     "https://careers.ibm.com/careers/JobDetail?jobId=141319": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=141326": "2026-12-09",
