@@ -3525,8 +3525,8 @@
   },
   "https://careers.honeywell.com/en/sites/Honeywell/jobs": {
    "count": 100,
-   "fails": 0,
-   "feed": "oracle:[\"ibqbjb.fa.ocs.oraclecloud.com\", \"CX_1\"]",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://ibqbjb.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expan",
+   "fails": 1,
    "seen": {
     "143685": "2026-12-09",
     "147267": "2026-12-04",
@@ -8270,8 +8270,8 @@
   },
   "https://careers.ti.com/en/sites/CX/jobs": {
    "count": 100,
-   "fails": 0,
-   "feed": "oracle:[\"edbz.fa.us2.oraclecloud.com\", \"CX\"]",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://edbz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=",
+   "fails": 1,
    "seen": {
     "25002021": "2026-12-13",
     "25004283": "2026-12-11",
@@ -9052,7 +9052,8 @@
   },
   "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs": {
    "count": 100,
-   "fails": 0,
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://eofe.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=",
+   "fails": 1,
    "seen": {
     "68659": "2026-12-04",
     "71894": "2026-12-13",
@@ -24764,8 +24765,8 @@
   },
   "https://jobs.uber.com/en/jobs/": {
    "count": 100,
-   "fails": 0,
-   "feed": "oracle:[\"iaziqy.fa.ocs.oraclecloud.com\", \"CX_1\"]",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://iaziqy.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expan",
+   "fails": 1,
    "seen": {
     "152551": "2026-12-09",
     "153848": "2026-12-13",
