@@ -1153,8 +1153,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 74,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-14",
     "05306D3DE2": "2026-12-14",
@@ -3572,6 +3571,7 @@
     "157127": "2026-12-04",
     "157304": "2026-12-14",
     "157826": "2026-12-14",
+    "158174": "2026-12-14",
     "158209": "2026-12-09",
     "158336": "2026-12-03",
     "158455": "2026-12-10",
@@ -3908,6 +3908,7 @@
     "163493": "2026-12-08",
     "163496": "2026-12-10",
     "163533": "2026-12-14",
+    "163534": "2026-12-14",
     "163536": "2026-12-09",
     "163537": "2026-12-09",
     "163541": "2026-12-10",
@@ -3938,6 +3939,7 @@
     "163685": "2026-12-10",
     "163686": "2026-12-14",
     "163691": "2026-12-09",
+    "163702": "2026-12-14",
     "163703": "2026-12-11",
     "163718": "2026-12-10",
     "163726": "2026-12-09",
@@ -5258,6 +5260,7 @@
     "141495": "2026-12-04",
     "141565": "2026-12-07",
     "141600": "2026-12-04",
+    "141633": "2026-12-14",
     "141634": "2026-12-09",
     "141689": "2026-12-09",
     "141718": "2026-12-04",
@@ -5502,7 +5505,7 @@
     "152802": "2026-12-03",
     "152813": "2026-12-11",
     "152821": "2026-12-08",
-    "152828": "2026-12-03",
+    "152828": "2026-12-14",
     "152832": "2026-12-07",
     "152850": "2026-12-08",
     "152857": "2026-12-04",
@@ -7583,7 +7586,10 @@
     "744000166888459": "2026-12-14",
     "744000166890120": "2026-12-14",
     "744000166891119": "2026-12-14",
-    "744000166892019": "2026-12-14"
+    "744000166892019": "2026-12-14",
+    "744000166893121": "2026-12-14",
+    "744000166894689": "2026-12-14",
+    "744000166894799": "2026-12-14"
    },
    "started": "2026-12-03"
   },
@@ -14779,7 +14785,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashindia": {
-   "count": 14,
+   "count": 13,
    "fails": 0,
    "seen": {
     "5803440": "2026-12-14",
@@ -16337,7 +16343,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/harnessinc": {
-   "count": 59,
+   "count": 58,
    "fails": 0,
    "seen": {
     "4587663007": "2026-12-14",
@@ -22444,6 +22450,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Reliability-Engineer-KA-560066/1390907700/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Reservoir-Engineer-Technology-Development-KA-560066/1428059200/": "2026-12-08",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Reservoir-Engineer-Technology-Development-KA-560066/1455875900/": "2026-12-06",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-SC-Bulk-Marine-Analyst-KA-560066/1458237900/": "2026-12-14",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-SC-Business-Intelligence-Analyst-KA-560066/1456268800/": "2026-12-10",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-SC-Digital-Product-Management-Advisor-KA-560066/1456267700/": "2026-12-10",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Sales-Representative-%28Kolkata%29-KA-560066/1457493700/": "2026-12-12",
@@ -23377,8 +23384,7 @@
   },
   "https://jobs.lever.co/paytm": {
    "count": 191,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "0110fe33-f00f-409b-bf8d-bd6486419077": "2026-12-14",
     "0196d8f3-c3dd-40a0-b2d2-ef364c727733": "2026-12-14",
@@ -25895,6 +25901,7 @@
     "210803861": "2026-12-08",
     "210803875": "2026-12-08",
     "210803879": "2026-12-08",
+    "210803977": "2026-12-14",
     "210803991": "2026-12-04",
     "210804032": "2026-12-11",
     "210804084": "2026-12-08",
@@ -30967,7 +30974,7 @@
    "started": "2026-12-11"
   },
   "https://www.deshawindia.com/careers": {
-   "count": 80,
+   "count": 79,
    "fails": 0,
    "seen": {
     "https://www.deshaw.com/careers/choose-your-path": "2026-12-14",
@@ -32208,6 +32215,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=141344": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=141349": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=141351": "2026-12-08",
+    "https://careers.ibm.com/careers/JobDetail?jobId=141359": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=141363": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=141364": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=141365": "2026-12-04",
@@ -33043,6 +33051,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=148885": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=148894": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=148903": "2026-12-12",
+    "https://careers.ibm.com/careers/JobDetail?jobId=148904": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=148918": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=148920": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=148940": "2026-12-11",
