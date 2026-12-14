@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1648,6 +1648,7 @@
     "110580": "2026-12-14",
     "110812": "2026-12-10",
     "110844": "2026-12-14",
+    "110845": "2026-12-14",
     "111216": "2026-12-14",
     "111280": "2026-12-14",
     "111282": "2026-12-14",
@@ -4691,8 +4692,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -7675,8 +7676,11 @@
     "744000166921439": "2026-12-14",
     "744000166921499": "2026-12-14",
     "744000166922798": "2026-12-14",
+    "744000166927761": "2026-12-14",
     "744000166929019": "2026-12-14",
-    "744000166930059": "2026-12-14"
+    "744000166930059": "2026-12-14",
+    "744000166930595": "2026-12-14",
+    "744000166931519": "2026-12-14"
    },
    "started": "2026-12-03"
   },
@@ -11582,7 +11586,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 722,
+   "count": 723,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-14",
@@ -12317,6 +12321,7 @@
     "5509432008": "2026-12-14",
     "5509434008": "2026-12-14",
     "5509591008": "2026-12-14",
+    "5509593008": "2026-12-14",
     "5509643008": "2026-12-14"
    },
    "started": "2026-12-11"
@@ -15367,7 +15372,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/dropbox": {
-   "count": 89,
+   "count": 88,
    "fails": 0,
    "seen": {
     "6330333": "2026-12-14",
@@ -20177,7 +20182,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/zscaler": {
-   "count": 346,
+   "count": 347,
    "fails": 0,
    "seen": {
     "4656399007": "2026-12-14",
@@ -20251,6 +20256,7 @@
     "5202105007": "2026-12-14",
     "5202975007": "2026-12-14",
     "5204227007": "2026-12-14",
+    "5208398007": "2026-12-14",
     "5208411007": "2026-12-14",
     "5208419007": "2026-12-14",
     "5208421007": "2026-12-14",
@@ -22622,6 +22628,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Ciudad-de-M%C3%A9xico-Operador-de-Montacargas-Ciud-2300/1436715000/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Curitiba-Supply-Chain-Professional-PR-80420-000/1421183300/": "2026-12-14",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Fawley-HR-Graduate-HAM-SO45-1TX/1458250700/": "2026-12-14",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Fawley-HR-Industrial-Placement-HAM-SO45-1TX/1458250800/": "2026-12-14",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Gregory-Environmental-Advisor-TX-78359/1407489700/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Grossenkneten-Facilities-Engineer-Advanced-NI-26197/1450478000/": "2026-12-14",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Huizhou-Advanced-Instrument-Engineer-GD-516281/1408525000/": "2026-12-09",
@@ -24271,7 +24278,8 @@
     "744000166920514": "2026-12-14",
     "744000166922221": "2026-12-14",
     "744000166922270": "2026-12-14",
-    "744000166924653": "2026-12-14"
+    "744000166924653": "2026-12-14",
+    "744000166930078": "2026-12-14"
    },
    "started": "2026-12-03"
   },
@@ -26608,7 +26616,8 @@
     "210816017": "2026-12-11",
     "210816164": "2026-12-14",
     "210816528": "2026-12-14",
-    "210816605": "2026-12-14"
+    "210816605": "2026-12-14",
+    "210816620": "2026-12-14"
    },
    "started": "2026-12-03"
   },
