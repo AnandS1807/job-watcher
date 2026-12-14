@@ -1647,6 +1647,7 @@
     "110349": "2026-12-14",
     "110580": "2026-12-14",
     "110812": "2026-12-10",
+    "110844": "2026-12-14",
     "111216": "2026-12-14",
     "111280": "2026-12-14",
     "111282": "2026-12-14",
@@ -4087,6 +4088,7 @@
     "343304": "2026-12-04",
     "343546": "2026-12-08",
     "343648": "2026-12-06",
+    "343998": "2026-12-14",
     "344051": "2026-12-08",
     "344093": "2026-12-06",
     "344155": "2026-12-05",
@@ -7673,7 +7675,8 @@
     "744000166921439": "2026-12-14",
     "744000166921499": "2026-12-14",
     "744000166922798": "2026-12-14",
-    "744000166929019": "2026-12-14"
+    "744000166929019": "2026-12-14",
+    "744000166930059": "2026-12-14"
    },
    "started": "2026-12-03"
   },
@@ -9974,7 +9977,8 @@
     "790320013406": "2026-12-14",
     "790320016826": "2026-12-14",
     "790320031797": "2026-12-14",
-    "790320034283": "2026-12-14"
+    "790320034283": "2026-12-14",
+    "790320052459": "2026-12-14"
    },
    "started": "2026-12-03"
   },
@@ -11578,7 +11582,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 721,
+   "count": 722,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-14",
@@ -12312,6 +12316,7 @@
     "5508906008": "2026-12-14",
     "5509432008": "2026-12-14",
     "5509434008": "2026-12-14",
+    "5509591008": "2026-12-14",
     "5509643008": "2026-12-14"
    },
    "started": "2026-12-11"
@@ -18131,7 +18136,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited": {
-   "count": 21,
+   "count": 22,
    "fails": 0,
    "seen": {
     "4715389005": "2026-12-14",
@@ -18141,6 +18146,7 @@
     "4741222005": "2026-12-14",
     "4742859005": "2026-12-14",
     "4744101005": "2026-12-14",
+    "4749337005": "2026-12-14",
     "4749341005": "2026-12-14",
     "4749790005": "2026-12-14",
     "4749803005": "2026-12-14",
@@ -22615,6 +22621,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Ciudad-de-M%C3%A9xico-Operador-de-L%C3%ADnea-de-Empacado-Ciud-2300/1436707200/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Ciudad-de-M%C3%A9xico-Operador-de-Montacargas-Ciud-2300/1436715000/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Curitiba-Supply-Chain-Professional-PR-80420-000/1421183300/": "2026-12-14",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Fawley-HR-Graduate-HAM-SO45-1TX/1458250700/": "2026-12-14",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Gregory-Environmental-Advisor-TX-78359/1407489700/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Grossenkneten-Facilities-Engineer-Advanced-NI-26197/1450478000/": "2026-12-14",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Huizhou-Advanced-Instrument-Engineer-GD-516281/1408525000/": "2026-12-09",
@@ -22668,6 +22675,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Machelen-2027-Research-Lab-Technician-Internship-VBR-1831/1456298300/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Majuro-Terminal-Operator-MAJ-96960/1429470400/": "2026-12-13",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Meerhout-Operator-Meerhout-Polymers-Plant-VAN-2450/1439927200/": "2026-12-14",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Meppen-Operator-Multiskill-R%C3%BChlermoor-Osterwald-NI-49716/1458250300/": "2026-12-14",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Midland-Lease-Operator-%28Midland%2C-TX%29-TX-79706/1433528600/": "2026-12-06",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Port-Allen-Laboratory-Technician-%28Port-Allen%2C-LA%29-LA-70767/1456939100/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Port-Allen-Project-Management-Engineer-LA-70767/1456108300/": "2026-12-06",
@@ -26178,6 +26186,7 @@
     "210808650": "2026-12-14",
     "210808673": "2026-12-14",
     "210808676": "2026-12-09",
+    "210808705": "2026-12-14",
     "210808735": "2026-12-11",
     "210808743": "2026-12-09",
     "210808750": "2026-12-14",
@@ -26316,7 +26325,7 @@
     "210811905": "2026-12-13",
     "210811918": "2026-12-08",
     "210811927": "2026-12-14",
-    "210811930": "2026-12-03",
+    "210811930": "2026-12-14",
     "210811943": "2026-12-11",
     "210811954": "2026-12-11",
     "210811961": "2026-12-07",
@@ -30928,6 +30937,7 @@
     "10627820": "2026-12-14",
     "10627823": "2026-12-14",
     "10627828": "2026-12-14",
+    "10627843": "2026-12-14",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-14",
     "SF260126882": "2026-12-14"
@@ -31163,7 +31173,7 @@
    "started": "2026-12-11"
   },
   "https://www.deshawindia.com/careers": {
-   "count": 79,
+   "count": 80,
    "fails": 0,
    "seen": {
     "https://www.deshaw.com/careers/choose-your-path": "2026-12-14",
@@ -31190,6 +31200,7 @@
     "https://www.deshawindia.com/careers/faq": "2026-12-14",
     "https://www.deshawindia.com/careers/internships": "2026-12-14",
     "https://www.deshawindia.com/careers/interviewing": "2026-12-14",
+    "https://www.deshawindia.com/careers/lead-analyst-principal-analyst-associate-director-credit-opportunities-financial-research-9242": "2026-12-14",
     "https://www.deshawindia.com/careers/lead-analyst-principal-analyst-associate-director-fundamental-equities-privates-6937": "2026-12-14",
     "https://www.deshawindia.com/careers/lead-analyst-principal-analyst-strategic-intelligence-7316": "2026-12-14",
     "https://www.deshawindia.com/careers/lead-principal-manager-associate-director-tech-qs-dev-core-tech-6939": "2026-12-14",
@@ -32265,6 +32276,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=138664": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=138670": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=138687": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=138693": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=138708": "2026-12-13",
     "https://careers.ibm.com/careers/JobDetail?jobId=138716": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=138719": "2026-12-08",
@@ -32374,6 +32386,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=140525": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=140536": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=140580": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140584": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=140590": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=140602": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=140614": "2026-12-08",
@@ -33157,6 +33170,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=147984": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=147987": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=147989": "2026-12-10",
+    "https://careers.ibm.com/careers/JobDetail?jobId=147999": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=148054": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=148059": "2026-12-09",
     "https://careers.ibm.com/careers/JobDetail?jobId=148074": "2026-12-08",
@@ -33187,6 +33201,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=148223": "2026-12-09",
     "https://careers.ibm.com/careers/JobDetail?jobId=148229": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=148231": "2026-12-08",
+    "https://careers.ibm.com/careers/JobDetail?jobId=148238": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=148269": "2026-12-10",
     "https://careers.ibm.com/careers/JobDetail?jobId=148280": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=148315": "2026-12-09",
