@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1635,6 +1635,7 @@
     "111306": "2026-12-14",
     "111538": "2026-12-14",
     "111539": "2026-12-14",
+    "111540": "2026-12-14",
     "111605": "2026-12-11",
     "111867": "2026-12-11",
     "78139": "2026-12-04",
@@ -3545,6 +3546,7 @@
     "150340": "2026-12-10",
     "154240": "2026-12-08",
     "154355": "2026-12-09",
+    "154603": "2026-12-14",
     "154934": "2026-12-07",
     "155508": "2026-12-11",
     "155659": "2026-12-07",
@@ -12381,7 +12383,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/cloudflare": {
-   "count": 553,
+   "count": 552,
    "fails": 0,
    "seen": {
     "5390243": "2026-12-14",
@@ -17301,7 +17303,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/okta": {
-   "count": 340,
+   "count": 339,
    "fails": 0,
    "seen": {
     "6671260": "2026-12-14",
@@ -20579,7 +20581,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 904,
+   "count": 903,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-14",
