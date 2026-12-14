@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1098,6 +1098,7 @@
     "1970393557115431": "2026-12-14",
     "1970393557115433": "2026-12-08",
     "1970393557115436": "2026-12-13",
+    "1970393557115447": "2026-12-14",
     "1970393557115449": "2026-12-14",
     "1970393557130442": "2026-12-11",
     "1970393557130479": "2026-12-08",
@@ -1180,6 +1181,7 @@
     "1970393557132058": "2026-12-14",
     "1970393557132080": "2026-12-11",
     "1970393557132081": "2026-12-14",
+    "1970393557132177": "2026-12-14",
     "1970393557132196": "2026-12-14",
     "1970393557132202": "2026-12-14",
     "1970393557132205": "2026-12-14",
@@ -1729,6 +1731,7 @@
     "110056": "2026-12-11",
     "110118": "2026-12-14",
     "110217": "2026-12-14",
+    "110250": "2026-12-14",
     "110284": "2026-12-14",
     "110349": "2026-12-14",
     "110448": "2026-12-14",
@@ -1796,6 +1799,7 @@
     "93811": "2026-12-04",
     "93836": "2026-12-14",
     "93906": "2026-12-14",
+    "94286": "2026-12-14",
     "94297": "2026-12-08",
     "94475": "2026-12-07",
     "96088": "2026-12-07",
@@ -1834,7 +1838,7 @@
    "started": "2026-12-03"
   },
   "https://careers.bcg.com/global/en/search-results": {
-   "count": 958,
+   "count": 960,
    "fails": 0,
    "feed": "phenom:[\"https://careers.bcg.com\", \"BCG1US\", \"en_global\", \"global\", \"page17\"]",
    "seen": {
@@ -2837,6 +2841,8 @@
     "BCG1US71465EXTERNALENGLOBAL": "2026-12-14",
     "BCG1US71498EXTERNALENGLOBAL": "2026-12-14",
     "BCG1US71531EXTERNALENGLOBAL": "2026-12-14",
+    "BCG1US71597EXTERNALENGLOBAL": "2026-12-14",
+    "BCG1US71630EXTERNALENGLOBAL": "2026-12-14",
     "BCG1US738EXTERNALENGLOBAL": "2026-12-14",
     "BCG1US741EXTERNALENGLOBAL": "2026-12-14",
     "BCG1US742EXTERNALENGLOBAL": "2026-12-14",
@@ -4939,8 +4945,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -13650,7 +13656,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/coinbase": {
-   "count": 230,
+   "count": 229,
    "fails": 0,
    "seen": {
     "6784618": "2026-12-14",
@@ -19563,7 +19569,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 732,
+   "count": 733,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-14",
@@ -20392,6 +20398,7 @@
     "8443028": "2026-12-14",
     "8443759": "2026-12-14",
     "8444693": "2026-12-14",
+    "8445138": "2026-12-14",
     "8445140": "2026-12-14",
     "8445145": "2026-12-14",
     "8445166": "2026-12-14",
@@ -21397,7 +21404,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 903,
+   "count": 902,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-14",
