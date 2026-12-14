@@ -7484,7 +7484,8 @@
     "744000166853499": "2026-12-14",
     "744000166868749": "2026-12-14",
     "744000166868889": "2026-12-14",
-    "744000166869179": "2026-12-14"
+    "744000166869179": "2026-12-14",
+    "744000166870699": "2026-12-14"
    },
    "started": "2026-12-03"
   },
@@ -12367,7 +12368,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/cloudflare": {
-   "count": 554,
+   "count": 553,
    "fails": 0,
    "seen": {
     "5390243": "2026-12-14",
@@ -22360,6 +22361,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Tax-Advisory-Specialist-Capi-C1001ADA/1408887300/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Carlsbad-Field-Trainer-NM-88220/1438019300/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Channahon-Senior-Advisor%2C-State-Government-Relations-IL-60410/1427728300/": "2026-12-07",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Chengdu-Sales-Support-Specialist-SC-610020/1458215500/": "2026-12-14",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Ciudad-de-M%C3%A9xico-Operador-de-L%C3%ADnea-de-Empacado-Ciud-2300/1436707200/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Ciudad-de-M%C3%A9xico-Operador-de-Montacargas-Ciud-2300/1436715000/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Curitiba-Supply-Chain-Professional-PR-80420-000/1421183300/": "2026-12-14",
@@ -25584,6 +25586,7 @@
     "210793721": "2026-12-10",
     "210793841": "2026-12-08",
     "210793887": "2026-12-10",
+    "210793932": "2026-12-14",
     "210794075": "2026-12-08",
     "210794397": "2026-12-10",
     "210794487": "2026-12-04",
@@ -30529,6 +30532,7 @@
     "10627553": "2026-12-14",
     "10627577": "2026-12-14",
     "10627589": "2026-12-14",
+    "10627601": "2026-12-14",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-14",
     "SF260126882": "2026-12-14"
