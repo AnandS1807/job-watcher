@@ -1058,6 +1058,7 @@
     "1970393557130841": "2026-12-08",
     "1970393557130843": "2026-12-08",
     "1970393557130877": "2026-12-09",
+    "1970393557130878": "2026-12-14",
     "1970393557130886": "2026-12-11",
     "1970393557130889": "2026-12-11",
     "1970393557130896": "2026-12-08",
@@ -1121,6 +1122,7 @@
     "1970393557132545": "2026-12-14",
     "1970393557132582": "2026-12-11",
     "1970393557132609": "2026-12-14",
+    "1970393557132621": "2026-12-14",
     "1970393557133849": "2026-12-14",
     "1970393557133879": "2026-12-11",
     "1970393557133891": "2026-12-14",
@@ -3989,6 +3991,7 @@
     "338779": "2026-12-14",
     "339175": "2026-12-09",
     "339176": "2026-12-08",
+    "339181": "2026-12-14",
     "339190": "2026-12-09",
     "339199": "2026-12-07",
     "339897": "2026-12-08",
@@ -4628,8 +4631,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -5003,7 +5006,8 @@
     "446722650730": "2026-12-14",
     "446722651079": "2026-12-14",
     "446722651191": "2026-12-14",
-    "446722651301": "2026-12-14"
+    "446722651301": "2026-12-14",
+    "446722664023": "2026-12-14"
    },
    "started": "2026-12-03"
   },
@@ -10764,7 +10768,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 309,
+   "count": 310,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-14",
@@ -10853,6 +10857,7 @@
     "8131828": "2026-12-14",
     "8131995": "2026-12-14",
     "8138698": "2026-12-14",
+    "8152509": "2026-12-14",
     "8161104": "2026-12-14",
     "8163601": "2026-12-14",
     "8163672": "2026-12-14",
@@ -12362,7 +12367,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/cloudflare": {
-   "count": 555,
+   "count": 554,
    "fails": 0,
    "seen": {
     "5390243": "2026-12-14",
@@ -15625,7 +15630,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/figma": {
-   "count": 147,
+   "count": 146,
    "fails": 0,
    "seen": {
     "5364702004": "2026-12-14",
@@ -22365,6 +22370,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Huizhou-Control-System-Engineer-GD-516281/1408522700/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Huizhou-Instrument-Engineer-%28Huizhou%29-GD-516281/1408524500/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Huizhou-Machinery-Engineer-%28Huizhou%29-GD-516281/1408522400/": "2026-12-09",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Huizhou-Process-Analyzer-Engineer-Associate-1-GD-516281/1458214800/": "2026-12-14",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Huntsville-Lab-Quality-Advisor-TX-77340/1456107600/": "2026-12-06",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Huntsville-Operations-Planner-TX-77340/1456107300/": "2026-12-06",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kittanning-Lease-Operator-%28Kittanning%2C-PA%29-PA-16201/1447420200/": "2026-12-03",
