@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -4569,6 +4569,7 @@
     "353173": "2026-12-09",
     "353182": "2026-12-10",
     "353188": "2026-12-08",
+    "353190": "2026-12-14",
     "353198": "2026-12-10",
     "353201": "2026-12-11",
     "353208": "2026-12-08",
@@ -4698,8 +4699,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -7698,7 +7699,8 @@
     "744000166936350": "2026-12-14",
     "744000166937509": "2026-12-14",
     "744000166937879": "2026-12-14",
-    "744000166937959": "2026-12-14"
+    "744000166937959": "2026-12-14",
+    "744000166938161": "2026-12-14"
    },
    "started": "2026-12-03"
   },
@@ -7719,7 +7721,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/aristanetworks": {
-   "count": 228,
+   "count": 230,
    "fails": 0,
    "seen": {
     "743999993629460": "2026-12-14",
@@ -7970,7 +7972,10 @@
     "744000166420699": "2026-12-14",
     "744000166670329": "2026-12-14",
     "744000166682614": "2026-12-14",
-    "744000166937739": "2026-12-14"
+    "744000166937739": "2026-12-14",
+    "744000166938114": "2026-12-14",
+    "744000166938419": "2026-12-14",
+    "744000166938634": "2026-12-14"
    },
    "started": "2026-12-03"
   },
@@ -15529,7 +15534,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/elastic": {
-   "count": 341,
+   "count": 335,
    "fails": 0,
    "seen": {
     "7349982": "2026-12-14",
@@ -25091,7 +25096,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 138,
+   "count": 137,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -25780,6 +25785,7 @@
     "210766085": "2026-12-07",
     "210766236": "2026-12-14",
     "210766276": "2026-12-10",
+    "210766909": "2026-12-14",
     "210767184": "2026-12-11",
     "210768006": "2026-12-08",
     "210768123": "2026-12-03",
@@ -29015,7 +29021,7 @@
    "started": "2026-12-11"
   },
   "https://talent.lowes.com/in/en": {
-   "count": 39,
+   "count": 40,
    "fails": 0,
    "feed": "phenom:[\"https://talent.lowes.com\", \"LOWEUS\", \"en_in\", \"in\", \"page13\"]",
    "seen": {
@@ -29057,6 +29063,7 @@
     "LOWEUSJR02712169EXTERNALENIN": "2026-12-14",
     "LOWEUSJR02712176EXTERNALENIN": "2026-12-14",
     "LOWEUSJR02712214EXTERNALENIN": "2026-12-11",
+    "LOWEUSJR02712639EXTERNALENIN": "2026-12-14",
     "LOWEUSJR02712665EXTERNALENIN": "2026-12-14",
     "LOWEUSJR02712724EXTERNALENIN": "2026-12-14",
     "LOWEUSJR02722638EXTERNALENIN": "2026-12-14",
@@ -30975,6 +30982,8 @@
     "10627823": "2026-12-14",
     "10627828": "2026-12-14",
     "10627843": "2026-12-14",
+    "10627858": "2026-12-14",
+    "10627859": "2026-12-14",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-14",
     "SF260126882": "2026-12-14"
