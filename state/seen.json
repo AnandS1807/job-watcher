@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1707,7 +1707,7 @@
    "started": "2026-12-03"
   },
   "https://careers.bcg.com/global/en/search-results": {
-   "count": 960,
+   "count": 959,
    "fails": 0,
    "feed": "phenom:[\"https://careers.bcg.com\", \"BCG1US\", \"en_global\", \"global\", \"page17\"]",
    "seen": {
@@ -9333,6 +9333,7 @@
     "84014": "2026-12-09",
     "84039": "2026-12-08",
     "84040": "2026-12-14",
+    "84059": "2026-12-14",
     "84071": "2026-12-14",
     "84084": "2026-12-14",
     "84087": "2026-12-07",
@@ -24708,7 +24709,8 @@
     "744000166613759": "2026-12-14",
     "744000166614018": "2026-12-14",
     "744000166814299": "2026-12-14",
-    "744000166824549": "2026-12-14"
+    "744000166824549": "2026-12-14",
+    "744000166868120": "2026-12-14"
    },
    "started": "2026-12-11"
   },
