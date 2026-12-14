@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1735,7 +1735,7 @@
    "started": "2026-12-03"
   },
   "https://careers.bcg.com/global/en/search-results": {
-   "count": 962,
+   "count": 963,
    "fails": 0,
    "feed": "phenom:[\"https://careers.bcg.com\", \"BCG1US\", \"en_global\", \"global\", \"page17\"]",
    "seen": {
@@ -2774,7 +2774,8 @@
     "BCG1US833EXTERNALENGLOBAL": "2026-12-14",
     "BCG1US834EXTERNALENGLOBAL": "2026-12-04",
     "BCG1US835EXTERNALENGLOBAL": "2026-12-14",
-    "BCG1US836EXTERNALENGLOBAL": "2026-12-14"
+    "BCG1US836EXTERNALENGLOBAL": "2026-12-14",
+    "BCG1US840EXTERNALENGLOBAL": "2026-12-14"
    },
    "started": "2026-12-03"
   },
@@ -4285,6 +4286,7 @@
     "351571": "2026-12-06",
     "351572": "2026-12-06",
     "351586": "2026-12-04",
+    "351599": "2026-12-14",
     "351600": "2026-12-03",
     "351626": "2026-12-03",
     "351627": "2026-12-03",
@@ -4694,8 +4696,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -5746,6 +5748,7 @@
     "157501": "2026-12-08",
     "157511": "2026-12-11",
     "157512": "2026-12-08",
+    "157513": "2026-12-14",
     "157520": "2026-12-09",
     "157521": "2026-12-10",
     "157531": "2026-12-08",
@@ -7685,6 +7688,7 @@
     "744000166930595": "2026-12-14",
     "744000166931519": "2026-12-14",
     "744000166931720": "2026-12-14",
+    "744000166932281": "2026-12-14",
     "744000166932950": "2026-12-14"
    },
    "started": "2026-12-03"
@@ -25246,6 +25250,7 @@
     "160478": "2026-12-04",
     "300074": "2026-12-04",
     "300416": "2026-12-09",
+    "300782": "2026-12-14",
     "301094": "2026-12-10",
     "301103": "2026-12-14",
     "301831": "2026-12-09",
