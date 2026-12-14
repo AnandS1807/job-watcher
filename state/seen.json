@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -4628,8 +4628,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -7478,7 +7478,8 @@
     "744000166852041": "2026-12-14",
     "744000166853499": "2026-12-14",
     "744000166868749": "2026-12-14",
-    "744000166868889": "2026-12-14"
+    "744000166868889": "2026-12-14",
+    "744000166869179": "2026-12-14"
    },
    "started": "2026-12-03"
   },
@@ -20551,7 +20552,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 903,
+   "count": 904,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-14",
@@ -21523,6 +21524,7 @@
     "f8b84ae5-743b-41c9-8432-02dff9993d6b": "2026-12-14",
     "f93ed20a-4a1c-43b4-895f-0830cdac6737": "2026-12-14",
     "f9818cd7-66b3-4d68-a354-868ea1ce976e": "2026-12-14",
+    "f9c0b8a4-d62f-417d-9650-9cb36dd18ed2": "2026-12-14",
     "fa5114ae-c6ff-4bbd-9e21-5dcfafd032f7": "2026-12-14",
     "faaf4418-8fea-4781-95b7-8cfc40f8c818": "2026-12-08",
     "fab04f0a-42b2-4a96-9f03-db4819b5acd7": "2026-12-14",
@@ -24275,7 +24277,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 418,
+   "count": 420,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-14",
@@ -24712,7 +24714,9 @@
     "744000166614018": "2026-12-14",
     "744000166814299": "2026-12-14",
     "744000166824549": "2026-12-14",
-    "744000166868120": "2026-12-14"
+    "744000166868120": "2026-12-14",
+    "744000166869539": "2026-12-14",
+    "744000166869579": "2026-12-14"
    },
    "started": "2026-12-11"
   },
