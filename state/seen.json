@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -2874,8 +2874,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "fails": 0,
-   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
+   "fails": 1,
    "seen": {
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
     "https://careers.ey.com/ey/job/%E5%8F%B0%E5%8C%97%E5%B8%82-%E3%80%90%E6%A0%B8%E5%BF%83%E5%8A%9F%E8%83%BD%E6%9C%8D%E5%8B%99%E3%80%91%E8%B2%A1%E5%8B%99%E5%88%86%E6%9E%90%E5%B0%88%E5%93%A1-11012/1456266633/": "2026-12-10",
@@ -4884,6 +4884,7 @@
     "353731": "2026-12-14",
     "353741": "2026-12-14",
     "353760": "2026-12-14",
+    "353764": "2026-12-14",
     "353765": "2026-12-14",
     "353766": "2026-12-14",
     "353768": "2026-12-14",
@@ -4912,8 +4913,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -5342,8 +5343,8 @@
   },
   "https://careers.se.com/jobs": {
    "count": 50,
-   "fails": 0,
-   "feed": "jibe:[\"https://careers.se.com\", \"https://careers.se.com/jobs\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.se.com/api/jobs?page=1&sortBy=posted_date&descending=true&internal=false",
+   "fails": 1,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -8026,7 +8027,8 @@
     "744000167030319": "2026-12-14",
     "744000167033099": "2026-12-14",
     "744000167033129": "2026-12-14",
-    "744000167036529": "2026-12-14"
+    "744000167036529": "2026-12-14",
+    "744000167036889": "2026-12-14"
    },
    "started": "2026-12-03"
   },
@@ -9845,6 +9847,7 @@
     "83188": "2026-12-08",
     "83189": "2026-12-10",
     "83205": "2026-12-14",
+    "83206": "2026-12-14",
     "83221": "2026-12-11",
     "83223": "2026-12-11",
     "83237": "2026-12-09",
@@ -9951,6 +9954,7 @@
     "84166": "2026-12-14",
     "84169": "2026-12-14",
     "84171": "2026-12-11",
+    "84177": "2026-12-14",
     "84185": "2026-12-11",
     "84191": "2026-12-14",
     "84212": "2026-12-08",
@@ -10012,6 +10016,7 @@
     "84705": "2026-12-14",
     "84711": "2026-12-14",
     "84723": "2026-12-14",
+    "84740": "2026-12-14",
     "84750": "2026-12-12",
     "84760": "2026-12-14",
     "84837": "2026-12-14"
@@ -15818,7 +15823,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/dropbox": {
-   "count": 88,
+   "count": 80,
    "fails": 0,
    "seen": {
     "6330333": "2026-12-14",
@@ -23481,7 +23486,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.lever.co/entrata": {
-   "count": 32,
+   "count": 33,
    "fails": 0,
    "seen": {
     "0402d7e4-15e8-4160-9445-c0e34fced898": "2026-12-14",
@@ -23499,6 +23504,7 @@
     "661bbcc5-3514-4ba3-b616-8838da6c53ec": "2026-12-14",
     "6f285ba2-ee23-4bc6-898c-e7f83df34bc4": "2026-12-14",
     "722a854d-d4a8-48c3-8a7f-c40b5d7ed503": "2026-12-14",
+    "768e0f72-dfdf-4548-a9e1-cc931c484aa3": "2026-12-14",
     "76b22fb2-721b-4991-ae01-655d6d492260": "2026-12-14",
     "77571c85-f514-4e03-9427-abb295b48a91": "2026-12-14",
     "79bd84a1-bd59-4b67-acb3-d810d7d3ccfe": "2026-12-14",
@@ -26917,6 +26923,7 @@
     "210810413": "2026-12-09",
     "210810440": "2026-12-06",
     "210810455": "2026-12-09",
+    "210810461": "2026-12-14",
     "210810463": "2026-12-09",
     "210810465": "2026-12-03",
     "210810470": "2026-12-07",
