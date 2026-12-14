@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1634,7 +1634,7 @@
     "109889": "2026-12-09",
     "110056": "2026-12-11",
     "110118": "2026-12-14",
-    "110217": "2026-12-10",
+    "110217": "2026-12-14",
     "110349": "2026-12-14",
     "110580": "2026-12-14",
     "110812": "2026-12-10",
@@ -4665,8 +4665,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -4941,7 +4941,7 @@
     "446722530375": "2026-12-08",
     "446722531655": "2026-12-08",
     "446722535554": "2026-12-08",
-    "446722535673": "2026-12-08",
+    "446722535673": "2026-12-14",
     "446722537757": "2026-12-09",
     "446722543799": "2026-12-14",
     "446722543808": "2026-12-08",
@@ -4958,6 +4958,7 @@
     "446722547452": "2026-12-08",
     "446722547790": "2026-12-08",
     "446722548033": "2026-12-08",
+    "446722548492": "2026-12-14",
     "446722548639": "2026-12-14",
     "446722549267": "2026-12-08",
     "446722549989": "2026-12-08",
@@ -4985,6 +4986,7 @@
     "446722572680": "2026-12-09",
     "446722572730": "2026-12-09",
     "446722572903": "2026-12-10",
+    "446722576607": "2026-12-14",
     "446722578843": "2026-12-09",
     "446722581214": "2026-12-10",
     "446722583621": "2026-12-10",
@@ -5017,6 +5019,8 @@
     "446722612246": "2026-12-14",
     "446722619781": "2026-12-14",
     "446722620300": "2026-12-14",
+    "446722621779": "2026-12-14",
+    "446722621836": "2026-12-14",
     "446722622400": "2026-12-14",
     "446722624941": "2026-12-13",
     "446722624948": "2026-12-14",
@@ -7591,7 +7595,16 @@
     "744000166893121": "2026-12-14",
     "744000166894689": "2026-12-14",
     "744000166894799": "2026-12-14",
-    "744000166895533": "2026-12-14"
+    "744000166895533": "2026-12-14",
+    "744000166897733": "2026-12-14",
+    "744000166897790": "2026-12-14",
+    "744000166899233": "2026-12-14",
+    "744000166899747": "2026-12-14",
+    "744000166900469": "2026-12-14",
+    "744000166900549": "2026-12-14",
+    "744000166900649": "2026-12-14",
+    "744000166901098": "2026-12-14",
+    "744000166901229": "2026-12-14"
    },
    "started": "2026-12-03"
   },
@@ -10894,7 +10907,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 305,
+   "count": 304,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-14",
@@ -22459,6 +22472,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-SC-Bulk-Marine-Analyst-KA-560066/1458237900/": "2026-12-14",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-SC-Business-Intelligence-Analyst-KA-560066/1456268800/": "2026-12-10",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-SC-Digital-Product-Management-Advisor-KA-560066/1456267700/": "2026-12-10",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-SC-Planning-&-Optimization-Process-Advisor-KA-560066/1458240400/": "2026-12-14",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Sales-Representative-%28Kolkata%29-KA-560066/1457493700/": "2026-12-12",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Software-Asset-Management-Advisor-KA-560066/1420448900/": "2026-12-14",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Static-Equipment-Engineer-Piping-and-Valves-KA-560066/1390917900/": "2026-12-04",
@@ -22778,6 +22792,7 @@
     "https://jobs.jobvite.com/nutanix/job/omDAAfwT": "2026-12-14",
     "https://jobs.jobvite.com/nutanix/job/omPOAfwj": "2026-12-14",
     "https://jobs.jobvite.com/nutanix/job/omv6Afwh": "2026-12-14",
+    "https://jobs.jobvite.com/nutanix/job/onEAAfwV": "2026-12-14",
     "https://jobs.jobvite.com/nutanix/job/op8YAfwP": "2026-12-14",
     "https://jobs.jobvite.com/nutanix/job/op9ZAfwR": "2026-12-14",
     "https://jobs.jobvite.com/nutanix/job/opgLAfwK": "2026-12-14",
@@ -23286,7 +23301,8 @@
   },
   "https://jobs.lever.co/pattern": {
    "count": 84,
-   "fails": 0,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "03f7f302-c31f-460b-a09d-ed0847524b20": "2026-12-14",
     "048881c9-9b97-4f7d-9e57-566420851525": "2026-12-14",
