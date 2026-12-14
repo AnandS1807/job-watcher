@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -4025,6 +4025,7 @@
     "163332": "2026-12-04",
     "163336": "2026-12-10",
     "163339": "2026-12-14",
+    "163340": "2026-12-14",
     "163345": "2026-12-10",
     "163346": "2026-12-10",
     "163352": "2026-12-10",
@@ -4902,6 +4903,7 @@
     "446718388725": "2026-12-08",
     "446718440750": "2026-12-09",
     "446718461089": "2026-12-10",
+    "446718486360": "2026-12-14",
     "446718541124": "2026-12-14",
     "446718668666": "2026-12-09",
     "446718678238": "2026-12-09",
@@ -5204,6 +5206,7 @@
     "446722570080": "2026-12-08",
     "446722570087": "2026-12-14",
     "446722570326": "2026-12-14",
+    "446722571438": "2026-12-14",
     "446722571793": "2026-12-09",
     "446722572243": "2026-12-09",
     "446722572456": "2026-12-14",
@@ -5283,6 +5286,7 @@
     "446722648303": "2026-12-14",
     "446722650247": "2026-12-14",
     "446722650730": "2026-12-14",
+    "446722650952": "2026-12-14",
     "446722651079": "2026-12-14",
     "446722651191": "2026-12-14",
     "446722651301": "2026-12-14",
@@ -6064,6 +6068,7 @@
     "160685": "2026-12-14",
     "160785": "2026-12-14",
     "160879": "2026-12-14",
+    "160921": "2026-12-14",
     "160950": "2026-12-14",
     "93648": "2026-12-11",
     "95258": "2026-12-04",
@@ -7997,7 +8002,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/aristanetworks": {
-   "count": 224,
+   "count": 225,
    "fails": 0,
    "seen": {
     "743999993629460": "2026-12-14",
@@ -8253,7 +8258,8 @@
     "744000166938419": "2026-12-14",
     "744000166938634": "2026-12-14",
     "744000166941409": "2026-12-14",
-    "744000166941709": "2026-12-14"
+    "744000166941709": "2026-12-14",
+    "744000167027179": "2026-12-14"
    },
    "started": "2026-12-03"
   },
@@ -8267,7 +8273,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/averydennison": {
-   "count": 421,
+   "count": 420,
    "fails": 0,
    "seen": {
     "743999878030532": "2026-12-14",
@@ -10313,6 +10319,7 @@
     "790320005409": "2026-12-14",
     "790320009778": "2026-12-14",
     "790320009803": "2026-12-14",
+    "790320009999": "2026-12-14",
     "790320013406": "2026-12-14",
     "790320016826": "2026-12-14",
     "790320031797": "2026-12-14",
@@ -13534,7 +13541,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/coinbase": {
-   "count": 241,
+   "count": 239,
    "fails": 0,
    "seen": {
     "6784618": "2026-12-14",
@@ -15291,7 +15298,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashusa": {
-   "count": 403,
+   "count": 401,
    "fails": 0,
    "seen": {
     "3547547": "2026-12-14",
@@ -18797,7 +18804,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/robinhood": {
-   "count": 191,
+   "count": 190,
    "fails": 0,
    "seen": {
     "5616144": "2026-12-14",
@@ -19245,7 +19252,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/scaleai": {
-   "count": 162,
+   "count": 163,
    "fails": 0,
    "seen": {
     "4282118005": "2026-12-14",
@@ -19418,7 +19425,8 @@
     "4761121005": "2026-12-14",
     "4761519005": "2026-12-14",
     "4761821005": "2026-12-09",
-    "4761957005": "2026-12-14"
+    "4761957005": "2026-12-14",
+    "4764248005": "2026-12-14"
    },
    "started": "2026-12-03"
   },
@@ -19827,7 +19835,7 @@
     "8226893": "2026-12-14",
     "8227563": "2026-12-14",
     "8227570": "2026-12-14",
-    "8227572": "2026-12-08",
+    "8227572": "2026-12-14",
     "8230294": "2026-12-14",
     "8230306": "2026-12-14",
     "8231145": "2026-12-08",
@@ -20380,7 +20388,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/twilio": {
-   "count": 106,
+   "count": 105,
    "fails": 0,
    "seen": {
     "6372770": "2026-12-14",
@@ -23070,12 +23078,14 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Production-&-Revenue-Accounting-Analyst-Capi-C1001ADA/1450131900/": "2026-12-14",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Site-Reliability-Engineer-%28IT-Platform%29-Capi-C1107CBE/1414521800/": "2026-12-07",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Tax-Advisory-Specialist-Capi-C1001ADA/1408887300/": "2026-12-09",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Tax-Compliance-Analyst-Associate-Tax-Analyst-Capi-C1001ADA/1458485100/": "2026-12-14",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Carlsbad-Field-Trainer-NM-88220/1438019300/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Channahon-Senior-Advisor%2C-State-Government-Relations-IL-60410/1427728300/": "2026-12-07",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Chengdu-Sales-Support-Specialist-SC-610020/1458215500/": "2026-12-14",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Ciudad-de-M%C3%A9xico-Operador-de-L%C3%ADnea-de-Empacado-Ciud-2300/1436707200/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Ciudad-de-M%C3%A9xico-Operador-de-Montacargas-Ciud-2300/1436715000/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Curitiba-Supply-Chain-Professional-PR-80420-000/1421183300/": "2026-12-14",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Electrical-Maintenance-Technician-%28HebronHibernia%29/1458485700/": "2026-12-14",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Fawley-HR-Graduate-HAM-SO45-1TX/1458250700/": "2026-12-14",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Fawley-HR-Industrial-Placement-HAM-SO45-1TX/1458250800/": "2026-12-14",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Gregory-Environmental-Advisor-TX-78359/1407489700/": "2026-12-03",
@@ -26675,6 +26685,7 @@
     "210806314": "2026-12-09",
     "210806362": "2026-12-14",
     "210806384": "2026-12-07",
+    "210806411": "2026-12-14",
     "210806501": "2026-12-11",
     "210806526": "2026-12-04",
     "210806533": "2026-12-09",
@@ -26852,7 +26863,7 @@
     "210811173": "2026-12-14",
     "210811199": "2026-12-06",
     "210811223": "2026-12-06",
-    "210811227": "2026-12-11",
+    "210811227": "2026-12-14",
     "210811255": "2026-12-09",
     "210811262": "2026-12-07",
     "210811276": "2026-12-14",
@@ -31655,6 +31666,8 @@
     "10628697": "2026-12-14",
     "10628702": "2026-12-14",
     "10628704": "2026-12-14",
+    "10628712": "2026-12-14",
+    "10628725": "2026-12-14",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-14",
     "SF260126882": "2026-12-14"
