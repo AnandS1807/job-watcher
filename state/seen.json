@@ -2915,8 +2915,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
     "https://careers.ey.com/ey/job/%C5%BDilina-ABAP-Developer-010-01/1418178233/": "2026-12-15",
@@ -5116,8 +5116,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -5562,8 +5562,8 @@
   },
   "https://careers.se.com/jobs": {
    "count": 50,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.se.com/api/jobs?page=1&sortBy=posted_date&descending=true&internal=false",
-   "fails": 1,
+   "fails": 0,
+   "feed": "jibe:[\"https://careers.se.com\", \"https://careers.se.com/jobs\"]",
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -5786,6 +5786,7 @@
     "141718": "2026-12-04",
     "141733": "2026-12-09",
     "141746": "2026-12-08",
+    "141776": "2026-12-15",
     "141778": "2026-12-04",
     "141790": "2026-12-15",
     "141859": "2026-12-04",
@@ -11665,7 +11666,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 303,
+   "count": 304,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-15",
@@ -11992,7 +11993,8 @@
     "8477074": "2026-12-15",
     "8484195": "2026-12-15",
     "8484211": "2026-12-15",
-    "8484940": "2026-12-15"
+    "8484940": "2026-12-15",
+    "8486832": "2026-12-15"
    },
    "started": "2026-12-11"
   },
@@ -23969,7 +23971,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.lever.co/palantir": {
-   "count": 309,
+   "count": 310,
    "fails": 0,
    "seen": {
     "00c2c97b-8514-4617-9883-e53e486b6dcd": "2026-12-15",
@@ -24138,6 +24140,7 @@
     "8aec0fba-0ac9-48a5-8f54-f2d8465d6698": "2026-12-15",
     "8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e": "2026-12-15",
     "8c95f750-9d42-456e-91fd-464ad87e4b83": "2026-12-15",
+    "8ed92b23-7e85-4659-84fb-87229d35632c": "2026-12-15",
     "8f15d728-99cc-4003-9add-928bd72a7f30": "2026-12-15",
     "8f308f3e-43d2-49c9-accd-cc7af0f1565c": "2026-12-15",
     "8f7bbffa-92aa-4d25-9586-943b3322a27d": "2026-12-15",
@@ -24260,6 +24263,7 @@
     "e8bfc01c-620c-4b6a-b3f8-cd275228db06": "2026-12-15",
     "ead4e034-e6e1-4993-86d1-ad9b8e2933a5": "2026-12-15",
     "eb496d6a-a960-43d3-a09b-e3843052f54e": "2026-12-15",
+    "ed33f634-71ca-47d4-89c0-9bb1eaea1878": "2026-12-15",
     "ee898794-f9cc-45f1-8a40-9a49e7db62bd": "2026-12-15",
     "ef725594-42dd-4f0d-ba8e-df8179dbc6cb": "2026-12-15",
     "ef824a5d-0932-4f96-9347-2e66cd5a7b83": "2026-12-15",
@@ -25222,7 +25226,8 @@
     "744000167043389": "2026-12-15",
     "744000167050518": "2026-12-15",
     "744000167052789": "2026-12-15",
-    "744000167057219": "2026-12-15"
+    "744000167057219": "2026-12-15",
+    "744000167081019": "2026-12-15"
    },
    "started": "2026-12-03"
   },
@@ -27711,6 +27716,7 @@
     "210816502": "2026-12-15",
     "210816503": "2026-12-15",
     "210816528": "2026-12-14",
+    "210816585": "2026-12-15",
     "210816605": "2026-12-14",
     "210816620": "2026-12-14",
     "210816633": "2026-12-14",
