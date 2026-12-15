@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -5255,6 +5255,7 @@
     "446721562315": "2026-12-09",
     "446721594561": "2026-12-06",
     "446721598453": "2026-12-06",
+    "446721599870": "2026-12-15",
     "446721610839": "2026-12-13",
     "446721626502": "2026-12-08",
     "446721626931": "2026-12-06",
@@ -8300,7 +8301,11 @@
     "744000167086497": "2026-12-15",
     "744000167086589": "2026-12-15",
     "744000167087169": "2026-12-15",
-    "744000167087219": "2026-12-15"
+    "744000167087219": "2026-12-15",
+    "744000167088279": "2026-12-15",
+    "744000167088328": "2026-12-15",
+    "744000167088439": "2026-12-15",
+    "744000167088478": "2026-12-15"
    },
    "started": "2026-12-03"
   },
@@ -12307,7 +12312,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 717,
+   "count": 718,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-15",
@@ -13051,7 +13056,8 @@
     "5509643008": "2026-12-15",
     "5509744008": "2026-12-15",
     "5510744008": "2026-12-15",
-    "5510787008": "2026-12-15"
+    "5510787008": "2026-12-15",
+    "5510980008": "2026-12-15"
    },
    "started": "2026-12-11"
   },
@@ -19422,7 +19428,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/rubrik": {
-   "count": 227,
+   "count": 226,
    "fails": 0,
    "seen": {
     "2146030": "2026-12-15",
@@ -27222,6 +27228,7 @@
     "210806940": "2026-12-08",
     "210806945": "2026-12-04",
     "210806952": "2026-12-14",
+    "210806954": "2026-12-15",
     "210807010": "2026-12-14",
     "210807064": "2026-12-15",
     "210807065": "2026-12-14",
@@ -27691,6 +27698,7 @@
     "210814483": "2026-12-14",
     "210814506": "2026-12-14",
     "210814509": "2026-12-14",
+    "210814519": "2026-12-15",
     "210814565": "2026-12-15",
     "210814620": "2026-12-08",
     "210814634": "2026-12-07",
@@ -27774,11 +27782,13 @@
     "210816522": "2026-12-15",
     "210816523": "2026-12-15",
     "210816528": "2026-12-14",
+    "210816550": "2026-12-15",
     "210816573": "2026-12-15",
     "210816574": "2026-12-15",
     "210816585": "2026-12-15",
     "210816605": "2026-12-14",
     "210816620": "2026-12-14",
+    "210816622": "2026-12-15",
     "210816633": "2026-12-14",
     "210816634": "2026-12-15",
     "210816784": "2026-12-14",
@@ -27792,7 +27802,7 @@
    "fails": 7
   },
   "https://lenskartcareers.recruitee.com": {
-   "count": 89,
+   "count": 90,
    "fails": 0,
    "seen": {
     "2290882": "2026-12-15",
@@ -27883,7 +27893,8 @@
     "2859785": "2026-12-15",
     "2859787": "2026-12-15",
     "2869956": "2026-12-15",
-    "2870588": "2026-12-15"
+    "2870588": "2026-12-15",
+    "2871654": "2026-12-15"
    },
    "started": "2026-12-11"
   },
@@ -33730,6 +33741,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=138506": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=138519": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=138545": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=138548": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=138553": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=138562": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=138579": "2026-12-09",
@@ -33746,6 +33758,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=138720": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=138756": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=138786": "2026-12-09",
+    "https://careers.ibm.com/careers/JobDetail?jobId=138787": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=138790": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=138862": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=138863": "2026-12-04",
@@ -33818,6 +33831,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=140265": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=140268": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=140272": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140273": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=140280": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=140288": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=140304": "2026-12-11",
@@ -33865,6 +33879,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=140728": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=140742": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=140745": "2026-12-04",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140752": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=140842": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=140851": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=140857": "2026-12-09",
@@ -34108,6 +34123,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=143024": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=143039": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=143047": "2026-12-09",
+    "https://careers.ibm.com/careers/JobDetail?jobId=143070": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=143085": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=143086": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=143092": "2026-12-03",
@@ -34487,6 +34503,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=147426": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=147427": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=147429": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=147430": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=147433": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=147434": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=147436": "2026-12-08",
@@ -34824,6 +34841,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=149053": "2026-12-12",
     "https://careers.ibm.com/careers/JobDetail?jobId=149068": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=149069": "2026-12-14",
+    "https://careers.ibm.com/careers/JobDetail?jobId=149075": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=149091": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=149096": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=149103": "2026-12-12",
