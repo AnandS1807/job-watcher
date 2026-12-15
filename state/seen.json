@@ -1094,6 +1094,7 @@
     "1970393557114704": "2026-12-15",
     "1970393557114714": "2026-12-07",
     "1970393557114716": "2026-12-08",
+    "1970393557114731": "2026-12-15",
     "1970393557114732": "2026-12-11",
     "1970393557114734": "2026-12-04",
     "1970393557114737": "2026-12-07",
@@ -1128,6 +1129,7 @@
     "1970393557115333": "2026-12-08",
     "1970393557115334": "2026-12-08",
     "1970393557115350": "2026-12-15",
+    "1970393557115357": "2026-12-15",
     "1970393557115362": "2026-12-08",
     "1970393557115405": "2026-12-14",
     "1970393557115407": "2026-12-08",
@@ -1831,6 +1833,7 @@
     "110845": "2026-12-15",
     "110846": "2026-12-15",
     "110847": "2026-12-15",
+    "111042": "2026-12-15",
     "111216": "2026-12-14",
     "111279": "2026-12-15",
     "111280": "2026-12-15",
@@ -3015,8 +3018,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "fails": 0,
-   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
+   "fails": 1,
    "seen": {
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
     "https://careers.ey.com/ey/job/%C5%BDilina-ABAP-Developer-010-01/1418178233/": "2026-12-15",
@@ -6572,6 +6575,8 @@
     "157537": "2026-12-09",
     "157539": "2026-12-11",
     "157586": "2026-12-15",
+    "157588": "2026-12-15",
+    "157589": "2026-12-15",
     "157596": "2026-12-15",
     "157597": "2026-12-11",
     "157656": "2026-12-14",
@@ -9061,7 +9066,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/averydennison": {
-   "count": 422,
+   "count": 420,
    "fails": 0,
    "seen": {
     "743999878030532": "2026-12-15",
@@ -12853,7 +12858,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 718,
+   "count": 719,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-15",
@@ -13014,6 +13019,7 @@
     "5301958008": "2026-12-15",
     "5302966008": "2026-12-15",
     "5309805008": "2026-12-15",
+    "5310731008": "2026-12-15",
     "5311159008": "2026-12-15",
     "5311465008": "2026-12-15",
     "5316593008": "2026-12-15",
@@ -16861,7 +16867,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/elastic": {
-   "count": 300,
+   "count": 301,
    "fails": 0,
    "seen": {
     "7349982": "2026-12-15",
@@ -16995,6 +17001,7 @@
     "8259843": "2026-12-15",
     "8260385": "2026-12-15",
     "8260391": "2026-12-15",
+    "8260393": "2026-12-15",
     "8260870": "2026-12-15",
     "8266958": "2026-12-11",
     "8266960": "2026-12-15",
@@ -20313,7 +20320,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/scaleai": {
-   "count": 165,
+   "count": 166,
    "fails": 0,
    "seen": {
     "4282118005": "2026-12-15",
@@ -20489,12 +20496,13 @@
     "4761821005": "2026-12-09",
     "4761957005": "2026-12-15",
     "4764248005": "2026-12-15",
+    "4764342005": "2026-12-15",
     "4764483005": "2026-12-15"
    },
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 736,
+   "count": 735,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-15",
@@ -21468,7 +21476,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/twilio": {
-   "count": 103,
+   "count": 102,
    "fails": 0,
    "seen": {
     "6372770": "2026-12-15",
@@ -24213,6 +24221,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Financial-Close-Analyst-Capi-C1001ADA/1457871500/": "2026-12-13",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Integrated-Talent-Insights-Sr_-Advisor-1-Capi-C1107CBE/1455269700/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Materials-Supply-Coordinator-Capi-C1107CBE/1449832100/": "2026-12-13",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Payment-Solutions-Advisor-Capi-C1001ADA/1458908900/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Product-Control-Analyst-Capi-C1001ADA/1427490500/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Production-&-Revenue-Accounting-Analyst-Capi-C1001ADA/1450131900/": "2026-12-14",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Site-Reliability-Engineer-%28IT-Platform%29-Capi-C1107CBE/1414521800/": "2026-12-07",
@@ -24387,7 +24396,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.jobvite.com/nutanix/jobs": {
-   "count": 127,
+   "count": 128,
    "fails": 0,
    "seen": {
     "https://jobs.jobvite.com/nutanix/job/o06yAfwY": "2026-12-14",
@@ -24483,6 +24492,7 @@
     "https://jobs.jobvite.com/nutanix/job/oUw7AfwR": "2026-12-15",
     "https://jobs.jobvite.com/nutanix/job/oW3bBfwv": "2026-12-14",
     "https://jobs.jobvite.com/nutanix/job/oWtdBfwX": "2026-12-15",
+    "https://jobs.jobvite.com/nutanix/job/oWxcBfw0": "2026-12-15",
     "https://jobs.jobvite.com/nutanix/job/oXCVAfwO": "2026-12-15",
     "https://jobs.jobvite.com/nutanix/job/oXaFAfw6": "2026-12-15",
     "https://jobs.jobvite.com/nutanix/job/oXr5AfwN": "2026-12-15",
@@ -25353,7 +25363,7 @@
   "https://jobs.sap.com/en/jobs/": {
    "count": 48,
    "error": "JSONDecodeError: Extra data: line 1 column 29 (char 28)",
-   "fails": 18,
+   "fails": 19,
    "seen": {
     "744000162024859": "2026-12-15",
     "744000164869179": "2026-12-03",
@@ -27395,7 +27405,8 @@
     "306274": "2026-12-15",
     "306277": "2026-12-15",
     "306334": "2026-12-15",
-    "306353": "2026-12-15"
+    "306353": "2026-12-15",
+    "306393": "2026-12-15"
    },
    "started": "2026-12-03"
   },
@@ -33345,9 +33356,13 @@
     "10629811": "2026-12-15",
     "10629830": "2026-12-15",
     "10629894": "2026-12-15",
+    "10629900": "2026-12-15",
+    "10629902": "2026-12-15",
+    "10629903": "2026-12-15",
     "10629905": "2026-12-15",
     "10629906": "2026-12-15",
     "10629907": "2026-12-15",
+    "10629909": "2026-12-15",
     "10629911": "2026-12-15",
     "10629918": "2026-12-15",
     "10629919": "2026-12-15",
@@ -33358,6 +33373,7 @@
     "10629935": "2026-12-15",
     "10630070": "2026-12-15",
     "10630071": "2026-12-15",
+    "10630078": "2026-12-15",
     "10630090": "2026-12-15",
     "10630114": "2026-12-15",
     "10630115": "2026-12-15",
@@ -33365,6 +33381,8 @@
     "10630117": "2026-12-15",
     "10630130": "2026-12-15",
     "10630140": "2026-12-15",
+    "10630172": "2026-12-15",
+    "10630175": "2026-12-15",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15"
