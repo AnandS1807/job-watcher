@@ -646,6 +646,7 @@
     "1970393557042205": "2026-12-12",
     "1970393557042226": "2026-12-11",
     "1970393557042245": "2026-12-08",
+    "1970393557042488": "2026-12-15",
     "1970393557043615": "2026-12-15",
     "1970393557043862": "2026-12-14",
     "1970393557043873": "2026-12-04",
@@ -1115,6 +1116,7 @@
     "1970393557115433": "2026-12-08",
     "1970393557115436": "2026-12-13",
     "1970393557115447": "2026-12-15",
+    "1970393557115448": "2026-12-15",
     "1970393557115449": "2026-12-14",
     "1970393557130442": "2026-12-11",
     "1970393557130479": "2026-12-08",
@@ -1211,6 +1213,7 @@
     "1970393557132449": "2026-12-12",
     "1970393557132451": "2026-12-14",
     "1970393557132456": "2026-12-15",
+    "1970393557132459": "2026-12-15",
     "1970393557132460": "2026-12-11",
     "1970393557132472": "2026-12-11",
     "1970393557132473": "2026-12-11",
@@ -4363,6 +4366,7 @@
     "163887": "2026-12-15",
     "163904": "2026-12-15",
     "163905": "2026-12-15",
+    "163916": "2026-12-15",
     "163920": "2026-12-15",
     "163922": "2026-12-15",
     "163939": "2026-12-15",
@@ -4820,6 +4824,7 @@
     "352446": "2026-12-03",
     "352447": "2026-12-03",
     "352448": "2026-12-15",
+    "352457": "2026-12-15",
     "352458": "2026-12-10",
     "352459": "2026-12-03",
     "352460": "2026-12-03",
@@ -5147,8 +5152,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -5914,6 +5919,7 @@
     "145783": "2026-12-08",
     "145785": "2026-12-08",
     "145809": "2026-12-15",
+    "145810": "2026-12-15",
     "145811": "2026-12-15",
     "145816": "2026-12-07",
     "145841": "2026-12-08",
@@ -16252,7 +16258,8 @@
     "8485131": "2026-12-15",
     "8485149": "2026-12-15",
     "8485604": "2026-12-15",
-    "8487043": "2026-12-15"
+    "8487043": "2026-12-15",
+    "8487052": "2026-12-15"
    },
    "started": "2026-12-03"
   },
@@ -16921,7 +16928,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/gitlab": {
-   "count": 230,
+   "count": 231,
    "fails": 0,
    "seen": {
     "8478405002": "2026-12-11",
@@ -17211,7 +17218,8 @@
     "8980155002": "2026-12-15",
     "8980159002": "2026-12-15",
     "8980289002": "2026-12-15",
-    "8983737002": "2026-12-15"
+    "8983737002": "2026-12-15",
+    "8985127002": "2026-12-15"
    },
    "started": "2026-12-03"
   },
@@ -23614,6 +23622,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-SC-Packaging-Advisor-KA-560066/1421821400/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-SC-Planning-&-Optimization-Process-Advisor-KA-560066/1458240400/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Sales-Representative-%28Kolkata%29-KA-560066/1457493700/": "2026-12-12",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-ServiceNow-Lead-Advanced-KA-560066/1458667200/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Software-Asset-Management-Advisor-KA-560066/1420448900/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Static-Equipment-Engineer-Piping-and-Valves-KA-560066/1390917900/": "2026-12-04",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Static-Equipment-Engineer-Pressure-Vessel-and-Heat-Exchanger-KA-560066/1390917000/": "2026-12-04",
@@ -25434,7 +25443,8 @@
     "744000167100903": "2026-12-15",
     "744000167101090": "2026-12-15",
     "744000167102138": "2026-12-15",
-    "744000167104279": "2026-12-15"
+    "744000167104279": "2026-12-15",
+    "744000167106110": "2026-12-15"
    },
    "started": "2026-12-03"
   },
@@ -26233,7 +26243,8 @@
     "744000167084124": "2026-12-15",
     "744000167095449": "2026-12-15",
     "744000167096479": "2026-12-15",
-    "744000167101914": "2026-12-15"
+    "744000167101914": "2026-12-15",
+    "744000167107145": "2026-12-15"
    },
    "started": "2026-12-11"
   },
@@ -26744,6 +26755,7 @@
     "306151": "2026-12-15",
     "306201": "2026-12-15",
     "306224": "2026-12-15",
+    "306242": "2026-12-15",
     "306248": "2026-12-15",
     "306274": "2026-12-15",
     "306277": "2026-12-15"
@@ -32491,6 +32503,7 @@
     "10629171": "2026-12-15",
     "10629184": "2026-12-15",
     "10629196": "2026-12-15",
+    "10629203": "2026-12-15",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15"
@@ -34958,6 +34971,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=148193": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=148194": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=148196": "2026-12-15",
+    "https://careers.ibm.com/careers/JobDetail?jobId=148197": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=148214": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=148223": "2026-12-09",
     "https://careers.ibm.com/careers/JobDetail?jobId=148229": "2026-12-14",
@@ -35090,7 +35104,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=148873": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=148874": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=148877": "2026-12-14",
-    "https://careers.ibm.com/careers/JobDetail?jobId=148885": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=148885": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=148886": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=148887": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=148893": "2026-12-15",
@@ -35136,6 +35150,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=149175": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=149179": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=149184": "2026-12-15",
+    "https://careers.ibm.com/careers/JobDetail?jobId=149235": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=149241": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=149262": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=149274": "2026-12-15",
