@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -5172,8 +5172,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -5382,6 +5382,7 @@
     "446722334620": "2026-12-09",
     "446722335771": "2026-12-15",
     "446722358741": "2026-12-04",
+    "446722367577": "2026-12-15",
     "446722378417": "2026-12-14",
     "446722381239": "2026-12-07",
     "446722389051": "2026-12-14",
@@ -6092,6 +6093,7 @@
     "151611": "2026-12-03",
     "151676": "2026-12-04",
     "151742": "2026-12-04",
+    "151808": "2026-12-15",
     "151879": "2026-12-08",
     "151880": "2026-12-09",
     "151883": "2026-12-09",
@@ -23628,8 +23630,8 @@
   },
   "https://jobs.chargebee.com/": {
    "count": 1,
-   "fails": 0,
-   "feed": "successfactors:[\"https://jobs.chargebee.com/search/\"]",
+   "error": "ReadTimeout: HTTPSConnectionPool(host='jobs.chargebee.com', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "https://jobs.chargebee.com/job/Remote-Principal%2C-Revenue-Solutions-Field-CFO/59796044/": "2026-12-15"
    },
@@ -26329,7 +26331,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 138,
+   "count": 140,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -26486,7 +26488,10 @@
     "6000000001651617": "2026-12-15",
     "6000000001651628": "2026-12-15",
     "6000000001651674": "2026-12-15",
-    "6000000001651774": "2026-12-15"
+    "6000000001651774": "2026-12-15",
+    "6000000001651826": "2026-12-15",
+    "6000000001651837": "2026-12-15",
+    "6000000001651870": "2026-12-15"
    },
    "started": "2026-12-11"
   },
@@ -32600,6 +32605,7 @@
     "10629218": "2026-12-15",
     "10629225": "2026-12-15",
     "10629228": "2026-12-15",
+    "10629236": "2026-12-15",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15"
