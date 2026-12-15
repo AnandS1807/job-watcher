@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -5371,14 +5371,15 @@
     "354085": "2026-12-15",
     "354091": "2026-12-15",
     "354095": "2026-12-15",
-    "354099": "2026-12-15"
+    "354099": "2026-12-15",
+    "354106": "2026-12-15"
    },
    "started": "2026-12-03"
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -12693,7 +12694,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/airbnb": {
-   "count": 175,
+   "count": 172,
    "fails": 0,
    "seen": {
     "6757302": "2026-12-15",
@@ -13782,7 +13783,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/block": {
-   "count": 175,
+   "count": 176,
    "fails": 0,
    "seen": {
     "4901418008": "2026-12-15",
@@ -13999,7 +14000,8 @@
     "5509936008": "2026-12-15",
     "5510317008": "2026-12-15",
     "5510687008": "2026-12-15",
-    "5510690008": "2026-12-15"
+    "5510690008": "2026-12-15",
+    "5511920008": "2026-12-15"
    },
    "started": "2026-12-03"
   },
@@ -17530,7 +17532,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/gitlab": {
-   "count": 234,
+   "count": 235,
    "fails": 0,
    "seen": {
     "8478405002": "2026-12-11",
@@ -17827,7 +17829,8 @@
     "8983737002": "2026-12-15",
     "8985119002": "2026-12-15",
     "8985127002": "2026-12-15",
-    "8986627002": "2026-12-15"
+    "8986627002": "2026-12-15",
+    "8987324002": "2026-12-15"
    },
    "started": "2026-12-03"
   },
@@ -25519,7 +25522,7 @@
   "https://jobs.sap.com/en/jobs/": {
    "count": 48,
    "error": "JSONDecodeError: Extra data: line 1 column 29 (char 28)",
-   "fails": 37,
+   "fails": 38,
    "seen": {
     "744000162024859": "2026-12-15",
     "744000164869179": "2026-12-03",
@@ -26541,7 +26544,8 @@
     "744000167045390": "2026-12-15",
     "744000167225110": "2026-12-15",
     "744000167281645": "2026-12-15",
-    "744000167289929": "2026-12-15"
+    "744000167289929": "2026-12-15",
+    "744000167316959": "2026-12-15"
    },
    "started": "2026-12-11"
   },
