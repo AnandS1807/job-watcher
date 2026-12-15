@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1260,8 +1260,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 76,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-15",
     "05306D3DE2": "2026-12-15",
@@ -2927,8 +2926,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
     "https://careers.ey.com/ey/job/%C5%BDilina-ABAP-Developer-010-01/1418178233/": "2026-12-15",
@@ -5136,8 +5135,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -5609,6 +5608,7 @@
     "113407": "2026-12-03",
     "114627": "2026-12-07",
     "117222": "2026-12-14",
+    "121459": "2026-12-15",
     "121748": "2026-12-06",
     "123554": "2026-12-08",
     "123563": "2026-12-09",
@@ -8374,7 +8374,9 @@
     "744000167095498": "2026-12-15",
     "744000167095551": "2026-12-15",
     "744000167095599": "2026-12-15",
-    "744000167098589": "2026-12-15"
+    "744000167098589": "2026-12-15",
+    "744000167099776": "2026-12-15",
+    "744000167100069": "2026-12-15"
    },
    "started": "2026-12-03"
   },
@@ -13142,14 +13144,14 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/arcesiumllc": {
-   "count": 39,
+   "count": 40,
    "fails": 0,
    "seen": {
     "4325356007": "2026-12-15",
     "4526979007": "2026-12-15",
     "4657463007": "2026-12-15",
     "4670550007": "2026-12-15",
-    "4802437007": "2026-12-08",
+    "4802437007": "2026-12-15",
     "5035942007": "2026-12-15",
     "5102343007": "2026-12-15",
     "5104600007": "2026-12-15",
@@ -25384,7 +25386,10 @@
     "744000167089059": "2026-12-15",
     "744000167090749": "2026-12-15",
     "744000167090959": "2026-12-15",
-    "744000167096119": "2026-12-15"
+    "744000167096119": "2026-12-15",
+    "744000167097369": "2026-12-15",
+    "744000167097793": "2026-12-15",
+    "744000167099588": "2026-12-15"
    },
    "started": "2026-12-03"
   },
@@ -26375,6 +26380,7 @@
     "302123": "2026-12-15",
     "302365": "2026-12-15",
     "302398": "2026-12-10",
+    "302431": "2026-12-15",
     "302438": "2026-12-06",
     "302459": "2026-12-14",
     "302491": "2026-12-10",
@@ -32433,6 +32439,7 @@
     "10629146": "2026-12-15",
     "10629169": "2026-12-15",
     "10629171": "2026-12-15",
+    "10629184": "2026-12-15",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15"
