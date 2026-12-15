@@ -8321,7 +8321,11 @@
     "744000167088478": "2026-12-15",
     "744000167088911": "2026-12-15",
     "744000167088918": "2026-12-15",
-    "744000167089469": "2026-12-15"
+    "744000167089469": "2026-12-15",
+    "744000167090648": "2026-12-15",
+    "744000167090678": "2026-12-15",
+    "744000167090809": "2026-12-15",
+    "744000167090929": "2026-12-15"
    },
    "started": "2026-12-03"
   },
@@ -19879,7 +19883,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 735,
+   "count": 734,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-15",
@@ -23491,7 +23495,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Organizational-Design-&-Effectiveness-Advisor-KA-560066/1437130000/": "2026-12-06",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Polymers-Engineer-KA-560066/1418981300/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Print-Service-Engineer-KA-560066/1427700300/": "2026-12-06",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Process-Control-Applications-Engineer-KA-560066/1450097100/": "2026-12-14",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Process-Control-Applications-Engineer-KA-560066/1450097100/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Product-Development-Advisor-Finished-Lubricants-Technology-KA-560066/1390939900/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Product-Performance-Advisor-KA-560066/1390945900/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Project-Control-Engineer-KA-560066/1382880300/": "2026-12-07",
@@ -27754,6 +27758,7 @@
     "210814729": "2026-12-08",
     "210814755": "2026-12-10",
     "210814759": "2026-12-14",
+    "210814784": "2026-12-15",
     "210814786": "2026-12-14",
     "210814800": "2026-12-14",
     "210814820": "2026-12-08",
@@ -27773,6 +27778,7 @@
     "210815091": "2026-12-10",
     "210815093": "2026-12-09",
     "210815097": "2026-12-11",
+    "210815104": "2026-12-15",
     "210815107": "2026-12-10",
     "210815142": "2026-12-14",
     "210815145": "2026-12-10",
