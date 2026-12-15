@@ -5106,7 +5106,7 @@
     "446721321154": "2026-12-03",
     "446721334863": "2026-12-14",
     "446721348988": "2026-12-14",
-    "446721365051": "2026-12-14",
+    "446721365051": "2026-12-15",
     "446721376067": "2026-12-07",
     "446721454532": "2026-12-09",
     "446721455859": "2026-12-03",
@@ -5168,6 +5168,7 @@
     "446722170125": "2026-12-14",
     "446722170128": "2026-12-11",
     "446722174666": "2026-12-09",
+    "446722175025": "2026-12-15",
     "446722177362": "2026-12-14",
     "446722177363": "2026-12-14",
     "446722178141": "2026-12-14",
@@ -5416,7 +5417,8 @@
     "446722681513": "2026-12-15",
     "446722682275": "2026-12-15",
     "446722682923": "2026-12-15",
-    "446722683112": "2026-12-15"
+    "446722683112": "2026-12-15",
+    "446722688376": "2026-12-15"
    },
    "started": "2026-12-03"
   },
@@ -10472,7 +10474,9 @@
     "790320031797": "2026-12-15",
     "790320034283": "2026-12-15",
     "790320052459": "2026-12-14",
-    "790320067575": "2026-12-15"
+    "790320067575": "2026-12-15",
+    "790320072049": "2026-12-15",
+    "790320072051": "2026-12-15"
    },
    "started": "2026-12-03"
   },
@@ -12104,7 +12108,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 715,
+   "count": 717,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-15",
@@ -12839,12 +12843,14 @@
     "5508581008": "2026-12-11",
     "5508615008": "2026-12-15",
     "5508906008": "2026-12-15",
+    "5509053008": "2026-12-15",
     "5509432008": "2026-12-15",
     "5509434008": "2026-12-15",
     "5509591008": "2026-12-15",
     "5509593008": "2026-12-15",
     "5509643008": "2026-12-15",
-    "5509744008": "2026-12-15"
+    "5509744008": "2026-12-15",
+    "5510787008": "2026-12-15"
    },
    "started": "2026-12-11"
   },
@@ -17358,7 +17364,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/instacart": {
-   "count": 111,
+   "count": 109,
    "fails": 0,
    "seen": {
     "6819435": "2026-12-15",
@@ -18550,7 +18556,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/pinterest": {
-   "count": 135,
+   "count": 136,
    "fails": 0,
    "seen": {
     "5691478": "2026-12-15",
@@ -18610,6 +18616,7 @@
     "8081002": "2026-12-05",
     "8115849": "2026-12-04",
     "8129654": "2026-12-15",
+    "8130614": "2026-12-15",
     "8130619": "2026-12-15",
     "8131793": "2026-12-15",
     "8132504": "2026-12-15",
@@ -18984,7 +18991,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/robinhood": {
-   "count": 187,
+   "count": 186,
    "fails": 0,
    "seen": {
     "5616144": "2026-12-15",
@@ -21463,7 +21470,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 902,
+   "count": 901,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-15",
@@ -23254,7 +23261,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Wells-Quality-Engineer-Completions%28INDIA-ONLY%29-KA-560066/1391493300/": "2026-12-07",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Wells-Quality-Engineer-Drilling-Services%28INDIA-ONLY%29-KA-560066/1391501500/": "2026-12-07",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangkok-Junior-Payroll-Advisor-Bang-10500/1449268300/": "2026-12-12",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangkok-Thailand-Campus-Hiring-Finance-Bang-10500/1439871100/": "2026-12-14",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangkok-Thailand-Campus-Hiring-Finance-Bang-10500/1439871100/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangkok-Thailand-Campus-Hiring-Finance-Chinese-Language-Proficiency-Bang-10500/1458210400/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangkok-Thailand-Campus-Hiring-Human-Resources-Bang-10500/1439870700/": "2026-12-14",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangkok-Thailand-Campus-Hiring-Human-Resources-Internship-Bang-10500/1439871200/": "2026-12-14",
@@ -23322,7 +23329,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Integrity-Engineer-Fede-50088/1401133400/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-KLGBC-Information-Technology-Campus-Hire-Fede-50088/1393240700/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-KLGBC-Information-Technology-Internship-Program-Fede-50088/1407531400/": "2026-12-03",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-KLTC-Internship-Program-Chemical-Engineering-Fede-50088/1393242200/": "2026-12-14",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-KLTC-Internship-Program-Chemical-Engineering-Fede-50088/1393242200/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Mechanical-Integrity-Engineer-Fede-50088/1457452900/": "2026-12-12",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-NDE-&-Inspection-Specialist-Fede-50088/1385598600/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Operations-Research-Engineer-Fede-50088/1457078200/": "2026-12-12",
@@ -26081,7 +26088,7 @@
     "304438": "2026-12-03",
     "304439": "2026-12-03",
     "304440": "2026-12-15",
-    "304495": "2026-12-14",
+    "304495": "2026-12-15",
     "304503": "2026-12-07",
     "304505": "2026-12-12",
     "304532": "2026-12-10",
@@ -31790,6 +31797,7 @@
     "10627436": "2026-12-15",
     "10627439": "2026-12-15",
     "10627441": "2026-12-15",
+    "10627442": "2026-12-15",
     "10627449": "2026-12-15",
     "10627462": "2026-12-15",
     "10627464": "2026-12-15",
@@ -31959,6 +31967,7 @@
     "10628873": "2026-12-15",
     "10628909": "2026-12-15",
     "10628914": "2026-12-15",
+    "10628977": "2026-12-15",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15"
@@ -31966,7 +31975,7 @@
    "started": "2026-12-03"
   },
   "https://www.atlassian.com/company/careers/all-jobs": {
-   "count": 209,
+   "count": 203,
    "fails": 0,
    "seen": {
     "https://www.atlassian.com/company/careers/details/24831": "2026-12-11",
@@ -32135,6 +32144,7 @@
     "https://www.atlassian.com/company/careers/details/28446": "2026-12-12",
     "https://www.atlassian.com/company/careers/details/28550": "2026-12-15",
     "https://www.atlassian.com/company/careers/details/28583": "2026-12-15",
+    "https://www.atlassian.com/company/careers/details/28650": "2026-12-15",
     "https://www.atlassian.com/company/careers/details/28686": "2026-12-15",
     "https://www.atlassian.com/company/careers/details/28785": "2026-12-15",
     "https://www.atlassian.com/company/careers/details/28787": "2026-12-12",
@@ -32184,6 +32194,7 @@
     "https://www.atlassian.com/company/careers/details/31205": "2026-12-15",
     "https://www.atlassian.com/company/careers/details/31233": "2026-12-15",
     "https://www.atlassian.com/company/careers/details/31266": "2026-12-15",
+    "https://www.atlassian.com/company/careers/details/31299": "2026-12-15",
     "https://www.atlassian.com/company/careers/details/31398": "2026-12-15",
     "https://www.atlassian.com/company/careers/details/31926": "2026-12-15",
     "https://www.atlassian.com/company/careers/details/32256": "2026-12-15",
@@ -34150,6 +34161,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=147323": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=147335": "2026-12-09",
     "https://careers.ibm.com/careers/JobDetail?jobId=147371": "2026-12-14",
+    "https://careers.ibm.com/careers/JobDetail?jobId=147378": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=147382": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=147385": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=147390": "2026-12-03",
