@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1764,7 +1764,9 @@
     "111605": "2026-12-11",
     "111606": "2026-12-15",
     "111867": "2026-12-11",
+    "111905": "2026-12-15",
     "111906": "2026-12-15",
+    "111935": "2026-12-15",
     "111966": "2026-12-15",
     "112561": "2026-12-15",
     "112564": "2026-12-14",
@@ -3774,6 +3776,7 @@
     "https://careers.ey.com/ey/job/Wroc%C5%82aw-Security-Consultant-with-Azure-DS-50-086/1448366333/": "2026-12-14",
     "https://careers.ey.com/ey/job/Wroc%C5%82aw-Security-Technology-Cloud-Security-Engineer-DS-50-086/1456773833/": "2026-12-12",
     "https://careers.ey.com/ey/job/Wroc%C5%82aw-Senior-SAP-Technical-Delivery-Lead-DS-50-086/1457136733/": "2026-12-13",
+    "https://careers.ey.com/ey/job/Youngdeungpo-gu-TEST-150-777/1466105233/": "2026-12-15",
     "https://careers.ey.com/ey/job/Zagreb-Senior-in-Financial-Due-Diligence-10000/1456804133/": "2026-12-12",
     "https://careers.ey.com/ey/job/Zug-Consultant-Swiss-Individual-Tax-Zug-%28Graduate%29-6300/1436406533/": "2026-12-08",
     "https://careers.ey.com/ey/job/Zurich-%28Senior%29-Consultant-Risk-Consulting-AI-Use-Cases-in-Risk-&-Finance-8005/1456568033/": "2026-12-10",
@@ -5331,6 +5334,7 @@
     "446722570080": "2026-12-08",
     "446722570087": "2026-12-14",
     "446722570326": "2026-12-14",
+    "446722570712": "2026-12-15",
     "446722571438": "2026-12-15",
     "446722571793": "2026-12-09",
     "446722572243": "2026-12-09",
@@ -19009,7 +19013,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/robinhood": {
-   "count": 186,
+   "count": 185,
    "fails": 0,
    "seen": {
     "5616144": "2026-12-15",
@@ -27516,6 +27520,7 @@
     "210815849": "2026-12-14",
     "210815854": "2026-12-14",
     "210816017": "2026-12-14",
+    "210816155": "2026-12-15",
     "210816164": "2026-12-14",
     "210816276": "2026-12-14",
     "210816395": "2026-12-14",
@@ -31991,6 +31996,7 @@
     "10628977": "2026-12-15",
     "10628986": "2026-12-15",
     "10628996": "2026-12-15",
+    "10629013": "2026-12-15",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15"
