@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1286,7 +1286,8 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 76,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
+   "fails": 1,
    "seen": {
     "040BAFB8BE": "2026-12-15",
     "05306D3DE2": "2026-12-15",
@@ -2965,8 +2966,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "fails": 0,
-   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
+   "fails": 1,
    "seen": {
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
     "https://careers.ey.com/ey/job/%C5%BDilina-ABAP-Developer-010-01/1418178233/": "2026-12-15",
@@ -4774,6 +4775,7 @@
     "351996": "2026-12-09",
     "352000": "2026-12-04",
     "352013": "2026-12-08",
+    "352015": "2026-12-15",
     "352026": "2026-12-08",
     "352042": "2026-12-14",
     "352058": "2026-12-09",
@@ -5693,8 +5695,8 @@
   },
   "https://careers.se.com/jobs": {
    "count": 50,
-   "fails": 0,
-   "feed": "jibe:[\"https://careers.se.com\", \"https://careers.se.com/jobs\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.se.com/api/jobs?page=1&sortBy=posted_date&descending=true&internal=false",
+   "fails": 1,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -8598,6 +8600,7 @@
     "744000167222390": "2026-12-15",
     "744000167224949": "2026-12-15",
     "744000167225999": "2026-12-15",
+    "744000167226961": "2026-12-15",
     "744000167227500": "2026-12-15",
     "744000167228679": "2026-12-15"
    },
@@ -10380,6 +10383,7 @@
     "82177": "2026-12-15",
     "82181": "2026-12-15",
     "82236": "2026-12-11",
+    "82306": "2026-12-15",
     "82359": "2026-12-10",
     "82392": "2026-12-15",
     "82455": "2026-12-15",
@@ -10621,6 +10625,7 @@
     "84750": "2026-12-12",
     "84755": "2026-12-15",
     "84760": "2026-12-15",
+    "84777": "2026-12-15",
     "84814": "2026-12-15",
     "84837": "2026-12-15",
     "84847": "2026-12-15"
@@ -13669,7 +13674,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/cloudflare": {
-   "count": 557,
+   "count": 556,
    "fails": 0,
    "seen": {
     "5390243": "2026-12-15",
@@ -14251,7 +14256,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/coinbase": {
-   "count": 229,
+   "count": 228,
    "fails": 0,
    "seen": {
     "6784618": "2026-12-15",
@@ -18694,7 +18699,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/okta": {
-   "count": 341,
+   "count": 342,
    "fails": 0,
    "seen": {
     "6671260": "2026-12-15",
@@ -19050,6 +19055,7 @@
     "8464946": "2026-12-15",
     "8465389": "2026-12-15",
     "8465834": "2026-12-15",
+    "8468181": "2026-12-15",
     "8469066": "2026-12-15",
     "8469071": "2026-12-15",
     "8469682": "2026-12-15",
@@ -19134,7 +19140,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/pinterest": {
-   "count": 139,
+   "count": 138,
    "fails": 0,
    "seen": {
     "5691478": "2026-12-15",
@@ -20232,7 +20238,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 736,
+   "count": 735,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-15",
@@ -21813,7 +21819,8 @@
   },
   "https://jobs.apple.com/en-us/search": {
    "count": 60,
-   "fails": 0,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='jobs.apple.com', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "114437988": "2026-12-15",
     "114437991": "2026-12-15",
@@ -28220,6 +28227,7 @@
     "210814320": "2026-12-10",
     "210814322": "2026-12-14",
     "210814328": "2026-12-14",
+    "210814332": "2026-12-15",
     "210814333": "2026-12-07",
     "210814346": "2026-12-07",
     "210814354": "2026-12-14",
@@ -28263,6 +28271,8 @@
     "210814800": "2026-12-14",
     "210814820": "2026-12-08",
     "210814830": "2026-12-14",
+    "210814831": "2026-12-15",
+    "210814835": "2026-12-15",
     "210814853": "2026-12-14",
     "210814854": "2026-12-15",
     "210814901": "2026-12-08",
