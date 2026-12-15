@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1891,7 +1891,7 @@
    "started": "2026-12-03"
   },
   "https://careers.bcg.com/global/en/search-results": {
-   "count": 960,
+   "count": 962,
    "fails": 0,
    "feed": "phenom:[\"https://careers.bcg.com\", \"BCG1US\", \"en_global\", \"global\", \"page17\"]",
    "seen": {
@@ -2902,6 +2902,8 @@
     "BCG1US71663EXTERNALENGLOBAL": "2026-12-15",
     "BCG1US71664EXTERNALENGLOBAL": "2026-12-15",
     "BCG1US71729EXTERNALENGLOBAL": "2026-12-15",
+    "BCG1US71828EXTERNALENGLOBAL": "2026-12-15",
+    "BCG1US71861EXTERNALENGLOBAL": "2026-12-15",
     "BCG1US738EXTERNALENGLOBAL": "2026-12-15",
     "BCG1US741EXTERNALENGLOBAL": "2026-12-15",
     "BCG1US742EXTERNALENGLOBAL": "2026-12-15",
@@ -5694,6 +5696,7 @@
     "128123": "2026-12-09",
     "128247": "2026-12-11",
     "128291": "2026-12-07",
+    "128630": "2026-12-15",
     "128864": "2026-12-03",
     "128920": "2026-12-03",
     "128937": "2026-12-11",
@@ -6493,7 +6496,7 @@
     "161741": "2026-12-15",
     "161742": "2026-12-15",
     "161748": "2026-12-15",
-    "93648": "2026-12-11",
+    "93648": "2026-12-15",
     "95258": "2026-12-04",
     "99206": "2026-12-13"
    },
@@ -8543,7 +8546,9 @@
     "744000167204459": "2026-12-15",
     "744000167204489": "2026-12-15",
     "744000167205074": "2026-12-15",
-    "744000167207569": "2026-12-15"
+    "744000167207569": "2026-12-15",
+    "744000167208985": "2026-12-15",
+    "744000167210179": "2026-12-15"
    },
    "started": "2026-12-03"
   },
@@ -20165,7 +20170,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 736,
+   "count": 737,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-15",
@@ -20821,6 +20826,7 @@
     "8346778": "2026-12-09",
     "8346831": "2026-12-09",
     "8348327": "2026-12-15",
+    "8348332": "2026-12-15",
     "8348731": "2026-12-15",
     "8348835": "2026-12-15",
     "8348839": "2026-12-15",
@@ -21028,7 +21034,8 @@
     "8477185": "2026-12-15",
     "8477964": "2026-12-15",
     "8484847": "2026-12-15",
-    "8486684": "2026-12-15"
+    "8486684": "2026-12-15",
+    "8486948": "2026-12-15"
    },
    "started": "2026-12-03"
   },
@@ -23767,6 +23774,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Celonis-Process-Mining-Analyst-KA-560066/1391689100/": "2026-12-14",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Chemical-Products-Contracts-LeadManager-KA-560066/1418524500/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Construction-Manager-KA-560066/1458679600/": "2026-12-15",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Contracts-Lead-Corporate-Procurement-KA-560066/1458688300/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Contracts-Lead-Transportation-&-Logistics-KA-560066/1458683300/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Controls-&-Measurement-Advisor-KA-560066/1399671500/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Corporate-Travel-Operation-KA-560066/1382861800/": "2026-12-07",
@@ -26908,6 +26916,7 @@
     "305698": "2026-12-15",
     "305699": "2026-12-14",
     "305708": "2026-12-08",
+    "305716": "2026-12-15",
     "305717": "2026-12-15",
     "305723": "2026-12-15",
     "305725": "2026-12-15",
@@ -27748,6 +27757,7 @@
     "210809952": "2026-12-09",
     "210809977": "2026-12-09",
     "210810004": "2026-12-03",
+    "210810014": "2026-12-15",
     "210810020": "2026-12-14",
     "210810021": "2026-12-06",
     "210810046": "2026-12-14",
@@ -28212,6 +28222,7 @@
     "210816173": "2026-12-15",
     "210816196": "2026-12-15",
     "210816276": "2026-12-14",
+    "210816325": "2026-12-15",
     "210816395": "2026-12-14",
     "210816473": "2026-12-15",
     "210816475": "2026-12-15",
