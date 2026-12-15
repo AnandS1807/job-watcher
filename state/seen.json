@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -4304,6 +4304,7 @@
     "340935": "2026-12-09",
     "341177": "2026-12-07",
     "341235": "2026-12-14",
+    "341607": "2026-12-15",
     "341657": "2026-12-07",
     "341673": "2026-12-08",
     "341679": "2026-12-09",
@@ -5010,8 +5011,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446704787413": "2026-12-03",
     "446714464766": "2026-12-08",
@@ -21511,7 +21512,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 900,
+   "count": 901,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-15",
@@ -21835,6 +21836,7 @@
     "51c0c25d-fa2b-409c-aca4-5589317d8b15": "2026-12-15",
     "52263a22-1621-4dbb-9a11-ae4490f2acc8": "2026-12-15",
     "5280c9d2-8090-47d1-a881-1fec37c90e64": "2026-12-15",
+    "52b36b1f-1fa9-413c-a4e2-186a71a9116b": "2026-12-15",
     "52b96704-5944-4ade-9f0f-27438cd5b560": "2026-12-15",
     "52c72cb9-7c44-4cba-b440-e05262a38491": "2026-12-15",
     "533659ff-2272-4683-87c9-b07d00feea4c": "2026-12-15",
@@ -25075,7 +25077,8 @@
     "744000167043370": "2026-12-15",
     "744000167043389": "2026-12-15",
     "744000167050518": "2026-12-15",
-    "744000167052789": "2026-12-15"
+    "744000167052789": "2026-12-15",
+    "744000167057219": "2026-12-15"
    },
    "started": "2026-12-03"
   },
