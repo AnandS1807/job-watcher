@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -4443,6 +4443,7 @@
     "163202": "2026-12-16",
     "163209": "2026-12-14",
     "163211": "2026-12-03",
+    "163212": "2026-12-16",
     "163214": "2026-12-14",
     "163215": "2026-12-14",
     "163216": "2026-12-14",
@@ -5520,8 +5521,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-16",
     "446704787413": "2026-12-03",
@@ -6505,6 +6506,7 @@
     "151248": "2026-12-15",
     "151313": "2026-12-08",
     "151346": "2026-12-07",
+    "151413": "2026-12-16",
     "151415": "2026-12-03",
     "151479": "2026-12-08",
     "151480": "2026-12-08",
@@ -6938,6 +6940,7 @@
     "160685": "2026-12-14",
     "160776": "2026-12-15",
     "160785": "2026-12-14",
+    "160826": "2026-12-16",
     "160861": "2026-12-15",
     "160879": "2026-12-14",
     "160888": "2026-12-15",
@@ -9067,7 +9070,8 @@
     "744000167355499": "2026-12-16",
     "744000167356209": "2026-12-16",
     "744000167356559": "2026-12-16",
-    "744000167356729": "2026-12-16"
+    "744000167356729": "2026-12-16",
+    "744000167357019": "2026-12-16"
    },
    "started": "2026-12-03"
   },
@@ -15190,7 +15194,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 786,
+   "count": 785,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-16",
@@ -18187,7 +18191,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/harnessinc": {
-   "count": 58,
+   "count": 57,
    "fails": 0,
    "seen": {
     "4587663007": "2026-12-16",
@@ -18821,7 +18825,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
-   "count": 450,
+   "count": 451,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-16",
@@ -19174,7 +19178,7 @@
     "8402068": "2026-12-16",
     "8403104": "2026-12-16",
     "8403216": "2026-12-16",
-    "8403226": "2026-12-13",
+    "8403226": "2026-12-16",
     "8403312": "2026-12-16",
     "8403318": "2026-12-16",
     "8403443": "2026-12-16",
@@ -25749,7 +25753,7 @@
   "https://jobs.sap.com/en/jobs/": {
    "count": 48,
    "error": "JSONDecodeError: Extra data: line 1 column 29 (char 28)",
-   "fails": 69,
+   "fails": 70,
    "seen": {
     "744000162024859": "2026-12-15",
     "744000164869179": "2026-12-03",
@@ -33877,6 +33881,7 @@
     "10630541": "2026-12-16",
     "10630549": "2026-12-16",
     "10630550": "2026-12-16",
+    "10630555": "2026-12-16",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15"
@@ -35380,8 +35385,7 @@
   },
   "https://www.ibm.com/careers/search": {
    "count": 100,
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www-api.ibm.com/search/api/v2",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "https://careers.ibm.com/careers/JobDetail?jobId=103465": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=116130": "2026-12-14",
