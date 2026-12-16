@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -5517,8 +5517,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-16",
     "446704787413": "2026-12-03",
@@ -9053,7 +9053,8 @@
     "744000167354069": "2026-12-16",
     "744000167354169": "2026-12-16",
     "744000167354214": "2026-12-16",
-    "744000167354689": "2026-12-16"
+    "744000167354689": "2026-12-16",
+    "744000167355239": "2026-12-16"
    },
    "started": "2026-12-03"
   },
@@ -15175,7 +15176,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 788,
+   "count": 787,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-16",
@@ -20854,7 +20855,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 735,
+   "count": 736,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-16",
@@ -21587,6 +21588,7 @@
     "8384434": "2026-12-16",
     "8384438": "2026-12-16",
     "8384567": "2026-12-16",
+    "8384777": "2026-12-16",
     "8384780": "2026-12-16",
     "8384782": "2026-12-16",
     "8386606": "2026-12-16",
@@ -25731,7 +25733,7 @@
   "https://jobs.sap.com/en/jobs/": {
    "count": 48,
    "error": "JSONDecodeError: Extra data: line 1 column 29 (char 28)",
-   "fails": 63,
+   "fails": 64,
    "seen": {
     "744000162024859": "2026-12-15",
     "744000164869179": "2026-12-03",
@@ -35456,6 +35458,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=136887": "2026-12-10",
     "https://careers.ibm.com/careers/JobDetail?jobId=137035": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=137127": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=137133": "2026-12-16",
     "https://careers.ibm.com/careers/JobDetail?jobId=137189": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=137210": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=137254": "2026-12-08",
