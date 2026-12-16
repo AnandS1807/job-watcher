@@ -4184,9 +4184,9 @@
    "started": "2026-12-03"
   },
   "https://careers.honeywell.com/en/sites/Honeywell/jobs": {
-   "count": 50,
-   "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1,
+   "count": 99,
+   "fails": 0,
+   "feed": "oracle:[\"ibqbjb.fa.ocs.oraclecloud.com\", \"CX_1\"]",
    "seen": {
     "143685": "2026-12-09",
     "147267": "2026-12-04",
@@ -5527,6 +5527,8 @@
     "354035": "2026-12-16",
     "354042": "2026-12-16",
     "354044": "2026-12-16",
+    "354045": "2026-12-16",
+    "354046": "2026-12-16",
     "354049": "2026-12-16",
     "354051": "2026-12-16",
     "354052": "2026-12-16",
@@ -5558,8 +5560,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-16",
     "446704787413": "2026-12-03",
@@ -7040,6 +7042,7 @@
     "161839": "2026-12-15",
     "161873": "2026-12-15",
     "161942": "2026-12-16",
+    "162104": "2026-12-16",
     "162269": "2026-12-16",
     "162335": "2026-12-16",
     "162502": "2026-12-16",
@@ -13327,7 +13330,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 720,
+   "count": 719,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-16",
@@ -24143,7 +24146,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/snowflake": {
-   "count": 404,
+   "count": 405,
    "fails": 0,
    "seen": {
     "02e9f023-ffc7-408e-b602-eb852a5a8e2e": "2026-12-16",
@@ -24250,6 +24253,7 @@
     "4371e808-51f1-4c7a-a1ca-1819926a5c74": "2026-12-16",
     "43c2b225-e3fd-4706-a66f-154dd6a23025": "2026-12-16",
     "440ec976-a307-4575-abab-554aef8151a4": "2026-12-16",
+    "4458a3a8-1ccf-49a4-8887-cebd537151ec": "2026-12-16",
     "44a8bfd1-593c-4024-8745-a01cca587cb6": "2026-12-16",
     "45535603-aa9b-4fce-b3ac-6babf38da22b": "2026-12-16",
     "46834516-7f0d-4b7d-be43-39c2852a9c83": "2026-12-16",
@@ -25081,7 +25085,7 @@
     "https://jobs.jobvite.com/nutanix/job/oUgFAfw9": "2026-12-16",
     "https://jobs.jobvite.com/nutanix/job/oUw7AfwR": "2026-12-16",
     "https://jobs.jobvite.com/nutanix/job/oW3bBfwv": "2026-12-14",
-    "https://jobs.jobvite.com/nutanix/job/oWtdBfwX": "2026-12-15",
+    "https://jobs.jobvite.com/nutanix/job/oWtdBfwX": "2026-12-16",
     "https://jobs.jobvite.com/nutanix/job/oWxcBfw0": "2026-12-16",
     "https://jobs.jobvite.com/nutanix/job/oXCVAfwO": "2026-12-16",
     "https://jobs.jobvite.com/nutanix/job/oXaFAfw6": "2026-12-16",
@@ -25957,7 +25961,7 @@
   "https://jobs.sap.com/en/jobs/": {
    "count": 48,
    "error": "JSONDecodeError: Extra data: line 1 column 29 (char 28)",
-   "fails": 101,
+   "fails": 102,
    "seen": {
     "744000162024859": "2026-12-15",
     "744000164869179": "2026-12-03",
@@ -26986,7 +26990,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 421,
+   "count": 422,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-16",
@@ -27467,7 +27471,8 @@
     "744000167365872": "2026-12-16",
     "744000167367009": "2026-12-16",
     "744000167372650": "2026-12-16",
-    "744000167375000": "2026-12-16"
+    "744000167375000": "2026-12-16",
+    "744000167383609": "2026-12-16"
    },
    "started": "2026-12-11"
   },
