@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -5615,8 +5615,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-16",
     "446704787413": "2026-12-03",
@@ -7006,6 +7006,7 @@
     "158327": "2026-12-09",
     "158331": "2026-12-16",
     "158333": "2026-12-12",
+    "158381": "2026-12-16",
     "158410": "2026-12-15",
     "158417": "2026-12-15",
     "158418": "2026-12-15",
@@ -9332,7 +9333,9 @@
     "744000167420480": "2026-12-16",
     "744000167423004": "2026-12-16",
     "744000167423249": "2026-12-16",
-    "744000167424094": "2026-12-16"
+    "744000167424094": "2026-12-16",
+    "744000167430041": "2026-12-16",
+    "744000167430419": "2026-12-16"
    },
    "started": "2026-12-03"
   },
@@ -9630,7 +9633,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/averydennison": {
-   "count": 424,
+   "count": 422,
    "fails": 0,
    "seen": {
     "743999878030532": "2026-12-16",
@@ -18702,7 +18705,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/highradius": {
-   "count": 64,
+   "count": 65,
    "fails": 0,
    "seen": {
     "5808173003": "2026-12-16",
@@ -18753,6 +18756,7 @@
     "8005672003": "2026-12-16",
     "8006399003": "2026-12-16",
     "8010303003": "2026-12-16",
+    "8012856003": "2026-12-16",
     "8012858003": "2026-12-16",
     "8026167003": "2026-12-16",
     "8033180003": "2026-12-16",
@@ -24986,6 +24990,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Raw-Material-Scheduler-Capi-C1001ADA/1451415900/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Site-Reliability-Engineer-%28IT-Platform%29-Capi-C1107CBE/1414521800/": "2026-12-07",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Tax-Advisory-Specialist-Capi-C1001ADA/1408887300/": "2026-12-09",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Tax-Advisory-Specialist-Capi-C1001ADA/1459107900/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Tax-Compliance-Analyst-Advanced-Capi-C1001ADA/1458485100/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Tax-Compliance-Analyst-Associate-Tax-Analyst-Capi-C1001ADA/1458485100/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Carlsbad-Field-Trainer-NM-88220/1438019300/": "2026-12-09",
@@ -28083,6 +28088,7 @@
     "305064": "2026-12-08",
     "305065": "2026-12-16",
     "305085": "2026-12-07",
+    "305099": "2026-12-16",
     "305113": "2026-12-07",
     "305144": "2026-12-10",
     "305147": "2026-12-07",
@@ -29737,6 +29743,7 @@
     "210817353": "2026-12-16",
     "210817359": "2026-12-16",
     "210817368": "2026-12-16",
+    "210817400": "2026-12-16",
     "210817407": "2026-12-16",
     "210817488": "2026-12-16",
     "210817506": "2026-12-16",
