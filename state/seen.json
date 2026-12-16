@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -6918,6 +6918,8 @@
     "159599": "2026-12-14",
     "159738": "2026-12-15",
     "159766": "2026-12-14",
+    "159774": "2026-12-16",
+    "159775": "2026-12-16",
     "159777": "2026-12-14",
     "159778": "2026-12-14",
     "159785": "2026-12-15",
@@ -15196,7 +15198,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 785,
+   "count": 784,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-16",
@@ -22478,7 +22480,8 @@
   },
   "https://jobs.apple.com/en-us/search": {
    "count": 60,
-   "fails": 0,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='jobs.apple.com', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "114437988": "2026-12-16",
     "114437991": "2026-12-16",
@@ -24449,7 +24452,7 @@
     "30660": "2026-12-16",
     "30662": "2026-12-11",
     "30664": "2026-12-11",
-    "30669": "2026-12-15",
+    "30669": "2026-12-16",
     "30679": "2026-12-16",
     "30733": "2026-12-16",
     "30736": "2026-12-16",
@@ -25755,7 +25758,7 @@
   "https://jobs.sap.com/en/jobs/": {
    "count": 48,
    "error": "JSONDecodeError: Extra data: line 1 column 29 (char 28)",
-   "fails": 71,
+   "fails": 72,
    "seen": {
     "744000162024859": "2026-12-15",
     "744000164869179": "2026-12-03",
