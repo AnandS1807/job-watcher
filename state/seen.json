@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1890,6 +1890,7 @@
     "107150": "2026-12-03",
     "107214": "2026-12-07",
     "107215": "2026-12-07",
+    "107247": "2026-12-16",
     "107248": "2026-12-08",
     "107346": "2026-12-09",
     "107445": "2026-12-16",
@@ -5708,8 +5709,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-16",
     "446704787413": "2026-12-03",
@@ -7279,6 +7280,7 @@
     "163002": "2026-12-16",
     "163260": "2026-12-16",
     "163397": "2026-12-16",
+    "163402": "2026-12-16",
     "163523": "2026-12-16",
     "163593": "2026-12-16",
     "163623": "2026-12-16",
@@ -12543,6 +12545,7 @@
     "187976_GS_MID_CAREER": "2026-12-07",
     "188042_GS_MID_CAREER": "2026-12-07",
     "188089_GS_MID_CAREER": "2026-12-14",
+    "188106_GS_MID_CAREER": "2026-12-16",
     "188113_GS_MID_CAREER": "2026-12-16",
     "188356_GS_MID_CAREER": "2026-12-09",
     "188367_GS_MID_CAREER": "2026-12-16",
@@ -12655,6 +12658,7 @@
     "190571_GS_NOTICE_OF_FILING_LCA": "2026-12-09",
     "190626_GS_MID_CAREER": "2026-12-16",
     "190627_GS_MID_CAREER": "2026-12-16",
+    "190628_GS_MID_CAREER": "2026-12-16",
     "190631_GS_MID_CAREER": "2026-12-08",
     "190665_GS_MID_CAREER": "2026-12-16",
     "190684_GS_MID_CAREER": "2026-12-14",
@@ -16610,7 +16614,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/datadog": {
-   "count": 404,
+   "count": 402,
    "fails": 0,
    "seen": {
     "1497543": "2026-12-16",
@@ -20834,7 +20838,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/robinhood": {
-   "count": 187,
+   "count": 188,
    "fails": 0,
    "seen": {
     "5616144": "2026-12-16",
@@ -21034,6 +21038,7 @@
     "8469139": "2026-12-16",
     "8469242": "2026-12-14",
     "8469362": "2026-12-16",
+    "8469457": "2026-12-16",
     "8469765": "2026-12-14",
     "8473446": "2026-12-16",
     "8473628": "2026-12-16",
@@ -22492,7 +22497,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/twilio": {
-   "count": 102,
+   "count": 103,
    "fails": 0,
    "seen": {
     "6372770": "2026-12-16",
@@ -22623,7 +22628,7 @@
     "8417806": "2026-12-16",
     "8417808": "2026-12-10",
     "8419044": "2026-12-15",
-    "8420905": "2026-12-07",
+    "8420905": "2026-12-16",
     "8433710": "2026-12-16",
     "8435213": "2026-12-16",
     "8437959": "2026-12-16",
@@ -24585,7 +24590,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/replit": {
-   "count": 33,
+   "count": 34,
    "fails": 0,
    "seen": {
     "0170f630-f7c9-4471-8d2f-8c55fb184206": "2026-12-10",
@@ -24618,6 +24623,7 @@
     "8dd168e2-fba0-4e59-be11-f441ede2aca3": "2026-12-16",
     "951e0ebb-a957-45fa-8763-d56ba46750b4": "2026-12-16",
     "9a56d0ac-db44-4dc1-b960-2364557bf4c8": "2026-12-06",
+    "9bae3a74-3bcb-4164-8b12-e08c67703b63": "2026-12-16",
     "a8aa0921-38e1-4015-bb95-a08b090e218e": "2026-12-16",
     "a99c17cf-656d-4f5c-a60f-35865a9999f5": "2026-12-15",
     "b29a67f9-3c02-4bea-9658-4cd429715e08": "2026-12-16",
@@ -25280,6 +25286,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangkok-Thailand-Campus-Hiring-Finance-Chinese-Language-Proficiency-Bang-10500/1458210400/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangkok-Thailand-Campus-Hiring-Human-Resources-Bang-10500/1439870700/": "2026-12-14",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangkok-Thailand-Campus-Hiring-Human-Resources-Internship-Bang-10500/1439871200/": "2026-12-14",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Baton-Rouge-Manufacturing-Process-Engineer-LA-70805/1459318200/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baton-Rouge-Turnaround-Planner-%28Baton-Rouge%2C-LA%29-LA-70805/1447456300/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Instrumentation-&-Controls-Engineer-TX-77520/1428278700/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Process-Control-Applications-Engineer-TX-77520/1455338900/": "2026-12-03",
@@ -25811,7 +25818,8 @@
   },
   "https://jobs.lever.co/mindtickle": {
    "count": 18,
-   "fails": 0,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "166a3fea-6a19-48da-9a7d-bbff7d3c2f95": "2026-12-16",
     "1f42a6e5-0cfa-4b7d-b22f-f8a26e56a7bd": "2026-12-16",
@@ -28772,7 +28780,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 1,
+   "fails": 2,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -34841,6 +34849,7 @@
     "10630157": "2026-12-16",
     "10630161": "2026-12-16",
     "10630165": "2026-12-16",
+    "10630166": "2026-12-16",
     "10630172": "2026-12-15",
     "10630175": "2026-12-16",
     "10630255": "2026-12-16",
@@ -34996,6 +35005,9 @@
     "10631062": "2026-12-16",
     "10631074": "2026-12-16",
     "10631089": "2026-12-16",
+    "10631092": "2026-12-16",
+    "10631093": "2026-12-16",
+    "10631094": "2026-12-16",
     "10631095": "2026-12-16",
     "10631238": "2026-12-16",
     "10631246": "2026-12-16",
