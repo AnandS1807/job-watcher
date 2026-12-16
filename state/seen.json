@@ -1414,8 +1414,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 78,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-16",
     "05306D3DE2": "2026-12-16",
@@ -5673,8 +5672,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-16",
     "446704787413": "2026-12-03",
@@ -9743,7 +9742,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/averydennison": {
-   "count": 425,
+   "count": 427,
    "fails": 0,
    "seen": {
     "743999878030532": "2026-12-16",
@@ -10325,7 +10324,9 @@
     "744000167463559": "2026-12-16",
     "744000167464000": "2026-12-16",
     "744000167472659": "2026-12-16",
-    "744000167473379": "2026-12-16"
+    "744000167473379": "2026-12-16",
+    "744000167486469": "2026-12-16",
+    "744000167486749": "2026-12-16"
    },
    "started": "2026-12-03"
   },
@@ -13616,7 +13617,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 714,
+   "count": 716,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-16",
@@ -14361,6 +14362,7 @@
     "5509434008": "2026-12-16",
     "5509591008": "2026-12-16",
     "5509593008": "2026-12-16",
+    "5509597008": "2026-12-16",
     "5509643008": "2026-12-16",
     "5509744008": "2026-12-16",
     "5509998008": "2026-12-16",
@@ -14376,6 +14378,7 @@
     "5511626008": "2026-12-16",
     "5511630008": "2026-12-16",
     "5512137008": "2026-12-16",
+    "5512232008": "2026-12-16",
     "5512234008": "2026-12-16"
    },
    "started": "2026-12-11"
@@ -14659,7 +14662,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/cloudflare": {
-   "count": 554,
+   "count": 555,
    "fails": 0,
    "seen": {
     "5390243": "2026-12-16",
@@ -15232,6 +15235,7 @@
     "8473213": "2026-12-16",
     "8473256": "2026-12-16",
     "8474105": "2026-12-16",
+    "8474725": "2026-12-16",
     "8476086": "2026-12-16",
     "8476762": "2026-12-16",
     "8476869": "2026-12-16",
@@ -17060,7 +17064,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashusa": {
-   "count": 401,
+   "count": 402,
    "fails": 0,
    "seen": {
     "3547547": "2026-12-16",
@@ -17543,6 +17547,7 @@
     "8493506": "2026-12-16",
     "8493625": "2026-12-16",
     "8494049": "2026-12-16",
+    "8494203": "2026-12-16",
     "8494400": "2026-12-16",
     "8494600": "2026-12-16",
     "8494738": "2026-12-16"
@@ -19325,7 +19330,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
-   "count": 449,
+   "count": 448,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-16",
@@ -21216,7 +21221,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/scaleai": {
-   "count": 165,
+   "count": 164,
    "fails": 0,
    "seen": {
     "4282118005": "2026-12-16",
@@ -22618,7 +22623,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/zscaler": {
-   "count": 349,
+   "count": 348,
    "fails": 0,
    "seen": {
     "4656399007": "2026-12-16",
@@ -23280,7 +23285,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 909,
+   "count": 910,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-16",
@@ -23570,6 +23575,7 @@
     "45729308-98e6-4104-8899-2392a76ddb2f": "2026-12-16",
     "45a0886d-a60d-4d5a-9afa-785a75042044": "2026-12-16",
     "460b4295-3803-4dda-983d-3b0fea0b0fc4": "2026-12-16",
+    "46703db4-6023-4ac6-93a8-22dc95009945": "2026-12-16",
     "46cd942e-2ec4-4998-b4e5-67811f16dafb": "2026-12-16",
     "4762783e-61e1-4d36-af1d-8dee3c5f70e2": "2026-12-16",
     "484da208-177b-4625-a490-01beb68bf63a": "2026-12-16",
@@ -25127,6 +25133,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Quality-Engineer-KA-560066/1382887300/": "2026-12-06",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Reliability-&-Maintenance-Engineer-Tanks-KA-560066/1447601100/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Reliability-Engineer-KA-560066/1390907700/": "2026-12-05",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Reliability-Engineer-KA-560066/1459230300/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Reservoir-Engineer-Technology-Development-KA-560066/1428059200/": "2026-12-08",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Reservoir-Engineer-Technology-Development-KA-560066/1455875900/": "2026-12-06",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-SC-Bulk-Marine-Analyst-KA-560066/1458237900/": "2026-12-16",
@@ -29106,6 +29113,7 @@
     "210802491": "2026-12-07",
     "210802523": "2026-12-07",
     "210802556": "2026-12-15",
+    "210802589": "2026-12-16",
     "210802620": "2026-12-04",
     "210802699": "2026-12-16",
     "210802731": "2026-12-09",
@@ -34653,6 +34661,8 @@
     "10629799": "2026-12-16",
     "10629811": "2026-12-16",
     "10629830": "2026-12-16",
+    "10629861": "2026-12-16",
+    "10629863": "2026-12-16",
     "10629894": "2026-12-16",
     "10629900": "2026-12-16",
     "10629902": "2026-12-16",
@@ -34828,6 +34838,7 @@
     "10630997": "2026-12-16",
     "10631001": "2026-12-16",
     "10631004": "2026-12-16",
+    "10631017": "2026-12-16",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
