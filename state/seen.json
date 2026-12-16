@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1366,6 +1366,7 @@
     "1970393557138547": "2026-12-16",
     "1970393557138753": "2026-12-16",
     "1970393557138754": "2026-12-16",
+    "1970393557138776": "2026-12-16",
     "1970393557138815": "2026-12-16",
     "1970393557138831": "2026-12-16",
     "1970393557138833": "2026-12-16",
@@ -5578,8 +5579,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-16",
     "446704787413": "2026-12-03",
@@ -6100,8 +6101,8 @@
   },
   "https://careers.se.com/jobs": {
    "count": 50,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.se.com/api/jobs?page=1&sortBy=posted_date&descending=true&internal=false",
-   "fails": 1,
+   "fails": 0,
+   "feed": "jibe:[\"https://careers.se.com\", \"https://careers.se.com/jobs\"]",
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -6945,6 +6946,7 @@
     "158196": "2026-12-14",
     "158198": "2026-12-11",
     "158202": "2026-12-10",
+    "158203": "2026-12-16",
     "158207": "2026-12-10",
     "158215": "2026-12-13",
     "158217": "2026-12-16",
@@ -12761,7 +12763,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 307,
+   "count": 308,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-16",
@@ -12927,6 +12929,7 @@
     "8263614": "2026-12-16",
     "8263843": "2026-12-13",
     "8266638": "2026-12-16",
+    "8266785": "2026-12-16",
     "8273432": "2026-12-16",
     "8273752": "2026-12-16",
     "8280599": "2026-12-16",
@@ -22972,7 +22975,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 900,
+   "count": 901,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-16",
@@ -23652,6 +23655,7 @@
     "a547274b-246c-41a0-8590-a874fcc6f28b": "2026-12-16",
     "a58add97-1968-4d5c-b504-ab62bea12df3": "2026-12-16",
     "a5d30d9b-0127-4682-be03-d787467e606f": "2026-12-16",
+    "a5d7531f-2440-49c4-90dd-6dd4039910de": "2026-12-16",
     "a5dd77a2-9ab1-4165-98aa-c7bb0260985b": "2026-12-16",
     "a611aef9-b53e-4da1-bd1f-da78e0da22a0": "2026-12-16",
     "a6989cb5-3b8e-45f3-b169-d5c237a895ef": "2026-12-16",
