@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -4295,6 +4295,7 @@
     "157119": "2026-12-16",
     "157127": "2026-12-04",
     "157304": "2026-12-15",
+    "157694": "2026-12-16",
     "157826": "2026-12-15",
     "158011": "2026-12-16",
     "158174": "2026-12-16",
@@ -5688,6 +5689,7 @@
     "354085": "2026-12-16",
     "354091": "2026-12-16",
     "354093": "2026-12-16",
+    "354094": "2026-12-16",
     "354095": "2026-12-16",
     "354096": "2026-12-16",
     "354099": "2026-12-16",
@@ -5710,14 +5712,17 @@
     "354147": "2026-12-16",
     "354149": "2026-12-16",
     "354208": "2026-12-16",
-    "354215": "2026-12-16"
+    "354210": "2026-12-16",
+    "354213": "2026-12-16",
+    "354215": "2026-12-16",
+    "354251": "2026-12-16"
    },
    "started": "2026-12-03"
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-16",
     "446704787413": "2026-12-03",
@@ -6494,6 +6499,7 @@
     "140383": "2026-12-14",
     "140466": "2026-12-16",
     "140474": "2026-12-09",
+    "140494": "2026-12-16",
     "140507": "2026-12-04",
     "140527": "2026-12-15",
     "140532": "2026-12-09",
@@ -12008,6 +12014,7 @@
     "790320031797": "2026-12-16",
     "790320033056": "2026-12-16",
     "790320034283": "2026-12-16",
+    "790320034868": "2026-12-16",
     "790320052459": "2026-12-16",
     "790320067575": "2026-12-16",
     "790320070401": "2026-12-16",
@@ -13714,7 +13721,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 719,
+   "count": 720,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-16",
@@ -14482,7 +14489,8 @@
     "5511630008": "2026-12-16",
     "5512137008": "2026-12-16",
     "5512232008": "2026-12-16",
-    "5512234008": "2026-12-16"
+    "5512234008": "2026-12-16",
+    "5512426008": "2026-12-16"
    },
    "started": "2026-12-11"
   },
@@ -18880,7 +18888,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/hasbro": {
-   "count": 87,
+   "count": 88,
    "fails": 0,
    "seen": {
     "4293782009": "2026-12-16",
@@ -20394,7 +20402,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/pinterest": {
-   "count": 135,
+   "count": 133,
    "fails": 0,
    "seen": {
     "5691478": "2026-12-16",
@@ -25502,6 +25510,7 @@
     "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-Field-Operator-%284-Month-Student-Trainee%29-AB-T0A-2E0/1457918000/": "2026-12-14",
     "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-Plant-Operator-Student-%28Cold-Lake%2C-AB%29-AB-T0A-2E0/1456124900/": "2026-12-06",
     "https://jobs.exxonmobil.com/Imperial/job/Edmonton-Business-Planning-and-Performance-Advisor-AB-T6B-2T4/1415444500/": "2026-12-12",
+    "https://jobs.exxonmobil.com/Imperial/job/Edmonton-Environmental-&-Regulatory-Advisor-Midstream-%28E&R-Advisor%29-AB-T6B-2T4/1459329700/": "2026-12-16",
     "https://jobs.exxonmobil.com/Imperial/job/Edmonton-Opportunity-Management-Advisor-Mine-Water-AB-T6B-2T4/1456416600/": "2026-12-09",
     "https://jobs.exxonmobil.com/Imperial/job/Edmonton-Opportunity-Management-Advisor-Tailings-AB-T6B-2T4/1456433500/": "2026-12-09",
     "https://jobs.exxonmobil.com/Imperial/job/Edmonton-Planning-&-Stewardship-Advisor-AB-T6B-2T4/1415445100/": "2026-12-07",
@@ -28348,6 +28357,7 @@
     "303402": "2026-12-07",
     "303485": "2026-12-08",
     "303490": "2026-12-16",
+    "303526": "2026-12-16",
     "303536": "2026-12-03",
     "303569": "2026-12-15",
     "303599": "2026-12-14",
@@ -28805,7 +28815,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 5,
+   "fails": 6,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -35018,6 +35028,7 @@
     "10630957": "2026-12-16",
     "10630959": "2026-12-16",
     "10630960": "2026-12-16",
+    "10630963": "2026-12-16",
     "10630979": "2026-12-16",
     "10630990": "2026-12-16",
     "10630992": "2026-12-16",
