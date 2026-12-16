@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -5488,6 +5488,7 @@
     "353971": "2026-12-16",
     "353972": "2026-12-16",
     "353975": "2026-12-16",
+    "353983": "2026-12-16",
     "354002": "2026-12-16",
     "354004": "2026-12-16",
     "354014": "2026-12-16",
@@ -5503,6 +5504,7 @@
     "354028": "2026-12-16",
     "354029": "2026-12-16",
     "354035": "2026-12-16",
+    "354042": "2026-12-16",
     "354044": "2026-12-16",
     "354049": "2026-12-16",
     "354051": "2026-12-16",
@@ -5535,8 +5537,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-16",
     "446704787413": "2026-12-03",
@@ -6878,7 +6880,7 @@
     "157946": "2026-12-15",
     "158079": "2026-12-15",
     "158084": "2026-12-15",
-    "158114": "2026-12-09",
+    "158114": "2026-12-16",
     "158182": "2026-12-14",
     "158185": "2026-12-10",
     "158196": "2026-12-14",
@@ -11165,6 +11167,7 @@
     "84567": "2026-12-07",
     "84570": "2026-12-09",
     "84584": "2026-12-10",
+    "84587": "2026-12-16",
     "84591": "2026-12-15",
     "84592": "2026-12-14",
     "84601": "2026-12-07",
@@ -18895,7 +18898,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
-   "count": 451,
+   "count": 450,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-16",
@@ -24047,7 +24050,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/snowflake": {
-   "count": 405,
+   "count": 404,
    "fails": 0,
    "seen": {
     "02e9f023-ffc7-408e-b602-eb852a5a8e2e": "2026-12-16",
@@ -24596,6 +24599,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Chemical-Products-Contracts-LeadManager-KA-560066/1418524500/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Construction-LeadEngineer-KA-560066/1458822700/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Construction-Manager-KA-560066/1458679600/": "2026-12-16",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Contracts-Lead-Chemical-Products-KA-560066/1459069600/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Contracts-Lead-Corporate-Procurement-KA-560066/1458688300/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Contracts-Lead-Craft-Labor-KA-560066/1459067500/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Contracts-Lead-Equipment-&-Material-KA-560066/1458691800/": "2026-12-16",
@@ -25630,7 +25634,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.lever.co/paytm": {
-   "count": 192,
+   "count": 193,
    "fails": 0,
    "seen": {
     "0110fe33-f00f-409b-bf8d-bd6486419077": "2026-12-16",
@@ -25696,6 +25700,7 @@
     "53b29559-bfbc-4e37-a0ab-a4dd71f9547b": "2026-12-16",
     "552abb0b-e76d-4902-aedb-ca2290536744": "2026-12-16",
     "552ba2c8-ffb8-4342-8d8c-ca1903800a68": "2026-12-16",
+    "572e7bf8-6a5b-4393-b550-f66fa409fb02": "2026-12-16",
     "590c0e78-080d-4aef-84f1-591fa5ff594b": "2026-12-16",
     "5a4d9ea3-feea-405d-b36e-ae8def1a9e06": "2026-12-16",
     "5afeb19c-96d4-4389-b9fd-03781311529a": "2026-12-16",
@@ -25834,7 +25839,7 @@
   "https://jobs.sap.com/en/jobs/": {
    "count": 48,
    "error": "JSONDecodeError: Extra data: line 1 column 29 (char 28)",
-   "fails": 86,
+   "fails": 87,
    "seen": {
     "744000162024859": "2026-12-15",
     "744000164869179": "2026-12-03",
@@ -26533,7 +26538,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.smartrecruiters.com/PHONEPELIMITED": {
-   "count": 184,
+   "count": 182,
    "fails": 0,
    "seen": {
     "1000000000001173": "2026-12-16",
@@ -27843,7 +27848,7 @@
     "305821": "2026-12-10",
     "305826": "2026-12-09",
     "305843": "2026-12-09",
-    "305845": "2026-12-08",
+    "305845": "2026-12-16",
     "305846": "2026-12-16",
     "305856": "2026-12-16",
     "305858": "2026-12-09",
@@ -29309,8 +29314,11 @@
     "210817215": "2026-12-16",
     "210817277": "2026-12-15",
     "210817294": "2026-12-15",
+    "210817295": "2026-12-16",
     "210817297": "2026-12-15",
     "210817298": "2026-12-15",
+    "210817310": "2026-12-16",
+    "210817314": "2026-12-16",
     "210817327": "2026-12-15",
     "210817585": "2026-12-16",
     "210817755": "2026-12-16",
@@ -33992,6 +34000,7 @@
     "10630604": "2026-12-16",
     "10630622": "2026-12-16",
     "10630626": "2026-12-16",
+    "10630634": "2026-12-16",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15"
