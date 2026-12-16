@@ -3081,8 +3081,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
     "https://careers.ey.com/ey/job/%C5%BDilina-ABAP-Developer-010-01/1418178233/": "2026-12-15",
@@ -4246,6 +4246,7 @@
     "161176": "2026-12-07",
     "161193": "2026-12-09",
     "161194": "2026-12-09",
+    "161215": "2026-12-16",
     "161353": "2026-12-03",
     "161398": "2026-12-16",
     "161427": "2026-12-10",
@@ -15204,7 +15205,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 783,
+   "count": 782,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-16",
@@ -18835,7 +18836,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
-   "count": 451,
+   "count": 452,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-16",
@@ -19311,6 +19312,7 @@
     "8477445": "2026-12-16",
     "8477753": "2026-12-16",
     "8484337": "2026-12-16",
+    "8484523": "2026-12-16",
     "8484559": "2026-12-16",
     "8486834": "2026-12-16",
     "8487206": "2026-12-15",
@@ -25763,7 +25765,7 @@
   "https://jobs.sap.com/en/jobs/": {
    "count": 48,
    "error": "JSONDecodeError: Extra data: line 1 column 29 (char 28)",
-   "fails": 74,
+   "fails": 75,
    "seen": {
     "744000162024859": "2026-12-15",
     "744000164869179": "2026-12-03",
@@ -26791,7 +26793,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 419,
+   "count": 420,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-16",
@@ -27265,12 +27267,13 @@
     "744000167107145": "2026-12-16",
     "744000167202309": "2026-12-16",
     "744000167354119": "2026-12-16",
-    "744000167354499": "2026-12-16"
+    "744000167354499": "2026-12-16",
+    "744000167359159": "2026-12-16"
    },
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 135,
+   "count": 134,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
