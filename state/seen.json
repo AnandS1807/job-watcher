@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1901,6 +1901,7 @@
     "112956": "2026-12-15",
     "113220": "2026-12-16",
     "113600": "2026-12-16",
+    "113610": "2026-12-16",
     "78139": "2026-12-04",
     "78590": "2026-12-07",
     "78807": "2026-12-16",
@@ -3641,6 +3642,7 @@
     "https://careers.ey.com/ey/job/Medell%C3%ADn-Analista-de-precios-de-transferencia-Medell%C3%ADn-Anti/1448136633/": "2026-12-13",
     "https://careers.ey.com/ey/job/Melbourne-EY-Parthenon-Manager-Mergers-and-Acquisitions-VIC-3000/1445596533/": "2026-12-05",
     "https://careers.ey.com/ey/job/Melbourne-Manager-or-Senior-Manager-Financial-Reporting-Specialist-VIC-3000/1457419533/": "2026-12-15",
+    "https://careers.ey.com/ey/job/Melbourne-Security-Engineer-%28Splunk-SME-Splunk-Engineer%29-VIC-3000/1466556133/": "2026-12-16",
     "https://careers.ey.com/ey/job/Milano-AI-Solution-Architect-20123/1455981733/": "2026-12-09",
     "https://careers.ey.com/ey/job/Milano-Manager-Team-Deal-Management-EY-Parthenon-MI-20144/1455484433/": "2026-12-08",
     "https://careers.ey.com/ey/job/Milano-Senior-Backend-Engineer-20123/1448165433/": "2026-12-13",
@@ -4588,6 +4590,7 @@
     "333288": "2026-12-08",
     "333289": "2026-12-09",
     "333295": "2026-12-16",
+    "333345": "2026-12-16",
     "333346": "2026-12-16",
     "335010": "2026-12-09",
     "335090": "2026-12-15",
@@ -11298,7 +11301,7 @@
     "790319538405": "2026-12-16",
     "790319542220": "2026-12-16",
     "790319545244": "2026-12-15",
-    "790319545961": "2026-12-15",
+    "790319545961": "2026-12-16",
     "790319554234": "2026-12-16",
     "790319557901": "2026-12-16",
     "790319559393": "2026-12-16",
@@ -13040,7 +13043,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 722,
+   "count": 721,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-16",
@@ -25611,7 +25614,7 @@
   "https://jobs.sap.com/en/jobs/": {
    "count": 48,
    "error": "JSONDecodeError: Extra data: line 1 column 29 (char 28)",
-   "fails": 50,
+   "fails": 51,
    "seen": {
     "744000162024859": "2026-12-15",
     "744000164869179": "2026-12-03",
@@ -27587,6 +27590,7 @@
     "305737": "2026-12-14",
     "305740": "2026-12-16",
     "305752": "2026-12-16",
+    "305753": "2026-12-16",
     "305754": "2026-12-14",
     "305758": "2026-12-11",
     "305760": "2026-12-14",
@@ -27625,6 +27629,7 @@
     "305915": "2026-12-14",
     "305922": "2026-12-09",
     "305926": "2026-12-16",
+    "305930": "2026-12-16",
     "305931": "2026-12-16",
     "305942": "2026-12-16",
     "305943": "2026-12-11",
@@ -28468,6 +28473,7 @@
     "210809559": "2026-12-03",
     "210809596": "2026-12-15",
     "210809603": "2026-12-15",
+    "210809627": "2026-12-16",
     "210809687": "2026-12-15",
     "210809735": "2026-12-11",
     "210809736": "2026-12-09",
