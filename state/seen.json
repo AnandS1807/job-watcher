@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1347,6 +1347,7 @@
     "1970393557138484": "2026-12-15",
     "1970393557138498": "2026-12-15",
     "1970393557138505": "2026-12-15",
+    "1970393557138815": "2026-12-16",
     "1970393557138831": "2026-12-16",
     "1970393557138833": "2026-12-16",
     "1970393557138840": "2026-12-16",
@@ -5521,8 +5522,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-16",
     "446704787413": "2026-12-03",
@@ -9071,7 +9072,8 @@
     "744000167356209": "2026-12-16",
     "744000167356559": "2026-12-16",
     "744000167356729": "2026-12-16",
-    "744000167357019": "2026-12-16"
+    "744000167357019": "2026-12-16",
+    "744000167357251": "2026-12-16"
    },
    "started": "2026-12-03"
   },
@@ -25753,7 +25755,7 @@
   "https://jobs.sap.com/en/jobs/": {
    "count": 48,
    "error": "JSONDecodeError: Extra data: line 1 column 29 (char 28)",
-   "fails": 70,
+   "fails": 71,
    "seen": {
     "744000162024859": "2026-12-15",
     "744000164869179": "2026-12-03",
@@ -33882,6 +33884,7 @@
     "10630549": "2026-12-16",
     "10630550": "2026-12-16",
     "10630555": "2026-12-16",
+    "10630556": "2026-12-16",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15"
