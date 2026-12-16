@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -572,6 +572,8 @@
     "1970393556992027": "2026-12-09",
     "1970393556992116": "2026-12-13",
     "1970393556992208": "2026-12-09",
+    "1970393556994893": "2026-12-16",
+    "1970393556994920": "2026-12-16",
     "1970393556995417": "2026-12-14",
     "1970393556995459": "2026-12-09",
     "1970393556995522": "2026-12-11",
@@ -4490,7 +4492,7 @@
     "163546": "2026-12-10",
     "163548": "2026-12-09",
     "163549": "2026-12-16",
-    "163550": "2026-12-15",
+    "163550": "2026-12-16",
     "163551": "2026-12-15",
     "163570": "2026-12-09",
     "163580": "2026-12-09",
@@ -5440,8 +5442,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446704787413": "2026-12-03",
     "446706316213": "2026-12-16",
@@ -15066,7 +15068,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 791,
+   "count": 790,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-16",
@@ -25620,7 +25622,7 @@
   "https://jobs.sap.com/en/jobs/": {
    "count": 48,
    "error": "JSONDecodeError: Extra data: line 1 column 29 (char 28)",
-   "fails": 53,
+   "fails": 54,
    "seen": {
     "744000162024859": "2026-12-15",
     "744000164869179": "2026-12-03",
@@ -33717,6 +33719,8 @@
     "10630452": "2026-12-16",
     "10630466": "2026-12-16",
     "10630467": "2026-12-16",
+    "10630479": "2026-12-16",
+    "10630482": "2026-12-16",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15"
