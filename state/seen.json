@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -3240,8 +3240,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "fails": 0,
-   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
+   "fails": 1,
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -5862,8 +5862,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -5976,7 +5976,7 @@
     "446721134072": "2026-12-09",
     "446721139475": "2026-12-16",
     "446721139930": "2026-12-07",
-    "446721144578": "2026-12-08",
+    "446721144578": "2026-12-17",
     "446721151192": "2026-12-03",
     "446721159325": "2026-12-03",
     "446721161154": "2026-12-07",
@@ -25649,6 +25649,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Fixed-Bed-Conversion-Engineer-Advanced-Fede-50088/1412293000/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Fluid-Catalytic-Cracking-%28FCC%29-Process-Engineer-Fede-50088/1382452400/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Geoscientist-Fede-50088/1382853400/": "2026-12-08",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-High-Temperature-Materials-Specialist-Fede-50088/1459437500/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Hindsight-Economist-Engineer-Fede-50088/1409595400/": "2026-12-08",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Hindsight-Economist-Engineer-Fede-50088/1457067300/": "2026-12-12",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-IT-Network-Engineer-Associate-Fede-50088/1409032400/": "2026-12-11",
@@ -29123,7 +29124,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 49,
+   "fails": 50,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -36133,6 +36134,7 @@
     "117946045005996742": "2026-12-08",
     "117983551881650886": "2026-12-08",
     "118046322828681926": "2026-12-16",
+    "118208088476918470": "2026-12-17",
     "118412185322824390": "2026-12-16",
     "118489129661932230": "2026-12-07",
     "118501795520488134": "2026-12-17",
@@ -36315,12 +36317,13 @@
     "130150571460960966": "2026-12-16",
     "130220940205138630": "2026-12-16",
     "130408531491726022": "2026-12-14",
-    "130454023785325254": "2026-12-15",
+    "130454023785325254": "2026-12-17",
     "130772882157380294": "2026-12-14",
     "130812464575980230": "2026-12-15",
     "130830069646926534": "2026-12-16",
     "130863780845232838": "2026-12-09",
     "130881991506567878": "2026-12-11",
+    "131206514940486342": "2026-12-17",
     "131265463366623942": "2026-12-14",
     "131301180314657478": "2026-12-10",
     "131310006472450758": "2026-12-17",
