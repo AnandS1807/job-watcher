@@ -720,6 +720,7 @@
     "1970393557051380": "2026-12-11",
     "1970393557051394": "2026-12-16",
     "1970393557051410": "2026-12-11",
+    "1970393557051412": "2026-12-17",
     "1970393557051508": "2026-12-11",
     "1970393557052768": "2026-12-08",
     "1970393557052845": "2026-12-07",
@@ -1472,8 +1473,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 78,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-17",
     "05306D3DE2": "2026-12-17",
@@ -4060,6 +4060,7 @@
     "https://careers.ey.com/ey/job/New-York-Risk-Consulting-Financial-Services-Financial-Crimes-Senior-NY-10001-8604/1455720233/": "2026-12-08",
     "https://careers.ey.com/ey/job/New-York-SAP-Customer-Retail-Transformation-Technology-Consulting-Manager-Consultant-NY-10001-8604/1428483333/": "2026-12-15",
     "https://careers.ey.com/ey/job/New-York-Technology-Consulting-Senior-Consultant-Capital-Markets-Integrations-Specialist-NY-10001-8604/1457011433/": "2026-12-12",
+    "https://careers.ey.com/ey/job/New-York-US-FSO-TSD-TC-FM-Reg-Reporting-Senior-Manager-NY-10001-8604/1467044733/": "2026-12-17",
     "https://careers.ey.com/ey/job/Nicosia-Assistant-Manager-Finance-&-Accounting-Advisory-Cypr-1077/1457469333/": "2026-12-15",
     "https://careers.ey.com/ey/job/Nicosia-Business-and-Customer-Transformation-Consulting-Graduate-Programme-September-2027-intake-Cypr-1077/1454642633/": "2026-12-05",
     "https://careers.ey.com/ey/job/Nicosia-Cybersecurity-Consulting-Graduate-Programme-September-2027-intake-Cypr-1077/1454625333/": "2026-12-05",
@@ -4803,6 +4804,9 @@
     "163795": "2026-12-17",
     "163796": "2026-12-17",
     "163805": "2026-12-15",
+    "163809": "2026-12-17",
+    "163812": "2026-12-17",
+    "163813": "2026-12-17",
     "163824": "2026-12-11",
     "163826": "2026-12-11",
     "163833": "2026-12-11",
@@ -5652,6 +5656,7 @@
     "353660": "2026-12-14",
     "353663": "2026-12-17",
     "353674": "2026-12-16",
+    "353679": "2026-12-17",
     "353686": "2026-12-17",
     "353692": "2026-12-17",
     "353720": "2026-12-14",
@@ -5780,14 +5785,15 @@
     "354335": "2026-12-17",
     "354371": "2026-12-17",
     "354379": "2026-12-17",
-    "354387": "2026-12-17"
+    "354387": "2026-12-17",
+    "354396": "2026-12-17"
    },
    "started": "2026-12-03"
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -6342,8 +6348,8 @@
   },
   "https://careers.se.com/jobs": {
    "count": 50,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.se.com/api/jobs?page=1&sortBy=posted_date&descending=true&internal=false",
-   "fails": 1,
+   "fails": 0,
+   "feed": "jibe:[\"https://careers.se.com\", \"https://careers.se.com/jobs\"]",
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -20074,7 +20080,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/okta": {
-   "count": 340,
+   "count": 339,
    "fails": 0,
    "seen": {
     "6671260": "2026-12-17",
@@ -20768,7 +20774,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/reddit": {
-   "count": 181,
+   "count": 180,
    "fails": 0,
    "seen": {
     "6469397": "2026-12-17",
@@ -21509,7 +21515,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/scaleai": {
-   "count": 164,
+   "count": 163,
    "fails": 0,
    "seen": {
     "4282118005": "2026-12-17",
@@ -29002,7 +29008,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 29,
+   "fails": 30,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -38412,6 +38418,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=149150": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=149151": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=149155": "2026-12-17",
+    "https://careers.ibm.com/careers/JobDetail?jobId=149156": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=149162": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=149164": "2026-12-16",
     "https://careers.ibm.com/careers/JobDetail?jobId=149165": "2026-12-16",
