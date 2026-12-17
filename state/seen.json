@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1052,6 +1052,7 @@
     "1970393557113310": "2026-12-16",
     "1970393557113328": "2026-12-07",
     "1970393557113347": "2026-12-08",
+    "1970393557113348": "2026-12-17",
     "1970393557113366": "2026-12-07",
     "1970393557113379": "2026-12-14",
     "1970393557113395": "2026-12-03",
@@ -5801,8 +5802,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -21016,7 +21017,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/robinhood": {
-   "count": 211,
+   "count": 212,
    "fails": 0,
    "seen": {
     "5616144": "2026-12-17",
@@ -21204,7 +21205,7 @@
     "8436046": "2026-12-17",
     "8436120": "2026-12-17",
     "8438502": "2026-12-17",
-    "8447266": "2026-12-15",
+    "8447266": "2026-12-17",
     "8447883": "2026-12-17",
     "8448776": "2026-12-17",
     "8457531": "2026-12-17",
@@ -21529,7 +21530,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/scaleai": {
-   "count": 163,
+   "count": 162,
    "fails": 0,
    "seen": {
     "4282118005": "2026-12-17",
@@ -22938,7 +22939,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/zscaler": {
-   "count": 346,
+   "count": 345,
    "fails": 0,
    "seen": {
     "4656399007": "2026-12-17",
@@ -23939,6 +23940,7 @@
     "500c16b5-26ca-46be-9280-abbfff3b5c2b": "2026-12-16",
     "502fcf97-75b2-4e54-9957-a29cee8eb1ca": "2026-12-17",
     "503e4d0c-b4cb-44f2-83b1-02ff7af0870a": "2026-12-17",
+    "508164ae-7c60-4aec-bcc8-fca4db95c840": "2026-12-17",
     "50d89082-42a3-42ca-93f5-2110b87a3be6": "2026-12-11",
     "50f842ee-dcd1-4570-a9b6-bf52a9a1ad31": "2026-12-17",
     "513e213c-2cb1-40d2-950d-3919ff5a68b5": "2026-12-17",
@@ -24852,7 +24854,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/snowflake": {
-   "count": 407,
+   "count": 406,
    "fails": 0,
    "seen": {
     "02e9f023-ffc7-408e-b602-eb852a5a8e2e": "2026-12-16",
@@ -29025,7 +29027,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 33,
+   "fails": 34,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -35294,6 +35296,7 @@
     "10631480": "2026-12-17",
     "10631481": "2026-12-17",
     "10631493": "2026-12-17",
+    "10631505": "2026-12-17",
     "10631506": "2026-12-17",
     "10631516": "2026-12-17",
     "10631548": "2026-12-17",
