@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -29374,7 +29374,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 82,
+   "fails": 83,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -35940,7 +35940,7 @@
    "started": "2026-12-11"
   },
   "https://www.deshawindia.com/careers": {
-   "count": 80,
+   "count": 81,
    "fails": 0,
    "seen": {
     "https://www.deshaw.com/careers/choose-your-path": "2026-12-17",
@@ -35956,6 +35956,7 @@
     "https://www.deshawindia.com/careers/analyst-senior-analyst-middle-office-financial-operations-7229": "2026-12-17",
     "https://www.deshawindia.com/careers/analyst-senior-analyst-p-l-reporting-7299": "2026-12-17",
     "https://www.deshawindia.com/careers/analyst-senior-analyst-pricing-financial-operations-8715": "2026-12-17",
+    "https://www.deshawindia.com/careers/analyst-senior-analyst-regulatory-capital-optimization-strategy-credit-research-10925": "2026-12-17",
     "https://www.deshawindia.com/careers/analyst-tax-financial-operations-8208": "2026-12-17",
     "https://www.deshawindia.com/careers/associate-director-director-genai-business-strategy-transformation-7409": "2026-12-17",
     "https://www.deshawindia.com/careers/associate-director-human-capital-infrastructure-and-systems-6378": "2026-12-17",
