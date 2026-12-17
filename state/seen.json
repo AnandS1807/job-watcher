@@ -556,6 +556,7 @@
     "1970393556977363": "2026-12-12",
     "1970393556977368": "2026-12-11",
     "1970393556977530": "2026-12-15",
+    "1970393556978013": "2026-12-17",
     "1970393556978169": "2026-12-03",
     "1970393556978761": "2026-12-04",
     "1970393556978904": "2026-12-07",
@@ -1093,7 +1094,7 @@
     "1970393557113854": "2026-12-04",
     "1970393557113856": "2026-12-04",
     "1970393557113950": "2026-12-04",
-    "1970393557114029": "2026-12-06",
+    "1970393557114029": "2026-12-17",
     "1970393557114064": "2026-12-17",
     "1970393557114105": "2026-12-15",
     "1970393557114108": "2026-12-14",
@@ -1451,6 +1452,7 @@
     "1970393557138307": "2026-12-17",
     "1970393557138340": "2026-12-17",
     "1970393557138350": "2026-12-17",
+    "1970393557138354": "2026-12-17",
     "1970393557138383": "2026-12-15",
     "1970393557138417": "2026-12-16",
     "1970393557138471": "2026-12-16",
@@ -1831,7 +1833,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 12,
+   "fails": 13,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3317,8 +3319,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "fails": 0,
-   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
+   "fails": 1,
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -5887,6 +5889,7 @@
     "353874": "2026-12-15",
     "353875": "2026-12-15",
     "353877": "2026-12-16",
+    "353879": "2026-12-17",
     "353880": "2026-12-15",
     "353881": "2026-12-17",
     "353882": "2026-12-15",
@@ -6016,14 +6019,15 @@
     "354591": "2026-12-17",
     "354593": "2026-12-17",
     "354596": "2026-12-17",
-    "354602": "2026-12-17"
+    "354602": "2026-12-17",
+    "354610": "2026-12-17"
    },
    "started": "2026-12-03"
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -6634,7 +6638,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 12,
+   "fails": 13,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -10124,7 +10128,8 @@
     "744000167725641": "2026-12-17",
     "744000167727944": "2026-12-17",
     "744000167729549": "2026-12-17",
-    "744000167735240": "2026-12-17"
+    "744000167735240": "2026-12-17",
+    "744000167737349": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -12118,6 +12123,7 @@
     "83563": "2026-12-15",
     "83564": "2026-12-15",
     "83565": "2026-12-15",
+    "83572": "2026-12-17",
     "83584": "2026-12-17",
     "83597": "2026-12-14",
     "83599": "2026-12-10",
@@ -14126,7 +14132,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/airbnb": {
-   "count": 177,
+   "count": 175,
    "fails": 0,
    "seen": {
     "6757302": "2026-12-17",
@@ -14414,7 +14420,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 719,
+   "count": 718,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-17",
@@ -19126,7 +19132,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/gitlab": {
-   "count": 237,
+   "count": 236,
    "fails": 0,
    "seen": {
     "8478405002": "2026-12-11",
@@ -19441,7 +19447,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/gleanwork": {
-   "count": 108,
+   "count": 107,
    "fails": 0,
    "seen": {
     "4006731005": "2026-12-17",
@@ -21117,7 +21123,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/pagerduty": {
-   "count": 50,
+   "count": 47,
    "fails": 0,
    "seen": {
     "5707881004": "2026-12-17",
@@ -21766,6 +21772,7 @@
     "8331571": "2026-12-17",
     "8332458": "2026-12-17",
     "8333757": "2026-12-17",
+    "8333782": "2026-12-17",
     "8334344": "2026-12-17",
     "8334663": "2026-12-17",
     "8335168": "2026-12-14",
@@ -22351,7 +22358,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 741,
+   "count": 742,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-17",
@@ -25975,7 +25982,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 12,
+   "fails": 13,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -29767,7 +29774,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.zs.com', port=443): Max retries exceeded with url: /jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.zs.com', port",
-   "fails": 12,
+   "fails": 13,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -29898,7 +29905,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 138,
+   "fails": 139,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -36165,7 +36172,9 @@
     "10631381": "2026-12-17",
     "10631392": "2026-12-17",
     "10631395": "2026-12-17",
-    "10631412": "2026-12-16",
+    "10631410": "2026-12-17",
+    "10631412": "2026-12-17",
+    "10631415": "2026-12-17",
     "10631417": "2026-12-17",
     "10631453": "2026-12-17",
     "10631460": "2026-12-17",
