@@ -3239,8 +3239,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "fails": 0,
-   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
+   "fails": 1,
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -13295,7 +13295,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 309,
+   "count": 312,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-17",
@@ -13627,14 +13627,17 @@
     "8477074": "2026-12-17",
     "8484195": "2026-12-17",
     "8484211": "2026-12-17",
+    "8484232": "2026-12-17",
     "8484940": "2026-12-17",
     "8486831": "2026-12-17",
-    "8486832": "2026-12-17"
+    "8486832": "2026-12-17",
+    "8497362": "2026-12-17",
+    "8497363": "2026-12-17"
    },
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/airbnb": {
-   "count": 177,
+   "count": 176,
    "fails": 0,
    "seen": {
     "6757302": "2026-12-17",
@@ -14975,7 +14978,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/cloudflare": {
-   "count": 559,
+   "count": 558,
    "fails": 0,
    "seen": {
     "5390243": "2026-12-17",
@@ -24926,7 +24929,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/snowflake": {
-   "count": 406,
+   "count": 407,
    "fails": 0,
    "seen": {
     "02e9f023-ffc7-408e-b602-eb852a5a8e2e": "2026-12-16",
@@ -25074,6 +25077,7 @@
     "588be0e2-889d-4324-a72a-48fc0b1d9594": "2026-12-17",
     "58937cf4-7faf-4c91-9004-8b68bcb6a733": "2026-12-17",
     "598e3053-884a-44b7-88fb-1505838e4097": "2026-12-17",
+    "598fc9c7-9d2d-4b94-8557-80b3cdfd76d3": "2026-12-17",
     "5a4332ce-2131-4d7b-b251-956d382fd3da": "2026-12-17",
     "5a4a6ea7-fcfb-4639-83ce-90266cad1548": "2026-12-17",
     "5aabf6e6-22e2-43c3-89f7-b3202e2d655b": "2026-12-17",
@@ -27556,7 +27560,9 @@
     "744000167537039": "2026-12-17",
     "744000167539649": "2026-12-17",
     "744000167558115": "2026-12-17",
-    "744000167573190": "2026-12-17"
+    "744000167573190": "2026-12-17",
+    "744000167584909": "2026-12-17",
+    "744000167584979": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -27899,7 +27905,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 419,
+   "count": 420,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-17",
@@ -28386,7 +28392,8 @@
     "744000167435445": "2026-12-17",
     "744000167436249": "2026-12-17",
     "744000167436759": "2026-12-17",
-    "744000167584849": "2026-12-17"
+    "744000167584849": "2026-12-17",
+    "744000167585249": "2026-12-17"
    },
    "started": "2026-12-11"
   },
@@ -29103,7 +29110,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 43,
+   "fails": 44,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
