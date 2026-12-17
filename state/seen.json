@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1844,7 +1844,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 24,
+   "fails": 25,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -4482,6 +4482,7 @@
     "155508": "2026-12-11",
     "155659": "2026-12-17",
     "155862": "2026-12-04",
+    "156200": "2026-12-17",
     "156424": "2026-12-11",
     "156468": "2026-12-17",
     "156481": "2026-12-08",
@@ -6045,8 +6046,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -6661,7 +6662,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 24,
+   "fails": 25,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -14169,7 +14170,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/airbnb": {
-   "count": 181,
+   "count": 182,
    "fails": 0,
    "seen": {
     "6757302": "2026-12-17",
@@ -14397,6 +14398,7 @@
     "8474214": "2026-12-17",
     "8474317": "2026-12-17",
     "8476108": "2026-12-17",
+    "8477985": "2026-12-17",
     "8485054": "2026-12-17",
     "8485107": "2026-12-17",
     "8485116": "2026-12-17",
@@ -16524,7 +16526,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 775,
+   "count": 774,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-17",
@@ -19499,7 +19501,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/gleanwork": {
-   "count": 109,
+   "count": 108,
    "fails": 0,
    "seen": {
     "4006731005": "2026-12-17",
@@ -19712,7 +19714,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/hasbro": {
-   "count": 88,
+   "count": 87,
    "fails": 0,
    "seen": {
     "4293782009": "2026-12-17",
@@ -19989,7 +19991,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/instacart": {
-   "count": 99,
+   "count": 98,
    "fails": 0,
    "seen": {
     "6819435": "2026-12-17",
@@ -24337,7 +24339,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 896,
+   "count": 893,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-17",
@@ -26052,7 +26054,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 24,
+   "fails": 25,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -26487,6 +26489,7 @@
     "https://jobs.exxonmobil.com/Imperial/job/Calgary-Human-Resources-Labour-Advisor-Edmonton-AB-T2C-5N1/1448163700/": "2026-12-07",
     "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-ElectricianMillwright-Technician-%28Cold-Lake%2C-AB%29-AB-T0A-2E0/1456007300/": "2026-12-06",
     "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-Field-Operator-%284-Month-Student-Trainee%29-AB-T0A-2E0/1457918000/": "2026-12-14",
+    "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-Plant-Operator-%28Cold-Lake%2C-AB%29-AB-T0A-2E0/1459694300/": "2026-12-17",
     "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-Plant-Operator-Student-%28Cold-Lake%2C-AB%29-AB-T0A-2E0/1456124900/": "2026-12-06",
     "https://jobs.exxonmobil.com/Imperial/job/Edmonton-Business-Planning-and-Performance-Advisor-AB-T6B-2T4/1415444500/": "2026-12-12",
     "https://jobs.exxonmobil.com/Imperial/job/Edmonton-Environmental-&-Regulatory-Advisor-Midstream-%28E&R-Advisor%29-AB-T6B-2T4/1459329700/": "2026-12-17",
@@ -29852,7 +29855,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.zs.com', port=443): Max retries exceeded with url: /jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.zs.com', port",
-   "fails": 24,
+   "fails": 25,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -29983,7 +29986,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 150,
+   "fails": 151,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -36443,6 +36446,9 @@
     "10632477": "2026-12-17",
     "10632481": "2026-12-17",
     "10632484": "2026-12-17",
+    "10632493": "2026-12-17",
+    "10632496": "2026-12-17",
+    "10632501": "2026-12-17",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
