@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1826,7 +1826,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 8,
+   "fails": 9,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -5206,6 +5206,7 @@
     "347365": "2026-12-17",
     "347372": "2026-12-17",
     "347373": "2026-12-08",
+    "347429": "2026-12-17",
     "347433": "2026-12-05",
     "347456": "2026-12-08",
     "347596": "2026-12-08",
@@ -6009,8 +6010,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -6621,7 +6622,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 8,
+   "fails": 9,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13053,6 +13054,7 @@
     "168515_GS_MID_CAREER": "2026-12-17",
     "169136_GS_MID_CAREER": "2026-12-10",
     "169165_GS_MID_CAREER": "2026-12-17",
+    "169317_GS_MID_CAREER": "2026-12-17",
     "169324_GS_MID_CAREER": "2026-12-17",
     "169648_GS_MID_CAREER": "2026-12-08",
     "169661_GS_MID_CAREER": "2026-12-16",
@@ -13161,6 +13163,7 @@
     "185273_GS_MID_CAREER": "2026-12-09",
     "185319_GS_MID_CAREER": "2026-12-16",
     "185468_GS_MID_CAREER": "2026-12-16",
+    "185536_GS_MID_CAREER": "2026-12-17",
     "185655_GS_MID_CAREER": "2026-12-15",
     "185768_GS_MID_CAREER": "2026-12-15",
     "185848_GS_EARLY_CAREER": "2026-12-11",
@@ -16369,7 +16372,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/commvault": {
-   "count": 54,
+   "count": 55,
    "fails": 0,
    "seen": {
     "4609213008": "2026-12-17",
@@ -16448,13 +16451,14 @@
     "5503963008": "2026-12-14",
     "5505391008": "2026-12-09",
     "5505587008": "2026-12-17",
+    "5507733008": "2026-12-17",
     "5509181008": "2026-12-16",
     "5509671008": "2026-12-17"
    },
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 774,
+   "count": 772,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-17",
@@ -21872,7 +21876,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/rubrik": {
-   "count": 236,
+   "count": 229,
    "fails": 0,
    "seen": {
     "2146030": "2026-12-17",
@@ -23318,7 +23322,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/twilio": {
-   "count": 106,
+   "count": 107,
    "fails": 0,
    "seen": {
     "6372770": "2026-12-17",
@@ -23359,7 +23363,7 @@
     "8240487": "2026-12-12",
     "8243073": "2026-12-04",
     "8247112": "2026-12-10",
-    "8247182": "2026-12-15",
+    "8247182": "2026-12-17",
     "8249285": "2026-12-07",
     "8249615": "2026-12-04",
     "8256114": "2026-12-14",
@@ -24235,7 +24239,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 895,
+   "count": 896,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-17",
@@ -25166,6 +25170,7 @@
     "e45913b7-b84d-49d3-a0b6-c19b55185272": "2026-12-17",
     "e47f0627-6aef-49b0-beea-f46cb6cc07ad": "2026-12-17",
     "e49133e6-4030-4295-b393-1725aa410344": "2026-12-16",
+    "e4ae48d1-e212-4ab2-a008-27b907e53271": "2026-12-17",
     "e4b8cbbd-0ae9-468c-9bb2-7c3cb7edd0ee": "2026-12-14",
     "e4d3b6d8-3db2-46aa-becf-0ca92f1a8799": "2026-12-17",
     "e4ef18a1-f2f7-4920-a53c-aeadd184d124": "2026-12-17",
@@ -25943,7 +25948,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 8,
+   "fails": 9,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -26399,7 +26404,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.jobvite.com/nutanix/jobs": {
-   "count": 122,
+   "count": 121,
    "fails": 0,
    "seen": {
     "https://jobs.jobvite.com/nutanix/job/o06yAfwY": "2026-12-14",
@@ -28278,7 +28283,9 @@
     "744000167715319": "2026-12-17",
     "744000167718893": "2026-12-17",
     "744000167718984": "2026-12-17",
-    "744000167719238": "2026-12-17"
+    "744000167719238": "2026-12-17",
+    "744000167727536": "2026-12-17",
+    "744000167729768": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -29732,7 +29739,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.zs.com', port=443): Max retries exceeded with url: /jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.zs.com', port",
-   "fails": 8,
+   "fails": 9,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -29863,7 +29870,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 134,
+   "fails": 135,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -36296,6 +36303,7 @@
     "10632095": "2026-12-17",
     "10632106": "2026-12-17",
     "10632109": "2026-12-17",
+    "10632116": "2026-12-17",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
