@@ -1474,8 +1474,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 78,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-17",
     "05306D3DE2": "2026-12-17",
@@ -3241,8 +3240,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -5863,8 +5862,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -7422,6 +7421,7 @@
     "160620": "2026-12-16",
     "160685": "2026-12-14",
     "160751": "2026-12-16",
+    "160773": "2026-12-17",
     "160776": "2026-12-15",
     "160785": "2026-12-14",
     "160826": "2026-12-16",
@@ -14981,7 +14981,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/cloudflare": {
-   "count": 558,
+   "count": 557,
    "fails": 0,
    "seen": {
     "5390243": "2026-12-17",
@@ -24932,7 +24932,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/snowflake": {
-   "count": 407,
+   "count": 406,
    "fails": 0,
    "seen": {
     "02e9f023-ffc7-408e-b602-eb852a5a8e2e": "2026-12-16",
@@ -25014,6 +25014,7 @@
     "33082967-4ade-4094-a267-9bb670c70ec7": "2026-12-17",
     "332a6281-adb1-46e9-8fc7-e2e73bffc27a": "2026-12-17",
     "332bad39-6641-484e-8d0a-5a84e728db5a": "2026-12-17",
+    "335e1aa1-9171-480e-8c25-190b1b36fa42": "2026-12-17",
     "34f83a57-280d-4ee6-9f99-bcc06d8ab4ea": "2026-12-17",
     "351a3f36-1d15-415d-8ccf-b006ed99f223": "2026-12-17",
     "351a7313-71bb-4683-9a65-927b03c5d002": "2026-12-17",
@@ -25673,6 +25674,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Reservoir-Engineer-%28Simulation%29-Fede-50088/1401142700/": "2026-12-12",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Safety-Relief-Engineer-Fede-50088/1385208600/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Senior-Corrosion-Engineer-Fede-50088/1459432300/": "2026-12-17",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Senior-Materials-Engineer-Fede-50088/1459434400/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Senior-Non-Metallic-Engineer-Fede-50088/1459433100/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Static-Engineer-Fede-50088/1420909000/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/London-Commercial-Coordinator-LND/1432181100/": "2026-12-17",
@@ -27911,7 +27913,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 418,
+   "count": 417,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-17",
@@ -29117,7 +29119,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 47,
+   "fails": 48,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
