@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1822,7 +1822,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 4,
+   "fails": 5,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -5120,6 +5120,7 @@
     "343672": "2026-12-15",
     "343674": "2026-12-15",
     "343675": "2026-12-15",
+    "343680": "2026-12-17",
     "343703": "2026-12-15",
     "343704": "2026-12-15",
     "343885": "2026-12-15",
@@ -5993,14 +5994,15 @@
     "354587": "2026-12-17",
     "354589": "2026-12-17",
     "354591": "2026-12-17",
-    "354593": "2026-12-17"
+    "354593": "2026-12-17",
+    "354596": "2026-12-17"
    },
    "started": "2026-12-03"
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -6607,7 +6609,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 4,
+   "fails": 5,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -10396,7 +10398,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/averydennison": {
-   "count": 422,
+   "count": 423,
    "fails": 0,
    "seen": {
     "743999878030532": "2026-12-17",
@@ -10993,7 +10995,8 @@
     "744000167700819": "2026-12-17",
     "744000167703361": "2026-12-17",
     "744000167714283": "2026-12-17",
-    "744000167715028": "2026-12-17"
+    "744000167715028": "2026-12-17",
+    "744000167725679": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -11054,6 +11057,7 @@
     "25010217": "2026-12-11",
     "25010334": "2026-12-15",
     "25010809": "2026-12-10",
+    "25010874": "2026-12-17",
     "25010882": "2026-12-17",
     "25010942": "2026-12-15",
     "25011304": "2026-12-15",
@@ -11114,6 +11118,7 @@
     "25018183": "2026-12-14",
     "25018226": "2026-12-11",
     "25018267": "2026-12-17",
+    "25018363": "2026-12-17",
     "25018432": "2026-12-17",
     "25018462": "2026-12-14",
     "25018474": "2026-12-17",
@@ -16430,7 +16435,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 774,
+   "count": 773,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-17",
@@ -19602,7 +19607,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/hasbro": {
-   "count": 88,
+   "count": 87,
    "fails": 0,
    "seen": {
     "4293782009": "2026-12-17",
@@ -20172,7 +20177,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
-   "count": 451,
+   "count": 453,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-17",
@@ -20409,6 +20414,7 @@
     "8304154": "2026-12-17",
     "8304447": "2026-12-17",
     "8304692": "2026-12-17",
+    "8305915": "2026-12-17",
     "8306274": "2026-12-17",
     "8311246": "2026-12-17",
     "8313374": "2026-12-17",
@@ -22294,7 +22300,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 738,
+   "count": 739,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-17",
@@ -22621,7 +22627,7 @@
     "8190057": "2026-12-17",
     "8190059": "2026-12-17",
     "8191248": "2026-12-17",
-    "8191706": "2026-12-09",
+    "8191706": "2026-12-17",
     "8191708": "2026-12-08",
     "8191718": "2026-12-17",
     "8194283": "2026-12-17",
@@ -25912,7 +25918,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 4,
+   "fails": 5,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -26499,6 +26505,7 @@
     "https://jobs.jobvite.com/nutanix/job/ofQ0Afwp": "2026-12-14",
     "https://jobs.jobvite.com/nutanix/job/ofXPzfwk": "2026-12-17",
     "https://jobs.jobvite.com/nutanix/job/ofvbBfwg": "2026-12-17",
+    "https://jobs.jobvite.com/nutanix/job/ofwdBfwj": "2026-12-17",
     "https://jobs.jobvite.com/nutanix/job/ogDAAfwN": "2026-12-16",
     "https://jobs.jobvite.com/nutanix/job/ogcSAfwE": "2026-12-17",
     "https://jobs.jobvite.com/nutanix/job/ogiSAfwK": "2026-12-17",
@@ -27058,7 +27065,8 @@
   },
   "https://jobs.lever.co/pattern": {
    "count": 76,
-   "fails": 0,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "03f7f302-c31f-460b-a09d-ed0847524b20": "2026-12-17",
     "048881c9-9b97-4f7d-9e57-566420851525": "2026-12-17",
@@ -28596,7 +28604,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 414,
+   "count": 413,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-17",
@@ -29697,7 +29705,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.zs.com', port=443): Max retries exceeded with url: /jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.zs.com', port",
-   "fails": 4,
+   "fails": 5,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -29828,7 +29836,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 130,
+   "fails": 131,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -36164,6 +36172,12 @@
     "10631817": "2026-12-17",
     "10631818": "2026-12-17",
     "10631840": "2026-12-17",
+    "10631841": "2026-12-17",
+    "10631842": "2026-12-17",
+    "10631843": "2026-12-17",
+    "10631844": "2026-12-17",
+    "10631845": "2026-12-17",
+    "10631846": "2026-12-17",
     "10631849": "2026-12-17",
     "10631850": "2026-12-17",
     "10631856": "2026-12-17",
@@ -36234,11 +36248,17 @@
     "10632005": "2026-12-17",
     "10632020": "2026-12-17",
     "10632022": "2026-12-17",
+    "10632030": "2026-12-17",
+    "10632031": "2026-12-17",
+    "10632032": "2026-12-17",
+    "10632033": "2026-12-17",
+    "10632034": "2026-12-17",
     "10632035": "2026-12-17",
     "10632036": "2026-12-17",
     "10632037": "2026-12-17",
     "10632038": "2026-12-17",
     "10632054": "2026-12-17",
+    "10632072": "2026-12-17",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
