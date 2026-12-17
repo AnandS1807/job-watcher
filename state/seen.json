@@ -5943,8 +5943,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -7103,6 +7103,7 @@
     "151969": "2026-12-04",
     "151975": "2026-12-07",
     "151989": "2026-12-15",
+    "151997": "2026-12-17",
     "152000": "2026-12-15",
     "152001": "2026-12-17",
     "152003": "2026-12-14",
@@ -7590,6 +7591,7 @@
     "160917": "2026-12-17",
     "160919": "2026-12-17",
     "160921": "2026-12-15",
+    "160949": "2026-12-17",
     "160950": "2026-12-15",
     "160988": "2026-12-16",
     "161054": "2026-12-17",
@@ -11734,7 +11736,8 @@
   },
   "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs": {
    "count": 100,
-   "fails": 0,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='eofe.fa.us2.oraclecloud.com', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "68659": "2026-12-04",
     "71747": "2026-12-17",
@@ -13202,7 +13205,8 @@
     "191671_GS_MID_CAREER": "2026-12-17",
     "191672_GS_MID_CAREER": "2026-12-17",
     "191689_GS_MID_CAREER": "2026-12-17",
-    "191691_GS_MID_CAREER": "2026-12-17"
+    "191691_GS_MID_CAREER": "2026-12-17",
+    "191693_GS_MID_CAREER": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -29573,7 +29577,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 108,
+   "fails": 109,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -35885,6 +35889,8 @@
     "10631840": "2026-12-17",
     "10631849": "2026-12-17",
     "10631850": "2026-12-17",
+    "10631856": "2026-12-17",
+    "10631857": "2026-12-17",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
