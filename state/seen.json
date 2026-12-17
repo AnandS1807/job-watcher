@@ -2151,7 +2151,8 @@
     "98121": "2026-12-17",
     "98136": "2026-12-07",
     "98470": "2026-12-03",
-    "99228": "2026-12-14"
+    "99228": "2026-12-14",
+    "99426": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -5868,6 +5869,7 @@
     "354149": "2026-12-17",
     "354159": "2026-12-17",
     "354172": "2026-12-17",
+    "354193": "2026-12-17",
     "354208": "2026-12-17",
     "354210": "2026-12-17",
     "354213": "2026-12-17",
@@ -5887,8 +5889,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -6132,6 +6134,7 @@
     "446722333246": "2026-12-08",
     "446722334620": "2026-12-09",
     "446722335771": "2026-12-15",
+    "446722343492": "2026-12-17",
     "446722348231": "2026-12-17",
     "446722358741": "2026-12-04",
     "446722358873": "2026-12-16",
@@ -6464,7 +6467,8 @@
     "446722762485": "2026-12-17",
     "446722762591": "2026-12-17",
     "446722763848": "2026-12-17",
-    "446722764720": "2026-12-17"
+    "446722764720": "2026-12-17",
+    "446722765024": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -9796,7 +9800,10 @@
     "744000167598169": "2026-12-17",
     "744000167598879": "2026-12-17",
     "744000167599610": "2026-12-17",
-    "744000167599729": "2026-12-17"
+    "744000167599729": "2026-12-17",
+    "744000167600103": "2026-12-17",
+    "744000167600383": "2026-12-17",
+    "744000167601278": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -11926,6 +11933,7 @@
     "84814": "2026-12-17",
     "84837": "2026-12-17",
     "84847": "2026-12-15",
+    "84895": "2026-12-17",
     "84903": "2026-12-17",
     "84934": "2026-12-17"
    },
@@ -13020,6 +13028,7 @@
     "191454_GS_MID_CAREER": "2026-12-17",
     "191485_GS_NOTICE_OF_FILING_LCA": "2026-12-17",
     "191547_GS_MID_CAREER": "2026-12-17",
+    "191671_GS_MID_CAREER": "2026-12-17",
     "191672_GS_MID_CAREER": "2026-12-17"
    },
    "started": "2026-12-03"
@@ -13391,7 +13400,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 310,
+   "count": 309,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-17",
@@ -18518,7 +18527,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/figma": {
-   "count": 154,
+   "count": 155,
    "fails": 0,
    "seen": {
     "5364702004": "2026-12-17",
@@ -18596,7 +18605,7 @@
     "6216211004": "2026-12-16",
     "6223657004": "2026-12-17",
     "6223693004": "2026-12-11",
-    "6223879004": "2026-12-14",
+    "6223879004": "2026-12-17",
     "6224085004": "2026-12-17",
     "6224661004": "2026-12-17",
     "6225172004": "2026-12-17",
@@ -25640,6 +25649,8 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Maintenance-Engineer-KA-560066/1450827100/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Materials-Engineer-Advanced-Welding-Engineer-Advanced-Welding-Engineer-KA-560066/1456339000/": "2026-12-10",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Mechanical-Integrity-&-Heat-Transfer-Supervisor-KA-560066/1459449700/": "2026-12-17",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Network-Automation-&-DevOps-Engineer-KA-560066/1459452700/": "2026-12-17",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Network-Engineer-%28Site-Reliability-Engineer%29-KA-560066/1459452900/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Oilfield-Chemicals-Engineer-Advanced-KA-560066/1455458300/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-OpenText-Content-Server-Specialist-KA-560048/1391410500/": "2026-12-07",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Operations-Research-Engineer-Advanced-KA-560066/1408170200/": "2026-12-08",
@@ -28988,7 +28999,7 @@
     "305518": "2026-12-11",
     "305519": "2026-12-09",
     "305520": "2026-12-04",
-    "305524": "2026-12-08",
+    "305524": "2026-12-17",
     "305536": "2026-12-13",
     "305543": "2026-12-08",
     "305548": "2026-12-14",
@@ -29266,7 +29277,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 72,
+   "fails": 73,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
