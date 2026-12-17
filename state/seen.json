@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1835,7 +1835,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 15,
+   "fails": 16,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -4978,6 +4978,7 @@
     "163857": "2026-12-17",
     "163864": "2026-12-17",
     "163868": "2026-12-16",
+    "163871": "2026-12-17",
     "163876": "2026-12-17",
     "163879": "2026-12-10",
     "163881": "2026-12-11",
@@ -5162,6 +5163,7 @@
     "345305": "2026-12-05",
     "345308": "2026-12-08",
     "345328": "2026-12-15",
+    "345369": "2026-12-17",
     "345426": "2026-12-09",
     "345457": "2026-12-15",
     "345542": "2026-12-08",
@@ -6615,6 +6617,7 @@
     "446722756666": "2026-12-17",
     "446722756792": "2026-12-17",
     "446722758846": "2026-12-17",
+    "446722760323": "2026-12-17",
     "446722761144": "2026-12-17",
     "446722761532": "2026-12-17",
     "446722761534": "2026-12-17",
@@ -6641,7 +6644,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 15,
+   "fails": 16,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12147,6 +12150,7 @@
     "83701": "2026-12-09",
     "83704": "2026-12-14",
     "83713": "2026-12-09",
+    "83714": "2026-12-17",
     "83715": "2026-12-09",
     "83719": "2026-12-09",
     "83725": "2026-12-17",
@@ -12684,7 +12688,8 @@
     "790320111132": "2026-12-17",
     "790320138448": "2026-12-17",
     "790320138918": "2026-12-17",
-    "790320171050": "2026-12-17"
+    "790320171050": "2026-12-17",
+    "790320171313": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -14140,7 +14145,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/airbnb": {
-   "count": 175,
+   "count": 178,
    "fails": 0,
    "seen": {
     "6757302": "2026-12-17",
@@ -14428,7 +14433,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 718,
+   "count": 719,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-17",
@@ -15202,7 +15207,8 @@
     "5512426008": "2026-12-17",
     "5513054008": "2026-12-17",
     "5513212008": "2026-12-17",
-    "5513387008": "2026-12-17"
+    "5513387008": "2026-12-17",
+    "5513924008": "2026-12-17"
    },
    "started": "2026-12-11"
   },
@@ -17922,7 +17928,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashusa": {
-   "count": 403,
+   "count": 404,
    "fails": 0,
    "seen": {
     "3547547": "2026-12-17",
@@ -18429,6 +18435,7 @@
     "8498038": "2026-12-17",
     "8498369": "2026-12-17",
     "8498507": "2026-12-17",
+    "8498613": "2026-12-17",
     "8498625": "2026-12-17"
    },
    "started": "2026-12-03"
@@ -19141,7 +19148,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/gitlab": {
-   "count": 236,
+   "count": 238,
    "fails": 0,
    "seen": {
     "8478405002": "2026-12-11",
@@ -19451,7 +19458,9 @@
     "8987667002": "2026-12-17",
     "8988355002": "2026-12-17",
     "8988862002": "2026-12-17",
-    "8989026002": "2026-12-17"
+    "8989026002": "2026-12-17",
+    "8989579002": "2026-12-17",
+    "8989582002": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -21197,7 +21206,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/pinterest": {
-   "count": 132,
+   "count": 133,
    "fails": 0,
    "seen": {
     "5132899": "2026-12-17",
@@ -21388,6 +21397,7 @@
     "8458115": "2026-12-17",
     "8464429": "2026-12-17",
     "8470797": "2026-12-17",
+    "8474621": "2026-12-17",
     "8475845": "2026-12-17",
     "8486227": "2026-12-17"
    },
@@ -25992,7 +26002,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 15,
+   "fails": 16,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -29786,7 +29796,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.zs.com', port=443): Max retries exceeded with url: /jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.zs.com', port",
-   "fails": 15,
+   "fails": 16,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -29917,7 +29927,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 141,
+   "fails": 142,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -33719,7 +33729,7 @@
    "started": "2026-12-11"
   },
   "https://talent.lowes.com/in/en": {
-   "count": 46,
+   "count": 45,
    "fails": 0,
    "feed": "phenom:[\"https://talent.lowes.com\", \"LOWEUS\", \"en_in\", \"in\", \"page13\"]",
    "seen": {
@@ -36365,6 +36375,7 @@
     "10632109": "2026-12-17",
     "10632116": "2026-12-17",
     "10632127": "2026-12-17",
+    "10632362": "2026-12-17",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -38181,6 +38192,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=130567": "2026-12-13",
     "https://careers.ibm.com/careers/JobDetail?jobId=130588": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=130590": "2026-12-14",
+    "https://careers.ibm.com/careers/JobDetail?jobId=130784": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=130960": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=131135": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=131437": "2026-12-07",
