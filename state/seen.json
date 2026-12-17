@@ -1487,7 +1487,8 @@
     "1970393557139414": "2026-12-17",
     "1970393557139424": "2026-12-17",
     "1970393557139574": "2026-12-17",
-    "1970393557139598": "2026-12-17"
+    "1970393557139598": "2026-12-17",
+    "1970393557139610": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -5932,6 +5933,7 @@
     "354400": "2026-12-17",
     "354403": "2026-12-17",
     "354432": "2026-12-17",
+    "354490": "2026-12-17",
     "354525": "2026-12-17"
    },
    "started": "2026-12-03"
@@ -12032,6 +12034,7 @@
     "84350": "2026-12-16",
     "84405": "2026-12-08",
     "84418": "2026-12-17",
+    "84422": "2026-12-17",
     "84427": "2026-12-10",
     "84436": "2026-12-17",
     "84470": "2026-12-09",
@@ -26818,8 +26821,7 @@
   },
   "https://jobs.lever.co/pattern": {
    "count": 76,
-   "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://api.lever.co/v0/postings/pattern?mode=json",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "03f7f302-c31f-460b-a09d-ed0847524b20": "2026-12-17",
     "048881c9-9b97-4f7d-9e57-566420851525": "2026-12-17",
@@ -29538,7 +29540,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 102,
+   "fails": 103,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -35847,6 +35849,7 @@
     "10631795": "2026-12-17",
     "10631804": "2026-12-17",
     "10631818": "2026-12-17",
+    "10631840": "2026-12-17",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -38423,6 +38426,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=145172": "2026-12-06",
     "https://careers.ibm.com/careers/JobDetail?jobId=145190": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=145196": "2026-12-05",
+    "https://careers.ibm.com/careers/JobDetail?jobId=145211": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=145212": "2026-12-05",
     "https://careers.ibm.com/careers/JobDetail?jobId=145222": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=145223": "2026-12-07",
