@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -2128,6 +2128,7 @@
     "97992": "2026-12-03",
     "97994": "2026-12-09",
     "98000": "2026-12-07",
+    "98121": "2026-12-17",
     "98136": "2026-12-07",
     "98470": "2026-12-03",
     "99228": "2026-12-14"
@@ -5773,14 +5774,15 @@
     "354251": "2026-12-17",
     "354327": "2026-12-17",
     "354335": "2026-12-17",
-    "354371": "2026-12-17"
+    "354371": "2026-12-17",
+    "354379": "2026-12-17"
    },
    "started": "2026-12-03"
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -7327,6 +7329,7 @@
     "160223": "2026-12-16",
     "160421": "2026-12-15",
     "160520": "2026-12-16",
+    "160522": "2026-12-17",
     "160620": "2026-12-16",
     "160685": "2026-12-14",
     "160751": "2026-12-16",
@@ -12666,7 +12669,7 @@
     "188106_GS_MID_CAREER": "2026-12-17",
     "188113_GS_MID_CAREER": "2026-12-16",
     "188356_GS_MID_CAREER": "2026-12-09",
-    "188367_GS_MID_CAREER": "2026-12-16",
+    "188367_GS_MID_CAREER": "2026-12-17",
     "188406_GS_MID_CAREER": "2026-12-15",
     "188450_GS_MID_CAREER": "2026-12-09",
     "188523_GS_MID_CAREER": "2026-12-16",
@@ -12790,7 +12793,7 @@
     "190762_GS_MID_CAREER": "2026-12-17",
     "190763_GS_MID_CAREER": "2026-12-17",
     "190764_GS_MID_CAREER": "2026-12-16",
-    "190779_GS_MID_CAREER": "2026-12-16",
+    "190779_GS_MID_CAREER": "2026-12-17",
     "190788_GS_MID_CAREER": "2026-12-14",
     "190789_GS_MID_CAREER": "2026-12-17",
     "190790_GS_MID_CAREER": "2026-12-17",
@@ -13824,7 +13827,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 718,
+   "count": 719,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-17",
@@ -14595,7 +14598,8 @@
     "5512137008": "2026-12-17",
     "5512232008": "2026-12-17",
     "5512234008": "2026-12-17",
-    "5512426008": "2026-12-17"
+    "5512426008": "2026-12-17",
+    "5513054008": "2026-12-17"
    },
    "started": "2026-12-11"
   },
@@ -16727,6 +16731,7 @@
     "8979818002": "2026-12-17",
     "8979819002": "2026-12-17",
     "8979820002": "2026-12-17",
+    "8979821002": "2026-12-17",
     "8979905002": "2026-12-17",
     "8979921002": "2026-12-17",
     "8979992002": "2026-12-17",
@@ -21681,7 +21686,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 737,
+   "count": 738,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-17",
@@ -22558,6 +22563,7 @@
     "8476316": "2026-12-17",
     "8476324": "2026-12-17",
     "8477185": "2026-12-16",
+    "8477558": "2026-12-17",
     "8477562": "2026-12-17",
     "8477964": "2026-12-17",
     "8477968": "2026-12-17",
@@ -27445,7 +27451,8 @@
     "744000167529275": "2026-12-17",
     "744000167530269": "2026-12-17",
     "744000167530909": "2026-12-17",
-    "744000167531500": "2026-12-17"
+    "744000167531500": "2026-12-17",
+    "744000167537039": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -28990,7 +28997,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 27,
+   "fails": 28,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -35272,7 +35279,7 @@
    "started": "2026-12-03"
   },
   "https://www.atlassian.com/company/careers/all-jobs": {
-   "count": 217,
+   "count": 215,
    "fails": 0,
    "seen": {
     "https://www.atlassian.com/company/careers/details/24831": "2026-12-11",
@@ -35289,6 +35296,7 @@
     "https://www.atlassian.com/company/careers/details/25481": "2026-12-11",
     "https://www.atlassian.com/company/careers/details/25546": "2026-12-17",
     "https://www.atlassian.com/company/careers/details/25549": "2026-12-17",
+    "https://www.atlassian.com/company/careers/details/25550": "2026-12-17",
     "https://www.atlassian.com/company/careers/details/25556": "2026-12-17",
     "https://www.atlassian.com/company/careers/details/25558": "2026-12-17",
     "https://www.atlassian.com/company/careers/details/25559": "2026-12-17",
@@ -35332,8 +35340,8 @@
     "https://www.atlassian.com/company/careers/details/26327": "2026-12-17",
     "https://www.atlassian.com/company/careers/details/26333": "2026-12-17",
     "https://www.atlassian.com/company/careers/details/26530": "2026-12-17",
-    "https://www.atlassian.com/company/careers/details/26545": "2026-12-15",
-    "https://www.atlassian.com/company/careers/details/26552": "2026-12-15",
+    "https://www.atlassian.com/company/careers/details/26545": "2026-12-17",
+    "https://www.atlassian.com/company/careers/details/26552": "2026-12-17",
     "https://www.atlassian.com/company/careers/details/26664": "2026-12-17",
     "https://www.atlassian.com/company/careers/details/26675": "2026-12-16",
     "https://www.atlassian.com/company/careers/details/26716": "2026-12-17",
@@ -35346,6 +35354,7 @@
     "https://www.atlassian.com/company/careers/details/26830": "2026-12-17",
     "https://www.atlassian.com/company/careers/details/26840": "2026-12-17",
     "https://www.atlassian.com/company/careers/details/26843": "2026-12-17",
+    "https://www.atlassian.com/company/careers/details/26844": "2026-12-17",
     "https://www.atlassian.com/company/careers/details/26845": "2026-12-17",
     "https://www.atlassian.com/company/careers/details/26846": "2026-12-17",
     "https://www.atlassian.com/company/careers/details/26847": "2026-12-17",
@@ -35481,6 +35490,7 @@
     "https://www.atlassian.com/company/careers/details/30210": "2026-12-17",
     "https://www.atlassian.com/company/careers/details/30310": "2026-12-17",
     "https://www.atlassian.com/company/careers/details/30342": "2026-12-17",
+    "https://www.atlassian.com/company/careers/details/30408": "2026-12-17",
     "https://www.atlassian.com/company/careers/details/30474": "2026-12-17",
     "https://www.atlassian.com/company/careers/details/30507": "2026-12-12",
     "https://www.atlassian.com/company/careers/details/30639": "2026-12-17",
@@ -35515,12 +35525,14 @@
     "https://www.atlassian.com/company/careers/details/31992": "2026-12-17",
     "https://www.atlassian.com/company/careers/details/32025": "2026-12-16",
     "https://www.atlassian.com/company/careers/details/32124": "2026-12-17",
-    "https://www.atlassian.com/company/careers/details/32190": "2026-12-16",
+    "https://www.atlassian.com/company/careers/details/32190": "2026-12-17",
     "https://www.atlassian.com/company/careers/details/32223": "2026-12-17",
     "https://www.atlassian.com/company/careers/details/32256": "2026-12-17",
     "https://www.atlassian.com/company/careers/details/32421": "2026-12-17",
     "https://www.atlassian.com/company/careers/details/32454": "2026-12-17",
     "https://www.atlassian.com/company/careers/details/32487": "2026-12-17",
+    "https://www.atlassian.com/company/careers/details/32554": "2026-12-17",
+    "https://www.atlassian.com/company/careers/details/32555": "2026-12-17",
     "https://www.atlassian.com/company/careers/earlycareers": "2026-12-17",
     "https://www.atlassian.com/company/careers/engineering": "2026-12-17",
     "https://www.atlassian.com/company/careers/resources": "2026-12-17",
@@ -37695,7 +37707,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=144810": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=144821": "2026-12-16",
     "https://careers.ibm.com/careers/JobDetail?jobId=144826": "2026-12-16",
-    "https://careers.ibm.com/careers/JobDetail?jobId=144873": "2026-12-16",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144873": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=144948": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=144952": "2026-12-06",
     "https://careers.ibm.com/careers/JobDetail?jobId=144966": "2026-12-15",
@@ -38454,7 +38466,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=149564": "2026-12-16",
     "https://careers.ibm.com/careers/JobDetail?jobId=149588": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=149595": "2026-12-17",
-    "https://careers.ibm.com/careers/JobDetail?jobId=149596": "2026-12-16",
+    "https://careers.ibm.com/careers/JobDetail?jobId=149596": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=149597": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=149616": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=149618": "2026-12-17",
