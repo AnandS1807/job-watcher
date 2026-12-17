@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -4927,6 +4927,7 @@
     "163916": "2026-12-17",
     "163920": "2026-12-15",
     "163922": "2026-12-15",
+    "163925": "2026-12-17",
     "163937": "2026-12-17",
     "163939": "2026-12-16",
     "163943": "2026-12-15",
@@ -5917,8 +5918,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -7565,6 +7566,7 @@
     "161781": "2026-12-16",
     "161783": "2026-12-16",
     "161805": "2026-12-16",
+    "161815": "2026-12-17",
     "161816": "2026-12-16",
     "161833": "2026-12-15",
     "161839": "2026-12-15",
@@ -9882,7 +9884,12 @@
     "744000167626210": "2026-12-17",
     "744000167626709": "2026-12-17",
     "744000167630889": "2026-12-17",
-    "744000167631589": "2026-12-17"
+    "744000167631589": "2026-12-17",
+    "744000167635345": "2026-12-17",
+    "744000167635391": "2026-12-17",
+    "744000167635637": "2026-12-17",
+    "744000167636169": "2026-12-17",
+    "744000167636279": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -11716,6 +11723,7 @@
     "80853": "2026-12-10",
     "80953": "2026-12-08",
     "80956": "2026-12-17",
+    "80998": "2026-12-17",
     "81016": "2026-12-09",
     "81066": "2026-12-08",
     "81071": "2026-12-08",
@@ -12881,6 +12889,7 @@
     "184426_GS_EARLY_CAREER": "2026-12-17",
     "184439_GS_MID_CAREER": "2026-12-17",
     "184552_GS_MID_CAREER": "2026-12-04",
+    "184625_GS_MID_CAREER": "2026-12-17",
     "184674_GS_EARLY_CAREER": "2026-12-17",
     "184720_GS_MID_CAREER": "2026-12-15",
     "184831_GS_MID_CAREER": "2026-12-16",
@@ -13112,7 +13121,8 @@
     "191485_GS_NOTICE_OF_FILING_LCA": "2026-12-17",
     "191547_GS_MID_CAREER": "2026-12-17",
     "191671_GS_MID_CAREER": "2026-12-17",
-    "191672_GS_MID_CAREER": "2026-12-17"
+    "191672_GS_MID_CAREER": "2026-12-17",
+    "191689_GS_MID_CAREER": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -25700,6 +25710,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Antwerpen-Metal-Trades-Jobleader-Raffinaderij-Antwerpen-VAN-2030/1459380900/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Antwerpen-Process-Operator-Raffinaderij-Antwerpen-VAN-2030/1439930400/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Antwerpen-Senior-Ecotoxicologist-VAN-2030/1429303900/": "2026-12-10",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-AI-Ops-and-Agentic-AI-Engineer-KA-560066/1459464000/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Analytics-Advisor-KA-560066/1387599600/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Analyzer-Engineer-KA-560066/1390915400/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Bangalore-Career-Fair-21&22-November-Business-Compliance-Advisor-KA-560066/1380528300/": "2026-12-05",
@@ -29421,7 +29432,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 89,
+   "fails": 90,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
