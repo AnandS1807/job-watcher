@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -3239,8 +3239,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -5206,6 +5206,7 @@
     "350257": "2026-12-08",
     "350310": "2026-12-17",
     "350379": "2026-12-12",
+    "350386": "2026-12-17",
     "350395": "2026-12-17",
     "350414": "2026-12-12",
     "350443": "2026-12-04",
@@ -12673,7 +12674,7 @@
     "181259_GS_EARLY_CAREER": "2026-12-17",
     "181279_GS_MID_CAREER": "2026-12-11",
     "181288_GS_MID_CAREER": "2026-12-09",
-    "181614_GS_MID_CAREER": "2026-12-15",
+    "181614_GS_MID_CAREER": "2026-12-17",
     "181870_GS_MID_CAREER": "2026-12-09",
     "181887_GS_MID_CAREER": "2026-12-08",
     "182060_GS_MID_CAREER": "2026-12-17",
@@ -28689,7 +28690,7 @@
     "304356": "2026-12-16",
     "304357": "2026-12-03",
     "304363": "2026-12-03",
-    "304367": "2026-12-08",
+    "304367": "2026-12-17",
     "304372": "2026-12-15",
     "304385": "2026-12-07",
     "304394": "2026-12-17",
@@ -29110,7 +29111,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 44,
+   "fails": 45,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
