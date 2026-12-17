@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -5921,8 +5921,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -6696,6 +6696,7 @@
     "138570": "2026-12-07",
     "138573": "2026-12-04",
     "138576": "2026-12-04",
+    "138588": "2026-12-17",
     "138659": "2026-12-03",
     "138661": "2026-12-17",
     "138664": "2026-12-17",
@@ -16103,7 +16104,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/commvault": {
-   "count": 56,
+   "count": 55,
    "fails": 0,
    "seen": {
     "4609213008": "2026-12-17",
@@ -23004,7 +23005,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/twilio": {
-   "count": 105,
+   "count": 106,
    "fails": 0,
    "seen": {
     "6372770": "2026-12-17",
@@ -23174,6 +23175,7 @@
     "8486142": "2026-12-17",
     "8486557": "2026-12-17",
     "8486559": "2026-12-17",
+    "8494639": "2026-12-17",
     "8494645": "2026-12-17"
    },
    "started": "2026-12-03"
@@ -25701,6 +25703,7 @@
     "32288": "2026-12-17",
     "32309": "2026-12-17",
     "32330": "2026-12-17",
+    "32333": "2026-12-17",
     "32335": "2026-12-17"
    },
    "started": "2026-12-11"
@@ -26267,7 +26270,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.lever.co/entrata": {
-   "count": 34,
+   "count": 35,
    "fails": 0,
    "seen": {
     "0402d7e4-15e8-4160-9445-c0e34fced898": "2026-12-17",
@@ -26275,6 +26278,7 @@
     "0b76b68a-a15b-4846-b6c3-9697ccffb52e": "2026-12-17",
     "14d30d4a-1e5a-4359-8d7a-ca60159119c9": "2026-12-17",
     "2161097f-a5ed-4da3-a008-c0ed0dd60f71": "2026-12-11",
+    "2ba5f6b2-bc88-4d14-a51c-c2b1b08bc281": "2026-12-17",
     "2f82b18f-09b1-4688-8a3a-a5834c1070b4": "2026-12-17",
     "30fb4573-ce47-426c-87a9-09ceeecf1665": "2026-12-17",
     "44eecb2a-0dcc-4023-8c98-b976e9e92dcb": "2026-12-17",
@@ -29450,7 +29454,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 93,
+   "fails": 94,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
