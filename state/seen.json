@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -5087,6 +5087,7 @@
     "348585": "2026-12-11",
     "348603": "2026-12-17",
     "348618": "2026-12-05",
+    "348634": "2026-12-17",
     "348642": "2026-12-14",
     "348681": "2026-12-04",
     "348701": "2026-12-12",
@@ -5096,6 +5097,7 @@
     "348891": "2026-12-14",
     "348942": "2026-12-15",
     "348957": "2026-12-09",
+    "348961": "2026-12-17",
     "348965": "2026-12-09",
     "348966": "2026-12-09",
     "348973": "2026-12-14",
@@ -5802,8 +5804,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -6716,6 +6718,7 @@
     "145231": "2026-12-14",
     "145240": "2026-12-17",
     "145681": "2026-12-04",
+    "145703": "2026-12-17",
     "145737": "2026-12-04",
     "145740": "2026-12-08",
     "145776": "2026-12-10",
@@ -23610,7 +23613,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 904,
+   "count": 903,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-17",
@@ -29027,7 +29030,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 34,
+   "fails": 35,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
