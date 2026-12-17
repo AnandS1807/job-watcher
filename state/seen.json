@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -19607,7 +19607,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
-   "count": 447,
+   "count": 448,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-17",
@@ -20085,6 +20085,7 @@
     "8477445": "2026-12-17",
     "8477753": "2026-12-17",
     "8484337": "2026-12-17",
+    "8484352": "2026-12-17",
     "8484523": "2026-12-17",
     "8484559": "2026-12-17",
     "8486834": "2026-12-17",
@@ -25395,8 +25396,8 @@
   },
   "https://jobs.chargebee.com/": {
    "count": 0,
-   "fails": 0,
-   "feed": "successfactors:[\"https://jobs.chargebee.com/search/\"]",
+   "error": "ReadTimeout: HTTPSConnectionPool(host='jobs.chargebee.com', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "https://jobs.chargebee.com/job/Remote-Principal%2C-Revenue-Solutions-Field-CFO/59796044/": "2026-12-16"
    },
@@ -29030,7 +29031,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 35,
+   "fails": 36,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -37567,7 +37568,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=143332": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=143333": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=143352": "2026-12-08",
-    "https://careers.ibm.com/careers/JobDetail?jobId=143358": "2026-12-16",
+    "https://careers.ibm.com/careers/JobDetail?jobId=143358": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=143360": "2026-12-16",
     "https://careers.ibm.com/careers/JobDetail?jobId=143366": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=143368": "2026-12-11",
@@ -37579,7 +37580,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=143433": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=143441": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=143463": "2026-12-09",
-    "https://careers.ibm.com/careers/JobDetail?jobId=143477": "2026-12-16",
+    "https://careers.ibm.com/careers/JobDetail?jobId=143477": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=143514": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=143530": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=143550": "2026-12-17",
