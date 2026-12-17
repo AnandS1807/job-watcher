@@ -1474,7 +1474,8 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 78,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
+   "fails": 1,
    "seen": {
     "040BAFB8BE": "2026-12-17",
     "05306D3DE2": "2026-12-17",
@@ -2141,7 +2142,7 @@
    "started": "2026-12-03"
   },
   "https://careers.bcg.com/global/en/search-results": {
-   "count": 971,
+   "count": 972,
    "fails": 0,
    "feed": "phenom:[\"https://careers.bcg.com\", \"BCG1US\", \"en_global\", \"global\", \"page17\"]",
    "seen": {
@@ -3186,6 +3187,7 @@
     "BCG1US72489EXTERNALENGLOBAL": "2026-12-17",
     "BCG1US72554EXTERNALENGLOBAL": "2026-12-17",
     "BCG1US72587EXTERNALENGLOBAL": "2026-12-17",
+    "BCG1US72620EXTERNALENGLOBAL": "2026-12-17",
     "BCG1US738EXTERNALENGLOBAL": "2026-12-17",
     "BCG1US741EXTERNALENGLOBAL": "2026-12-17",
     "BCG1US742EXTERNALENGLOBAL": "2026-12-17",
@@ -3239,8 +3241,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "fails": 0,
-   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
+   "fails": 1,
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -5861,8 +5863,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -25671,6 +25673,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Reservoir-Engineer-%28Simulation%29-Fede-50088/1401142700/": "2026-12-12",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Safety-Relief-Engineer-Fede-50088/1385208600/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Senior-Corrosion-Engineer-Fede-50088/1459432300/": "2026-12-17",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Senior-Non-Metallic-Engineer-Fede-50088/1459433100/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Static-Engineer-Fede-50088/1420909000/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/London-Commercial-Coordinator-LND/1432181100/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/London-EMEA-Gas-Originator-LND/1456347800/": "2026-12-10",
@@ -27908,7 +27911,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 420,
+   "count": 418,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-17",
@@ -29114,7 +29117,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 46,
+   "fails": 47,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -36025,6 +36028,7 @@
     "112884369139344070": "2026-12-07",
     "112887315486909126": "2026-12-08",
     "113003932438930118": "2026-12-11",
+    "113141538896126662": "2026-12-17",
     "113149729398760134": "2026-12-03",
     "113180893681459910": "2026-12-03",
     "113267386806608582": "2026-12-09",
