@@ -1482,7 +1482,7 @@
    "started": "2026-12-03"
   },
   "https://apply.workable.com/innovaccer-analytics/": {
-   "count": 78,
+   "count": 79,
    "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-17",
@@ -1549,6 +1549,7 @@
     "BDD29352C9": "2026-12-17",
     "C697715EF9": "2026-12-17",
     "D0BC6865F3": "2026-12-17",
+    "D1E02E0D44": "2026-12-17",
     "D2103CA6F3": "2026-12-17",
     "D5A5B6DF59": "2026-12-17",
     "D9EEDBC638": "2026-12-17",
@@ -2154,7 +2155,7 @@
    "started": "2026-12-03"
   },
   "https://careers.bcg.com/global/en/search-results": {
-   "count": 972,
+   "count": 970,
    "fails": 0,
    "feed": "phenom:[\"https://careers.bcg.com\", \"BCG1US\", \"en_global\", \"global\", \"page17\"]",
    "seen": {
@@ -4920,6 +4921,7 @@
     "163999": "2026-12-15",
     "164004": "2026-12-17",
     "164018": "2026-12-17",
+    "164050": "2026-12-17",
     "164081": "2026-12-17",
     "164088": "2026-12-17",
     "164093": "2026-12-17",
@@ -5883,8 +5885,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -6685,6 +6687,7 @@
     "139938": "2026-12-15",
     "139940": "2026-12-15",
     "139993": "2026-12-08",
+    "140018": "2026-12-17",
     "140048": "2026-12-03",
     "140095": "2026-12-04",
     "140170": "2026-12-07",
@@ -7318,6 +7321,7 @@
     "157419": "2026-12-10",
     "157420": "2026-12-10",
     "157421": "2026-12-10",
+    "157424": "2026-12-17",
     "157468": "2026-12-15",
     "157473": "2026-12-09",
     "157474": "2026-12-10",
@@ -9787,7 +9791,8 @@
     "744000167594289": "2026-12-17",
     "744000167596321": "2026-12-17",
     "744000167597949": "2026-12-17",
-    "744000167598169": "2026-12-17"
+    "744000167598169": "2026-12-17",
+    "744000167598879": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -9808,7 +9813,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/aristanetworks": {
-   "count": 227,
+   "count": 225,
    "fails": 0,
    "seen": {
     "743999993629460": "2026-12-14",
@@ -13010,7 +13015,8 @@
     "191453_GS_MID_CAREER": "2026-12-17",
     "191454_GS_MID_CAREER": "2026-12-17",
     "191485_GS_NOTICE_OF_FILING_LCA": "2026-12-17",
-    "191547_GS_MID_CAREER": "2026-12-17"
+    "191547_GS_MID_CAREER": "2026-12-17",
+    "191672_GS_MID_CAREER": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -18093,13 +18099,14 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/druva": {
-   "count": 16,
+   "count": 17,
    "fails": 0,
    "seen": {
     "7679725002": "2026-12-17",
     "7727374002": "2026-12-17",
     "7775798002": "2026-12-17",
     "8192672002": "2026-12-17",
+    "8207141002": "2026-12-17",
     "8324608002": "2026-12-17",
     "8622899002": "2026-12-16",
     "8743562002": "2026-12-17",
@@ -20914,7 +20921,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited": {
-   "count": 21,
+   "count": 22,
    "fails": 0,
    "seen": {
     "4715389005": "2026-12-16",
@@ -20931,6 +20938,7 @@
     "4749790005": "2026-12-17",
     "4749803005": "2026-12-17",
     "4750360005": "2026-12-17",
+    "4751749005": "2026-12-17",
     "4753012005": "2026-12-17",
     "4753870005": "2026-12-17",
     "4754926005": "2026-12-17",
@@ -25622,6 +25630,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Intelligence-Advisor-KA-560066/1448419800/": "2026-12-08",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Lean-Advisor-KA-560066/1455488200/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Legal-Counsel-KA-560066/1455066000/": "2026-12-03",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Machinery-Engineer-KA-560066/1459451800/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Maintenance-Engineer-CMMS-KA-560066/1450825000/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Maintenance-Engineer-KA-560066/1450827100/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Materials-Engineer-Advanced-Welding-Engineer-Advanced-Welding-Engineer-KA-560066/1456339000/": "2026-12-10",
@@ -28529,7 +28538,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 136,
+   "count": 135,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -29244,7 +29253,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 69,
+   "fails": 70,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
