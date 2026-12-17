@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1199,6 +1199,7 @@
     "1970393557115279": "2026-12-06",
     "1970393557115280": "2026-12-07",
     "1970393557115281": "2026-12-08",
+    "1970393557115308": "2026-12-17",
     "1970393557115333": "2026-12-08",
     "1970393557115334": "2026-12-08",
     "1970393557115336": "2026-12-17",
@@ -1473,6 +1474,7 @@
     "1970393557138923": "2026-12-16",
     "1970393557138925": "2026-12-16",
     "1970393557138928": "2026-12-16",
+    "1970393557138943": "2026-12-17",
     "1970393557138949": "2026-12-17",
     "1970393557138952": "2026-12-16",
     "1970393557138956": "2026-12-16",
@@ -1514,8 +1516,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 81,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-17",
     "05306D3DE2": "2026-12-17",
@@ -1821,7 +1822,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 3,
+   "fails": 4,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -5139,6 +5140,7 @@
     "344970": "2026-12-12",
     "345142": "2026-12-15",
     "345177": "2026-12-08",
+    "345194": "2026-12-17",
     "345285": "2026-12-04",
     "345305": "2026-12-05",
     "345308": "2026-12-08",
@@ -5317,6 +5319,7 @@
     "350680": "2026-12-09",
     "350685": "2026-12-07",
     "350795": "2026-12-17",
+    "350799": "2026-12-17",
     "350835": "2026-12-17",
     "350843": "2026-12-14",
     "350870": "2026-12-08",
@@ -6604,7 +6607,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 3,
+   "fails": 4,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -10089,7 +10092,8 @@
     "744000167708428": "2026-12-17",
     "744000167709379": "2026-12-17",
     "744000167713169": "2026-12-17",
-    "744000167716649": "2026-12-17"
+    "744000167716649": "2026-12-17",
+    "744000167722669": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -13163,6 +13167,7 @@
     "187220_GS_MID_CAREER": "2026-12-17",
     "187271_GS_MID_CAREER": "2026-12-14",
     "187273_GS_MID_CAREER": "2026-12-09",
+    "187343_GS_MID_CAREER": "2026-12-17",
     "187466_GS_MID_CAREER": "2026-12-03",
     "187471_GS_MID_CAREER": "2026-12-17",
     "187507_GS_MID_CAREER": "2026-12-09",
@@ -13237,6 +13242,7 @@
     "189731_GS_MID_CAREER": "2026-12-03",
     "189753_GS_NOTICE_OF_FILING_LCA": "2026-12-15",
     "189772_GS_MID_CAREER": "2026-12-10",
+    "189785_GS_MID_CAREER": "2026-12-17",
     "189787_GS_EARLY_CAREER": "2026-12-15",
     "189792_GS_EARLY_CAREER": "2026-12-08",
     "189807_GS_MID_CAREER": "2026-12-07",
@@ -16424,7 +16430,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 773,
+   "count": 774,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-17",
@@ -17251,6 +17257,7 @@
     "8969713002": "2026-12-17",
     "8969719002": "2026-12-17",
     "8969769002": "2026-12-17",
+    "8969901002": "2026-12-17",
     "8970663002": "2026-12-17",
     "8970734002": "2026-12-17",
     "8971489002": "2026-12-17",
@@ -17832,7 +17839,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashindia": {
-   "count": 15,
+   "count": 14,
    "fails": 0,
    "seen": {
     "5803440": "2026-12-17",
@@ -17855,7 +17862,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashusa": {
-   "count": 403,
+   "count": 404,
    "fails": 0,
    "seen": {
     "3547547": "2026-12-17",
@@ -18360,7 +18367,8 @@
     "8497896": "2026-12-17",
     "8497972": "2026-12-17",
     "8498038": "2026-12-17",
-    "8498369": "2026-12-17"
+    "8498369": "2026-12-17",
+    "8498507": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -18510,7 +18518,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/elastic": {
-   "count": 309,
+   "count": 308,
    "fails": 0,
    "seen": {
     "7349982": "2026-12-17",
@@ -21120,10 +21128,11 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/pinterest": {
-   "count": 133,
+   "count": 132,
    "fails": 0,
    "seen": {
     "5132899": "2026-12-17",
+    "5572858": "2026-12-17",
     "5691478": "2026-12-17",
     "5740948": "2026-12-16",
     "6087213": "2026-12-09",
@@ -21587,7 +21596,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/robinhood": {
-   "count": 214,
+   "count": 213,
    "fails": 0,
    "seen": {
     "5616144": "2026-12-17",
@@ -25903,7 +25912,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 3,
+   "fails": 4,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -29688,7 +29697,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.zs.com', port=443): Max retries exceeded with url: /jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.zs.com', port",
-   "fails": 3,
+   "fails": 4,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -29819,7 +29828,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 129,
+   "fails": 130,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -33621,7 +33630,7 @@
    "started": "2026-12-11"
   },
   "https://talent.lowes.com/in/en": {
-   "count": 45,
+   "count": 46,
    "fails": 0,
    "feed": "phenom:[\"https://talent.lowes.com\", \"LOWEUS\", \"en_in\", \"in\", \"page13\"]",
    "seen": {
@@ -33655,6 +33664,7 @@
     "LOWEUSJR02696955EXTERNALENIN": "2026-12-15",
     "LOWEUSJR02697872EXTERNALENIN": "2026-12-17",
     "LOWEUSJR02697948EXTERNALENIN": "2026-12-17",
+    "LOWEUSJR02699533EXTERNALENIN": "2026-12-17",
     "LOWEUSJR02703400EXTERNALENIN": "2026-12-17",
     "LOWEUSJR02706147EXTERNALENIN": "2026-12-15",
     "LOWEUSJR02707277EXTERNALENIN": "2026-12-17",
@@ -36099,6 +36109,7 @@
     "10631558": "2026-12-17",
     "10631560": "2026-12-17",
     "10631561": "2026-12-17",
+    "10631566": "2026-12-17",
     "10631588": "2026-12-17",
     "10631594": "2026-12-17",
     "10631616": "2026-12-17",
@@ -36223,6 +36234,11 @@
     "10632005": "2026-12-17",
     "10632020": "2026-12-17",
     "10632022": "2026-12-17",
+    "10632035": "2026-12-17",
+    "10632036": "2026-12-17",
+    "10632037": "2026-12-17",
+    "10632038": "2026-12-17",
+    "10632054": "2026-12-17",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
