@@ -565,6 +565,7 @@
     "1970393556981450": "2026-12-06",
     "1970393556982018": "2026-12-16",
     "1970393556982614": "2026-12-03",
+    "1970393556983260": "2026-12-17",
     "1970393556983261": "2026-12-15",
     "1970393556983893": "2026-12-14",
     "1970393556984004": "2026-12-04",
@@ -1402,6 +1403,7 @@
     "1970393557136275": "2026-12-16",
     "1970393557136317": "2026-12-15",
     "1970393557136332": "2026-12-15",
+    "1970393557136350": "2026-12-17",
     "1970393557136353": "2026-12-17",
     "1970393557136355": "2026-12-17",
     "1970393557136382": "2026-12-14",
@@ -1840,7 +1842,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 21,
+   "fails": 22,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -4863,6 +4865,7 @@
     "163395": "2026-12-03",
     "163404": "2026-12-07",
     "163409": "2026-12-10",
+    "163414": "2026-12-17",
     "163415": "2026-12-09",
     "163421": "2026-12-10",
     "163422": "2026-12-10",
@@ -6655,7 +6658,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 21,
+   "fails": 22,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -14449,7 +14452,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 719,
+   "count": 720,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-17",
@@ -15224,6 +15227,7 @@
     "5513054008": "2026-12-17",
     "5513212008": "2026-12-17",
     "5513387008": "2026-12-17",
+    "5513899008": "2026-12-17",
     "5513924008": "2026-12-17"
    },
    "started": "2026-12-11"
@@ -16425,7 +16429,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/commvault": {
-   "count": 56,
+   "count": 55,
    "fails": 0,
    "seen": {
     "4609213008": "2026-12-17",
@@ -16512,7 +16516,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 775,
+   "count": 776,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-17",
@@ -17333,7 +17337,7 @@
     "8967232002": "2026-12-16",
     "8967979002": "2026-12-17",
     "8968061002": "2026-12-17",
-    "8968108002": "2026-12-16",
+    "8968108002": "2026-12-17",
     "8968292002": "2026-12-17",
     "8969148002": "2026-12-17",
     "8969701002": "2026-12-17",
@@ -17946,7 +17950,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashusa": {
-   "count": 405,
+   "count": 406,
    "fails": 0,
    "seen": {
     "3547547": "2026-12-17",
@@ -18456,6 +18460,7 @@
     "8498507": "2026-12-17",
     "8498613": "2026-12-17",
     "8498625": "2026-12-17",
+    "8498637": "2026-12-17",
     "8499099": "2026-12-17"
    },
    "started": "2026-12-03"
@@ -19486,7 +19491,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/gleanwork": {
-   "count": 107,
+   "count": 109,
    "fails": 0,
    "seen": {
     "4006731005": "2026-12-17",
@@ -19600,6 +19605,8 @@
     "4761010005": "2026-12-17",
     "4761392005": "2026-12-17",
     "4762047005": "2026-12-17",
+    "4762637005": "2026-12-17",
+    "4762674005": "2026-12-17",
     "4765525005": "2026-12-17"
    },
    "started": "2026-12-11"
@@ -25568,7 +25575,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/snowflake": {
-   "count": 407,
+   "count": 405,
    "fails": 0,
    "seen": {
     "02e9f023-ffc7-408e-b602-eb852a5a8e2e": "2026-12-16",
@@ -26031,7 +26038,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 21,
+   "fails": 22,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -26297,6 +26304,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Fawley-HR-Graduate-HAM-SO45-1TX/1458250700/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Fawley-HR-Industrial-Placement-HAM-SO45-1TX/1458250800/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Gregory-Environmental-Advisor-TX-78359/1407489700/": "2026-12-03",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Gregory-Process-Safety-Engineer-TX-78359/1459674200/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Grossenkneten-Facilities-Engineer-Advanced-NI-26197/1450478000/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Houston-Damage-Prevention-Technician-%28Friendswood%2C-TX%29-TX-77034/1458384200/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Huizhou-Advanced-Instrument-Engineer-GD-516281/1408525000/": "2026-12-09",
@@ -29760,6 +29768,7 @@
     "305821": "2026-12-10",
     "305822": "2026-12-17",
     "305826": "2026-12-09",
+    "305841": "2026-12-17",
     "305843": "2026-12-09",
     "305845": "2026-12-16",
     "305846": "2026-12-17",
@@ -29828,7 +29837,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.zs.com', port=443): Max retries exceeded with url: /jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.zs.com', port",
-   "fails": 21,
+   "fails": 22,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -29959,7 +29968,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 147,
+   "fails": 148,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -36414,6 +36423,8 @@
     "10632443": "2026-12-17",
     "10632450": "2026-12-17",
     "10632458": "2026-12-17",
+    "10632476": "2026-12-17",
+    "10632477": "2026-12-17",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -37092,6 +37103,7 @@
     "114273060915159750": "2026-12-15",
     "114292560066683590": "2026-12-11",
     "114356623798870726": "2026-12-15",
+    "114371823688131270": "2026-12-17",
     "114404280755987142": "2026-12-14",
     "114457791753528006": "2026-12-16",
     "114514279163404998": "2026-12-17",
