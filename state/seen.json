@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1833,7 +1833,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 13,
+   "fails": 14,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3319,8 +3319,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -6020,14 +6020,15 @@
     "354593": "2026-12-17",
     "354596": "2026-12-17",
     "354602": "2026-12-17",
-    "354610": "2026-12-17"
+    "354610": "2026-12-17",
+    "354617": "2026-12-17"
    },
    "started": "2026-12-03"
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -6638,7 +6639,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 13,
+   "fails": 14,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11092,6 +11093,7 @@
     "25009994": "2026-12-17",
     "25010104": "2026-12-17",
     "25010217": "2026-12-11",
+    "25010242": "2026-12-17",
     "25010334": "2026-12-15",
     "25010809": "2026-12-10",
     "25010874": "2026-12-17",
@@ -12677,7 +12679,8 @@
     "790320091367": "2026-12-17",
     "790320111132": "2026-12-17",
     "790320138448": "2026-12-17",
-    "790320138918": "2026-12-17"
+    "790320138918": "2026-12-17",
+    "790320171050": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -13149,6 +13152,7 @@
     "182299_GS_MID_CAREER": "2026-12-03",
     "182337_GS_MID_CAREER": "2026-12-17",
     "182484_GS_MID_CAREER": "2026-12-08",
+    "182496_GS_MID_CAREER": "2026-12-17",
     "182608_GS_MID_CAREER": "2026-12-10",
     "182742_GS_MID_CAREER": "2026-12-15",
     "182844_GS_MID_CAREER": "2026-12-15",
@@ -16080,7 +16084,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/coinbase": {
-   "count": 226,
+   "count": 225,
    "fails": 0,
    "seen": {
     "6784618": "2026-12-17",
@@ -17365,7 +17369,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/datadog": {
-   "count": 403,
+   "count": 404,
    "fails": 0,
    "seen": {
     "1497543": "2026-12-17",
@@ -17831,6 +17835,7 @@
     "8473350": "2026-12-17",
     "8473393": "2026-12-17",
     "8473449": "2026-12-17",
+    "8473467": "2026-12-17",
     "8473493": "2026-12-17",
     "8473578": "2026-12-17",
     "8474295": "2026-12-17",
@@ -18425,7 +18430,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/dropbox": {
-   "count": 83,
+   "count": 82,
    "fails": 0,
    "seen": {
     "6330333": "2026-12-17",
@@ -21123,7 +21128,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/pagerduty": {
-   "count": 47,
+   "count": 44,
    "fails": 0,
    "seen": {
     "5707881004": "2026-12-17",
@@ -21656,7 +21661,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/robinhood": {
-   "count": 213,
+   "count": 212,
    "fails": 0,
    "seen": {
     "5616144": "2026-12-17",
@@ -23595,7 +23600,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/zscaler": {
-   "count": 345,
+   "count": 346,
    "fails": 0,
    "seen": {
     "4656399007": "2026-12-17",
@@ -23979,6 +23984,7 @@
     "5322018007": "2026-12-16",
     "5324078007": "2026-12-17",
     "5324364007": "2026-12-17",
+    "5324872007": "2026-12-17",
     "5324874007": "2026-12-17",
     "5324882007": "2026-12-17",
     "5324884007": "2026-12-17",
@@ -24272,7 +24278,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 896,
+   "count": 895,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-17",
@@ -25519,7 +25525,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/snowflake": {
-   "count": 408,
+   "count": 407,
    "fails": 0,
    "seen": {
     "02e9f023-ffc7-408e-b602-eb852a5a8e2e": "2026-12-16",
@@ -25982,7 +25988,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 13,
+   "fails": 14,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -28673,7 +28679,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 413,
+   "count": 412,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-17",
@@ -29774,7 +29780,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.zs.com', port=443): Max retries exceeded with url: /jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.zs.com', port",
-   "fails": 13,
+   "fails": 14,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -29905,7 +29911,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 139,
+   "fails": 140,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -36172,10 +36178,15 @@
     "10631381": "2026-12-17",
     "10631392": "2026-12-17",
     "10631395": "2026-12-17",
+    "10631405": "2026-12-17",
+    "10631407": "2026-12-17",
+    "10631408": "2026-12-17",
+    "10631409": "2026-12-17",
     "10631410": "2026-12-17",
     "10631412": "2026-12-17",
     "10631415": "2026-12-17",
     "10631417": "2026-12-17",
+    "10631419": "2026-12-17",
     "10631453": "2026-12-17",
     "10631460": "2026-12-17",
     "10631464": "2026-12-17",
