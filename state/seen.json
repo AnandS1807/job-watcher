@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1452,6 +1452,7 @@
     "1970393557138307": "2026-12-17",
     "1970393557138340": "2026-12-17",
     "1970393557138350": "2026-12-17",
+    "1970393557138351": "2026-12-17",
     "1970393557138354": "2026-12-17",
     "1970393557138383": "2026-12-15",
     "1970393557138417": "2026-12-16",
@@ -1477,6 +1478,7 @@
     "1970393557138831": "2026-12-16",
     "1970393557138833": "2026-12-16",
     "1970393557138840": "2026-12-16",
+    "1970393557138919": "2026-12-17",
     "1970393557138921": "2026-12-16",
     "1970393557138922": "2026-12-17",
     "1970393557138923": "2026-12-16",
@@ -1833,7 +1835,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 14,
+   "fails": 15,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6639,7 +6641,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 14,
+   "fails": 15,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -10130,7 +10132,9 @@
     "744000167727944": "2026-12-17",
     "744000167729549": "2026-12-17",
     "744000167735240": "2026-12-17",
-    "744000167737349": "2026-12-17"
+    "744000167737349": "2026-12-17",
+    "744000167739279": "2026-12-17",
+    "744000167740109": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -20233,7 +20237,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
-   "count": 453,
+   "count": 452,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-17",
@@ -25988,7 +25992,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 14,
+   "fails": 15,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -26445,7 +26449,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.jobvite.com/nutanix/jobs": {
-   "count": 121,
+   "count": 122,
    "fails": 0,
    "seen": {
     "https://jobs.jobvite.com/nutanix/job/o06yAfwY": "2026-12-14",
@@ -26482,6 +26486,7 @@
     "https://jobs.jobvite.com/nutanix/job/o8e0AfwG": "2026-12-17",
     "https://jobs.jobvite.com/nutanix/job/o8jSAfwD": "2026-12-14",
     "https://jobs.jobvite.com/nutanix/job/o8o8AfwY": "2026-12-17",
+    "https://jobs.jobvite.com/nutanix/job/o9M6Afwl": "2026-12-17",
     "https://jobs.jobvite.com/nutanix/job/oA7SAfwT": "2026-12-17",
     "https://jobs.jobvite.com/nutanix/job/oAFMzfwk": "2026-12-17",
     "https://jobs.jobvite.com/nutanix/job/oAZ1AfwU": "2026-12-17",
@@ -28326,7 +28331,8 @@
     "744000167718984": "2026-12-17",
     "744000167719238": "2026-12-17",
     "744000167727536": "2026-12-17",
-    "744000167729768": "2026-12-17"
+    "744000167729768": "2026-12-17",
+    "744000167734964": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -29780,7 +29786,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.zs.com', port=443): Max retries exceeded with url: /jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.zs.com', port",
-   "fails": 14,
+   "fails": 15,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -29911,7 +29917,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 140,
+   "fails": 141,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -36187,6 +36193,7 @@
     "10631415": "2026-12-17",
     "10631417": "2026-12-17",
     "10631419": "2026-12-17",
+    "10631425": "2026-12-17",
     "10631453": "2026-12-17",
     "10631460": "2026-12-17",
     "10631464": "2026-12-17",
@@ -36357,6 +36364,7 @@
     "10632106": "2026-12-17",
     "10632109": "2026-12-17",
     "10632116": "2026-12-17",
+    "10632127": "2026-12-17",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -37353,6 +37361,7 @@
     "132549418069959366": "2026-12-15",
     "132565615465374406": "2026-12-15",
     "132583983966757574": "2026-12-14",
+    "132622067441771206": "2026-12-17",
     "132626031696585414": "2026-12-03",
     "132767409135067846": "2026-12-16",
     "132824583739712198": "2026-12-16",
