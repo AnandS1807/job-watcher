@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -3237,8 +3237,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "fails": 0,
-   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
+   "fails": 1,
    "seen": {
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
     "https://careers.ey.com/ey/job/%C5%BDilina-ABAP-Developer-010-01/1418178233/": "2026-12-15",
@@ -5791,7 +5791,8 @@
     "354379": "2026-12-17",
     "354387": "2026-12-17",
     "354396": "2026-12-17",
-    "354400": "2026-12-17"
+    "354400": "2026-12-17",
+    "354403": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -17313,7 +17314,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashusa": {
-   "count": 397,
+   "count": 396,
    "fails": 0,
    "seen": {
     "3547547": "2026-12-17",
@@ -22695,7 +22696,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/twilio": {
-   "count": 103,
+   "count": 104,
    "fails": 0,
    "seen": {
     "6372770": "2026-12-17",
@@ -22863,7 +22864,8 @@
     "8485441": "2026-12-17",
     "8486142": "2026-12-17",
     "8486557": "2026-12-17",
-    "8486559": "2026-12-17"
+    "8486559": "2026-12-17",
+    "8494645": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -28778,7 +28780,7 @@
     "305657": "2026-12-09",
     "305658": "2026-12-17",
     "305659": "2026-12-09",
-    "305660": "2026-12-04",
+    "305660": "2026-12-17",
     "305661": "2026-12-15",
     "305662": "2026-12-15",
     "305667": "2026-12-14",
@@ -29017,7 +29019,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 31,
+   "fails": 32,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -35292,6 +35294,7 @@
     "10631549": "2026-12-17",
     "10631558": "2026-12-17",
     "10631561": "2026-12-17",
+    "10631588": "2026-12-17",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
