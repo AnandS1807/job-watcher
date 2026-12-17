@@ -2039,6 +2039,7 @@
     "112659": "2026-12-17",
     "112694": "2026-12-16",
     "112956": "2026-12-15",
+    "112989": "2026-12-17",
     "113024": "2026-12-17",
     "113220": "2026-12-17",
     "113487": "2026-12-17",
@@ -5804,8 +5805,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -6560,6 +6561,7 @@
     "139260": "2026-12-09",
     "139308": "2026-12-04",
     "139311": "2026-12-14",
+    "139358": "2026-12-17",
     "139409": "2026-12-07",
     "139418": "2026-12-16",
     "139420": "2026-12-08",
@@ -7126,6 +7128,7 @@
     "156494": "2026-12-08",
     "156560": "2026-12-14",
     "156626": "2026-12-07",
+    "156628": "2026-12-17",
     "156633": "2026-12-09",
     "156635": "2026-12-14",
     "156638": "2026-12-15",
@@ -15905,7 +15908,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 778,
+   "count": 779,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-17",
@@ -16773,6 +16776,7 @@
     "8982643002": "2026-12-17",
     "8984329002": "2026-12-17",
     "8984921002": "2026-12-17",
+    "8987076002": "2026-12-17",
     "8987604002": "2026-12-17",
     "8988323002": "2026-12-17",
     "8988324002": "2026-12-17",
@@ -25396,8 +25400,8 @@
   },
   "https://jobs.chargebee.com/": {
    "count": 0,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='jobs.chargebee.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://jobs.chargebee.com/search/\"]",
    "seen": {
     "https://jobs.chargebee.com/job/Remote-Principal%2C-Revenue-Solutions-Field-CFO/59796044/": "2026-12-16"
    },
@@ -29031,7 +29035,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 36,
+   "fails": 37,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
