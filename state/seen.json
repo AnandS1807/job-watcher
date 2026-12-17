@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -3342,6 +3342,8 @@
     "https://careers.ey.com/ey/job/Bengaluru-PAS-GI-Americas-Senior-KA-560016/1453634533/": "2026-12-15",
     "https://careers.ey.com/ey/job/Bengaluru-PAS-TAX-US-Manager-KA-560016/1457101533/": "2026-12-13",
     "https://careers.ey.com/ey/job/Bengaluru-PAS-TAX-US-Senior-KA-560016/1456315033/": "2026-12-10",
+    "https://careers.ey.com/ey/job/Bengaluru-Personal-Income-Tax-Preparer-%28T1TP-1%29-Assurance-KA-560016/1467049733/": "2026-12-17",
+    "https://careers.ey.com/ey/job/Bengaluru-Pr%C3%A9parateur%28trice%29-de-d%C3%A9clarations-fiscales-des-particuliers-%28T1TP-1%29-Certification-KA-560016/1467049833/": "2026-12-17",
     "https://careers.ey.com/ey/job/Bengaluru-Project-Associate-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Bangalore-KA-560001/1456183733/": "2026-12-09",
     "https://careers.ey.com/ey/job/Bengaluru-Project-Associate-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Bangalore-KA-560001/1456186233/": "2026-12-09",
     "https://careers.ey.com/ey/job/Bengaluru-Project-Consultant-PAS-WKFA-National-CNS-PC-WORKFORCE-ADVISORY-Bangalore-KA-560001/1444548333/": "2026-12-03",
@@ -4661,6 +4663,7 @@
     "163286": "2026-12-16",
     "163287": "2026-12-16",
     "163289": "2026-12-16",
+    "163292": "2026-12-17",
     "163293": "2026-12-16",
     "163295": "2026-12-07",
     "163296": "2026-12-15",
@@ -5807,8 +5810,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -12083,7 +12086,7 @@
     "790319559393": "2026-12-17",
     "790319560051": "2026-12-17",
     "790319561012": "2026-12-17",
-    "790319562368": "2026-12-16",
+    "790319562368": "2026-12-17",
     "790319579328": "2026-12-17",
     "790319599628": "2026-12-17",
     "790319606812": "2026-12-17",
@@ -22717,7 +22720,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/twilio": {
-   "count": 104,
+   "count": 105,
    "fails": 0,
    "seen": {
     "6372770": "2026-12-17",
@@ -22860,6 +22863,7 @@
     "8443786": "2026-12-17",
     "8443790": "2026-12-17",
     "8443792": "2026-12-17",
+    "8446611": "2026-12-17",
     "8447684": "2026-12-16",
     "8447758": "2026-12-17",
     "8447760": "2026-12-17",
@@ -23626,7 +23630,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 902,
+   "count": 901,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-17",
@@ -27498,7 +27502,9 @@
     "744000167530909": "2026-12-17",
     "744000167531500": "2026-12-17",
     "744000167537039": "2026-12-17",
-    "744000167539649": "2026-12-17"
+    "744000167539649": "2026-12-17",
+    "744000167558115": "2026-12-17",
+    "744000167573190": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -29044,7 +29050,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 40,
+   "fails": 41,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -35323,6 +35329,8 @@
     "10631561": "2026-12-17",
     "10631588": "2026-12-17",
     "10631594": "2026-12-17",
+    "10631616": "2026-12-17",
+    "10631617": "2026-12-17",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
