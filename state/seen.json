@@ -5870,8 +5870,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -15992,7 +15992,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 777,
+   "count": 776,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-17",
@@ -25817,7 +25817,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.jobvite.com/nutanix/jobs": {
-   "count": 124,
+   "count": 123,
    "fails": 0,
    "seen": {
     "https://jobs.jobvite.com/nutanix/job/o06yAfwY": "2026-12-14",
@@ -29145,7 +29145,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 55,
+   "fails": 56,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -36259,6 +36259,7 @@
     "124638294469157574": "2026-12-14",
     "124668591168463558": "2026-12-03",
     "124693407489499846": "2026-12-16",
+    "124750182662185670": "2026-12-17",
     "124829042556707526": "2026-12-09",
     "124836876577055430": "2026-12-11",
     "124925142449955526": "2026-12-17",
@@ -36615,6 +36616,7 @@
     "72807161716974278": "2026-12-10",
     "72862442241041094": "2026-12-16",
     "72921012710056646": "2026-12-11",
+    "72985175226491590": "2026-12-17",
     "73062248414618310": "2026-12-10",
     "73158197984010950": "2026-12-15",
     "73182125246816966": "2026-12-17",
