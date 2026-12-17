@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1353,6 +1353,7 @@
     "1970393557132609": "2026-12-14",
     "1970393557132615": "2026-12-17",
     "1970393557132621": "2026-12-14",
+    "1970393557132625": "2026-12-17",
     "1970393557133727": "2026-12-16",
     "1970393557133781": "2026-12-16",
     "1970393557133849": "2026-12-14",
@@ -5942,8 +5943,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -13176,6 +13177,7 @@
     "191129_GS_MID_CAREER": "2026-12-17",
     "191132_GS_MID_CAREER": "2026-12-17",
     "191133_GS_NOTICE_OF_FILING_LCA": "2026-12-16",
+    "191135_GS_MID_CAREER": "2026-12-17",
     "191146_GS_EARLY_CAREER": "2026-12-17",
     "191215_GS_MID_CAREER": "2026-12-17",
     "191216_GS_MID_CAREER": "2026-12-17",
@@ -22086,7 +22088,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 738,
+   "count": 739,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-17",
@@ -22976,7 +22978,8 @@
     "8486680": "2026-12-17",
     "8486684": "2026-12-17",
     "8486948": "2026-12-17",
-    "8486956": "2026-12-17"
+    "8486956": "2026-12-17",
+    "8488861": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -26143,7 +26146,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.jobvite.com/nutanix/jobs": {
-   "count": 122,
+   "count": 123,
    "fails": 0,
    "seen": {
     "https://jobs.jobvite.com/nutanix/job/o06yAfwY": "2026-12-14",
@@ -26230,6 +26233,7 @@
     "https://jobs.jobvite.com/nutanix/job/oOVcBfwg": "2026-12-17",
     "https://jobs.jobvite.com/nutanix/job/oOtbBfwN": "2026-12-17",
     "https://jobs.jobvite.com/nutanix/job/oOv8AfwL": "2026-12-17",
+    "https://jobs.jobvite.com/nutanix/job/oPNPAfwL": "2026-12-17",
     "https://jobs.jobvite.com/nutanix/job/oPVJAfwN": "2026-12-11",
     "https://jobs.jobvite.com/nutanix/job/oQLOAfwJ": "2026-12-17",
     "https://jobs.jobvite.com/nutanix/job/oQx4AfwL": "2026-12-17",
@@ -27979,7 +27983,14 @@
     "744000167653367": "2026-12-17",
     "744000167654119": "2026-12-17",
     "744000167654262": "2026-12-17",
-    "744000167660488": "2026-12-17"
+    "744000167660488": "2026-12-17",
+    "744000167664339": "2026-12-17",
+    "744000167664613": "2026-12-17",
+    "744000167665680": "2026-12-17",
+    "744000167666920": "2026-12-17",
+    "744000167667449": "2026-12-17",
+    "744000167667668": "2026-12-17",
+    "744000167667771": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -29551,7 +29562,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 106,
+   "fails": 107,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -35861,6 +35872,8 @@
     "10631804": "2026-12-17",
     "10631818": "2026-12-17",
     "10631840": "2026-12-17",
+    "10631849": "2026-12-17",
+    "10631850": "2026-12-17",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
