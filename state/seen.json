@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -6522,6 +6522,7 @@
     "135103": "2026-12-11",
     "135148": "2026-12-07",
     "135164": "2026-12-04",
+    "135325": "2026-12-17",
     "135334": "2026-12-17",
     "135527": "2026-12-11",
     "135555": "2026-12-09",
@@ -21781,7 +21782,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 738,
+   "count": 737,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-17",
@@ -23681,7 +23682,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 900,
+   "count": 899,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-17",
@@ -27898,7 +27899,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 418,
+   "count": 419,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-17",
@@ -28384,7 +28385,8 @@
     "744000167395909": "2026-12-17",
     "744000167435445": "2026-12-17",
     "744000167436249": "2026-12-17",
-    "744000167436759": "2026-12-17"
+    "744000167436759": "2026-12-17",
+    "744000167584849": "2026-12-17"
    },
    "started": "2026-12-11"
   },
@@ -29101,7 +29103,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 42,
+   "fails": 43,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
