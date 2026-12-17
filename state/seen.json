@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1391,6 +1391,7 @@
     "1970393557136838": "2026-12-14",
     "1970393557136840": "2026-12-15",
     "1970393557136849": "2026-12-15",
+    "1970393557137423": "2026-12-17",
     "1970393557137454": "2026-12-16",
     "1970393557137979": "2026-12-17",
     "1970393557138033": "2026-12-15",
@@ -1418,6 +1419,7 @@
     "1970393557138286": "2026-12-17",
     "1970393557138293": "2026-12-17",
     "1970393557138306": "2026-12-15",
+    "1970393557138307": "2026-12-17",
     "1970393557138383": "2026-12-15",
     "1970393557138417": "2026-12-16",
     "1970393557138471": "2026-12-16",
@@ -1865,7 +1867,7 @@
     "103914": "2026-12-06",
     "103915": "2026-12-14",
     "104046": "2026-12-07",
-    "104112": "2026-12-07",
+    "104112": "2026-12-17",
     "104145": "2026-12-11",
     "104178": "2026-12-08",
     "104179": "2026-12-07",
@@ -3528,6 +3530,7 @@
     "https://careers.ey.com/ey/job/Chicago-EY-Parthenon-Deals-Financial-Diligence-Healthcare-Director-IL-60606/1454485433/": "2026-12-03",
     "https://careers.ey.com/ey/job/Chicago-EY-Parthenon-Deals-Financial-Diligence-Healthcare-Senior-Associate-IL-60606/1454485133/": "2026-12-03",
     "https://careers.ey.com/ey/job/Chicago-EY-Parthenon-Deals-Financial-Diligence-Healthcare-Senior-Director-IL-60606/1454485833/": "2026-12-03",
+    "https://careers.ey.com/ey/job/Chicago-EY-Parthenon-Deals-Sales-and-Purchase-Agreement-%28SPA%29-Advisory-Senior-Associate-IL-60606/1408954433/": "2026-12-17",
     "https://careers.ey.com/ey/job/Chicago-People-Consulting-HR-Technology-Workforce-Management-ADP-Workforce-Software-Manager-IL-60606/1447754333/": "2026-12-12",
     "https://careers.ey.com/ey/job/Chicago-People-Consulting-HR-Technology-Workforce-Management-ADP-Workforce-Software-Senior-IL-60606/1447754533/": "2026-12-12",
     "https://careers.ey.com/ey/job/Chicago-People-Consulting-HR-Transformation-Workday-Manager-IL-60606/1455750933/": "2026-12-12",
@@ -5866,8 +5869,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -9720,7 +9723,9 @@
     "744000167527619": "2026-12-17",
     "744000167532211": "2026-12-17",
     "744000167532416": "2026-12-17",
-    "744000167541499": "2026-12-17"
+    "744000167541499": "2026-12-17",
+    "744000167589239": "2026-12-17",
+    "744000167589589": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -19315,7 +19320,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/inmobi": {
-   "count": 64,
+   "count": 58,
    "fails": 0,
    "seen": {
     "6898755": "2026-12-17",
@@ -29136,7 +29141,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 53,
+   "fails": 54,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
