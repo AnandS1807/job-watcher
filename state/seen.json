@@ -5862,8 +5862,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -13298,7 +13298,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 312,
+   "count": 310,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-17",
@@ -25797,7 +25797,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.jobvite.com/nutanix/jobs": {
-   "count": 122,
+   "count": 124,
    "fails": 0,
    "seen": {
     "https://jobs.jobvite.com/nutanix/job/o06yAfwY": "2026-12-14",
@@ -25876,8 +25876,10 @@
     "https://jobs.jobvite.com/nutanix/job/oKq9BfwE": "2026-12-11",
     "https://jobs.jobvite.com/nutanix/job/oLzYAfwC": "2026-12-17",
     "https://jobs.jobvite.com/nutanix/job/oNf4Afwq": "2026-12-16",
+    "https://jobs.jobvite.com/nutanix/job/oNvbBfwO": "2026-12-17",
     "https://jobs.jobvite.com/nutanix/job/oO81Afwh": "2026-12-17",
     "https://jobs.jobvite.com/nutanix/job/oOVcBfwg": "2026-12-17",
+    "https://jobs.jobvite.com/nutanix/job/oOtbBfwN": "2026-12-17",
     "https://jobs.jobvite.com/nutanix/job/oOv8AfwL": "2026-12-17",
     "https://jobs.jobvite.com/nutanix/job/oPVJAfwN": "2026-12-11",
     "https://jobs.jobvite.com/nutanix/job/oQLOAfwJ": "2026-12-17",
@@ -25920,6 +25922,7 @@
     "https://jobs.jobvite.com/nutanix/job/oet0Afw1": "2026-12-11",
     "https://jobs.jobvite.com/nutanix/job/ofQ0Afwp": "2026-12-14",
     "https://jobs.jobvite.com/nutanix/job/ofXPzfwk": "2026-12-17",
+    "https://jobs.jobvite.com/nutanix/job/ofvbBfwg": "2026-12-17",
     "https://jobs.jobvite.com/nutanix/job/ogDAAfwN": "2026-12-16",
     "https://jobs.jobvite.com/nutanix/job/ogcSAfwE": "2026-12-17",
     "https://jobs.jobvite.com/nutanix/job/ogiSAfwK": "2026-12-17",
@@ -25940,6 +25943,7 @@
     "https://jobs.jobvite.com/nutanix/job/olfIAfwC": "2026-12-17",
     "https://jobs.jobvite.com/nutanix/job/omDAAfwT": "2026-12-14",
     "https://jobs.jobvite.com/nutanix/job/omPOAfwj": "2026-12-17",
+    "https://jobs.jobvite.com/nutanix/job/omubBfwm": "2026-12-17",
     "https://jobs.jobvite.com/nutanix/job/omv6Afwh": "2026-12-17",
     "https://jobs.jobvite.com/nutanix/job/onEAAfwV": "2026-12-14",
     "https://jobs.jobvite.com/nutanix/job/op8YAfwP": "2026-12-17",
@@ -27913,7 +27917,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 417,
+   "count": 416,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-17",
@@ -29119,7 +29123,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 48,
+   "fails": 49,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
