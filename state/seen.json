@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1819,8 +1819,8 @@
   },
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
-   "fails": 0,
-   "feed": "jibe:[\"https://careers.amd.com\", \"https://careers.amd.com/careers-home/jobs\"]",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?page=1&sortBy=posted_date&descending=true&internal=false (Caused",
+   "fails": 1,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -4484,6 +4484,7 @@
     "159185": "2026-12-09",
     "159289": "2026-12-09",
     "159301": "2026-12-09",
+    "159306": "2026-12-17",
     "159328": "2026-12-09",
     "159357": "2026-12-17",
     "159433": "2026-12-09",
@@ -5983,7 +5984,8 @@
     "354583": "2026-12-17",
     "354587": "2026-12-17",
     "354589": "2026-12-17",
-    "354591": "2026-12-17"
+    "354591": "2026-12-17",
+    "354593": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -6596,8 +6598,8 @@
   },
   "https://careers.se.com/jobs": {
    "count": 50,
-   "fails": 0,
-   "feed": "jibe:[\"https://careers.se.com\", \"https://careers.se.com/jobs\"]",
+   "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -10979,7 +10981,9 @@
     "744000167690505": "2026-12-17",
     "744000167691039": "2026-12-17",
     "744000167700819": "2026-12-17",
-    "744000167703361": "2026-12-17"
+    "744000167703361": "2026-12-17",
+    "744000167714283": "2026-12-17",
+    "744000167715028": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -13320,6 +13324,7 @@
     "191066_GS_EARLY_CAREER": "2026-12-17",
     "191098_GS_MID_CAREER": "2026-12-17",
     "191100_GS_MID_CAREER": "2026-12-17",
+    "191102_GS_MID_CAREER": "2026-12-17",
     "191127_GS_MID_CAREER": "2026-12-17",
     "191128_GS_MID_CAREER": "2026-12-17",
     "191129_GS_MID_CAREER": "2026-12-17",
@@ -13336,8 +13341,10 @@
     "191278_GS_NOTICE_OF_FILING_LCA": "2026-12-17",
     "191453_GS_MID_CAREER": "2026-12-17",
     "191454_GS_MID_CAREER": "2026-12-17",
+    "191468_GS_MID_CAREER": "2026-12-17",
     "191485_GS_NOTICE_OF_FILING_LCA": "2026-12-17",
     "191491_GS_MID_CAREER": "2026-12-17",
+    "191509_GS_MID_CAREER": "2026-12-17",
     "191546_GS_MID_CAREER": "2026-12-17",
     "191547_GS_MID_CAREER": "2026-12-17",
     "191572_GS_MID_CAREER": "2026-12-17",
@@ -14065,7 +14072,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/airbnb": {
-   "count": 178,
+   "count": 179,
    "fails": 0,
    "seen": {
     "6757302": "2026-12-17",
@@ -14307,7 +14314,8 @@
     "8493919": "2026-12-17",
     "8495251": "2026-12-17",
     "8496231": "2026-12-17",
-    "8496968": "2026-12-17"
+    "8496968": "2026-12-17",
+    "8498206": "2026-12-17"
    },
    "started": "2026-12-03"
   },
@@ -18490,7 +18498,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/elastic": {
-   "count": 311,
+   "count": 310,
    "fails": 0,
    "seen": {
     "7349982": "2026-12-17",
@@ -19051,7 +19059,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/gitlab": {
-   "count": 236,
+   "count": 237,
    "fails": 0,
    "seen": {
     "8478405002": "2026-12-11",
@@ -19336,6 +19344,7 @@
     "8974924002": "2026-12-17",
     "8976511002": "2026-12-17",
     "8976546002": "2026-12-17",
+    "8976624002": "2026-12-17",
     "8976711002": "2026-12-17",
     "8977003002": "2026-12-17",
     "8977490002": "2026-12-17",
@@ -23495,7 +23504,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/zscaler": {
-   "count": 343,
+   "count": 344,
    "fails": 0,
    "seen": {
     "4656399007": "2026-12-17",
@@ -23885,6 +23894,7 @@
     "5324892007": "2026-12-17",
     "5325156007": "2026-12-17",
     "5326560007": "2026-12-17",
+    "5326927007": "2026-12-17",
     "5326929007": "2026-12-17",
     "5327070007": "2026-12-17",
     "5327223007": "2026-12-17",
@@ -25877,8 +25887,8 @@
   },
   "https://jobs.booking.com": {
    "count": 50,
-   "fails": 0,
-   "feed": "jibe:[\"https://jobs.booking.com\", \"https://jobs.booking.com/booking/jobs\"]",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: /api/jobs?page=1&sortBy=posted_date&descending=true&internal=false (Cause",
+   "fails": 1,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -26321,6 +26331,7 @@
     "https://jobs.exxonmobil.com/Imperial/job/Edmonton-Senior-External-Reporting-Advisor-AB-T6B-2T4/1415445500/": "2026-12-12",
     "https://jobs.exxonmobil.com/Imperial/job/Edmonton-Senior-Internal-Auditor-AB-T6B-2T4/1414111000/": "2026-12-07",
     "https://jobs.exxonmobil.com/Imperial/job/Edmonton-Sr_-Tailings-Engineer-AB-T6B-2T4/1384152900/": "2026-12-09",
+    "https://jobs.exxonmobil.com/Imperial/job/Kearl-Lake-Engineering-Students-Kearl-AB-T6B-3P9/1459570500/": "2026-12-17",
     "https://jobs.exxonmobil.com/Imperial/job/Sarnia-Industrial-Control-Systems-Engineer-ON-N7T-7M5/1450633000/": "2026-12-15",
     "https://jobs.exxonmobil.com/job/Fawley-Regional-Experienced-Talent-Recruiter-HAM-SO45-1TX/1393640100/": "2026-12-16",
     "https://jobs.exxonmobil.com/job/London-Lead-Crude-Quantitative-Risk-Modeler-LND/1394606000/": "2026-12-17",
@@ -27127,8 +27138,7 @@
   },
   "https://jobs.lever.co/paytm": {
    "count": 186,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "0110fe33-f00f-409b-bf8d-bd6486419077": "2026-12-17",
     "0196d8f3-c3dd-40a0-b2d2-ef364c727733": "2026-12-17",
@@ -29657,8 +29667,8 @@
   },
   "https://jobs.zs.com/jobs": {
    "count": 50,
-   "fails": 0,
-   "feed": "jibe:[\"https://jobs.zs.com\", \"https://jobs.zs.com/jobs\"]",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.zs.com', port=443): Max retries exceeded with url: /api/jobs?page=1&sortBy=posted_date&descending=true&internal=false (Caused by ",
+   "fails": 1,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -29789,7 +29799,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 126,
+   "fails": 127,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -36160,6 +36170,13 @@
     "10631892": "2026-12-17",
     "10631893": "2026-12-17",
     "10631894": "2026-12-17",
+    "10631895": "2026-12-17",
+    "10631896": "2026-12-17",
+    "10631897": "2026-12-17",
+    "10631898": "2026-12-17",
+    "10631899": "2026-12-17",
+    "10631900": "2026-12-17",
+    "10631901": "2026-12-17",
     "10631902": "2026-12-17",
     "10631905": "2026-12-17",
     "10631908": "2026-12-17",
@@ -36170,6 +36187,7 @@
     "10631942": "2026-12-17",
     "10631945": "2026-12-17",
     "10631949": "2026-12-17",
+    "10631950": "2026-12-17",
     "10631952": "2026-12-17",
     "10631956": "2026-12-17",
     "10631973": "2026-12-17",
@@ -36180,6 +36198,9 @@
     "10631984": "2026-12-17",
     "10631985": "2026-12-17",
     "10631989": "2026-12-17",
+    "10631998": "2026-12-17",
+    "10632002": "2026-12-17",
+    "10632005": "2026-12-17",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
