@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1863,7 +1863,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 51,
+   "fails": 52,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6171,7 +6171,8 @@
     "354645": "2026-12-17",
     "354646": "2026-12-17",
     "354648": "2026-12-17",
-    "354651": "2026-12-17"
+    "354651": "2026-12-17",
+    "354707": "2026-12-18"
    },
    "started": "2026-12-03"
   },
@@ -6793,16 +6794,16 @@
     "446722778406": "2026-12-17",
     "446722782135": "2026-12-18",
     "446722784045": "2026-12-17",
-    "446722784992": "2026-12-17",
-    "446722785489": "2026-12-17",
-    "446722787694": "2026-12-17"
+    "446722784992": "2026-12-18",
+    "446722785489": "2026-12-18",
+    "446722787694": "2026-12-18"
    },
    "started": "2026-12-03"
   },
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 51,
+   "fails": 52,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13609,6 +13610,7 @@
     "191485_GS_NOTICE_OF_FILING_LCA": "2026-12-18",
     "191491_GS_MID_CAREER": "2026-12-18",
     "191509_GS_MID_CAREER": "2026-12-18",
+    "191542_GS_MID_CAREER": "2026-12-18",
     "191546_GS_MID_CAREER": "2026-12-18",
     "191547_GS_MID_CAREER": "2026-12-18",
     "191572_GS_MID_CAREER": "2026-12-18",
@@ -13990,7 +13992,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 307,
+   "count": 309,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-18",
@@ -14009,7 +14011,7 @@
     "6750697": "2026-12-18",
     "6774775": "2026-12-18",
     "6775382": "2026-12-18",
-    "6822823": "2026-12-17",
+    "6822823": "2026-12-18",
     "6883260": "2026-12-18",
     "6883264": "2026-12-16",
     "7009865": "2026-12-18",
@@ -14053,7 +14055,7 @@
     "7994554": "2026-12-18",
     "7995117": "2026-12-18",
     "8006946": "2026-12-18",
-    "8036127": "2026-12-16",
+    "8036127": "2026-12-18",
     "8040673": "2026-12-18",
     "8041111": "2026-12-18",
     "8041113": "2026-12-18",
@@ -14339,7 +14341,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/airbnb": {
-   "count": 180,
+   "count": 179,
    "fails": 0,
    "seen": {
     "6757302": "2026-12-18",
@@ -24361,7 +24363,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/notion": {
-   "count": 171,
+   "count": 172,
    "fails": 0,
    "seen": {
     "00960f3c-46b6-4ad5-ae6b-4175035b3cb9": "2026-12-18",
@@ -24498,6 +24500,7 @@
     "beaef5b2-ad9a-4504-a4bb-93eea06c3d1a": "2026-12-18",
     "c2492e50-496c-41b1-8b41-77100f826c26": "2026-12-18",
     "c25bba57-f0f2-4d2b-8363-fbe04bc1fba0": "2026-12-18",
+    "c2dbf320-838c-4740-8744-54393fc6f823": "2026-12-18",
     "c64a2cda-4c84-45bd-823d-f9141c316733": "2026-12-18",
     "c65b26b9-df54-481a-817b-c6551be2373b": "2026-12-18",
     "c777ed1e-e23f-4b76-bc21-039aaf06c1de": "2026-12-18",
@@ -24545,7 +24548,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 883,
+   "count": 886,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-18",
@@ -25326,6 +25329,7 @@
     "bf036b23-cd23-46d0-a02f-4b1483f4698a": "2026-12-18",
     "bf1a20b9-f034-4c48-ae0b-f27139654ce0": "2026-12-18",
     "bf2f44ea-3ec6-4b16-9801-4d1dff922703": "2026-12-18",
+    "bf959f6d-6542-45ca-9aee-44d51832b37a": "2026-12-18",
     "bfd83255-8491-4c92-be4d-04dd0911cbe6": "2026-12-18",
     "bfecbfa0-6573-4c00-8215-50e271f411bc": "2026-12-18",
     "c00094f9-e071-4870-afec-104beb3ce499": "2026-12-18",
@@ -25508,6 +25512,7 @@
     "e90ef6c6-f010-431b-85f4-398cc49459e2": "2026-12-18",
     "e9551d67-d247-483f-8e5b-1d6002ce9f3a": "2026-12-18",
     "e99105f1-0a15-4f25-9538-60312568f835": "2026-12-18",
+    "e9a498f6-957c-4a46-921f-da7353baeef1": "2026-12-18",
     "e9bea775-7eb6-438a-ab96-27d5f941e69d": "2026-12-18",
     "e9cf36bb-7663-4dd7-a3a4-f18628bb4703": "2026-12-18",
     "e9d435e1-1b9e-4715-84ce-75f372e5559c": "2026-12-18",
@@ -25533,6 +25538,7 @@
     "ede45956-201e-4f46-b149-9952753cae25": "2026-12-18",
     "edfaa3d2-3434-4e51-af74-3945d63ad871": "2026-12-18",
     "ee047eec-ae79-474b-9f1b-764242bc3c63": "2026-12-09",
+    "ee38846e-d933-4711-a406-892c3872833e": "2026-12-18",
     "ee68d519-f91d-452e-b0fd-65b325299a72": "2026-12-18",
     "ee6b7ece-ffcb-4546-8b4c-ef755ec21c14": "2026-12-18",
     "ee7d7fce-8367-4188-b674-e19fe5992f44": "2026-12-18",
@@ -26266,7 +26272,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 51,
+   "fails": 52,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -26401,7 +26407,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Data-Architect-KA-560066/1391392200/": "2026-12-07",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Data-Architect-KA-560066/1403283600/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Data-Platform-&-Integration-Engineer-KA-560066/1418520800/": "2026-12-09",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Design-Lead-Plant-Modifications-KA-560066/1451240900/": "2026-12-17",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Design-Lead-Plant-Modifications-KA-560066/1451240900/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Digital-Product-Management-Advisor-Advanced-KA-560066/1421835100/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Electrical-Engineer-KA-560066/1459448300/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Entra-ID-Engineer-KA-560066/1391361700/": "2026-12-07",
@@ -26431,7 +26437,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Ops-Tech-Engineer-KA-560066/1450448600/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Organizational-Design-&-Effectiveness-Advisor-KA-560066/1437130000/": "2026-12-06",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-PI-Product-Owner-KA-560066/1458672500/": "2026-12-17",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Polymers-Application-Development-Technologist-Advanced-KA-560066/1400679300/": "2026-12-17",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Polymers-Application-Development-Technologist-Advanced-KA-560066/1400679300/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Polymers-Engineer-KA-560066/1418981300/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Print-Service-Engineer-KA-560066/1427700300/": "2026-12-06",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Process-Control-Applications-Engineer-KA-560066/1450097100/": "2026-12-15",
@@ -30082,7 +30088,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 51,
+   "fails": 52,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -30213,7 +30219,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 177,
+   "fails": 178,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -36698,6 +36704,7 @@
     "10632680": "2026-12-18",
     "10632683": "2026-12-18",
     "10632688": "2026-12-18",
+    "10632698": "2026-12-18",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -40105,7 +40112,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=149255": "2026-12-16",
     "https://careers.ibm.com/careers/JobDetail?jobId=149257": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=149259": "2026-12-17",
-    "https://careers.ibm.com/careers/JobDetail?jobId=149260": "2026-12-17",
+    "https://careers.ibm.com/careers/JobDetail?jobId=149260": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=149262": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=149265": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=149274": "2026-12-15",
