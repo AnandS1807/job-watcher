@@ -1872,7 +1872,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 65,
+   "fails": 66,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6209,6 +6209,7 @@
     "354458": "2026-12-17",
     "354490": "2026-12-17",
     "354525": "2026-12-17",
+    "354568": "2026-12-18",
     "354569": "2026-12-18",
     "354573": "2026-12-18",
     "354575": "2026-12-18",
@@ -6245,8 +6246,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -6872,7 +6873,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 65,
+   "fails": 66,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -14428,7 +14429,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/airbnb": {
-   "count": 180,
+   "count": 181,
    "fails": 0,
    "seen": {
     "6757302": "2026-12-18",
@@ -14678,7 +14679,8 @@
     "8495674": "2026-12-18",
     "8496231": "2026-12-18",
     "8496968": "2026-12-18",
-    "8498206": "2026-12-18"
+    "8498206": "2026-12-18",
+    "8498326": "2026-12-18"
    },
    "started": "2026-12-03"
   },
@@ -16799,7 +16801,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 753,
+   "count": 755,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-18",
@@ -17208,6 +17210,7 @@
     "8692516002": "2026-12-18",
     "8692962002": "2026-12-17",
     "8693190002": "2026-12-18",
+    "8694082002": "2026-12-18",
     "8700402002": "2026-12-16",
     "8701065002": "2026-12-18",
     "8701067002": "2026-12-11",
@@ -17618,7 +17621,7 @@
     "8967226002": "2026-12-16",
     "8967229002": "2026-12-16",
     "8967232002": "2026-12-16",
-    "8967979002": "2026-12-17",
+    "8967979002": "2026-12-18",
     "8968061002": "2026-12-18",
     "8968108002": "2026-12-18",
     "8968292002": "2026-12-18",
@@ -26369,7 +26372,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 65,
+   "fails": 66,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -28722,7 +28725,9 @@
     "744000167760479": "2026-12-18",
     "744000167766899": "2026-12-18",
     "744000167792821": "2026-12-18",
-    "744000167793221": "2026-12-18"
+    "744000167793221": "2026-12-18",
+    "744000167797519": "2026-12-18",
+    "744000167797599": "2026-12-18"
    },
    "started": "2026-12-03"
   },
@@ -29571,7 +29576,9 @@
     "744000167600669": "2026-12-18",
     "744000167640214": "2026-12-18",
     "744000167741528": "2026-12-18",
-    "744000167741819": "2026-12-18"
+    "744000167741819": "2026-12-18",
+    "744000167797730": "2026-12-18",
+    "744000167798149": "2026-12-18"
    },
    "started": "2026-12-11"
   },
@@ -30189,7 +30196,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 65,
+   "fails": 66,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -30320,7 +30327,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 191,
+   "fails": 192,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
