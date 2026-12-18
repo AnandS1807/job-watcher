@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1941,7 +1941,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 174,
+   "fails": 175,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -5356,6 +5356,7 @@
     "336367": "2026-12-08",
     "336369": "2026-12-08",
     "336714": "2026-12-08",
+    "336715": "2026-12-18",
     "336746": "2026-12-18",
     "336771": "2026-12-08",
     "336786": "2026-12-09",
@@ -6448,7 +6449,13 @@
     "354720": "2026-12-18",
     "354722": "2026-12-18",
     "354724": "2026-12-18",
-    "354734": "2026-12-18"
+    "354734": "2026-12-18",
+    "354764": "2026-12-18",
+    "354768": "2026-12-18",
+    "354775": "2026-12-18",
+    "354776": "2026-12-18",
+    "354793": "2026-12-18",
+    "354800": "2026-12-18"
    },
    "started": "2026-12-03"
   },
@@ -6507,6 +6514,7 @@
     "446719374093": "2026-12-18",
     "446719377420": "2026-12-14",
     "446719393775": "2026-12-05",
+    "446719427633": "2026-12-18",
     "446719433144": "2026-12-18",
     "446719436460": "2026-12-09",
     "446719439435": "2026-12-18",
@@ -7108,7 +7116,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 174,
+   "fails": 175,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13384,6 +13392,7 @@
     "790320197406": "2026-12-18",
     "790320198150": "2026-12-18",
     "790320198555": "2026-12-18",
+    "790320198561": "2026-12-18",
     "790320198858": "2026-12-18",
     "790320199217": "2026-12-18"
    },
@@ -18740,7 +18749,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashusa": {
-   "count": 393,
+   "count": 392,
    "fails": 0,
    "seen": {
     "3547547": "2026-12-18",
@@ -22099,7 +22108,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/pinterest": {
-   "count": 131,
+   "count": 130,
    "fails": 0,
    "seen": {
     "5132899": "2026-12-18",
@@ -24307,7 +24316,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/twilio": {
-   "count": 102,
+   "count": 104,
    "fails": 0,
    "seen": {
     "6372770": "2026-12-18",
@@ -24480,6 +24489,8 @@
     "8486559": "2026-12-18",
     "8494639": "2026-12-18",
     "8494645": "2026-12-18",
+    "8494647": "2026-12-18",
+    "8494651": "2026-12-18",
     "8494787": "2026-12-18",
     "8499302": "2026-12-18"
    },
@@ -26523,7 +26534,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/snowflake": {
-   "count": 401,
+   "count": 402,
    "fails": 0,
    "seen": {
     "02e9f023-ffc7-408e-b602-eb852a5a8e2e": "2026-12-16",
@@ -26912,6 +26923,7 @@
     "deaebf03-4681-417b-a870-648d0d6a2a94": "2026-12-18",
     "e093b7c6-3c7a-47ce-860c-7c65a6f56b8d": "2026-12-18",
     "e0ffd65a-3914-47a3-b65b-1e0dcf57e304": "2026-12-18",
+    "e2739aab-b0a2-4583-92c1-13bbd4fd9672": "2026-12-18",
     "e285a14e-4c03-4899-b180-f69276b5a8c9": "2026-12-18",
     "e2b03b7a-2c85-4599-8b04-8757c582d226": "2026-12-15",
     "e2eb1e01-4aa9-4df8-8bec-1f0e0fe8f90e": "2026-12-18",
@@ -26991,7 +27003,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 174,
+   "fails": 175,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -27242,6 +27254,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Beaumont-Process-Engineering-Engineer-TX-77701/1448990400/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Beaumont-Rotating-Equipment-Engineer-TX-77701/1450563700/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bengaluru-Data-Architect-KA/1335515000/": "2026-12-11",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Broadus-Operations-First-Line-Supervisor-MT-59317/1460085200/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Budapest-Commercial-Analytics-Professional-BU-1134/1456311900/": "2026-12-10",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Digital-Experience-Engineer-Capi-C1107CBE/1422616200/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Employee-Services-Advisor-Associate-Capi-C1107CBE/1455248500/": "2026-12-03",
@@ -30985,7 +30998,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 174,
+   "fails": 175,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -31116,7 +31129,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 300,
+   "fails": 301,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -37757,6 +37770,7 @@
     "10633657": "2026-12-18",
     "10633660": "2026-12-18",
     "10633661": "2026-12-18",
+    "10633666": "2026-12-18",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
