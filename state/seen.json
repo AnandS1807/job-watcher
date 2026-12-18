@@ -1635,8 +1635,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 81,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-18",
     "05306D3DE2": "2026-12-18",
@@ -1942,7 +1941,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 176,
+   "fails": 177,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3428,8 +3427,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -6462,8 +6461,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -7117,7 +7116,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 176,
+   "fails": 177,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12722,6 +12721,8 @@
     "82629": "2026-12-08",
     "82630": "2026-12-08",
     "82646": "2026-12-04",
+    "82661": "2026-12-18",
+    "82662": "2026-12-18",
     "82700": "2026-12-18",
     "82709": "2026-12-14",
     "82755": "2026-12-09",
@@ -20014,7 +20015,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/gitlab": {
-   "count": 230,
+   "count": 229,
    "fails": 0,
    "seen": {
     "8478405002": "2026-12-11",
@@ -20841,7 +20842,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/instacart": {
-   "count": 87,
+   "count": 86,
    "fails": 0,
    "seen": {
     "6819435": "2026-12-18",
@@ -26343,7 +26344,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/plaid": {
-   "count": 129,
+   "count": 128,
    "fails": 0,
    "seen": {
     "027e260d-230b-4f7c-b145-dfade9d49bd6": "2026-12-18",
@@ -27016,7 +27017,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 176,
+   "fails": 177,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -27632,6 +27633,7 @@
     "https://jobs.jobvite.com/nutanix/job/oZU0Afwd": "2026-12-18",
     "https://jobs.jobvite.com/nutanix/job/oZVaBfwp": "2026-12-18",
     "https://jobs.jobvite.com/nutanix/job/oZx7AfwX": "2026-12-18",
+    "https://jobs.jobvite.com/nutanix/job/oa8cBfwP": "2026-12-18",
     "https://jobs.jobvite.com/nutanix/job/oajSAfwF": "2026-12-18",
     "https://jobs.jobvite.com/nutanix/job/ob4cBfwM": "2026-12-18",
     "https://jobs.jobvite.com/nutanix/job/obJVAfw9": "2026-12-18",
@@ -31015,7 +31017,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 176,
+   "fails": 177,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -31146,7 +31148,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 302,
+   "fails": 303,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
