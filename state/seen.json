@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1364,6 +1364,7 @@
     "1970393557132052": "2026-12-09",
     "1970393557132054": "2026-12-15",
     "1970393557132058": "2026-12-14",
+    "1970393557132079": "2026-12-18",
     "1970393557132080": "2026-12-11",
     "1970393557132081": "2026-12-15",
     "1970393557132177": "2026-12-15",
@@ -1419,6 +1420,7 @@
     "1970393557133877": "2026-12-15",
     "1970393557133878": "2026-12-17",
     "1970393557133879": "2026-12-11",
+    "1970393557133886": "2026-12-18",
     "1970393557133887": "2026-12-18",
     "1970393557133888": "2026-12-16",
     "1970393557133889": "2026-12-15",
@@ -1581,6 +1583,7 @@
     "1970393557139424": "2026-12-17",
     "1970393557139453": "2026-12-18",
     "1970393557139491": "2026-12-18",
+    "1970393557139505": "2026-12-18",
     "1970393557139530": "2026-12-18",
     "1970393557139543": "2026-12-18",
     "1970393557139574": "2026-12-17",
@@ -1907,7 +1910,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 148,
+   "fails": 149,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -2288,7 +2291,7 @@
    "started": "2026-12-03"
   },
   "https://careers.bcg.com/global/en/search-results": {
-   "count": 969,
+   "count": 968,
    "fails": 0,
    "feed": "phenom:[\"https://careers.bcg.com\", \"BCG1US\", \"en_global\", \"global\", \"page17\"]",
    "seen": {
@@ -7032,7 +7035,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 148,
+   "fails": 149,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11875,6 +11878,7 @@
     "25020866": "2026-12-18",
     "25020869": "2026-12-18",
     "25020879": "2026-12-18",
+    "25020885": "2026-12-18",
     "25020887": "2026-12-16",
     "25020895": "2026-12-18",
     "25020896": "2026-12-17",
@@ -14006,6 +14010,7 @@
     "191222_GS_EARLY_CAREER": "2026-12-17",
     "191223_GS_MID_CAREER": "2026-12-17",
     "191278_GS_NOTICE_OF_FILING_LCA": "2026-12-17",
+    "191279_GS_MID_CAREER": "2026-12-18",
     "191453_GS_MID_CAREER": "2026-12-17",
     "191454_GS_MID_CAREER": "2026-12-18",
     "191468_GS_MID_CAREER": "2026-12-18",
@@ -18029,7 +18034,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/datadog": {
-   "count": 397,
+   "count": 394,
    "fails": 0,
    "seen": {
     "1497543": "2026-12-18",
@@ -20140,7 +20145,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/gleanwork": {
-   "count": 113,
+   "count": 114,
    "fails": 0,
    "seen": {
     "4006731005": "2026-12-18",
@@ -20254,6 +20259,7 @@
     "4760899005": "2026-12-18",
     "4761010005": "2026-12-18",
     "4761392005": "2026-12-18",
+    "4761944005": "2026-12-18",
     "4762047005": "2026-12-18",
     "4762637005": "2026-12-18",
     "4762674005": "2026-12-18",
@@ -20937,7 +20943,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
-   "count": 452,
+   "count": 453,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-18",
@@ -21332,6 +21338,7 @@
     "8428072": "2026-12-18",
     "8429653": "2026-12-18",
     "8429878": "2026-12-18",
+    "8431899": "2026-12-18",
     "8431904": "2026-12-18",
     "8432647": "2026-12-18",
     "8432658": "2026-12-18",
@@ -21440,7 +21447,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/okta": {
-   "count": 335,
+   "count": 334,
    "fails": 0,
    "seen": {
     "6671260": "2026-12-18",
@@ -26304,7 +26311,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/snowflake": {
-   "count": 404,
+   "count": 403,
    "fails": 0,
    "seen": {
     "02e9f023-ffc7-408e-b602-eb852a5a8e2e": "2026-12-16",
@@ -26772,7 +26779,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 148,
+   "fails": 149,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -30723,7 +30730,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 148,
+   "fails": 149,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -30854,7 +30861,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 274,
+   "fails": 275,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -39322,8 +39329,7 @@
   },
   "https://www.ibm.com/careers/search": {
    "count": 100,
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www-api.ibm.com/search/api/v2",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "https://careers.ibm.com/careers/JobDetail?jobId=103465": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=116130": "2026-12-14",
