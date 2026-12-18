@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1361,6 +1361,7 @@
     "1970393557132222": "2026-12-16",
     "1970393557132223": "2026-12-11",
     "1970393557132234": "2026-12-18",
+    "1970393557132289": "2026-12-18",
     "1970393557132294": "2026-12-18",
     "1970393557132303": "2026-12-11",
     "1970393557132304": "2026-12-18",
@@ -1580,7 +1581,8 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 81,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
+   "fails": 1,
    "seen": {
     "040BAFB8BE": "2026-12-18",
     "05306D3DE2": "2026-12-18",
@@ -1886,7 +1888,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 103,
+   "fails": 104,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6924,7 +6926,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 103,
+   "fails": 104,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -10490,8 +10492,11 @@
     "744000167820409": "2026-12-18",
     "744000167821565": "2026-12-18",
     "744000167821570": "2026-12-18",
+    "744000167824751": "2026-12-18",
     "744000167826090": "2026-12-18",
-    "744000167827560": "2026-12-18"
+    "744000167827560": "2026-12-18",
+    "744000167828427": "2026-12-18",
+    "744000167830186": "2026-12-18"
    },
    "started": "2026-12-03"
   },
@@ -26517,7 +26522,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 103,
+   "fails": 104,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -30377,7 +30382,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 103,
+   "fails": 104,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -30508,7 +30513,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 229,
+   "fails": 230,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -39124,6 +39129,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=140001": "2026-12-12",
     "https://careers.ibm.com/careers/JobDetail?jobId=140006": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=140023": "2026-12-13",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140053": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=140063": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=140092": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=140113": "2026-12-18",
@@ -39415,6 +39421,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=142178": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=142179": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=142183": "2026-12-18",
+    "https://careers.ibm.com/careers/JobDetail?jobId=142185": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=142194": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=142196": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=142200": "2026-12-04",
@@ -39521,6 +39528,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=142958": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=142965": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=142967": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=142974": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=142981": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=142985": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=143024": "2026-12-15",
@@ -39547,6 +39555,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=143248": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=143250": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=143253": "2026-12-18",
+    "https://careers.ibm.com/careers/JobDetail?jobId=143256": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=143257": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=143260": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=143273": "2026-12-07",
@@ -39557,7 +39566,9 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=143288": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=143296": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=143297": "2026-12-10",
+    "https://careers.ibm.com/careers/JobDetail?jobId=143303": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=143324": "2026-12-18",
+    "https://careers.ibm.com/careers/JobDetail?jobId=143329": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=143332": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=143333": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=143339": "2026-12-18",
@@ -39579,6 +39590,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=143497": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=143514": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=143530": "2026-12-17",
+    "https://careers.ibm.com/careers/JobDetail?jobId=143532": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=143539": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=143550": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=143555": "2026-12-17",
@@ -40624,6 +40636,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=149715": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=149716": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=149717": "2026-12-18",
+    "https://careers.ibm.com/careers/JobDetail?jobId=149720": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=149725": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=149732": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=149775": "2026-12-18",
@@ -40643,6 +40656,8 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=149913": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=149915": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=149928": "2026-12-18",
+    "https://careers.ibm.com/careers/JobDetail?jobId=149931": "2026-12-18",
+    "https://careers.ibm.com/careers/JobDetail?jobId=149958": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=149959": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=149975": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=149979": "2026-12-18",
@@ -40661,7 +40676,9 @@
    "started": "2026-12-03"
   }
  },
- "outbox": [],
+ "outbox": [
+  "\ud83c\udd95 <b>Microsoft</b> \u00b7 \ud83d\udc64 A: 1 new job\n\u2022 <a href=\"https://apply.careers.microsoft.com/careers/job/1970393557132289\">Software Engineer II</a> \u2014 India, Telangana, Hyderabad\n   <i>ID 1970393557132289 \u00b7 #software_engineer</i>\n\n\ud83d\udc65 People there: <a href=\"https://www.linkedin.com/search/results/people/?keywords=%22Microsoft%22%20recruiter\">recruiter</a> \u00b7 <a href=\"https://www.linkedin.com/search/results/people/?keywords=%22Microsoft%22%20software%20engineer\">software engineer</a>\n"
+ ],
  "profiles": {
   "A": {
    "exclude": [
