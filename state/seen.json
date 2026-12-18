@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1616,6 +1616,7 @@
     "1970393557139924": "2026-12-18",
     "1970393557139933": "2026-12-18",
     "1970393557139944": "2026-12-18",
+    "1970393557139956": "2026-12-18",
     "1970393557139970": "2026-12-18",
     "1970393557139999": "2026-12-18",
     "1970393557140244": "2026-12-18"
@@ -1930,7 +1931,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 163,
+   "fails": 164,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7082,7 +7083,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 163,
+   "fails": 164,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11016,7 +11017,8 @@
     "744000167946089": "2026-12-18",
     "744000167946779": "2026-12-18",
     "744000167947525": "2026-12-18",
-    "744000167947656": "2026-12-18"
+    "744000167947656": "2026-12-18",
+    "744000167947825": "2026-12-18"
    },
    "started": "2026-12-03"
   },
@@ -18121,7 +18123,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/datadog": {
-   "count": 394,
+   "count": 393,
    "fails": 0,
    "seen": {
     "1497543": "2026-12-18",
@@ -18674,7 +18676,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashusa": {
-   "count": 403,
+   "count": 404,
    "fails": 0,
    "seen": {
     "3547547": "2026-12-18",
@@ -19191,6 +19193,7 @@
     "8499241": "2026-12-17",
     "8500183": "2026-12-18",
     "8500201": "2026-12-18",
+    "8500223": "2026-12-18",
     "8500235": "2026-12-18",
     "8500259": "2026-12-18",
     "8500304": "2026-12-18",
@@ -22746,7 +22749,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/rubrik": {
-   "count": 235,
+   "count": 236,
    "fails": 0,
    "seen": {
     "2146030": "2026-12-18",
@@ -22844,6 +22847,7 @@
     "8302276": "2026-12-14",
     "8303682": "2026-12-18",
     "8306164": "2026-12-18",
+    "8306451": "2026-12-18",
     "8306452": "2026-12-18",
     "8306454": "2026-12-18",
     "8306477": "2026-12-18",
@@ -23208,7 +23212,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 743,
+   "count": 746,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-18",
@@ -24035,7 +24039,7 @@
     "8431441": "2026-12-18",
     "8431965": "2026-12-18",
     "8431967": "2026-12-18",
-    "8432336": "2026-12-15",
+    "8432336": "2026-12-18",
     "8432344": "2026-12-18",
     "8435332": "2026-12-18",
     "8435342": "2026-12-18",
@@ -24076,11 +24080,13 @@
     "8465131": "2026-12-18",
     "8465140": "2026-12-18",
     "8465328": "2026-12-18",
+    "8465988": "2026-12-18",
     "8466019": "2026-12-18",
     "8467481": "2026-12-18",
     "8467493": "2026-12-18",
     "8467496": "2026-12-18",
     "8467498": "2026-12-18",
+    "8467511": "2026-12-18",
     "8468513": "2026-12-18",
     "8469387": "2026-12-18",
     "8469389": "2026-12-18",
@@ -26897,7 +26903,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 163,
+   "fails": 164,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -27388,7 +27394,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.jobvite.com/nutanix/jobs": {
-   "count": 125,
+   "count": 124,
    "fails": 0,
    "seen": {
     "https://jobs.jobvite.com/nutanix/job/o06yAfwY": "2026-12-14",
@@ -30872,7 +30878,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 163,
+   "fails": 164,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -31003,7 +31009,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 289,
+   "fails": 290,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -40038,6 +40044,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=141611": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=141613": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=141614": "2026-12-07",
+    "https://careers.ibm.com/careers/JobDetail?jobId=141616": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=141619": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=141631": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=141633": "2026-12-11",
