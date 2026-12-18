@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -907,6 +907,7 @@
     "1970393557076517": "2026-12-16",
     "1970393557076519": "2026-12-16",
     "1970393557076520": "2026-12-14",
+    "1970393557076522": "2026-12-18",
     "1970393557076969": "2026-12-11",
     "1970393557077138": "2026-12-11",
     "1970393557077459": "2026-12-11",
@@ -1864,7 +1865,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 54,
+   "fails": 55,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3412,6 +3413,7 @@
     "https://careers.ey.com/ey/job/Atlanta-Cyber-Managed-Services-SDC-Cyber-Operations-Business-Analyst-Exp-Staff-GA-30309/1448640133/": "2026-12-14",
     "https://careers.ey.com/ey/job/Atlanta-Cyber-Managed-Services-SDC-Cyber-Operations-Program-Manager-Senior-GA-30309/1448640333/": "2026-12-14",
     "https://careers.ey.com/ey/job/Atlanta-EY-Parthenon-Corporate-Finance-EY-Infrastructure-Advisory-Senior-Associate-GA-30309/1455312233/": "2026-12-12",
+    "https://careers.ey.com/ey/job/Auckland-Senior-Associates-Audit-Auckland-1010/1467515033/": "2026-12-18",
     "https://careers.ey.com/ey/job/Auckland-Senior-Manager-Internal-Audit-Financial-Services-1010/1425902533/": "2026-12-07",
     "https://careers.ey.com/ey/job/Auckland-Senior-Manager-Technology-Risk-1010/1439270433/": "2026-12-17",
     "https://careers.ey.com/ey/job/Baltimore-FAAS-Senior-Aerospace-and-Defense-MD-21231/1448212233/": "2026-12-12",
@@ -3629,6 +3631,7 @@
     "https://careers.ey.com/ey/job/Camana-Bay-FSO-EY-Parthenon-Transaction-Diligence-Senior-KY11106/1377453533/": "2026-12-07",
     "https://careers.ey.com/ey/job/Canberra-EY-External-Security-Vetting-Analyst-Experienced-NV2-Vetter-ACT-2601/1415054033/": "2026-12-06",
     "https://careers.ey.com/ey/job/Canberra-Manager-Organisational-Change-ACT-2601/1449226633/": "2026-12-17",
+    "https://careers.ey.com/ey/job/Canberra-Senior-Manager-Audit-ACT-2601/1467515833/": "2026-12-18",
     "https://careers.ey.com/ey/job/Caracas-Manager-Corporate-Tax-Advisory-1-Cara/1446304933/": "2026-12-08",
     "https://careers.ey.com/ey/job/Caracas-Staff-Consultant-Forensic-&-Integrity-Services-Cara/1447733333/": "2026-12-12",
     "https://careers.ey.com/ey/job/Caracas-VEN-CARACAS-TAX-GCR-ACR-MANAGER-Cara/1457772433/": "2026-12-15",
@@ -3663,6 +3666,7 @@
     "https://careers.ey.com/ey/job/Chicago-Tax-Accountant-Tax-ITS-Transfer-Pricing-Manager-Multiple-Positions-1754092-IL-60606/1449473433/": "2026-12-18",
     "https://careers.ey.com/ey/job/Chicago-US-Consulting-Transformation-Architecture-and-Delivery-Staff-2-IL-60606/1449169833/": "2026-12-18",
     "https://careers.ey.com/ey/job/Chisinau-Senior-Audit-Chisinau-2012/1456948233/": "2026-12-12",
+    "https://careers.ey.com/ey/job/Christchurch-Senior-Associates-Audit-Christchurch-8013/1467515333/": "2026-12-18",
     "https://careers.ey.com/ey/job/Cincinnati-Consulting-Tech-Cons-SAP-SCM-OTC-Engr-and-Sys-Int-Manager-Multiple-Positions-1758174-OH-45202/1454777233/": "2026-12-05",
     "https://careers.ey.com/ey/job/Ciudad-de-M%C3%A9xico-Analista-Jr-de-cumplimiento-fiscal-Ciud-11520/1435078133/": "2026-12-05",
     "https://careers.ey.com/ey/job/Ciudad-de-M%C3%A9xico-CNS-TC-Platforms_EWM-Ciud-11520/1465668333/": "2026-12-12",
@@ -6806,7 +6810,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 54,
+   "fails": 55,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -10310,7 +10314,10 @@
     "744000167765999": "2026-12-18",
     "744000167766819": "2026-12-18",
     "744000167767309": "2026-12-18",
-    "744000167768204": "2026-12-18"
+    "744000167768204": "2026-12-18",
+    "744000167774449": "2026-12-18",
+    "744000167774479": "2026-12-18",
+    "744000167774639": "2026-12-18"
    },
    "started": "2026-12-03"
   },
@@ -15476,7 +15483,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/block": {
-   "count": 174,
+   "count": 173,
    "fails": 0,
    "seen": {
     "4901418008": "2026-12-18",
@@ -18146,7 +18153,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashusa": {
-   "count": 404,
+   "count": 403,
    "fails": 0,
    "seen": {
     "3547547": "2026-12-18",
@@ -23625,7 +23632,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/twilio": {
-   "count": 109,
+   "count": 108,
    "fails": 0,
    "seen": {
     "6372770": "2026-12-18",
@@ -26275,7 +26282,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 54,
+   "fails": 55,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -30091,7 +30098,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 54,
+   "fails": 55,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -30222,7 +30229,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 180,
+   "fails": 181,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
