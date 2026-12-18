@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1655,7 +1655,8 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 81,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
+   "fails": 1,
    "seen": {
     "040BAFB8BE": "2026-12-18",
     "05306D3DE2": "2026-12-18",
@@ -1961,7 +1962,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 194,
+   "fails": 195,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3499,6 +3500,7 @@
     "https://careers.ey.com/ey/job/Amsterdam-Senior-Manager-Technology-Strategy-&-Transformation-Banking-1083-HP/1449518133/": "2026-12-18",
     "https://careers.ey.com/ey/job/Amsterdam-Senior-Manager-Technology-Strategy-&Transformation-1083-HP/1449534233/": "2026-12-17",
     "https://careers.ey.com/ey/job/Amsterdam-Senior-OT-Consultant-1083-HP/1438387633/": "2026-12-14",
+    "https://careers.ey.com/ey/job/Ankara-EY-Parthenon-T%C3%BCrkiye-Valuation%2C-Modelling-and-Economics-Manager-Ankara-Office-06510/1285092201/": "2026-12-18",
     "https://careers.ey.com/ey/job/Antwerpen-Berchem-Manager-Indirect-Tax-VAT-Industries-2600/1455601233/": "2026-12-08",
     "https://careers.ey.com/ey/job/Asistente-Jr-de-Digital-Risk-%28Arequipa%29-04017/1445388833/": "2026-12-05",
     "https://careers.ey.com/ey/job/Asistente-de-Auditor%C3%ADa-Financiera-Trujillo-Chiclayo-13009/1438284433/": "2026-12-14",
@@ -3792,12 +3794,14 @@
     "https://careers.ey.com/ey/job/Chicago-SAP-IS-U-Billing-Manager-Consulting-Location-OPEN-IL-60606/1448594633/": "2026-12-14",
     "https://careers.ey.com/ey/job/Chicago-SAP-IS-U-Billing-Senior-Consulting-Location-OPEN-IL-60606/1449513433/": "2026-12-18",
     "https://careers.ey.com/ey/job/Chicago-SAP-IS-U-FI-CA-Manager-Consulting-Location-OPEN-IL-60606/1449510333/": "2026-12-18",
+    "https://careers.ey.com/ey/job/Chicago-SAP-Production-Planning-Digital-Manufacturing-Cloud-Senior-Manager-Consulting-Location-OPEN-IL-60606/1414492433/": "2026-12-18",
     "https://careers.ey.com/ey/job/Chicago-Sector-Transformation-Aerospace%2C-Defense-and-Automotive-Sr-Manager-IL-60606/1458198333/": "2026-12-17",
     "https://careers.ey.com/ey/job/Chicago-Tax-Accountant-Tax-ITS-Transfer-Pricing-Manager-Multiple-Positions-1754092-IL-60606/1449473433/": "2026-12-18",
     "https://careers.ey.com/ey/job/Chicago-US-Consulting-Transformation-Architecture-and-Delivery-Staff-2-IL-60606/1449169833/": "2026-12-18",
     "https://careers.ey.com/ey/job/Chisinau-Senior-Audit-Chisinau-2012/1456948233/": "2026-12-12",
     "https://careers.ey.com/ey/job/Christchurch-Senior-Associates-Audit-Christchurch-8013/1467515333/": "2026-12-18",
     "https://careers.ey.com/ey/job/Cincinnati-Consulting-Tech-Cons-SAP-SCM-OTC-Engr-and-Sys-Int-Manager-Multiple-Positions-1758174-OH-45202/1454777233/": "2026-12-05",
+    "https://careers.ey.com/ey/job/Ciudad-de-M%C3%A9xico-Abogado-Jr-de-Derecho-Laboral-Ciud-11520/1459039133/": "2026-12-18",
     "https://careers.ey.com/ey/job/Ciudad-de-M%C3%A9xico-Analista-Jr-de-cumplimiento-fiscal-Ciud-11520/1435078133/": "2026-12-05",
     "https://careers.ey.com/ey/job/Ciudad-de-M%C3%A9xico-CNS-TC-Platforms_EWM-Ciud-11520/1465668333/": "2026-12-12",
     "https://careers.ey.com/ey/job/Ciudad-de-M%C3%A9xico-Consultor-SAP-Ciud-11520/1448241733/": "2026-12-13",
@@ -3952,6 +3956,7 @@
     "https://careers.ey.com/ey/job/Hamburg-Berater-Risk-Consulting-Schwerpunkt-Digital-Risk-VollTeilzeit-%28wmd%29-HH-20148/1205955301/": "2026-12-08",
     "https://careers.ey.com/ey/job/Hamburg-Senior-Consultant-Manager-SAP-HR-Solution-f%C3%BCr-Payroll%2C-Time-Tracking-und-Employee-Central-%28wmd%29-HH-20148/1206463001/": "2026-12-08",
     "https://careers.ey.com/ey/job/Ho-Chi-Minh-City-Senior-Associate-Forensic-&-Integrity-Services-%28Forensics%29-HCMC-Office/1049928401/": "2026-12-15",
+    "https://careers.ey.com/ey/job/Hoboken-Commercial-Director-S360-Alliances-NJ-07030/1458928833/": "2026-12-18",
     "https://careers.ey.com/ey/job/Hoboken-Global-Inclusiveness-BMC-Leader-Associate-Director-NJ-07030/1458691133/": "2026-12-18",
     "https://careers.ey.com/ey/job/Hoboken-Transition-Execution-NJ-07030/1458904033/": "2026-12-18",
     "https://careers.ey.com/ey/job/Hong-Kong-EY-Parthenon-Transaction-Diligence-Senior-Staff-Hong-Kong-Hong/698759901/": "2026-12-08",
@@ -3990,6 +3995,7 @@
     "https://careers.ey.com/ey/job/Indianapolis-Contract-Lifecycle-Manager-EY-Law-LMS-CLM-Manager-Multiple-Positions-1761409-IN-46202/1458126233/": "2026-12-17",
     "https://careers.ey.com/ey/job/Istanbul-Automation-&-Transformation-Experienced-Assistant-34846/1455854333/": "2026-12-09",
     "https://careers.ey.com/ey/job/Istanbul-EY-Parthenon-T%C3%BCrkiye-Corporate-Finance-Senior-34398/1455859233/": "2026-12-09",
+    "https://careers.ey.com/ey/job/Istanbul-EY-Parthenon-T%C3%BCrkiye-Valuation%2C-Modelling-and-Economics-Senior-34398/1285099701/": "2026-12-18",
     "https://careers.ey.com/ey/job/Istanbul-EY-T%C3%BCrkiye-Cyber-Security-Manager-34398/1414832533/": "2026-12-06",
     "https://careers.ey.com/ey/job/Jaipur-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Jaipur-RJ-302018/1440071233/": "2026-12-18",
     "https://careers.ey.com/ey/job/Jakarta-CBS-Clients-&-Industries-Enablement-Associate-12190/1456741033/": "2026-12-12",
@@ -4087,6 +4093,7 @@
     "https://careers.ey.com/ey/job/Las-Vegas-Con-Technology-Con-Cybersecurity-SIEM-or-SOAR-Eng-Manager-Multiple-Positions-1749311-NV-89113/1445304633/": "2026-12-05",
     "https://careers.ey.com/ey/job/Lead-Full-Stack-Engineer%2C-Data-Analytics-Assurance-048583/1407368533/": "2026-12-15",
     "https://careers.ey.com/ey/job/Leeds-Senior%2C-International-Tax-and-Transaction-Services%2C-Transfer-Pricing%2C-Leeds%2C-Manchester%2C-Birmingham-LS1-4AP/1414742633/": "2026-12-06",
+    "https://careers.ey.com/ey/job/Lille-Gestionnaire-Comptable-Centre-Op%C3%A9rationnel-d&apos;Excellence-Lille-HF-59800/1398529933/": "2026-12-18",
     "https://careers.ey.com/ey/job/Lima-Abogado-Senior-Tributario-Personas-Naturales-15073/1459052833/": "2026-12-18",
     "https://careers.ey.com/ey/job/Lima-Analista-de-Recursos-Humanos-15073/1457365533/": "2026-12-13",
     "https://careers.ey.com/ey/job/Lima-Asistente-Jr-de-Analisis-de-Datos-15073/1455817133/": "2026-12-08",
@@ -4114,6 +4121,7 @@
     "https://careers.ey.com/ey/job/London-Assurance-Insurance-ASA-Manager-E14-5EY/1456791733/": "2026-12-12",
     "https://careers.ey.com/ey/job/London-Corporate-Structuring%2C-Solicitor%2C-12-Month-FTC%2C-London-SE1-2AF/1448609633/": "2026-12-14",
     "https://careers.ey.com/ey/job/London-Director%2C-Corporate-Tax%2C-Renewable-Energy%2C-London-SE1-2AF/1425601833/": "2026-12-06",
+    "https://careers.ey.com/ey/job/London-Director%2C-Transfer-Pricing%2C-UK-Wide-SE1-2AF/1422946633/": "2026-12-18",
     "https://careers.ey.com/ey/job/London-Director-TST-Life-Science-TC-UKI-GB-SE1-2AF/1448491033/": "2026-12-14",
     "https://careers.ey.com/ey/job/London-FS-Tax-Manager-Wealth-&-Asset-Management-LondonManchester-1-E14-5EY/1426653033/": "2026-12-08",
     "https://careers.ey.com/ey/job/London-FS-Tax-Senior-Manager-Wealth-&-Asset-Management-LondonManchester-E14-5EY/1426650133/": "2026-12-08",
@@ -4131,6 +4139,7 @@
     "https://careers.ey.com/ey/job/London-Senior-Consultant-Immigration-London-SE1-2AF/1435401433/": "2026-12-05",
     "https://careers.ey.com/ey/job/London-Senior-Manager%2C-People-Consulting%2C-Financial-Services-SE1-2AF/1456173933/": "2026-12-09",
     "https://careers.ey.com/ey/job/London-Senior-Manager%2C-Real-Estate-Corporate-Tax%2C-UK-Nationwide-SE1-2AF/1426049833/": "2026-12-07",
+    "https://careers.ey.com/ey/job/London-Senior-Manager-Management-Consultant-Insurance-Technology%2C-FS-E14-5EY/1285879001/": "2026-12-18",
     "https://careers.ey.com/ey/job/London-Senior-Staff-Accountant-Audit-Assurance-ON-N6A-5S7/1447357533/": "2026-12-10",
     "https://careers.ey.com/ey/job/London-Senior-Staff-Accountant-Enterprise-Assurance-ON-N6A-5S7/1454496633/": "2026-12-03",
     "https://careers.ey.com/ey/job/London-UKI-Technology-Risk-Data-Risk-and-AI-Senior-ManagerDirector-SE1-2AF/1457516533/": "2026-12-15",
@@ -4504,6 +4513,7 @@
     "https://careers.ey.com/ey/job/Paris-La-D%C3%A9fense-Consultant-Senior-en-Actuariat-Compensation-&-Benefits-%28HF%29-92037/1404785833/": "2026-12-06",
     "https://careers.ey.com/ey/job/Paris-La-D%C3%A9fense-Consultant-Senior-en-Strat%C3%A9gie-InnovationIA-FH-%28Paris%29-92037/1417838533/": "2026-12-16",
     "https://careers.ey.com/ey/job/Paris-La-D%C3%A9fense-Consultant-Senior-en-Transformation-Digitale-%28Paris%29-FH-92037/1387833633/": "2026-12-16",
+    "https://careers.ey.com/ey/job/Paris-La-D%C3%A9fense-Consultants-Exp%C3%A9riment%C3%A9s-&-Managers-Consolidation-Paris-HF-92037/1405946633/": "2026-12-18",
     "https://careers.ey.com/ey/job/Paris-La-D%C3%A9fense-Data-Engineer-Exp%C3%A9riment%C3%A9%28e%29-%28HF%29-92037/1397503533/": "2026-12-15",
     "https://careers.ey.com/ey/job/Paris-La-D%C3%A9fense-Manager-Senior-Manager-Tech-Lead-Data-Databricks-%28HF%29-92037/1435409533/": "2026-12-05",
     "https://careers.ey.com/ey/job/Paris-La-D%C3%A9fense-Senior-Consultant-EPM-Technologies-Integrated-Planning-&-Consolidation-FH-92037/1435005833/": "2026-12-05",
@@ -4534,6 +4544,7 @@
     "https://careers.ey.com/ey/job/Qu%C3%A9bec-City-Sp%C3%A9cialiste-de-l&apos;audit-et-de-la-comptabilit%C3%A9-Queb-G1V-0C7/1458218733/": "2026-12-17",
     "https://careers.ey.com/ey/job/Quito-Senior-de-Impuestos-Internacionales-ITTS/1458161533/": "2026-12-17",
     "https://careers.ey.com/ey/job/Raleigh-Service-Delivery-Center%2C-Analyst-Test-and-Quality-Engineer-NC-27612-2389/1448608933/": "2026-12-14",
+    "https://careers.ey.com/ey/job/Raleigh-Service-Delivery-Center%2C-Java-Developer-Full-Stack-or-Back-End-Financial-Services-Senior-NC-27612-2389/1413470133/": "2026-12-18",
     "https://careers.ey.com/ey/job/Raleigh-Service-Delivery-Center%2C-Senior-DevOps-Engineer-NC-27612-2389/1446428033/": "2026-12-09",
     "https://careers.ey.com/ey/job/Renens-Stagiaire-Audit-Industries-JanvierF%C3%A9vrier-2027-Lausanne-%28Graduate%29-1020/1449261433/": "2026-12-18",
     "https://careers.ey.com/ey/job/Rennes-Avocat-exp%C3%A9riment%C3%A9-en-droit-%C3%A9conomique-Rennes-FH-35000/1449462933/": "2026-12-18",
@@ -5372,6 +5383,7 @@
     "164238": "2026-12-18",
     "164239": "2026-12-18",
     "164240": "2026-12-18",
+    "164246": "2026-12-18",
     "164247": "2026-12-18",
     "164248": "2026-12-18",
     "164254": "2026-12-18",
@@ -6545,8 +6557,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -7204,7 +7216,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 194,
+   "fails": 195,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -15323,7 +15335,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 726,
+   "count": 727,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-18",
@@ -16112,6 +16124,7 @@
     "5513899008": "2026-12-18",
     "5513924008": "2026-12-18",
     "5514023008": "2026-12-18",
+    "5514362008": "2026-12-18",
     "5514376008": "2026-12-18",
     "5514565008": "2026-12-18",
     "5515203008": "2026-12-18",
@@ -25393,7 +25406,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 909,
+   "count": 908,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-18",
@@ -27158,7 +27171,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 194,
+   "fails": 195,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31138,6 +31151,7 @@
     "306224": "2026-12-17",
     "306230": "2026-12-18",
     "306231": "2026-12-18",
+    "306234": "2026-12-18",
     "306242": "2026-12-18",
     "306245": "2026-12-18",
     "306248": "2026-12-17",
@@ -31166,7 +31180,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 194,
+   "fails": 195,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -31297,7 +31311,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 320,
+   "fails": 321,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -37965,6 +37979,10 @@
     "10633828": "2026-12-18",
     "10633830": "2026-12-18",
     "10633832": "2026-12-18",
+    "10633834": "2026-12-18",
+    "10633837": "2026-12-18",
+    "10633840": "2026-12-18",
+    "10633843": "2026-12-18",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -41043,6 +41061,9 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=146940": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=146948": "2026-12-16",
     "https://careers.ibm.com/careers/JobDetail?jobId=146952": "2026-12-16",
+    "https://careers.ibm.com/careers/JobDetail?jobId=146956": "2026-12-18",
+    "https://careers.ibm.com/careers/JobDetail?jobId=146960": "2026-12-18",
+    "https://careers.ibm.com/careers/JobDetail?jobId=146961": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=146970": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=146978": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=146981": "2026-12-18",
@@ -41720,6 +41741,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=149720": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=149725": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=149732": "2026-12-17",
+    "https://careers.ibm.com/careers/JobDetail?jobId=149769": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=149770": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=149775": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=149790": "2026-12-18",
