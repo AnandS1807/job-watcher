@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1954,7 +1954,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 188,
+   "fails": 189,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6489,8 +6489,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -7148,7 +7148,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 188,
+   "fails": 189,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -14955,7 +14955,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/airbnb": {
-   "count": 191,
+   "count": 188,
    "fails": 0,
    "seen": {
     "6757302": "2026-12-18",
@@ -16117,7 +16117,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/block": {
-   "count": 175,
+   "count": 174,
    "fails": 0,
    "seen": {
     "4901418008": "2026-12-18",
@@ -18813,7 +18813,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashusa": {
-   "count": 389,
+   "count": 390,
    "fails": 0,
    "seen": {
     "3547547": "2026-12-18",
@@ -19342,6 +19342,7 @@
     "8502147": "2026-12-18",
     "8502159": "2026-12-18",
     "8502176": "2026-12-18",
+    "8502251": "2026-12-18",
     "8502431": "2026-12-18"
    },
    "started": "2026-12-03"
@@ -20822,7 +20823,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/inmobi": {
-   "count": 57,
+   "count": 56,
    "fails": 0,
    "seen": {
     "6898755": "2026-12-17",
@@ -27094,7 +27095,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 188,
+   "fails": 189,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31098,7 +31099,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 188,
+   "fails": 189,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -31229,7 +31230,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 314,
+   "fails": 315,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -38486,6 +38487,7 @@
     "110038412139864774": "2026-12-11",
     "110070435416023750": "2026-12-11",
     "110157159395664582": "2026-12-09",
+    "110182546947351238": "2026-12-18",
     "110185433165374150": "2026-12-18",
     "110201277299729094": "2026-12-11",
     "110204507115135686": "2026-12-08",
@@ -38720,6 +38722,7 @@
     "120379590655779526": "2026-12-07",
     "120415130436412102": "2026-12-04",
     "120424278716752582": "2026-12-15",
+    "120425597271712454": "2026-12-18",
     "120523629900243654": "2026-12-09",
     "120537786112451270": "2026-12-11",
     "120592976442204870": "2026-12-03",
@@ -38870,6 +38873,7 @@
     "128438082100699846": "2026-12-17",
     "128496540900565702": "2026-12-04",
     "128524599921910470": "2026-12-18",
+    "128531196991677126": "2026-12-18",
     "128570023496032966": "2026-12-17",
     "128624092839322310": "2026-12-14",
     "128799456354017990": "2026-12-07",
@@ -39551,6 +39555,7 @@
     "88901005470507718": "2026-12-15",
     "88948022477497030": "2026-12-16",
     "89117815419609798": "2026-12-14",
+    "89129098298696390": "2026-12-18",
     "89218059956298438": "2026-12-09",
     "89243426033148614": "2026-12-03",
     "89341510201287366": "2026-12-17",
@@ -39618,6 +39623,7 @@
     "92007847373480646": "2026-12-11",
     "92032363046806214": "2026-12-07",
     "92038406065791686": "2026-12-18",
+    "92168148437869254": "2026-12-18",
     "92190108605653702": "2026-12-08",
     "92196978674279110": "2026-12-08",
     "92201361419969222": "2026-12-11",
