@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1895,7 +1895,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 115,
+   "fails": 116,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -5248,6 +5248,7 @@
     "164181": "2026-12-18",
     "164197": "2026-12-18",
     "164200": "2026-12-18",
+    "164226": "2026-12-18",
     "164238": "2026-12-18",
     "164239": "2026-12-18",
     "164254": "2026-12-18",
@@ -6986,7 +6987,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 115,
+   "fails": 116,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12575,6 +12576,7 @@
     "83325": "2026-12-18",
     "83326": "2026-12-18",
     "83345": "2026-12-08",
+    "83381": "2026-12-18",
     "83415": "2026-12-07",
     "83418": "2026-12-08",
     "83431": "2026-12-08",
@@ -13882,6 +13884,7 @@
     "191042_GS_NOTICE_OF_FILING_LCA": "2026-12-15",
     "191065_GS_EARLY_CAREER": "2026-12-18",
     "191066_GS_EARLY_CAREER": "2026-12-18",
+    "191080_GS_MID_CAREER": "2026-12-18",
     "191098_GS_MID_CAREER": "2026-12-18",
     "191100_GS_MID_CAREER": "2026-12-18",
     "191102_GS_MID_CAREER": "2026-12-18",
@@ -13913,6 +13916,8 @@
     "191610_GS_MID_CAREER": "2026-12-18",
     "191611_GS_MID_CAREER": "2026-12-18",
     "191627_GS_EARLY_CAREER": "2026-12-18",
+    "191667_GS_MID_CAREER": "2026-12-18",
+    "191669_GS_MID_CAREER": "2026-12-18",
     "191671_GS_MID_CAREER": "2026-12-18",
     "191672_GS_MID_CAREER": "2026-12-18",
     "191674_GS_MID_CAREER": "2026-12-18",
@@ -26150,7 +26155,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/snowflake": {
-   "count": 401,
+   "count": 402,
    "fails": 0,
    "seen": {
     "02e9f023-ffc7-408e-b602-eb852a5a8e2e": "2026-12-16",
@@ -26259,7 +26264,7 @@
     "4049ccdb-4052-4cb2-ac6d-5089f9f8d82e": "2026-12-18",
     "410d8092-640b-47f5-aa0c-e8cebdd093ad": "2026-12-18",
     "418a8f32-1658-47d9-9450-ed3a6e947215": "2026-12-18",
-    "41d2a8ca-5bcc-4e83-9076-f5cf7473da67": "2026-12-17",
+    "41d2a8ca-5bcc-4e83-9076-f5cf7473da67": "2026-12-18",
     "4371e808-51f1-4c7a-a1ca-1819926a5c74": "2026-12-18",
     "43c2b225-e3fd-4706-a66f-154dd6a23025": "2026-12-18",
     "440ec976-a307-4575-abab-554aef8151a4": "2026-12-18",
@@ -26615,7 +26620,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 115,
+   "fails": 116,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -30189,6 +30194,7 @@
     "304302": "2026-12-18",
     "304304": "2026-12-18",
     "304305": "2026-12-18",
+    "304307": "2026-12-18",
     "304308": "2026-12-18",
     "304309": "2026-12-03",
     "304316": "2026-12-18",
@@ -30514,7 +30520,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 115,
+   "fails": 116,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -30645,7 +30651,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 241,
+   "fails": 242,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
