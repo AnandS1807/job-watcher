@@ -1868,7 +1868,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 57,
+   "fails": 58,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6188,8 +6188,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -6806,14 +6806,15 @@
     "446722784045": "2026-12-18",
     "446722784992": "2026-12-18",
     "446722785489": "2026-12-18",
-    "446722787694": "2026-12-18"
+    "446722787694": "2026-12-18",
+    "446722793113": "2026-12-18"
    },
    "started": "2026-12-03"
   },
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 57,
+   "fails": 58,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -26288,7 +26289,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 57,
+   "fails": 58,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -27117,8 +27118,7 @@
   },
   "https://jobs.lever.co/palantir": {
    "count": 314,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "00c2c97b-8514-4617-9883-e53e486b6dcd": "2026-12-18",
     "0492e9c4-9ba9-4da0-896f-75be5151bae9": "2026-12-18",
@@ -30107,7 +30107,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 57,
+   "fails": 58,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -30238,7 +30238,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 183,
+   "fails": 184,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -36725,6 +36725,7 @@
     "10632683": "2026-12-18",
     "10632688": "2026-12-18",
     "10632698": "2026-12-18",
+    "10632702": "2026-12-18",
     "10632736": "2026-12-18",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
