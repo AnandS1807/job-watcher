@@ -1885,7 +1885,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 99,
+   "fails": 100,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -5115,6 +5115,7 @@
     "163756": "2026-12-11",
     "163757": "2026-12-10",
     "163758": "2026-12-10",
+    "163759": "2026-12-18",
     "163763": "2026-12-16",
     "163767": "2026-12-15",
     "163770": "2026-12-15",
@@ -5355,6 +5356,8 @@
     "345434": "2026-12-18",
     "345435": "2026-12-18",
     "345457": "2026-12-15",
+    "345473": "2026-12-18",
+    "345477": "2026-12-18",
     "345542": "2026-12-08",
     "345574": "2026-12-04",
     "345582": "2026-12-04",
@@ -5401,6 +5404,7 @@
     "347191": "2026-12-08",
     "347218": "2026-12-08",
     "347240": "2026-12-17",
+    "347343": "2026-12-18",
     "347346": "2026-12-08",
     "347347": "2026-12-05",
     "347363": "2026-12-17",
@@ -6284,8 +6288,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -6918,7 +6922,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 99,
+   "fails": 100,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -10481,7 +10485,9 @@
     "744000167816541": "2026-12-18",
     "744000167818780": "2026-12-18",
     "744000167818984": "2026-12-18",
-    "744000167820409": "2026-12-18"
+    "744000167820409": "2026-12-18",
+    "744000167821565": "2026-12-18",
+    "744000167821570": "2026-12-18"
    },
    "started": "2026-12-03"
   },
@@ -14538,7 +14544,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/airbnb": {
-   "count": 180,
+   "count": 179,
    "fails": 0,
    "seen": {
     "6757302": "2026-12-18",
@@ -20695,7 +20701,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
-   "count": 449,
+   "count": 450,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-18",
@@ -21191,7 +21197,8 @@
     "8488379": "2026-12-18",
     "8490743": "2026-12-18",
     "8491171": "2026-12-18",
-    "8499562": "2026-12-18"
+    "8499562": "2026-12-18",
+    "8500222": "2026-12-18"
    },
    "started": "2026-12-11"
   },
@@ -26502,7 +26509,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 99,
+   "fails": 100,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -27336,7 +27343,8 @@
   },
   "https://jobs.lever.co/palantir": {
    "count": 314,
-   "fails": 0,
+   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://api.lever.co/v0/postings/palantir?mode=json",
+   "fails": 1,
    "seen": {
     "00c2c97b-8514-4617-9883-e53e486b6dcd": "2026-12-18",
     "0492e9c4-9ba9-4da0-896f-75be5151bae9": "2026-12-18",
@@ -27765,7 +27773,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.lever.co/paytm": {
-   "count": 186,
+   "count": 187,
    "fails": 0,
    "seen": {
     "0110fe33-f00f-409b-bf8d-bd6486419077": "2026-12-18",
@@ -27948,6 +27956,7 @@
     "e0322630-04bd-4abe-b9f3-bc0ab07faecf": "2026-12-18",
     "e09a1fc4-47e2-4c49-b17e-6993b958d6ef": "2026-12-18",
     "e0c37d78-8cb9-4172-bcf2-fada0f9a2811": "2026-12-18",
+    "e3c540e6-83f6-442e-a8ad-4943d0e49aba": "2026-12-18",
     "e3f92fb6-4d2e-4acd-bdb1-e8d70b9ba32a": "2026-12-18",
     "e5145511-6cbd-4168-a5ad-24bc925487db": "2026-12-18",
     "e78736f2-8d5a-49bb-88da-4cc5a6561d18": "2026-12-18",
@@ -29220,7 +29229,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 411,
+   "count": 412,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-18",
@@ -29726,7 +29735,8 @@
     "744000167805199": "2026-12-18",
     "744000167806159": "2026-12-18",
     "744000167810409": "2026-12-18",
-    "744000167817909": "2026-12-18"
+    "744000167817909": "2026-12-18",
+    "744000167822079": "2026-12-18"
    },
    "started": "2026-12-11"
   },
@@ -30352,7 +30362,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 99,
+   "fails": 100,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -30483,7 +30493,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 225,
+   "fails": 226,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -36986,6 +36996,7 @@
     "10632955": "2026-12-18",
     "10632956": "2026-12-18",
     "10632961": "2026-12-18",
+    "10632967": "2026-12-18",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
