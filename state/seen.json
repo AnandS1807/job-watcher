@@ -1896,7 +1896,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 127,
+   "fails": 128,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7002,7 +7002,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 127,
+   "fails": 128,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11537,7 +11537,10 @@
     "744000167822689": "2026-12-18",
     "744000167843530": "2026-12-18",
     "744000167858409": "2026-12-18",
-    "744000167866970": "2026-12-18"
+    "744000167866970": "2026-12-18",
+    "744000167877898": "2026-12-18",
+    "744000167877903": "2026-12-18",
+    "744000167878119": "2026-12-18"
    },
    "started": "2026-12-03"
   },
@@ -12771,6 +12774,7 @@
     "84436": "2026-12-18",
     "84470": "2026-12-09",
     "84475": "2026-12-10",
+    "84532": "2026-12-18",
     "84538": "2026-12-17",
     "84548": "2026-12-08",
     "84559": "2026-12-07",
@@ -26205,7 +26209,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/snowflake": {
-   "count": 401,
+   "count": 402,
    "fails": 0,
    "seen": {
     "02e9f023-ffc7-408e-b602-eb852a5a8e2e": "2026-12-16",
@@ -26262,6 +26266,7 @@
     "237df466-e256-4b3d-b020-2f4ef569e39e": "2026-12-18",
     "238cc719-39fe-4dc6-91b1-0f086c9736af": "2026-12-14",
     "23c94498-23c8-4d6e-a1d8-4355bf605663": "2026-12-18",
+    "2486b423-5e68-49b0-b07c-50d0942ad1c3": "2026-12-18",
     "2518cce7-95de-45f3-9c12-f01aa7ecb45a": "2026-12-18",
     "2621b203-2a39-46d8-abf1-911e5977d5d7": "2026-12-18",
     "26774219-9310-4b03-92c2-73d426c3588d": "2026-12-18",
@@ -26670,7 +26675,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 127,
+   "fails": 128,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -27282,6 +27287,7 @@
     "https://jobs.jobvite.com/nutanix/job/ockcBfw3": "2026-12-18",
     "https://jobs.jobvite.com/nutanix/job/odbWAfwE": "2026-12-18",
     "https://jobs.jobvite.com/nutanix/job/odl5AfwX": "2026-12-18",
+    "https://jobs.jobvite.com/nutanix/job/oeFNzfwZ": "2026-12-18",
     "https://jobs.jobvite.com/nutanix/job/oeJFAfwW": "2026-12-18",
     "https://jobs.jobvite.com/nutanix/job/oet0Afw1": "2026-12-11",
     "https://jobs.jobvite.com/nutanix/job/ofPdBfwC": "2026-12-18",
@@ -30587,7 +30593,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 127,
+   "fails": 128,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -30718,7 +30724,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 253,
+   "fails": 254,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
