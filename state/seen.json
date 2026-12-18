@@ -1558,6 +1558,7 @@
     "1970393557139424": "2026-12-17",
     "1970393557139453": "2026-12-18",
     "1970393557139491": "2026-12-18",
+    "1970393557139543": "2026-12-18",
     "1970393557139574": "2026-12-17",
     "1970393557139576": "2026-12-18",
     "1970393557139598": "2026-12-17",
@@ -1880,7 +1881,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 93,
+   "fails": 94,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -5189,6 +5190,7 @@
     "164255": "2026-12-18",
     "164279": "2026-12-17",
     "164310": "2026-12-18",
+    "164327": "2026-12-18",
     "164328": "2026-12-18"
    },
    "started": "2026-12-03"
@@ -6274,8 +6276,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -6908,7 +6910,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 93,
+   "fails": 94,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -10464,7 +10466,9 @@
     "744000167814649": "2026-12-18",
     "744000167814689": "2026-12-18",
     "744000167814759": "2026-12-18",
-    "744000167814789": "2026-12-18"
+    "744000167814789": "2026-12-18",
+    "744000167814849": "2026-12-18",
+    "744000167815754": "2026-12-18"
    },
    "started": "2026-12-03"
   },
@@ -10767,7 +10771,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/averydennison": {
-   "count": 430,
+   "count": 429,
    "fails": 0,
    "seen": {
     "743999878030532": "2026-12-18",
@@ -22367,7 +22371,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/rubrik": {
-   "count": 231,
+   "count": 232,
    "fails": 0,
    "seen": {
     "2146030": "2026-12-18",
@@ -22634,7 +22638,8 @@
     "8487278": "2026-12-18",
     "8492525": "2026-12-18",
     "8493923": "2026-12-18",
-    "8498463": "2026-12-18"
+    "8498463": "2026-12-18",
+    "8500174": "2026-12-18"
    },
    "started": "2026-12-11"
   },
@@ -26016,7 +26021,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/snowflake": {
-   "count": 403,
+   "count": 404,
    "fails": 0,
    "seen": {
     "02e9f023-ffc7-408e-b602-eb852a5a8e2e": "2026-12-16",
@@ -26073,6 +26078,7 @@
     "237df466-e256-4b3d-b020-2f4ef569e39e": "2026-12-18",
     "238cc719-39fe-4dc6-91b1-0f086c9736af": "2026-12-14",
     "23c94498-23c8-4d6e-a1d8-4355bf605663": "2026-12-18",
+    "2518cce7-95de-45f3-9c12-f01aa7ecb45a": "2026-12-18",
     "2621b203-2a39-46d8-abf1-911e5977d5d7": "2026-12-18",
     "26774219-9310-4b03-92c2-73d426c3588d": "2026-12-18",
     "26a0ae52-97a6-4a46-9216-3c382570d89b": "2026-12-14",
@@ -26480,7 +26486,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 93,
+   "fails": 94,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -30326,7 +30332,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 93,
+   "fails": 94,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -30457,7 +30463,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 219,
+   "fails": 220,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
