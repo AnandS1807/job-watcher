@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1915,7 +1915,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 153,
+   "fails": 154,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6404,8 +6404,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -7047,7 +7047,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 153,
+   "fails": 154,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13819,7 +13819,7 @@
     "186253_GS_MID_CAREER": "2026-12-16",
     "186254_GS_MID_CAREER": "2026-12-09",
     "186255_GS_MID_CAREER": "2026-12-09",
-    "186256_GS_MID_CAREER": "2026-12-11",
+    "186256_GS_MID_CAREER": "2026-12-18",
     "186312_GS_MID_CAREER": "2026-12-18",
     "186313_GS_MID_CAREER": "2026-12-18",
     "186332_GS_MID_CAREER": "2026-12-16",
@@ -26811,7 +26811,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 153,
+   "fails": 154,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -27215,6 +27215,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Trading-Market-Risk-Analyst-Crude-Asia-Pacific-98633/1440345900/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-2026USH-Geology-Specialist-TX-77389/1418426300/": "2026-12-08",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-2027USH-Commercial-&-Land-Advisor-Associate-TX-77389/1459958300/": "2026-12-18",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-2027USH-Digital-Business-Product-Management-Advisor-Advanced-TX-77389/1459971800/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-2027USH-Exploration-Geoscientist-Advanced-TX-77389/1455273400/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Battery-Materials-Customer-&-Application-Development-Engineer-TX-77389/1394564100/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Bio-Feedstock-Trader-TX-77389/1379500800/": "2026-12-08",
@@ -29251,7 +29252,11 @@
     "744000167924409": "2026-12-18",
     "744000167926391": "2026-12-18",
     "744000167927296": "2026-12-18",
-    "744000167928143": "2026-12-18"
+    "744000167928143": "2026-12-18",
+    "744000167930259": "2026-12-18",
+    "744000167930527": "2026-12-18",
+    "744000167931379": "2026-12-18",
+    "744000167931568": "2026-12-18"
    },
    "started": "2026-12-03"
   },
@@ -30769,7 +30774,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 153,
+   "fails": 154,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -30900,7 +30905,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 279,
+   "fails": 280,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
