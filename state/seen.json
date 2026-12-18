@@ -1907,7 +1907,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 146,
+   "fails": 147,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6384,14 +6384,15 @@
     "354710": "2026-12-18",
     "354711": "2026-12-18",
     "354712": "2026-12-18",
-    "354720": "2026-12-18"
+    "354720": "2026-12-18",
+    "354734": "2026-12-18"
    },
    "started": "2026-12-03"
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -7031,7 +7032,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 146,
+   "fails": 147,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -18514,7 +18515,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/discord": {
-   "count": 24,
+   "count": 23,
    "fails": 0,
    "seen": {
     "8299493002": "2026-12-11",
@@ -18577,7 +18578,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashusa": {
-   "count": 402,
+   "count": 403,
    "fails": 0,
    "seen": {
     "3547547": "2026-12-18",
@@ -19093,7 +19094,8 @@
     "8499229": "2026-12-18",
     "8499241": "2026-12-17",
     "8500183": "2026-12-18",
-    "8500201": "2026-12-18"
+    "8500201": "2026-12-18",
+    "8500304": "2026-12-18"
    },
    "started": "2026-12-03"
   },
@@ -19815,7 +19817,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/gitlab": {
-   "count": 230,
+   "count": 227,
    "fails": 0,
    "seen": {
     "8478405002": "2026-12-11",
@@ -21434,7 +21436,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/okta": {
-   "count": 337,
+   "count": 335,
    "fails": 0,
    "seen": {
     "6671260": "2026-12-18",
@@ -25021,7 +25023,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 899,
+   "count": 900,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-18",
@@ -25683,6 +25685,7 @@
     "9b2c68f2-5ce8-44f9-a30c-d8016ac66d86": "2026-12-18",
     "9b2ea00e-f5ef-4542-b4cf-9f85a2930a1f": "2026-12-18",
     "9b921356-80ea-4513-a6ff-0227fec5f5b3": "2026-12-16",
+    "9bd42fb4-5017-410e-bb3f-7b1e4636cdfb": "2026-12-18",
     "9c1aa1f3-b4d0-48fa-814b-37d36ad0ad2e": "2026-12-18",
     "9c5161d9-6b13-4a88-b8b9-f17857965897": "2026-12-18",
     "9cd24517-1055-45fb-a47c-e213452132d4": "2026-12-18",
@@ -26093,7 +26096,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/plaid": {
-   "count": 134,
+   "count": 133,
    "fails": 0,
    "seen": {
     "027e260d-230b-4f7c-b145-dfade9d49bd6": "2026-12-18",
@@ -26765,7 +26768,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 146,
+   "fails": 147,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -30711,7 +30714,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 146,
+   "fails": 147,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -30842,7 +30845,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 272,
+   "fails": 273,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -37406,6 +37409,8 @@
     "10633336": "2026-12-18",
     "10633346": "2026-12-18",
     "10633353": "2026-12-18",
+    "10633357": "2026-12-18",
+    "10633365": "2026-12-18",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
