@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1864,7 +1864,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 53,
+   "fails": 54,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -4510,6 +4510,7 @@
     "https://careers.ey.com/ey/job/Warszawa-Specjalista_ka_Starszy_a-Specjalista_ka-ds-implementacji-system%C3%B3w-kadrowo-p%C5%82acowych-00-124/1439277433/": "2026-12-17",
     "https://careers.ey.com/ey/job/Warszawa-Starszy-Konsultant_Starsza-Konsultantka-zesp%C3%B3%C5%82-doradztwa-dla-CFO-00-124/1458422233/": "2026-12-17",
     "https://careers.ey.com/ey/job/Warszawa-Strategy-Senior-Manager-Director-EY-Parthenon-00-124/1456178333/": "2026-12-09",
+    "https://careers.ey.com/ey/job/Wellington-Senior-Associates-Audit-Wellington-6011/1467515233/": "2026-12-18",
     "https://careers.ey.com/ey/job/Wroc%C5%82aw-Analytics-Product-Owner-Assistant-Director-DS-50-086/1448086233/": "2026-12-12",
     "https://careers.ey.com/ey/job/Wroc%C5%82aw-Analytics-Scrum-Master-Assistant-Director-DS-50-086/1448132033/": "2026-12-12",
     "https://careers.ey.com/ey/job/Wroc%C5%82aw-Application-Engineer-Team-Lead-SAP-BTP-DS-50-086/1436156133/": "2026-12-08",
@@ -6027,6 +6028,7 @@
     "353972": "2026-12-17",
     "353975": "2026-12-16",
     "353979": "2026-12-18",
+    "353982": "2026-12-18",
     "353983": "2026-12-17",
     "354002": "2026-12-16",
     "354003": "2026-12-18",
@@ -6804,7 +6806,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 53,
+   "fails": 54,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -16710,7 +16712,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 763,
+   "count": 762,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-18",
@@ -26273,7 +26275,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 53,
+   "fails": 54,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -29850,7 +29852,7 @@
     "305021": "2026-12-15",
     "305027": "2026-12-16",
     "305035": "2026-12-09",
-    "305036": "2026-12-09",
+    "305036": "2026-12-18",
     "305045": "2026-12-09",
     "305046": "2026-12-10",
     "305047": "2026-12-14",
@@ -29905,7 +29907,7 @@
     "305421": "2026-12-08",
     "305422": "2026-12-08",
     "305442": "2026-12-18",
-    "305444": "2026-12-15",
+    "305444": "2026-12-18",
     "305450": "2026-12-15",
     "305451": "2026-12-03",
     "305455": "2026-12-03",
@@ -29987,7 +29989,7 @@
     "305733": "2026-12-15",
     "305734": "2026-12-09",
     "305737": "2026-12-14",
-    "305740": "2026-12-16",
+    "305740": "2026-12-18",
     "305752": "2026-12-18",
     "305753": "2026-12-18",
     "305754": "2026-12-14",
@@ -30010,7 +30012,7 @@
     "305809": "2026-12-17",
     "305811": "2026-12-15",
     "305812": "2026-12-18",
-    "305814": "2026-12-09",
+    "305814": "2026-12-18",
     "305821": "2026-12-10",
     "305822": "2026-12-18",
     "305826": "2026-12-09",
@@ -30089,7 +30091,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 53,
+   "fails": 54,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -30220,7 +30222,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 179,
+   "fails": 180,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
