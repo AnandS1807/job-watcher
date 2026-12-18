@@ -1331,6 +1331,7 @@
     "1970393557131928": "2026-12-16",
     "1970393557131934": "2026-12-15",
     "1970393557131993": "2026-12-11",
+    "1970393557132014": "2026-12-18",
     "1970393557132018": "2026-12-16",
     "1970393557132020": "2026-12-09",
     "1970393557132021": "2026-12-13",
@@ -1870,7 +1871,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 62,
+   "fails": 63,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -4917,7 +4918,7 @@
     "163301": "2026-12-10",
     "163303": "2026-12-18",
     "163304": "2026-12-18",
-    "163305": "2026-12-17",
+    "163305": "2026-12-18",
     "163306": "2026-12-16",
     "163307": "2026-12-16",
     "163308": "2026-12-04",
@@ -5127,8 +5128,8 @@
   },
   "https://careers.oracle.com/en/sites/jobsearch": {
    "count": 100,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='eeho.fa.us2.oraclecloud.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1,
+   "fails": 0,
+   "feed": "oracle:[\"eeho.fa.us2.oraclecloud.com\", \"CX_45001\"]",
    "seen": {
     "304428": "2026-12-11",
     "310291": "2026-12-06",
@@ -6192,8 +6193,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -6818,7 +6819,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 62,
+   "fails": 63,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -10325,7 +10326,11 @@
     "744000167768204": "2026-12-18",
     "744000167774449": "2026-12-18",
     "744000167774479": "2026-12-18",
-    "744000167774639": "2026-12-18"
+    "744000167774639": "2026-12-18",
+    "744000167796300": "2026-12-18",
+    "744000167796350": "2026-12-18",
+    "744000167796430": "2026-12-18",
+    "744000167796589": "2026-12-18"
    },
    "started": "2026-12-03"
   },
@@ -24827,6 +24832,7 @@
     "35e650c8-f5a1-470e-82e0-f5366afddfc8": "2026-12-18",
     "362a91cc-8e64-4922-a650-68161de60daa": "2026-12-11",
     "366523fa-d193-468d-8126-71c207694559": "2026-12-18",
+    "36a746ab-66a6-4f3e-b164-3ca8fa9e0658": "2026-12-18",
     "36c8356d-b7eb-4aef-b0f5-3a3f3f8dfc5a": "2026-12-18",
     "36fdedc4-7ffc-44b4-bac7-71cc194e4c35": "2026-12-18",
     "37ee9010-079f-4932-9fc9-45cd9372b6dd": "2026-12-18",
@@ -26308,7 +26314,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 62,
+   "fails": 63,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -28660,6 +28666,7 @@
     "744000167759448": "2026-12-18",
     "744000167760479": "2026-12-18",
     "744000167766899": "2026-12-18",
+    "744000167792821": "2026-12-18",
     "744000167793221": "2026-12-18"
    },
    "started": "2026-12-03"
@@ -30127,7 +30134,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 62,
+   "fails": 63,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -30258,7 +30265,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 188,
+   "fails": 189,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
