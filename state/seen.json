@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -653,6 +653,7 @@
     "1970393557026608": "2026-12-08",
     "1970393557026831": "2026-12-08",
     "1970393557026832": "2026-12-08",
+    "1970393557026891": "2026-12-18",
     "1970393557026900": "2026-12-09",
     "1970393557026909": "2026-12-09",
     "1970393557027218": "2026-12-16",
@@ -770,7 +771,7 @@
     "1970393557054037": "2026-12-17",
     "1970393557054055": "2026-12-07",
     "1970393557054056": "2026-12-16",
-    "1970393557054081": "2026-12-08",
+    "1970393557054081": "2026-12-18",
     "1970393557054084": "2026-12-18",
     "1970393557054129": "2026-12-11",
     "1970393557054138": "2026-12-09",
@@ -906,6 +907,7 @@
     "1970393557076105": "2026-12-15",
     "1970393557076113": "2026-12-14",
     "1970393557076128": "2026-12-03",
+    "1970393557076143": "2026-12-18",
     "1970393557076181": "2026-12-18",
     "1970393557076192": "2026-12-06",
     "1970393557076199": "2026-12-17",
@@ -1554,6 +1556,7 @@
     "1970393557138928": "2026-12-16",
     "1970393557138935": "2026-12-18",
     "1970393557138943": "2026-12-18",
+    "1970393557138944": "2026-12-18",
     "1970393557138949": "2026-12-17",
     "1970393557138952": "2026-12-16",
     "1970393557138956": "2026-12-16",
@@ -1602,6 +1605,7 @@
     "1970393557139516": "2026-12-18",
     "1970393557139530": "2026-12-18",
     "1970393557139543": "2026-12-18",
+    "1970393557139554": "2026-12-18",
     "1970393557139574": "2026-12-17",
     "1970393557139575": "2026-12-18",
     "1970393557139576": "2026-12-18",
@@ -1622,13 +1626,15 @@
     "1970393557139956": "2026-12-18",
     "1970393557139970": "2026-12-18",
     "1970393557139999": "2026-12-18",
+    "1970393557140206": "2026-12-18",
     "1970393557140244": "2026-12-18"
    },
    "started": "2026-12-03"
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 81,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
+   "fails": 1,
    "seen": {
     "040BAFB8BE": "2026-12-18",
     "05306D3DE2": "2026-12-18",
@@ -1934,7 +1940,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 170,
+   "fails": 171,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -5420,6 +5426,7 @@
     "342816": "2026-12-17",
     "342833": "2026-12-14",
     "342834": "2026-12-14",
+    "342844": "2026-12-18",
     "342845": "2026-12-08",
     "342847": "2026-12-14",
     "342850": "2026-12-15",
@@ -6275,6 +6282,7 @@
     "353979": "2026-12-18",
     "353982": "2026-12-18",
     "353983": "2026-12-17",
+    "353993": "2026-12-18",
     "354002": "2026-12-16",
     "354003": "2026-12-18",
     "354004": "2026-12-16",
@@ -6442,8 +6450,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -7096,7 +7104,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 170,
+   "fails": 171,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -10734,7 +10742,8 @@
     "744000167942018": "2026-12-18",
     "744000167942458": "2026-12-18",
     "744000167942734": "2026-12-18",
-    "744000167943319": "2026-12-18"
+    "744000167943319": "2026-12-18",
+    "744000167956679": "2026-12-18"
    },
    "started": "2026-12-03"
   },
@@ -11048,7 +11057,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/averydennison": {
-   "count": 432,
+   "count": 433,
    "fails": 0,
    "seen": {
     "743999878030532": "2026-12-18",
@@ -11673,7 +11682,8 @@
     "744000167879884": "2026-12-18",
     "744000167937709": "2026-12-18",
     "744000167943049": "2026-12-18",
-    "744000167954479": "2026-12-18"
+    "744000167954479": "2026-12-18",
+    "744000167956729": "2026-12-18"
    },
    "started": "2026-12-03"
   },
@@ -15180,7 +15190,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 721,
+   "count": 722,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-18",
@@ -15966,7 +15976,8 @@
     "5513899008": "2026-12-18",
     "5513924008": "2026-12-18",
     "5514376008": "2026-12-18",
-    "5515203008": "2026-12-18"
+    "5515203008": "2026-12-18",
+    "5515271008": "2026-12-18"
    },
    "started": "2026-12-11"
   },
@@ -19963,7 +19974,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/gitlab": {
-   "count": 227,
+   "count": 228,
    "fails": 0,
    "seen": {
     "8478405002": "2026-12-11",
@@ -20248,6 +20259,7 @@
     "8974092002": "2026-12-18",
     "8974592002": "2026-12-18",
     "8974924002": "2026-12-18",
+    "8976375002": "2026-12-18",
     "8976511002": "2026-12-18",
     "8976546002": "2026-12-18",
     "8976624002": "2026-12-18",
@@ -22536,7 +22548,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/robinhood": {
-   "count": 215,
+   "count": 214,
    "fails": 0,
    "seen": {
     "5616144": "2026-12-18",
@@ -22791,7 +22803,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/rubrik": {
-   "count": 238,
+   "count": 239,
    "fails": 0,
    "seen": {
     "2146030": "2026-12-18",
@@ -22838,6 +22850,7 @@
     "8166537": "2026-12-18",
     "8168820": "2026-12-18",
     "8176618": "2026-12-18",
+    "8187334": "2026-12-18",
     "8190483": "2026-12-14",
     "8209928": "2026-12-18",
     "8222564": "2026-12-18",
@@ -25200,7 +25213,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 904,
+   "count": 903,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-18",
@@ -26949,7 +26962,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 170,
+   "fails": 171,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -27415,6 +27428,7 @@
     "https://jobs.exxonmobil.com/Imperial/job/Calgary-Human-Resources-Labour-Advisor-Edmonton-AB-T2C-5N1/1448163700/": "2026-12-07",
     "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-ElectricianMillwright-Technician-%28Cold-Lake%2C-AB%29-AB-T0A-2E0/1456007300/": "2026-12-06",
     "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-Field-Operator-%284-Month-Student-Trainee%29-AB-T0A-2E0/1457918000/": "2026-12-14",
+    "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-Operations-Advisor-AB-T0A-2E0/1460056200/": "2026-12-18",
     "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-Plant-Operator-%28Cold-Lake%2C-AB%29-AB-T0A-2E0/1459694300/": "2026-12-18",
     "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-Plant-Operator-Student-%28Cold-Lake%2C-AB%29-AB-T0A-2E0/1456124900/": "2026-12-06",
     "https://jobs.exxonmobil.com/Imperial/job/Edmonton-Business-Planning-and-Performance-Advisor-AB-T6B-2T4/1415444500/": "2026-12-12",
@@ -28252,8 +28266,7 @@
   },
   "https://jobs.lever.co/paytm": {
    "count": 188,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "0110fe33-f00f-409b-bf8d-bd6486419077": "2026-12-18",
     "0196d8f3-c3dd-40a0-b2d2-ef364c727733": "2026-12-18",
@@ -30941,7 +30954,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 170,
+   "fails": 171,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -31072,7 +31085,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 296,
+   "fails": 297,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -37707,6 +37720,7 @@
     "10633558": "2026-12-18",
     "10633597": "2026-12-18",
     "10633603": "2026-12-18",
+    "10633610": "2026-12-18",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
