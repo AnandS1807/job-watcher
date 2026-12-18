@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -947,6 +947,7 @@
     "1970393557079152": "2026-12-03",
     "1970393557079153": "2026-12-07",
     "1970393557079154": "2026-12-16",
+    "1970393557079267": "2026-12-18",
     "1970393557079275": "2026-12-15",
     "1970393557079282": "2026-12-03",
     "1970393557079283": "2026-12-03",
@@ -1572,6 +1573,7 @@
     "1970393557139491": "2026-12-18",
     "1970393557139543": "2026-12-18",
     "1970393557139574": "2026-12-17",
+    "1970393557139575": "2026-12-18",
     "1970393557139576": "2026-12-18",
     "1970393557139598": "2026-12-17",
     "1970393557139610": "2026-12-17",
@@ -1893,7 +1895,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 114,
+   "fails": 115,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6984,7 +6986,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 114,
+   "fails": 115,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -10571,7 +10573,10 @@
     "744000167850418": "2026-12-18",
     "744000167851869": "2026-12-18",
     "744000167851959": "2026-12-18",
-    "744000167852166": "2026-12-18"
+    "744000167852166": "2026-12-18",
+    "744000167853094": "2026-12-18",
+    "744000167853520": "2026-12-18",
+    "744000167853689": "2026-12-18"
    },
    "started": "2026-12-03"
   },
@@ -16929,7 +16934,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/commvault": {
-   "count": 55,
+   "count": 54,
    "fails": 0,
    "seen": {
     "4609213008": "2026-12-18",
@@ -22492,7 +22497,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/rubrik": {
-   "count": 233,
+   "count": 232,
    "fails": 0,
    "seen": {
     "2146030": "2026-12-18",
@@ -24423,6 +24428,7 @@
     "5271590007": "2026-12-18",
     "5271592007": "2026-12-17",
     "5271597007": "2026-12-18",
+    "5271994007": "2026-12-18",
     "5273283007": "2026-12-18",
     "5275347007": "2026-12-16",
     "5275401007": "2026-12-18",
@@ -26609,7 +26615,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 114,
+   "fails": 115,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -26824,6 +26830,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Technology-Solutions-Professional-Finished-Lubricants-KA-560066/1390943500/": "2026-12-04",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Treasury-Cash-Management-Analyst-EAME-KA-560066/1401541600/": "2026-12-13",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Well-Completion-Engineer%28INDIA-ONLY%29-KA-560066/1386992700/": "2026-12-18",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Well-Management-Engineer%28INDIA-ONLY%29-KA-560066/1459843900/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Wells-Quality-Engineer-Completions%28INDIA-ONLY%29-KA-560066/1391493300/": "2026-12-07",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Wells-Quality-Engineer-Drilling-Services%28INDIA-ONLY%29-KA-560066/1391501500/": "2026-12-07",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Wells-Quality-Engineer-OCTG%28INDIA-ONLY%29-KA-560066/1393816000/": "2026-12-17",
@@ -30507,7 +30514,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 114,
+   "fails": 115,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -30638,7 +30645,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 240,
+   "fails": 241,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -34440,7 +34447,7 @@
    "started": "2026-12-11"
   },
   "https://talent.lowes.com/in/en": {
-   "count": 42,
+   "count": 43,
    "fails": 0,
    "feed": "phenom:[\"https://talent.lowes.com\", \"LOWEUS\", \"en_in\", \"in\", \"page13\"]",
    "seen": {
@@ -34464,7 +34471,7 @@
     "LOWEUSJR02671852EXTERNALENIN": "2026-12-18",
     "LOWEUSJR02672651EXTERNALENIN": "2026-12-12",
     "LOWEUSJR02674574EXTERNALENIN": "2026-12-11",
-    "LOWEUSJR02674584EXTERNALENIN": "2026-12-15",
+    "LOWEUSJR02674584EXTERNALENIN": "2026-12-18",
     "LOWEUSJR02674614EXTERNALENIN": "2026-12-18",
     "LOWEUSJR02674661EXTERNALENIN": "2026-12-18",
     "LOWEUSJR02675277EXTERNALENIN": "2026-12-13",
@@ -37155,6 +37162,7 @@
     "10633125": "2026-12-18",
     "10633128": "2026-12-18",
     "10633131": "2026-12-18",
+    "10633138": "2026-12-18",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
