@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556753209": "2026-12-07",
@@ -1896,7 +1896,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 132,
+   "fails": 133,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3382,8 +3382,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -5682,6 +5682,7 @@
     "351873": "2026-12-04",
     "351913": "2026-12-18",
     "351915": "2026-12-11",
+    "351930": "2026-12-18",
     "351931": "2026-12-17",
     "351933": "2026-12-08",
     "351939": "2026-12-11",
@@ -7005,7 +7006,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 132,
+   "fails": 133,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -10623,7 +10624,8 @@
     "744000167878873": "2026-12-18",
     "744000167880919": "2026-12-18",
     "744000167881219": "2026-12-18",
-    "744000167884520": "2026-12-18"
+    "744000167884520": "2026-12-18",
+    "744000167887890": "2026-12-18"
    },
    "started": "2026-12-03"
   },
@@ -19190,7 +19192,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/elastic": {
-   "count": 311,
+   "count": 312,
    "fails": 0,
    "seen": {
     "7349982": "2026-12-18",
@@ -19573,6 +19575,7 @@
     "8495038": "2026-12-18",
     "8495042": "2026-12-18",
     "8495047": "2026-12-18",
+    "8495395": "2026-12-18",
     "8495652": "2026-12-18",
     "8496639": "2026-12-18",
     "8496981": "2026-12-18",
@@ -24952,7 +24955,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 892,
+   "count": 894,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-18",
@@ -25342,6 +25345,7 @@
     "5b9d3824-12a3-4574-9d85-932b690ad43f": "2026-12-18",
     "5ba77799-2f8d-40d5-b873-ee97f2d48311": "2026-12-18",
     "5bbc43df-558a-4e4b-a0cf-83f185c664d7": "2026-12-18",
+    "5bc13791-4083-4ad9-98a3-db868876ddec": "2026-12-18",
     "5c3a17db-62f1-4145-93b0-2f207d4d4af8": "2026-12-18",
     "5c7a8915-07dd-4e8c-861a-5b0c647f17a2": "2026-12-18",
     "5ceff3dd-3503-4ea0-9ade-eeb36b29f14e": "2026-12-18",
@@ -25648,6 +25652,7 @@
     "a36322aa-829e-47b0-821d-d15a40733b83": "2026-12-18",
     "a3825ab9-72b7-4ce3-89f0-9def7b7b15af": "2026-12-18",
     "a4332746-163e-4506-b62a-90758fb7a950": "2026-12-09",
+    "a433a2d5-dda5-434f-aae2-4675a90a0d3f": "2026-12-18",
     "a4453a40-6853-4361-a7c0-99accafae797": "2026-12-18",
     "a46ffc60-39c6-4b1e-bd0f-9c33a8b06703": "2026-12-18",
     "a49dc6f5-752e-4c4b-9e48-1e73d6981220": "2026-12-18",
@@ -26686,7 +26691,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 132,
+   "fails": 133,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -30608,7 +30613,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 132,
+   "fails": 133,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -30739,7 +30744,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 258,
+   "fails": 259,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -37247,6 +37252,7 @@
     "10632956": "2026-12-18",
     "10632961": "2026-12-18",
     "10632967": "2026-12-18",
+    "10633088": "2026-12-18",
     "10633116": "2026-12-18",
     "10633118": "2026-12-18",
     "10633121": "2026-12-18",
@@ -37275,6 +37281,9 @@
     "10633226": "2026-12-18",
     "10633227": "2026-12-18",
     "10633230": "2026-12-18",
+    "10633246": "2026-12-18",
+    "10633248": "2026-12-18",
+    "10633249": "2026-12-18",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
