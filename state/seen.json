@@ -611,6 +611,7 @@
     "1970393557001415": "2026-12-04",
     "1970393557001463": "2026-12-18",
     "1970393557001607": "2026-12-17",
+    "1970393557001650": "2026-12-18",
     "1970393557002153": "2026-12-04",
     "1970393557002603": "2026-12-18",
     "1970393557002707": "2026-12-14",
@@ -1298,6 +1299,7 @@
     "1970393557130971": "2026-12-08",
     "1970393557130999": "2026-12-14",
     "1970393557131006": "2026-12-11",
+    "1970393557131042": "2026-12-18",
     "1970393557131046": "2026-12-09",
     "1970393557131048": "2026-12-08",
     "1970393557131135": "2026-12-14",
@@ -1578,6 +1580,7 @@
     "1970393557139424": "2026-12-17",
     "1970393557139453": "2026-12-18",
     "1970393557139491": "2026-12-18",
+    "1970393557139530": "2026-12-18",
     "1970393557139543": "2026-12-18",
     "1970393557139574": "2026-12-17",
     "1970393557139575": "2026-12-18",
@@ -1903,7 +1906,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 144,
+   "fails": 145,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -5504,6 +5507,7 @@
     "347910": "2026-12-11",
     "347999": "2026-12-04",
     "348044": "2026-12-03",
+    "348136": "2026-12-18",
     "348190": "2026-12-07",
     "348204": "2026-12-11",
     "348212": "2026-12-08",
@@ -7025,7 +7029,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 144,
+   "fails": 145,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -19806,7 +19810,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/gitlab": {
-   "count": 234,
+   "count": 230,
    "fails": 0,
    "seen": {
     "8478405002": "2026-12-11",
@@ -23079,7 +23083,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 740,
+   "count": 741,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-18",
@@ -23978,6 +23982,7 @@
     "8486956": "2026-12-18",
     "8488861": "2026-12-18",
     "8496305": "2026-12-18",
+    "8498667": "2026-12-18",
     "8499408": "2026-12-18"
    },
    "started": "2026-12-03"
@@ -25011,7 +25016,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 898,
+   "count": 899,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-18",
@@ -25427,6 +25432,7 @@
     "60089c12-762c-4369-9a7c-94f8959343a3": "2026-12-18",
     "60573bf4-13ad-4933-aba7-729f428e9f69": "2026-12-18",
     "607078a7-0b16-4615-8d5b-55c89853d3ff": "2026-12-18",
+    "60b4b0f0-c5f1-48af-ad9b-716f2b5ce040": "2026-12-18",
     "60f8bcbc-3ca5-42f4-a73b-e864a6340a16": "2026-12-18",
     "61614ae8-33be-49f5-8608-6ddd017472ac": "2026-12-18",
     "616ef2ce-3790-432d-9a6d-32abb2f52ff9": "2026-12-16",
@@ -26753,7 +26759,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 144,
+   "fails": 145,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -26864,6 +26870,8 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Antwerpen-Metal-Trades-Jobleader-Raffinaderij-Antwerpen-VAN-2030/1459380900/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Antwerpen-Process-Operator-Raffinaderij-Antwerpen-VAN-2030/1439930400/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Antwerpen-Senior-Ecotoxicologist-VAN-2030/1429303900/": "2026-12-10",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-2027ING-Wells-Research-Engineer-%28Fluid-Mechanics%29-KA-560066/1459921600/": "2026-12-18",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-2027INH-Completions-Engineer%28INDIA-ONLY%29-KA-560066/1459923500/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-2027INH-Wells-Quality-Engineer-OCTG-KA-560066/1459920000/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-2027INH-Wells-Research-Engineer-%28Solid-Mechanics%29-KA-560066/1459920900/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-AI-Ops-and-Agentic-AI-Engineer-KA-560066/1459464000/": "2026-12-18",
@@ -26895,6 +26903,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Data-Platform-&-Integration-Engineer-KA-560066/1418520800/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Design-Lead-Plant-Modifications-KA-560066/1451240900/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Digital-Product-Management-Advisor-Advanced-KA-560066/1421835100/": "2026-12-05",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Drilling-Engineer-%28India-ONLY%29-KA-560066/1459922200/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Electrical-Engineer-KA-560066/1459448300/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Entra-ID-Engineer-KA-560066/1391361700/": "2026-12-07",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Fabrication-LeadEngineer-KA-560066/1458684500/": "2026-12-17",
@@ -26975,6 +26984,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Well-Management-Engineer%28INDIA-ONLY%29-KA-560066/1459843900/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Wells-Quality-Engineer-Completions%28INDIA-ONLY%29-KA-560066/1391493300/": "2026-12-07",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Wells-Quality-Engineer-Drilling-Services%28INDIA-ONLY%29-KA-560066/1391501500/": "2026-12-07",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Wells-Quality-Engineer-Drilling-Services-KA-560066/1459919400/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Wells-Quality-Engineer-OCTG%28INDIA-ONLY%29-KA-560066/1393816000/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Wells-Research-Engineer-%28GeomechanicsFracture-Mechanics%29-KA-560066/1459920200/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangkok-Junior-Payroll-Advisor-Bang-10500/1449268300/": "2026-12-12",
@@ -27116,6 +27126,8 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Port-Allen-Reliability-Engineer-LA-70767/1456063100/": "2026-12-06",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Praha-Finished-Lubricants-Technology-Solution-Professional-Prah-13000/1406220500/": "2026-12-07",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Praha-Fuels-Products-Technologist-Prah-13000/1450828500/": "2026-12-17",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Praha-Heavy-Duty-Engine-Reliability-&-Biodiesel-Technology-Intern-Prague-Prah-13000/1459929400/": "2026-12-18",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Praha-Wind-&-Mining-Technology-Intern-Prague-Prah-13000/1459928600/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Riverton-Field-Operator-%28Riverton%2C-WY%29-WY-82501/1447415000/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Rotterdam-Internship-Engineer-Netherlands-ZH-3197-KA/1438129000/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-2027-PhD-Early-Career-Full-Time-Opportunities-%28Shanghai%29-SH-200241/1432373100/": "2026-12-18",
@@ -27939,7 +27951,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.lever.co/pattern": {
-   "count": 76,
+   "count": 77,
    "fails": 0,
    "seen": {
     "03f7f302-c31f-460b-a09d-ed0847524b20": "2026-12-18",
@@ -27957,6 +27969,7 @@
     "1a13de64-54c0-4e10-aedf-68a57784a58d": "2026-12-15",
     "1a73cf89-6608-4e81-9d9b-faf2cbf087de": "2026-12-10",
     "1b7ad516-a6b5-4d3f-82a2-6d412977a32d": "2026-12-10",
+    "2010a9d3-3a98-482f-8f08-323cbe3b910c": "2026-12-18",
     "22b5bbbe-bf8d-491f-acbf-2a76fa0d77d2": "2026-12-18",
     "238fa36c-c3f0-48f9-987e-dd47bc47346f": "2026-12-18",
     "24b668cd-ccaf-4193-ac44-288f6f8f5ebf": "2026-12-18",
@@ -29175,7 +29188,8 @@
     "744000167893685": "2026-12-18",
     "744000167895059": "2026-12-18",
     "744000167903854": "2026-12-18",
-    "744000167905569": "2026-12-18"
+    "744000167905569": "2026-12-18",
+    "744000167910360": "2026-12-18"
    },
    "started": "2026-12-03"
   },
@@ -30690,7 +30704,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 144,
+   "fails": 145,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -30821,7 +30835,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 270,
+   "fails": 271,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -37383,6 +37397,7 @@
     "10633332": "2026-12-18",
     "10633333": "2026-12-18",
     "10633336": "2026-12-18",
+    "10633346": "2026-12-18",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -37782,6 +37797,7 @@
     "101495086532960966": "2026-12-15",
     "101502714394878662": "2026-12-14",
     "101504286352908998": "2026-12-04",
+    "101538186529776326": "2026-12-18",
     "101568427394507462": "2026-12-07",
     "101616256150315718": "2026-12-07",
     "101644448315646662": "2026-12-14",
@@ -38837,6 +38853,7 @@
     "79284964536787654": "2026-12-16",
     "79342323825025734": "2026-12-03",
     "79383804619170502": "2026-12-11",
+    "79448997927756486": "2026-12-18",
     "79491582528496326": "2026-12-04",
     "79512357285307078": "2026-12-18",
     "79555345612972742": "2026-12-08",
