@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1924,7 +1924,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 158,
+   "fails": 159,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3410,8 +3410,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -4155,6 +4155,7 @@
     "https://careers.ey.com/ey/job/Milano-Technical-Functional-Analyst-20123/1455981533/": "2026-12-09",
     "https://careers.ey.com/ey/job/Minneapolis-PKI-Architect-MN-55402/1415334133/": "2026-12-07",
     "https://careers.ey.com/ey/job/Montr%C3%A9al-AI-&-Risk-Senior-Manager-Risk-Consulting-Queb-H3A-0A8/1454488433/": "2026-12-03",
+    "https://careers.ey.com/ey/job/Montr%C3%A9al-Analyste-d&apos;affaires-en-syst%C3%A8mes-Technologies-bancaires-Qu%C3%A9b-H3A-0A8/1450045133/": "2026-12-18",
     "https://careers.ey.com/ey/job/Montr%C3%A9al-Assistant-Director-EY-wavespace-Strategy-&-Innovation-Queb-H3A-0A8/1436340533/": "2026-12-08",
     "https://careers.ey.com/ey/job/Montr%C3%A9al-Business-Systems-Analyst%2C-Banking-Technology-StaffSenior-Consultant-Queb-H3A-0A8/1450045033/": "2026-12-18",
     "https://careers.ey.com/ey/job/Montr%C3%A9al-Chef-d&apos;%C3%A9quipe-bilingue-Gestionnaire-de-projet-Transformation-de-la-technologie-en-fiscalit%C3%A9-Qu%C3%A9b-H3A-0A8/1447820133/": "2026-12-12",
@@ -5419,6 +5420,7 @@
     "343265": "2026-12-13",
     "343266": "2026-12-12",
     "343304": "2026-12-04",
+    "343500": "2026-12-18",
     "343513": "2026-12-18",
     "343546": "2026-12-08",
     "343635": "2026-12-15",
@@ -6422,8 +6424,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -7069,8 +7071,8 @@
   },
   "https://careers.se.com/jobs": {
    "count": 50,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.se.com/jobs",
-   "fails": 158,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
+   "fails": 159,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -10706,7 +10708,9 @@
     "744000167941488": "2026-12-18",
     "744000167941950": "2026-12-18",
     "744000167942018": "2026-12-18",
-    "744000167942458": "2026-12-18"
+    "744000167942458": "2026-12-18",
+    "744000167942734": "2026-12-18",
+    "744000167943319": "2026-12-18"
    },
    "started": "2026-12-03"
   },
@@ -13822,6 +13826,7 @@
     "184625_GS_MID_CAREER": "2026-12-18",
     "184674_GS_EARLY_CAREER": "2026-12-18",
     "184720_GS_MID_CAREER": "2026-12-15",
+    "184738_GS_MID_CAREER": "2026-12-18",
     "184831_GS_MID_CAREER": "2026-12-16",
     "184854_GS_MID_CAREER": "2026-12-14",
     "184887_GS_MID_CAREER": "2026-12-08",
@@ -14814,7 +14819,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/airbnb": {
-   "count": 182,
+   "count": 183,
    "fails": 0,
    "seen": {
     "6757302": "2026-12-18",
@@ -15070,7 +15075,8 @@
     "8496968": "2026-12-18",
     "8498206": "2026-12-18",
     "8498326": "2026-12-18",
-    "8501288": "2026-12-18"
+    "8501288": "2026-12-18",
+    "8501301": "2026-12-18"
    },
    "started": "2026-12-03"
   },
@@ -15114,7 +15120,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 721,
+   "count": 720,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-18",
@@ -18646,7 +18652,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashusa": {
-   "count": 405,
+   "count": 407,
    "fails": 0,
    "seen": {
     "3547547": "2026-12-18",
@@ -19166,7 +19172,9 @@
     "8500235": "2026-12-18",
     "8500259": "2026-12-18",
     "8500304": "2026-12-18",
-    "8500316": "2026-12-18"
+    "8500316": "2026-12-18",
+    "8500901": "2026-12-18",
+    "8501052": "2026-12-18"
    },
    "started": "2026-12-03"
   },
@@ -19317,7 +19325,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/elastic": {
-   "count": 315,
+   "count": 316,
    "fails": 0,
    "seen": {
     "7349982": "2026-12-18",
@@ -19672,6 +19680,7 @@
     "8463921": "2026-12-18",
     "8464079": "2026-12-18",
     "8464080": "2026-12-18",
+    "8464121": "2026-12-18",
     "8464361": "2026-12-18",
     "8468827": "2026-12-18",
     "8468914": "2026-12-18",
@@ -21010,7 +21019,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
-   "count": 454,
+   "count": 455,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-18",
@@ -21405,6 +21414,7 @@
     "8419377": "2026-12-18",
     "8428072": "2026-12-18",
     "8429653": "2026-12-18",
+    "8429856": "2026-12-18",
     "8429878": "2026-12-18",
     "8431899": "2026-12-18",
     "8431904": "2026-12-18",
@@ -22991,7 +23001,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/scaleai": {
-   "count": 153,
+   "count": 152,
    "fails": 0,
    "seen": {
     "4282118005": "2026-12-18",
@@ -25111,7 +25121,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 903,
+   "count": 902,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-18",
@@ -26858,7 +26868,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 158,
+   "fails": 159,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -30535,7 +30545,7 @@
     "304742": "2026-12-09",
     "304753": "2026-12-18",
     "304762": "2026-12-18",
-    "304798": "2026-12-08",
+    "304798": "2026-12-18",
     "304799": "2026-12-07",
     "304806": "2026-12-15",
     "304812": "2026-12-07",
@@ -30823,7 +30833,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 158,
+   "fails": 159,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -30954,7 +30964,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 284,
+   "fails": 285,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -37574,7 +37584,9 @@
     "10633468": "2026-12-18",
     "10633470": "2026-12-18",
     "10633473": "2026-12-18",
+    "10633478": "2026-12-18",
     "10633479": "2026-12-18",
+    "10633482": "2026-12-18",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
