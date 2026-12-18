@@ -1878,7 +1878,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 88,
+   "fails": 89,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6269,8 +6269,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -6903,7 +6903,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 88,
+   "fails": 89,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -18959,7 +18959,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/elastic": {
-   "count": 311,
+   "count": 309,
    "fails": 0,
    "seen": {
     "7349982": "2026-12-18",
@@ -26441,7 +26441,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com'",
-   "fails": 88,
+   "fails": 89,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -27096,7 +27096,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.lever.co/cred": {
-   "count": 13,
+   "count": 14,
    "fails": 0,
    "seen": {
     "20ff5ed8-7186-430f-a56f-8f1fac83b0c3": "2026-12-18",
@@ -27107,6 +27107,7 @@
     "3a967a7c-333b-439f-b5e5-5773489bcf20": "2026-12-18",
     "5c6aa139-326a-4bc4-9990-76786a2a202a": "2026-12-18",
     "70783f5e-1264-4149-b165-bd3b72854da8": "2026-12-18",
+    "7fb37860-3138-4ea7-9a16-06ab8aabd498": "2026-12-18",
     "8b535f0b-1c68-4982-95b0-91f9edb5945e": "2026-12-18",
     "913a6616-78c9-4ca3-8c92-67ddea8a80df": "2026-12-18",
     "91a5f0f1-b11f-412a-a816-ffc8b08a5617": "2026-12-18",
@@ -29156,7 +29157,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 412,
+   "count": 413,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-18",
@@ -29660,7 +29661,8 @@
     "744000167800229": "2026-12-18",
     "744000167804979": "2026-12-18",
     "744000167805199": "2026-12-18",
-    "744000167806159": "2026-12-18"
+    "744000167806159": "2026-12-18",
+    "744000167810409": "2026-12-18"
    },
    "started": "2026-12-11"
   },
@@ -30284,7 +30286,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 88,
+   "fails": 89,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -30415,7 +30417,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 214,
+   "fails": 215,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
