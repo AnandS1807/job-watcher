@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1976,7 +1976,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 216,
+   "fails": 217,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6609,6 +6609,7 @@
     "354768": "2026-12-19",
     "354775": "2026-12-19",
     "354776": "2026-12-19",
+    "354788": "2026-12-19",
     "354793": "2026-12-19",
     "354799": "2026-12-19",
     "354800": "2026-12-19",
@@ -7301,7 +7302,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 216,
+   "fails": 217,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11929,8 +11930,8 @@
   },
   "https://careers.ti.com/en/sites/CX/jobs": {
    "count": 100,
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://edbz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=",
-   "fails": 1,
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://careers.ti.com/en/sites/CX/jobs",
+   "fails": 2,
    "seen": {
     "25002021": "2026-12-19",
     "25004283": "2026-12-11",
@@ -12794,7 +12795,7 @@
   "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs": {
    "count": 100,
    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://eofe.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=",
-   "fails": 1,
+   "fails": 2,
    "seen": {
     "68659": "2026-12-04",
     "71747": "2026-12-19",
@@ -27279,7 +27280,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 216,
+   "fails": 217,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31296,7 +31297,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 216,
+   "fails": 217,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -31427,7 +31428,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true",
-   "fails": 342,
+   "fails": 343,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
