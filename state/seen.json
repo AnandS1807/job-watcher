@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1962,7 +1962,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 197,
+   "fails": 198,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6562,8 +6562,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -7221,7 +7221,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 197,
+   "fails": 198,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -14050,7 +14050,7 @@
     "186332_GS_MID_CAREER": "2026-12-19",
     "186421_GS_MID_CAREER": "2026-12-07",
     "186566_GS_MID_CAREER": "2026-12-17",
-    "186706_GS_MID_CAREER": "2026-12-18",
+    "186706_GS_MID_CAREER": "2026-12-19",
     "186795_GS_MID_CAREER": "2026-12-09",
     "186844_GS_MID_CAREER": "2026-12-18",
     "187139_GS_MID_CAREER": "2026-12-14",
@@ -14214,8 +14214,8 @@
     "190764_GS_MID_CAREER": "2026-12-16",
     "190779_GS_MID_CAREER": "2026-12-18",
     "190788_GS_MID_CAREER": "2026-12-14",
-    "190789_GS_MID_CAREER": "2026-12-18",
-    "190790_GS_MID_CAREER": "2026-12-18",
+    "190789_GS_MID_CAREER": "2026-12-19",
+    "190790_GS_MID_CAREER": "2026-12-19",
     "190793_GS_MID_CAREER": "2026-12-19",
     "190807_GS_MID_CAREER": "2026-12-17",
     "190865_GS_MID_CAREER": "2026-12-19",
@@ -15030,7 +15030,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/airbnb": {
-   "count": 188,
+   "count": 189,
    "fails": 0,
    "seen": {
     "6757302": "2026-12-19",
@@ -15108,7 +15108,7 @@
     "8262812": "2026-12-19",
     "8263282": "2026-12-19",
     "8263303": "2026-12-19",
-    "8271903": "2026-12-11",
+    "8271903": "2026-12-19",
     "8272848": "2026-12-08",
     "8272909": "2026-12-19",
     "8272923": "2026-12-19",
@@ -15301,7 +15301,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/algolia": {
-   "count": 20,
+   "count": 21,
    "fails": 0,
    "seen": {
     "5256159004": "2026-12-19",
@@ -15335,12 +15335,13 @@
     "6276066004": "2026-12-19",
     "6277541004": "2026-12-19",
     "6288718004": "2026-12-19",
-    "6288719004": "2026-12-19"
+    "6288719004": "2026-12-19",
+    "6301905004": "2026-12-19"
    },
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 727,
+   "count": 728,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-19",
@@ -16129,6 +16130,7 @@
     "5513899008": "2026-12-19",
     "5513924008": "2026-12-19",
     "5514023008": "2026-12-19",
+    "5514347008": "2026-12-19",
     "5514362008": "2026-12-19",
     "5514376008": "2026-12-19",
     "5514565008": "2026-12-19",
@@ -17449,7 +17451,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 747,
+   "count": 746,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-19",
@@ -19429,7 +19431,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/dropbox": {
-   "count": 80,
+   "count": 78,
    "fails": 0,
    "seen": {
     "6330333": "2026-12-19",
@@ -26707,7 +26709,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/snowflake": {
-   "count": 403,
+   "count": 404,
    "fails": 0,
    "seen": {
     "02e9f023-ffc7-408e-b602-eb852a5a8e2e": "2026-12-16",
@@ -27096,6 +27098,7 @@
     "dd74b9e7-ebed-4d23-94d0-1fbb4d90b180": "2026-12-19",
     "dde19231-6834-4955-aef0-ec780ac04de5": "2026-12-19",
     "deaebf03-4681-417b-a870-648d0d6a2a94": "2026-12-19",
+    "dfb5f245-c9a2-431a-bdaf-8d2a329b4d7d": "2026-12-19",
     "e093b7c6-3c7a-47ce-860c-7c65a6f56b8d": "2026-12-19",
     "e0ffd65a-3914-47a3-b65b-1e0dcf57e304": "2026-12-19",
     "e2739aab-b0a2-4583-92c1-13bbd4fd9672": "2026-12-19",
@@ -27178,7 +27181,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 197,
+   "fails": 198,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -27455,7 +27458,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Ciudad-de-M%C3%A9xico-Operador-de-L%C3%ADnea-de-Empacado-Ciud-2300/1436707200/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Ciudad-de-M%C3%A9xico-Operador-de-Montacargas-Ciud-2300/1436715000/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Curitiba-Supply-Chain-Professional-PR-80420-000/1421183300/": "2026-12-16",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Edogawa-Finished-Lubricants-Technologist-Advanced-Toky-134-0081/1403514100/": "2026-12-18",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Edogawa-Finished-Lubricants-Technologist-Advanced-Toky-134-0081/1403514100/": "2026-12-19",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Electrical-Maintenance-Technician-%28HebronHibernia%29/1458485700/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Fawley-Electrical-Engineering-Graduate-2027-Start-Date-Fawley-Petrochemical-Complex-HAM-SO45-1TX/1459544400/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Fawley-Gas-Chromatography-Instrument-Specialist-HAM-SO45-1TX/1451699200/": "2026-12-19",
@@ -27540,7 +27543,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Midland-Lease-Operator-%28Midland%2C-TX%29-TX-79706/1433528600/": "2026-12-06",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Midland-Portfolio-Project-Management-Engineer-Permian-TX-79711/1459491100/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Midland-Portfolio-Project-Management-Engineer-TX-79711/1459491100/": "2026-12-17",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Polymers-Advanced-MFG-Process-Engineer/1384452700/": "2026-12-18",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Polymers-Advanced-MFG-Process-Engineer/1384452700/": "2026-12-19",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Port-Allen-Laboratory-Technician-%28Port-Allen%2C-LA%29-LA-70767/1456939100/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Port-Allen-Project-Management-Engineer-LA-70767/1456108300/": "2026-12-06",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Port-Allen-Reliability-Engineer-LA-70767/1456063100/": "2026-12-06",
@@ -31189,7 +31192,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 197,
+   "fails": 198,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -31320,7 +31323,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 323,
+   "fails": 324,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -40422,7 +40425,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=141614": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=141616": "2026-12-19",
     "https://careers.ibm.com/careers/JobDetail?jobId=141619": "2026-12-04",
-    "https://careers.ibm.com/careers/JobDetail?jobId=141631": "2026-12-18",
+    "https://careers.ibm.com/careers/JobDetail?jobId=141631": "2026-12-19",
     "https://careers.ibm.com/careers/JobDetail?jobId=141633": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=141646": "2026-12-09",
     "https://careers.ibm.com/careers/JobDetail?jobId=141657": "2026-12-08",
