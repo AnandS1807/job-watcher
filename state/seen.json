@@ -1985,7 +1985,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 224,
+   "fails": 225,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6650,8 +6650,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -7312,7 +7312,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 224,
+   "fails": 225,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -14282,7 +14282,7 @@
     "190453_GS_NOTICE_OF_FILING_LCA": "2026-12-18",
     "190456_GS_NOTICE_OF_FILING_LCA": "2026-12-19",
     "190458_GS_MID_CAREER": "2026-12-10",
-    "190461_GS_EARLY_CAREER": "2026-12-11",
+    "190461_GS_EARLY_CAREER": "2026-12-19",
     "190463_GS_MID_CAREER": "2026-12-16",
     "190466_GS_NOTICE_OF_FILING_LCA": "2026-12-19",
     "190467_GS_MID_CAREER": "2026-12-14",
@@ -17559,7 +17559,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 746,
+   "count": 745,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-19",
@@ -27290,7 +27290,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 224,
+   "fails": 225,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31307,7 +31307,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 224,
+   "fails": 225,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -31438,7 +31438,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true",
-   "fails": 350,
+   "fails": 351,
    "seen": {
     "210574371": "2026-12-07",
     "210623214": "2026-12-03",
@@ -38116,6 +38116,7 @@
     "10633880": "2026-12-19",
     "10633909": "2026-12-19",
     "10633910": "2026-12-19",
+    "10633939": "2026-12-19",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
