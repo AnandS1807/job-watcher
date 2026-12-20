@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1995,7 +1995,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 486,
+   "fails": 487,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6778,8 +6778,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -7440,7 +7440,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 486,
+   "fails": 487,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -27444,7 +27444,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 486,
+   "fails": 487,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31241,6 +31241,7 @@
     "305065": "2026-12-16",
     "305076": "2026-12-20",
     "305085": "2026-12-07",
+    "305096": "2026-12-20",
     "305099": "2026-12-20",
     "305113": "2026-12-07",
     "305144": "2026-12-10",
@@ -31338,6 +31339,7 @@
     "305625": "2026-12-11",
     "305626": "2026-12-16",
     "305627": "2026-12-04",
+    "305630": "2026-12-20",
     "305636": "2026-12-16",
     "305637": "2026-12-19",
     "305639": "2026-12-15",
@@ -31363,6 +31365,8 @@
     "305708": "2026-12-08",
     "305716": "2026-12-18",
     "305717": "2026-12-15",
+    "305719": "2026-12-20",
+    "305722": "2026-12-20",
     "305723": "2026-12-18",
     "305725": "2026-12-16",
     "305726": "2026-12-20",
@@ -31496,7 +31500,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 486,
+   "fails": 487,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
