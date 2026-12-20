@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1994,7 +1994,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 469,
+   "fails": 470,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7438,7 +7438,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 469,
+   "fails": 470,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -14918,7 +14918,8 @@
   },
   "https://job-boards.greenhouse.io/agoda": {
    "count": 300,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/agoda/jobs",
+   "fails": 1,
    "seen": {
     "3317368": "2026-12-20",
     "3855570": "2026-12-20",
@@ -15274,7 +15275,8 @@
   },
   "https://job-boards.greenhouse.io/airbnb": {
    "count": 190,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/airbnb/jobs",
+   "fails": 1,
    "seen": {
     "6757302": "2026-12-20",
     "6852954": "2026-12-20",
@@ -15546,7 +15548,8 @@
   },
   "https://job-boards.greenhouse.io/algolia": {
    "count": 25,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/algolia/jobs",
+   "fails": 1,
    "seen": {
     "5256159004": "2026-12-20",
     "5842399004": "2026-12-10",
@@ -15590,7 +15593,8 @@
   },
   "https://job-boards.greenhouse.io/anthropic": {
    "count": 725,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
+   "fails": 1,
    "seen": {
     "4017331008": "2026-12-20",
     "4017544008": "2026-12-20",
@@ -16392,7 +16396,8 @@
   },
   "https://job-boards.greenhouse.io/arcesiumllc": {
    "count": 37,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/arcesiumllc/jobs",
+   "fails": 1,
    "seen": {
     "4325356007": "2026-12-15",
     "4526979007": "2026-12-20",
@@ -16447,7 +16452,8 @@
   },
   "https://job-boards.greenhouse.io/block": {
    "count": 178,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/block/jobs",
+   "fails": 1,
    "seen": {
     "4901418008": "2026-12-20",
     "4983725008": "2026-12-15",
@@ -16683,7 +16689,8 @@
   },
   "https://job-boards.greenhouse.io/cloudflare": {
    "count": 560,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs",
+   "fails": 1,
    "seen": {
     "5390243": "2026-12-20",
     "6528593": "2026-12-20",
@@ -17300,7 +17307,8 @@
   },
   "https://job-boards.greenhouse.io/coinbase": {
    "count": 221,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/coinbase/jobs",
+   "fails": 1,
    "seen": {
     "6784618": "2026-12-20",
     "7182060": "2026-12-08",
@@ -17618,7 +17626,8 @@
   },
   "https://job-boards.greenhouse.io/commvault": {
    "count": 55,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/commvault/jobs",
+   "fails": 1,
    "seen": {
     "4609213008": "2026-12-20",
     "5137752008": "2026-12-20",
@@ -17706,7 +17715,8 @@
   },
   "https://job-boards.greenhouse.io/databricks": {
    "count": 744,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/databricks/jobs",
+   "fails": 1,
    "seen": {
     "4513122002": "2026-12-20",
     "4799387002": "2026-12-18",
@@ -18597,7 +18607,8 @@
   },
   "https://job-boards.greenhouse.io/datadog": {
    "count": 392,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/datadog/jobs",
+   "fails": 1,
    "seen": {
     "1497543": "2026-12-20",
     "1694375": "2026-12-20",
@@ -19088,7 +19099,8 @@
   },
   "https://job-boards.greenhouse.io/discord": {
    "count": 23,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/discord/jobs",
+   "fails": 1,
    "seen": {
     "8299493002": "2026-12-11",
     "8649856002": "2026-12-20",
@@ -19128,7 +19140,8 @@
   },
   "https://job-boards.greenhouse.io/doordashindia": {
    "count": 14,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/doordashindia/jobs",
+   "fails": 1,
    "seen": {
     "5803440": "2026-12-20",
     "8146493": "2026-12-20",
@@ -19151,7 +19164,8 @@
   },
   "https://job-boards.greenhouse.io/doordashusa": {
    "count": 388,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/doordashusa/jobs",
+   "fails": 1,
    "seen": {
     "3547547": "2026-12-20",
     "3623888": "2026-12-20",
@@ -19687,7 +19701,8 @@
   },
   "https://job-boards.greenhouse.io/dropbox": {
    "count": 78,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/dropbox/jobs",
+   "fails": 1,
    "seen": {
     "6330333": "2026-12-20",
     "6333181": "2026-12-11",
@@ -19804,7 +19819,8 @@
   },
   "https://job-boards.greenhouse.io/druva": {
    "count": 18,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/druva/jobs",
+   "fails": 1,
    "seen": {
     "7679725002": "2026-12-20",
     "7727374002": "2026-12-20",
@@ -19833,7 +19849,8 @@
   },
   "https://job-boards.greenhouse.io/elastic": {
    "count": 323,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/elastic/jobs",
+   "fails": 1,
    "seen": {
     "7349982": "2026-12-20",
     "7447236": "2026-12-18",
@@ -20238,7 +20255,8 @@
   },
   "https://job-boards.greenhouse.io/figma": {
    "count": 152,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/figma/jobs",
+   "fails": 1,
    "seen": {
     "5364702004": "2026-12-20",
     "5415515004": "2026-12-20",
@@ -20413,7 +20431,8 @@
   },
   "https://job-boards.greenhouse.io/gitlab": {
    "count": 228,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/gitlab/jobs",
+   "fails": 1,
    "seen": {
     "8478405002": "2026-12-20",
     "8530337002": "2026-12-20",
@@ -20740,7 +20759,8 @@
   },
   "https://job-boards.greenhouse.io/gleanwork": {
    "count": 112,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/gleanwork/jobs",
+   "fails": 1,
    "seen": {
     "4006731005": "2026-12-20",
     "4006733005": "2026-12-20",
@@ -20869,7 +20889,8 @@
   },
   "https://job-boards.greenhouse.io/groww": {
    "count": 10,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/groww/jobs",
+   "fails": 1,
    "seen": {
     "4528370101": "2026-12-07",
     "4714061101": "2026-12-20",
@@ -20890,7 +20911,8 @@
   },
   "https://job-boards.greenhouse.io/harnessinc": {
    "count": 58,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/harnessinc/jobs",
+   "fails": 1,
    "seen": {
     "4587663007": "2026-12-20",
     "4688668007": "2026-12-17",
@@ -20962,7 +20984,8 @@
   },
   "https://job-boards.greenhouse.io/hasbro": {
    "count": 87,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/hasbro/jobs",
+   "fails": 1,
    "seen": {
     "4293782009": "2026-12-20",
     "4308315009": "2026-12-20",
@@ -21086,7 +21109,8 @@
   },
   "https://job-boards.greenhouse.io/highradius": {
    "count": 62,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/highradius/jobs",
+   "fails": 1,
    "seen": {
     "5808173003": "2026-12-20",
     "6313755003": "2026-12-20",
@@ -21162,7 +21186,8 @@
   },
   "https://job-boards.greenhouse.io/inmobi": {
    "count": 56,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/inmobi/jobs",
+   "fails": 1,
    "seen": {
     "6898755": "2026-12-17",
     "7116456": "2026-12-20",
@@ -21240,7 +21265,8 @@
   },
   "https://job-boards.greenhouse.io/instacart": {
    "count": 82,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/instacart/jobs",
+   "fails": 1,
    "seen": {
     "6819435": "2026-12-20",
     "6819437": "2026-12-20",
@@ -21391,7 +21417,8 @@
   },
   "https://job-boards.greenhouse.io/lgelectronics": {
    "count": 106,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/lgelectronics/jobs",
+   "fails": 1,
    "seen": {
     "4957810008": "2026-12-20",
     "5099705008": "2026-12-20",
@@ -21538,7 +21565,8 @@
   },
   "https://job-boards.greenhouse.io/mongodb": {
    "count": 455,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/mongodb/jobs",
+   "fails": 1,
    "seen": {
     "5607962": "2026-12-20",
     "6530934": "2026-12-20",
@@ -22046,7 +22074,8 @@
   },
   "https://job-boards.greenhouse.io/okta": {
    "count": 330,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/okta/jobs",
+   "fails": 1,
    "seen": {
     "6671260": "2026-12-20",
     "6899319": "2026-12-20",
@@ -22453,7 +22482,8 @@
   },
   "https://job-boards.greenhouse.io/pagerduty": {
    "count": 43,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/pagerduty/jobs",
+   "fails": 1,
    "seen": {
     "5707881004": "2026-12-20",
     "5818237004": "2026-12-20",
@@ -22519,7 +22549,8 @@
   },
   "https://job-boards.greenhouse.io/pinterest": {
    "count": 129,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/pinterest/jobs",
+   "fails": 1,
    "seen": {
     "5132899": "2026-12-20",
     "5572858": "2026-12-20",
@@ -22718,7 +22749,8 @@
   },
   "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited": {
    "count": 24,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/razorpaysoftwareprivatelimited/jobs",
+   "fails": 1,
    "seen": {
     "4715389005": "2026-12-16",
     "4725604005": "2026-12-20",
@@ -22761,7 +22793,8 @@
   },
   "https://job-boards.greenhouse.io/reddit": {
    "count": 175,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/reddit/jobs",
+   "fails": 1,
    "seen": {
     "6469397": "2026-12-20",
     "6512458": "2026-12-20",
@@ -22995,7 +23028,8 @@
   },
   "https://job-boards.greenhouse.io/robinhood": {
    "count": 215,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/robinhood/jobs",
+   "fails": 1,
    "seen": {
     "5616144": "2026-12-20",
     "6494244": "2026-12-20",
@@ -23251,7 +23285,8 @@
   },
   "https://job-boards.greenhouse.io/rubrik": {
    "count": 241,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/rubrik/jobs",
+   "fails": 1,
    "seen": {
     "2146030": "2026-12-20",
     "2333116": "2026-12-20",
@@ -23538,7 +23573,8 @@
   },
   "https://job-boards.greenhouse.io/scaleai": {
    "count": 152,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/scaleai/jobs",
+   "fails": 1,
    "seen": {
     "4282118005": "2026-12-20",
     "4363623005": "2026-12-20",
@@ -23721,7 +23757,8 @@
   },
   "https://job-boards.greenhouse.io/stripe": {
    "count": 740,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/stripe/jobs",
+   "fails": 1,
    "seen": {
     "5416444": "2026-12-20",
     "5423044": "2026-12-18",
@@ -24634,7 +24671,8 @@
   },
   "https://job-boards.greenhouse.io/towerresearchcapital": {
    "count": 89,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/towerresearchcapital/jobs",
+   "fails": 1,
    "seen": {
     "16619": "2026-12-20",
     "16635": "2026-12-20",
@@ -24732,7 +24770,8 @@
   },
   "https://job-boards.greenhouse.io/twilio": {
    "count": 103,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/twilio/jobs",
+   "fails": 1,
    "seen": {
     "6372770": "2026-12-20",
     "7689461": "2026-12-10",
@@ -24914,7 +24953,8 @@
   },
   "https://job-boards.greenhouse.io/twitch": {
    "count": 46,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/twitch/jobs",
+   "fails": 1,
    "seen": {
     "8590495002": "2026-12-20",
     "8633655002": "2026-12-15",
@@ -24984,7 +25024,8 @@
   },
   "https://job-boards.greenhouse.io/zscaler": {
    "count": 343,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/zscaler/jobs",
+   "fails": 1,
    "seen": {
     "4656399007": "2026-12-20",
     "4662814007": "2026-12-20",
@@ -27440,7 +27481,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 469,
+   "fails": 470,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31492,7 +31533,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 469,
+   "fails": 470,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
