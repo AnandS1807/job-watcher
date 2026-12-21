@@ -2003,7 +2003,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 520,
+   "fails": 521,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3489,8 +3489,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -6922,7 +6922,7 @@
     "354829": "2026-12-21",
     "354840": "2026-12-21",
     "354843": "2026-12-21",
-    "354844": "2026-12-20",
+    "354844": "2026-12-21",
     "354845": "2026-12-21",
     "354848": "2026-12-20",
     "354850": "2026-12-20",
@@ -6941,8 +6941,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -7609,7 +7609,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 520,
+   "fails": 521,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11270,7 +11270,8 @@
     "744000168100480": "2026-12-21",
     "744000168134419": "2026-12-21",
     "744000168148035": "2026-12-21",
-    "744000168156246": "2026-12-21"
+    "744000168156246": "2026-12-21",
+    "744000168161939": "2026-12-21"
    },
    "started": "2026-12-03"
   },
@@ -14328,6 +14329,7 @@
     "166512_GS_MID_CAREER": "2026-12-17",
     "166515_GS_MID_CAREER": "2026-12-15",
     "166724_GS_MID_CAREER": "2026-12-15",
+    "166845_GS_MID_CAREER": "2026-12-21",
     "167034_GS_MID_CAREER": "2026-12-15",
     "167078_GS_MID_CAREER": "2026-12-04",
     "167540_GS_MID_CAREER": "2026-12-21",
@@ -14649,7 +14651,7 @@
     "190875_GS_EARLY_CAREER": "2026-12-17",
     "190876_GS_EARLY_CAREER": "2026-12-21",
     "190880_GS_MID_CAREER": "2026-12-18",
-    "190882_GS_MID_CAREER": "2026-12-18",
+    "190882_GS_MID_CAREER": "2026-12-21",
     "190883_GS_EARLY_CAREER": "2026-12-16",
     "190958_GS_MID_CAREER": "2026-12-21",
     "190959_GS_NOTICE_OF_FILING_LCA": "2026-12-14",
@@ -14662,7 +14664,7 @@
     "191060_GS_MID_CAREER": "2026-12-21",
     "191065_GS_EARLY_CAREER": "2026-12-21",
     "191066_GS_EARLY_CAREER": "2026-12-21",
-    "191080_GS_MID_CAREER": "2026-12-18",
+    "191080_GS_MID_CAREER": "2026-12-21",
     "191098_GS_MID_CAREER": "2026-12-18",
     "191100_GS_MID_CAREER": "2026-12-18",
     "191102_GS_MID_CAREER": "2026-12-21",
@@ -27632,7 +27634,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 520,
+   "fails": 521,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -28353,7 +28355,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.lever.co/cred": {
-   "count": 14,
+   "count": 15,
    "fails": 0,
    "seen": {
     "20ff5ed8-7186-430f-a56f-8f1fac83b0c3": "2026-12-21",
@@ -28369,7 +28371,8 @@
     "913a6616-78c9-4ca3-8c92-67ddea8a80df": "2026-12-21",
     "91a5f0f1-b11f-412a-a816-ffc8b08a5617": "2026-12-21",
     "af4cc539-ea8b-4405-8067-2d7d729c9759": "2026-12-21",
-    "d35908c1-4a6f-409b-9312-75acb103d83d": "2026-12-21"
+    "d35908c1-4a6f-409b-9312-75acb103d83d": "2026-12-21",
+    "f00e9977-9605-434e-952e-2d08377191d9": "2026-12-21"
    },
    "started": "2026-12-11"
   },
@@ -28859,7 +28862,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.lever.co/pattern": {
-   "count": 79,
+   "count": 80,
    "fails": 0,
    "seen": {
     "03f7f302-c31f-460b-a09d-ed0847524b20": "2026-12-21",
@@ -28923,7 +28926,7 @@
     "8aeeb2cc-b98e-4fdc-b5bd-b62f4f516a33": "2026-12-21",
     "91f578b7-1fc7-4c90-a0d6-0fa0b95595e2": "2026-12-21",
     "956fc0f6-707e-48a4-bc2a-c44251de8d0f": "2026-12-21",
-    "9ac4820b-7452-4ff7-9fa9-fe4cb3c6b680": "2026-12-09",
+    "9ac4820b-7452-4ff7-9fa9-fe4cb3c6b680": "2026-12-21",
     "9b5eb1be-f337-4e44-87f5-6c17cc63907f": "2026-12-16",
     "9d50eaa8-218e-4fe2-9720-20102ce8f400": "2026-12-21",
     "9fab7245-fb4e-48f4-84fd-c55910eebbdc": "2026-12-21",
@@ -28966,7 +28969,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.lever.co/paytm": {
-   "count": 188,
+   "count": 189,
    "fails": 0,
    "seen": {
     "0110fe33-f00f-409b-bf8d-bd6486419077": "2026-12-21",
@@ -29114,6 +29117,7 @@
     "afab6a29-2a98-4f63-8b45-f4b0aaefc1b4": "2026-12-21",
     "b1e79ea6-5f63-46a0-b341-df4105d8807c": "2026-12-21",
     "b523c654-372b-4387-8dd4-f564cc987828": "2026-12-21",
+    "b5603813-c0a1-443a-8905-580b81b74afc": "2026-12-21",
     "b671fa55-dccf-4f1f-acc4-10e78d74c8b4": "2026-12-21",
     "b993c26f-a3e2-4ef8-8d7d-839f499ec38c": "2026-12-21",
     "bbeb1e2f-0bd0-4007-b141-a5ce3265898e": "2026-12-16",
@@ -31266,6 +31270,7 @@
     "302491": "2026-12-10",
     "302558": "2026-12-09",
     "302579": "2026-12-10",
+    "302594": "2026-12-21",
     "302596": "2026-12-04",
     "302623": "2026-12-07",
     "302626": "2026-12-04",
@@ -31703,7 +31708,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 520,
+   "fails": 521,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
