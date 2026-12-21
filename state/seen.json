@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1762,8 +1762,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 80,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-21",
     "05306D3DE2": "2026-12-21",
@@ -2069,7 +2068,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 617,
+   "fails": 618,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3555,8 +3554,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -7816,7 +7815,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 617,
+   "fails": 618,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12651,6 +12650,7 @@
     "25016970": "2026-12-21",
     "25017112": "2026-12-17",
     "25017114": "2026-12-03",
+    "25017157": "2026-12-21",
     "25017182": "2026-12-17",
     "25017343": "2026-12-21",
     "25017427": "2026-12-21",
@@ -16122,7 +16122,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/algolia": {
-   "count": 21,
+   "count": 22,
    "fails": 0,
    "seen": {
     "5256159004": "2026-12-21",
@@ -16161,12 +16161,13 @@
     "6288672004": "2026-12-21",
     "6288718004": "2026-12-21",
     "6288719004": "2026-12-21",
+    "6293766004": "2026-12-21",
     "6301905004": "2026-12-21"
    },
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 724,
+   "count": 725,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-21",
@@ -16334,6 +16335,7 @@
     "5319626008": "2026-12-21",
     "5325909008": "2026-12-21",
     "5342935008": "2026-12-21",
+    "5345085008": "2026-12-21",
     "5350448008": "2026-12-17",
     "5357739008": "2026-12-21",
     "5357933008": "2026-12-21",
@@ -18299,7 +18301,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 732,
+   "count": 730,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-21",
@@ -28119,7 +28121,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 617,
+   "fails": 618,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -30739,6 +30741,7 @@
     "744000168304739": "2026-12-21",
     "744000168304837": "2026-12-21",
     "744000168305071": "2026-12-21",
+    "744000168306620": "2026-12-21",
     "744000168307309": "2026-12-21"
    },
    "started": "2026-12-03"
@@ -32356,7 +32359,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 617,
+   "fails": 618,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -39511,6 +39514,7 @@
     "10634716": "2026-12-21",
     "10634736": "2026-12-21",
     "10634739": "2026-12-21",
+    "10634770": "2026-12-21",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -40954,6 +40958,7 @@
     "74129169830552262": "2026-12-17",
     "74139318838272710": "2026-12-18",
     "74264784496665286": "2026-12-08",
+    "74296652080259782": "2026-12-21",
     "74305482533020358": "2026-12-21",
     "74349441523294918": "2026-12-03",
     "74482834617574086": "2026-12-15",
