@@ -2005,7 +2005,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 522,
+   "fails": 523,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6928,7 +6928,7 @@
     "354844": "2026-12-21",
     "354845": "2026-12-21",
     "354848": "2026-12-21",
-    "354850": "2026-12-20",
+    "354850": "2026-12-21",
     "354859": "2026-12-20",
     "354863": "2026-12-20",
     "354866": "2026-12-20",
@@ -7612,7 +7612,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 522,
+   "fails": 523,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -14529,6 +14529,7 @@
     "188834_GS_MID_CAREER": "2026-12-09",
     "188835_GS_MID_CAREER": "2026-12-14",
     "188991_GS_MID_CAREER": "2026-12-09",
+    "189004_GS_MID_CAREER": "2026-12-21",
     "189085_GS_MID_CAREER": "2026-12-18",
     "189086_GS_MID_CAREER": "2026-12-18",
     "189087_GS_MID_CAREER": "2026-12-21",
@@ -14596,8 +14597,8 @@
     "190225_GS_MID_CAREER": "2026-12-16",
     "190226_GS_MID_CAREER": "2026-12-11",
     "190227_GS_MID_CAREER": "2026-12-11",
-    "190228_GS_MID_CAREER": "2026-12-11",
-    "190230_GS_MID_CAREER": "2026-12-17",
+    "190228_GS_MID_CAREER": "2026-12-21",
+    "190230_GS_MID_CAREER": "2026-12-21",
     "190236_GS_MID_CAREER": "2026-12-15",
     "190240_GS_MID_CAREER": "2026-12-07",
     "190242_GS_MID_CAREER": "2026-12-21",
@@ -15107,7 +15108,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 296,
+   "count": 297,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-21",
@@ -15458,7 +15459,8 @@
     "8497753": "2026-12-21",
     "8497754": "2026-12-21",
     "8500346": "2026-12-21",
-    "8500348": "2026-12-21"
+    "8500348": "2026-12-21",
+    "8505827": "2026-12-21"
    },
    "started": "2026-12-11"
   },
@@ -20932,7 +20934,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/gleanwork": {
-   "count": 112,
+   "count": 113,
    "fails": 0,
    "seen": {
     "4006731005": "2026-12-21",
@@ -21056,7 +21058,8 @@
     "4765704005": "2026-12-21",
     "4765705005": "2026-12-21",
     "4765706005": "2026-12-21",
-    "4765721005": "2026-12-21"
+    "4765721005": "2026-12-21",
+    "4765734005": "2026-12-21"
    },
    "started": "2026-12-11"
   },
@@ -25178,7 +25181,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/zscaler": {
-   "count": 340,
+   "count": 341,
    "fails": 0,
    "seen": {
     "4656399007": "2026-12-21",
@@ -25585,6 +25588,7 @@
     "5327400007": "2026-12-21",
     "5327644007": "2026-12-21",
     "5327780007": "2026-12-21",
+    "5327782007": "2026-12-21",
     "5327792007": "2026-12-21",
     "5328936007": "2026-12-21",
     "5329200007": "2026-12-21"
@@ -27638,7 +27642,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 522,
+   "fails": 523,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31714,7 +31718,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 522,
+   "fails": 523,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
