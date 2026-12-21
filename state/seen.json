@@ -1999,7 +1999,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 502,
+   "fails": 503,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3834,6 +3834,7 @@
     "https://careers.ey.com/ey/job/Calgary-Senior-Tax-Staff-Global-Compliance-and-Reporting-Calgary-AB-T2P-1M4/1456196633/": "2026-12-09",
     "https://careers.ey.com/ey/job/Camana-Bay-FSO-EY-Parthenon-Transaction-Diligence-Senior-KY11106/1377453533/": "2026-12-07",
     "https://careers.ey.com/ey/job/Canberra-EY-External-Security-Vetting-Analyst-Experienced-NV2-Vetter-ACT-2601/1415054033/": "2026-12-06",
+    "https://careers.ey.com/ey/job/Canberra-Expression-of-Interest-Business-Consulting-Canberra-ACT-2601/1468047333/": "2026-12-21",
     "https://careers.ey.com/ey/job/Canberra-Manager-Organisational-Change-ACT-2601/1449226633/": "2026-12-17",
     "https://careers.ey.com/ey/job/Canberra-Senior-Manager-Audit-ACT-2601/1467515833/": "2026-12-18",
     "https://careers.ey.com/ey/job/Caracas-Manager-Corporate-Tax-Advisory-1-Cara/1446304933/": "2026-12-08",
@@ -4409,6 +4410,7 @@
     "https://careers.ey.com/ey/job/Melbourne-EY-Parthenon-Manager-Mergers-and-Acquisitions-VIC-3000/1445596533/": "2026-12-05",
     "https://careers.ey.com/ey/job/Melbourne-EY-Parthenon-Senior-Manager-Deal-Origination-VIC-3000/1450558833/": "2026-12-21",
     "https://careers.ey.com/ey/job/Melbourne-Ethics-Program-Manager-Associate-Director-VIC-3000/1450558133/": "2026-12-21",
+    "https://careers.ey.com/ey/job/Melbourne-Expression-of-Interest-Business-Consulting-Melbourne-VIC-3000/1468046733/": "2026-12-21",
     "https://careers.ey.com/ey/job/Melbourne-Manager-or-Senior-Manager-Financial-Reporting-Specialist-VIC-3000/1457419533/": "2026-12-15",
     "https://careers.ey.com/ey/job/Melbourne-Security-Engineer-%28Splunk-SME-Splunk-Engineer%29-VIC-3000/1466556133/": "2026-12-16",
     "https://careers.ey.com/ey/job/Melbourne-Senior-Consultant-Corporate-Tax%2C-Private-Clients-VIC-3000/1409173633/": "2026-12-20",
@@ -7471,7 +7473,7 @@
     "446722756792": "2026-12-17",
     "446722758846": "2026-12-17",
     "446722759775": "2026-12-21",
-    "446722760323": "2026-12-20",
+    "446722760323": "2026-12-21",
     "446722761032": "2026-12-21",
     "446722761144": "2026-12-21",
     "446722761478": "2026-12-20",
@@ -7523,7 +7525,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 502,
+   "fails": 503,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -16770,7 +16772,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/cloudflare": {
-   "count": 562,
+   "count": 560,
    "fails": 0,
    "seen": {
     "5390243": "2026-12-21",
@@ -27531,7 +27533,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 502,
+   "fails": 503,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31588,7 +31590,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 502,
+   "fails": 503,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
