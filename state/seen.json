@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1742,7 +1742,8 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 80,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
+   "fails": 1,
    "seen": {
     "040BAFB8BE": "2026-12-21",
     "05306D3DE2": "2026-12-21",
@@ -2048,7 +2049,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 598,
+   "fails": 599,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3534,8 +3535,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "fails": 0,
-   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
+   "fails": 1,
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -7087,6 +7088,7 @@
     "446718486360": "2026-12-15",
     "446718541124": "2026-12-14",
     "446718668666": "2026-12-09",
+    "446718674553": "2026-12-21",
     "446718678238": "2026-12-09",
     "446718717733": "2026-12-15",
     "446718721215": "2026-12-15",
@@ -7176,6 +7178,7 @@
     "446721035541": "2026-12-15",
     "446721035547": "2026-12-15",
     "446721035939": "2026-12-08",
+    "446721046069": "2026-12-21",
     "446721046163": "2026-12-14",
     "446721049044": "2026-12-21",
     "446721061005": "2026-12-07",
@@ -7770,7 +7773,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 598,
+   "fails": 599,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -23321,7 +23324,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/reddit": {
-   "count": 176,
+   "count": 175,
    "fails": 0,
    "seen": {
     "6469397": "2026-12-21",
@@ -23556,7 +23559,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/robinhood": {
-   "count": 213,
+   "count": 214,
    "fails": 0,
    "seen": {
     "5616144": "2026-12-21",
@@ -23807,7 +23810,8 @@
     "8488643": "2026-12-21",
     "8496628": "2026-12-21",
     "8498950": "2026-12-21",
-    "8500641": "2026-12-21"
+    "8500641": "2026-12-21",
+    "8506828": "2026-12-21"
    },
    "started": "2026-12-11"
   },
@@ -26246,7 +26250,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 898,
+   "count": 899,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-21",
@@ -26830,6 +26834,7 @@
     "87ff0e5a-efd2-41a6-bf23-775c87730a6c": "2026-12-16",
     "88164d12-c8ed-4b62-ae26-dcb6f1cc8482": "2026-12-21",
     "8842f4d5-dabb-4b15-a339-36ab13a6db11": "2026-12-21",
+    "88782cf7-0f8e-4d43-b90f-23d919d1749a": "2026-12-21",
     "88a57561-561b-4a14-bc43-78bc7f144164": "2026-12-21",
     "88d4dce1-a3ef-495f-b711-54988812336b": "2026-12-07",
     "88db99b3-9689-43d1-9223-215be81a0c02": "2026-12-21",
@@ -27340,7 +27345,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/plaid": {
-   "count": 129,
+   "count": 128,
    "fails": 0,
    "seen": {
     "027e260d-230b-4f7c-b145-dfade9d49bd6": "2026-12-18",
@@ -28021,7 +28026,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 598,
+   "fails": 599,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -28300,6 +28305,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Exchange-Management-Analyst-Capi-C1001ADA/1427415000/": "2026-12-06",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Financial-Close-Analyst-Capi-C1001ADA/1457871500/": "2026-12-13",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Integrated-Talent-Insights-Sr_-Advisor-1-Capi-C1107CBE/1455269700/": "2026-12-03",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Legal-Administrative-Assistant-Capi-C1107CBE/1460396500/": "2026-12-21",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Materials-Supply-Coordinator-Capi-C1107CBE/1449832100/": "2026-12-13",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Payment-Solutions-Advisor-Capi-C1001ADA/1458908900/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Procurement-Contract-Management-Specialist-Associate-Capi-C1107CBE/1441258400/": "2026-12-18",
@@ -29376,7 +29382,8 @@
   },
   "https://jobs.lever.co/paytm": {
    "count": 187,
-   "fails": 0,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "0110fe33-f00f-409b-bf8d-bd6486419077": "2026-12-21",
     "0196d8f3-c3dd-40a0-b2d2-ef364c727733": "2026-12-21",
@@ -30992,7 +30999,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 409,
+   "count": 410,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-21",
@@ -31517,7 +31524,10 @@
     "744000168178314": "2026-12-21",
     "744000168179580": "2026-12-21",
     "744000168181869": "2026-12-21",
-    "744000168212038": "2026-12-21"
+    "744000168212038": "2026-12-21",
+    "744000168290879": "2026-12-21",
+    "744000168291109": "2026-12-21",
+    "744000168291669": "2026-12-21"
    },
    "started": "2026-12-11"
   },
@@ -32231,7 +32241,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 598,
+   "fails": 599,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -39340,6 +39350,7 @@
     "10634454": "2026-12-21",
     "10634473": "2026-12-21",
     "10634478": "2026-12-21",
+    "10634482": "2026-12-21",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
