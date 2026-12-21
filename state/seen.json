@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2068,7 +2068,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 615,
+   "fails": 616,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6051,6 +6051,7 @@
     "346695": "2026-12-04",
     "346705": "2026-12-04",
     "346710": "2026-12-11",
+    "346718": "2026-12-21",
     "346736": "2026-12-09",
     "346771": "2026-12-09",
     "346775": "2026-12-21",
@@ -7810,7 +7811,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 615,
+   "fails": 616,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -23152,7 +23153,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/pinterest": {
-   "count": 126,
+   "count": 127,
    "fails": 0,
    "seen": {
     "5132899": "2026-12-21",
@@ -23347,6 +23348,7 @@
     "8470928": "2026-12-21",
     "8474621": "2026-12-21",
     "8475845": "2026-12-21",
+    "8477738": "2026-12-21",
     "8486227": "2026-12-21",
     "8495523": "2026-12-21"
    },
@@ -28111,7 +28113,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 615,
+   "fails": 616,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32347,7 +32349,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 615,
+   "fails": 616,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -36542,7 +36544,7 @@
    "started": "2026-12-11"
   },
   "https://talent.lowes.com/in/en": {
-   "count": 42,
+   "count": 41,
    "fails": 0,
    "feed": "phenom:[\"https://talent.lowes.com\", \"LOWEUS\", \"en_in\", \"in\", \"page13\"]",
    "seen": {
@@ -39497,6 +39499,7 @@
     "10634700": "2026-12-21",
     "10634703": "2026-12-21",
     "10634708": "2026-12-21",
+    "10634716": "2026-12-21",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -43039,6 +43042,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=148090": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=148099": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=148101": "2026-12-10",
+    "https://careers.ibm.com/careers/JobDetail?jobId=148104": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=148111": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=148115": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=148125": "2026-12-04",
@@ -43403,7 +43407,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=149484": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=149485": "2026-12-16",
     "https://careers.ibm.com/careers/JobDetail?jobId=149486": "2026-12-17",
-    "https://careers.ibm.com/careers/JobDetail?jobId=149488": "2026-12-15",
+    "https://careers.ibm.com/careers/JobDetail?jobId=149488": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=149491": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=149493": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=149494": "2026-12-16",
