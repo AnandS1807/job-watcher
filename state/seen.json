@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -803,6 +803,7 @@
     "1970393557055357": "2026-12-18",
     "1970393557055426": "2026-12-04",
     "1970393557055490": "2026-12-14",
+    "1970393557055635": "2026-12-21",
     "1970393557055727": "2026-12-04",
     "1970393557055772": "2026-12-16",
     "1970393557055807": "2026-12-14",
@@ -1708,7 +1709,8 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 80,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
+   "fails": 1,
    "seen": {
     "040BAFB8BE": "2026-12-21",
     "05306D3DE2": "2026-12-21",
@@ -2014,7 +2016,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 546,
+   "fails": 547,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7673,7 +7675,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 546,
+   "fails": 547,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11360,7 +11362,10 @@
     "744000168184198": "2026-12-21",
     "744000168184919": "2026-12-21",
     "744000168185719": "2026-12-21",
-    "744000168188179": "2026-12-21"
+    "744000168188179": "2026-12-21",
+    "744000168188784": "2026-12-21",
+    "744000168190008": "2026-12-21",
+    "744000168190579": "2026-12-21"
    },
    "started": "2026-12-03"
   },
@@ -14497,7 +14502,7 @@
     "179875_GS_MID_CAREER": "2026-12-11",
     "179882_GS_MID_CAREER": "2026-12-11",
     "179950_GS_EARLY_CAREER": "2026-12-10",
-    "180186_GS_MID_CAREER": "2026-12-16",
+    "180186_GS_MID_CAREER": "2026-12-21",
     "180263_GS_MID_CAREER": "2026-12-21",
     "180431_GS_MID_CAREER": "2026-12-04",
     "180696_GS_MID_CAREER": "2026-12-03",
@@ -14668,7 +14673,7 @@
     "189560_GS_MID_CAREER": "2026-12-07",
     "189608_GS_MID_CAREER": "2026-12-07",
     "189666_GS_MID_CAREER": "2026-12-04",
-    "189668_GS_MID_CAREER": "2026-12-09",
+    "189668_GS_MID_CAREER": "2026-12-21",
     "189669_GS_MID_CAREER": "2026-12-09",
     "189670_GS_NOTICE_OF_FILING_LCA": "2026-12-14",
     "189681_GS_NOTICE_OF_FILING_LCA": "2026-12-14",
@@ -21467,7 +21472,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/inmobi": {
-   "count": 55,
+   "count": 54,
    "fails": 0,
    "seen": {
     "6898755": "2026-12-17",
@@ -27761,7 +27766,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 546,
+   "fails": 547,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -28288,7 +28293,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.jobvite.com/nutanix/jobs": {
-   "count": 121,
+   "count": 120,
    "fails": 0,
    "seen": {
     "https://jobs.jobvite.com/nutanix/job/o06yAfwY": "2026-12-14",
@@ -28493,8 +28498,7 @@
   },
   "https://jobs.lever.co/cred": {
    "count": 16,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "20ff5ed8-7186-430f-a56f-8f1fac83b0c3": "2026-12-21",
     "224c14b0-0317-4512-b380-60c8acb2d4c2": "2026-12-21",
@@ -30510,7 +30514,8 @@
     "1000000000008945": "2026-12-21",
     "1000000000008968": "2026-12-21",
     "1000000000008973": "2026-12-21",
-    "1000000000008978": "2026-12-21"
+    "1000000000008978": "2026-12-21",
+    "1000000000009003": "2026-12-21"
    },
    "started": "2026-12-11"
   },
@@ -30662,7 +30667,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 411,
+   "count": 410,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-21",
@@ -31191,7 +31196,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 137,
+   "count": 138,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -31379,7 +31384,8 @@
     "6000000001664906": "2026-12-21",
     "6000000001665086": "2026-12-21",
     "6000000001665299": "2026-12-21",
-    "6000000001665418": "2026-12-21"
+    "6000000001665418": "2026-12-21",
+    "6000000001665564": "2026-12-21"
    },
    "started": "2026-12-11"
   },
@@ -31871,7 +31877,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 546,
+   "fails": 547,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -33557,10 +33563,12 @@
     "210818241": "2026-12-21",
     "210818242": "2026-12-21",
     "210818258": "2026-12-21",
+    "210818386": "2026-12-21",
     "210818456": "2026-12-21",
     "210818649": "2026-12-21",
     "210818667": "2026-12-21",
     "210818668": "2026-12-21",
+    "210818676": "2026-12-21",
     "210818679": "2026-12-21",
     "210818969": "2026-12-20",
     "210818970": "2026-12-20",
