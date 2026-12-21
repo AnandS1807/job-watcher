@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2008,7 +2008,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 530,
+   "fails": 531,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3494,8 +3494,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -6948,8 +6948,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -7631,8 +7631,8 @@
   },
   "https://careers.se.com/jobs": {
    "count": 50,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.se.com/jobs",
-   "fails": 530,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
+   "fails": 531,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11297,7 +11297,8 @@
     "744000168161939": "2026-12-21",
     "744000168163559": "2026-12-21",
     "744000168166269": "2026-12-21",
-    "744000168166785": "2026-12-21"
+    "744000168166785": "2026-12-21",
+    "744000168167929": "2026-12-21"
    },
    "started": "2026-12-03"
   },
@@ -16900,7 +16901,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/cloudflare": {
-   "count": 560,
+   "count": 561,
    "fails": 0,
    "seen": {
     "5390243": "2026-12-21",
@@ -17510,6 +17511,7 @@
     "8496796": "2026-12-21",
     "8497397": "2026-12-21",
     "8497404": "2026-12-21",
+    "8497560": "2026-12-21",
     "8497989": "2026-12-21",
     "8499831": "2026-12-21",
     "8499944": "2026-12-21",
@@ -27670,7 +27672,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 530,
+   "fails": 531,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -27783,6 +27785,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Antwerpen-Senior-Ecotoxicologist-VAN-2030/1429303900/": "2026-12-10",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-2027ING-Wells-Research-Engineer-%28Fluid-Mechanics%29-KA-560066/1459921600/": "2026-12-21",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-2027INH-Completions-Engineer%28INDIA-ONLY%29-KA-560066/1459923500/": "2026-12-21",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-2027INH-IGA-Developer-%28Full-Stack%29-KA-560066/1460215400/": "2026-12-21",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-2027INH-Wells-Quality-Engineer-OCTG-KA-560066/1459920000/": "2026-12-21",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-2027INH-Wells-Research-Engineer-%28Solid-Mechanics%29-KA-560066/1459920900/": "2026-12-21",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-AI-Ops-and-Agentic-AI-Engineer-KA-560066/1459464000/": "2026-12-18",
@@ -30555,7 +30558,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 411,
+   "count": 410,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-21",
@@ -31752,7 +31755,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 530,
+   "fails": 531,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -35875,7 +35878,7 @@
     "LOWEUSJR02727336EXTERNALENIN": "2026-12-21",
     "LOWEUSJR02727503EXTERNALENIN": "2026-12-21",
     "LOWEUSJR02727978EXTERNALENIN": "2026-12-21",
-    "LOWEUSJR02729203EXTERNALENIN": "2026-12-18",
+    "LOWEUSJR02729203EXTERNALENIN": "2026-12-21",
     "LOWEUSJR02731121EXTERNALENIN": "2026-12-16",
     "LOWEUSJR02731131EXTERNALENIN": "2026-12-21"
    },
