@@ -1730,7 +1730,9 @@
     "1970393557141469": "2026-12-21",
     "1970393557141470": "2026-12-21",
     "1970393557141502": "2026-12-21",
-    "1970393557141667": "2026-12-21"
+    "1970393557141667": "2026-12-21",
+    "1970393557141677": "2026-12-21",
+    "1970393557141678": "2026-12-21"
    },
    "started": "2026-12-03"
   },
@@ -2042,7 +2044,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 587,
+   "fails": 588,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6142,6 +6144,7 @@
     "349944": "2026-12-09",
     "349945": "2026-12-04",
     "350028": "2026-12-12",
+    "350052": "2026-12-21",
     "350056": "2026-12-18",
     "350062": "2026-12-07",
     "350076": "2026-12-10",
@@ -7015,6 +7018,7 @@
     "354894": "2026-12-21",
     "354902": "2026-12-21",
     "354927": "2026-12-21",
+    "354935": "2026-12-21",
     "354939": "2026-12-21",
     "354944": "2026-12-21",
     "354945": "2026-12-21",
@@ -7744,7 +7748,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 587,
+   "fails": 588,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11490,7 +11494,10 @@
     "744000168256059": "2026-12-21",
     "744000168256980": "2026-12-21",
     "744000168263399": "2026-12-21",
-    "744000168268419": "2026-12-21"
+    "744000168268419": "2026-12-21",
+    "744000168268623": "2026-12-21",
+    "744000168268966": "2026-12-21",
+    "744000168271039": "2026-12-21"
    },
    "started": "2026-12-03"
   },
@@ -19078,7 +19085,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/datadog": {
-   "count": 395,
+   "count": 394,
    "fails": 0,
    "seen": {
     "1497543": "2026-12-21",
@@ -27966,7 +27973,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 587,
+   "fails": 588,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -28587,6 +28594,7 @@
     "https://jobs.jobvite.com/nutanix/job/oNvbBfwO": "2026-12-17",
     "https://jobs.jobvite.com/nutanix/job/oO81Afwh": "2026-12-21",
     "https://jobs.jobvite.com/nutanix/job/oOVcBfwg": "2026-12-21",
+    "https://jobs.jobvite.com/nutanix/job/oOsfBfwQ": "2026-12-21",
     "https://jobs.jobvite.com/nutanix/job/oOtbBfwN": "2026-12-17",
     "https://jobs.jobvite.com/nutanix/job/oOv8AfwL": "2026-12-21",
     "https://jobs.jobvite.com/nutanix/job/oPNPAfwL": "2026-12-18",
@@ -32169,7 +32177,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 587,
+   "fails": 588,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -33575,6 +33583,7 @@
     "210814517": "2026-12-16",
     "210814519": "2026-12-15",
     "210814531": "2026-12-21",
+    "210814551": "2026-12-21",
     "210814562": "2026-12-16",
     "210814565": "2026-12-15",
     "210814581": "2026-12-15",
@@ -33825,6 +33834,7 @@
     "210816864": "2026-12-16",
     "210816894": "2026-12-16",
     "210816918": "2026-12-15",
+    "210816943": "2026-12-21",
     "210816961": "2026-12-21",
     "210816962": "2026-12-16",
     "210816969": "2026-12-16",
