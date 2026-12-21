@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -669,6 +669,7 @@
     "1970393557027529": "2026-12-21",
     "1970393557027538": "2026-12-09",
     "1970393557031030": "2026-12-15",
+    "1970393557037550": "2026-12-21",
     "1970393557037568": "2026-12-08",
     "1970393557037836": "2026-12-14",
     "1970393557037897": "2026-12-08",
@@ -729,6 +730,7 @@
     "1970393557047175": "2026-12-04",
     "1970393557047398": "2026-12-11",
     "1970393557047620": "2026-12-17",
+    "1970393557047820": "2026-12-21",
     "1970393557047965": "2026-12-16",
     "1970393557048060": "2026-12-03",
     "1970393557048145": "2026-12-11",
@@ -1010,7 +1012,7 @@
     "1970393557096922": "2026-12-14",
     "1970393557097040": "2026-12-18",
     "1970393557097324": "2026-12-18",
-    "1970393557097581": "2026-12-14",
+    "1970393557097581": "2026-12-21",
     "1970393557098220": "2026-12-14",
     "1970393557098591": "2026-12-14",
     "1970393557098704": "2026-12-14",
@@ -2009,7 +2011,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 536,
+   "fails": 537,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7652,7 +7654,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 536,
+   "fails": 537,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11322,7 +11324,9 @@
     "744000168168129": "2026-12-21",
     "744000168168629": "2026-12-21",
     "744000168169099": "2026-12-21",
-    "744000168170689": "2026-12-21"
+    "744000168170689": "2026-12-21",
+    "744000168172274": "2026-12-21",
+    "744000168172389": "2026-12-21"
    },
    "started": "2026-12-03"
   },
@@ -12571,7 +12575,8 @@
     "25020952": "2026-12-18",
     "25020954": "2026-12-21",
     "25020972": "2026-12-21",
-    "25020985": "2026-12-21"
+    "25020985": "2026-12-21",
+    "25021006": "2026-12-21"
    },
    "started": "2026-12-03"
   },
@@ -15518,7 +15523,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/airbnb": {
-   "count": 189,
+   "count": 188,
    "fails": 0,
    "seen": {
     "6757302": "2026-12-21",
@@ -27702,7 +27707,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 536,
+   "fails": 537,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -27815,6 +27820,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Antwerpen-Senior-Ecotoxicologist-VAN-2030/1429303900/": "2026-12-10",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-2027ING-Wells-Research-Engineer-%28Fluid-Mechanics%29-KA-560066/1459921600/": "2026-12-21",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-2027INH-Completions-Engineer%28INDIA-ONLY%29-KA-560066/1459923500/": "2026-12-21",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-2027INH-Full-Stack-Web-Developer%28ASP_NET%2CC%29-KA-560066/1460219300/": "2026-12-21",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-2027INH-IGA-Developer-%28Full-Stack%29-KA-560066/1460215400/": "2026-12-21",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-2027INH-Wells-Quality-Engineer-OCTG-KA-560066/1459920000/": "2026-12-21",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-2027INH-Wells-Research-Engineer-%28Solid-Mechanics%29-KA-560066/1459920900/": "2026-12-21",
@@ -30590,7 +30596,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 411,
+   "count": 410,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-21",
@@ -31116,7 +31122,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 136,
+   "count": 137,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -31302,7 +31308,8 @@
     "6000000001664689": "2026-12-21",
     "6000000001664882": "2026-12-21",
     "6000000001664906": "2026-12-21",
-    "6000000001665086": "2026-12-21"
+    "6000000001665086": "2026-12-21",
+    "6000000001665299": "2026-12-21"
    },
    "started": "2026-12-11"
   },
@@ -31792,7 +31799,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 536,
+   "fails": 537,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -33186,7 +33193,7 @@
     "210814688": "2026-12-21",
     "210814690": "2026-12-15",
     "210814691": "2026-12-14",
-    "210814699": "2026-12-19",
+    "210814699": "2026-12-21",
     "210814704": "2026-12-07",
     "210814706": "2026-12-08",
     "210814707": "2026-12-14",
@@ -33469,6 +33476,7 @@
     "210818126": "2026-12-21",
     "210818198": "2026-12-21",
     "210818207": "2026-12-21",
+    "210818228": "2026-12-21",
     "210818235": "2026-12-21",
     "210818240": "2026-12-21",
     "210818241": "2026-12-21",
@@ -38745,6 +38753,7 @@
     "10634042": "2026-12-21",
     "10634051": "2026-12-21",
     "10634055": "2026-12-21",
+    "10634065": "2026-12-21",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
