@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2069,7 +2069,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 619,
+   "fails": 620,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -5260,6 +5260,7 @@
     "159675": "2026-12-09",
     "159682": "2026-12-21",
     "159698": "2026-12-07",
+    "159885": "2026-12-21",
     "159966": "2026-12-03",
     "159971": "2026-12-03",
     "160002": "2026-12-09",
@@ -7816,7 +7817,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 619,
+   "fails": 620,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11891,7 +11892,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/averydennison": {
-   "count": 421,
+   "count": 422,
    "fails": 0,
    "seen": {
     "743999878030532": "2026-12-21",
@@ -12540,7 +12541,8 @@
     "744000168298254": "2026-12-21",
     "744000168300594": "2026-12-21",
     "744000168306736": "2026-12-21",
-    "744000168308609": "2026-12-21"
+    "744000168308609": "2026-12-21",
+    "744000168315544": "2026-12-21"
    },
    "started": "2026-12-03"
   },
@@ -14685,6 +14687,7 @@
     "164878_GS_MID_CAREER": "2026-12-16",
     "165198_GS_MID_CAREER": "2026-12-11",
     "165512_GS_MID_CAREER": "2026-12-18",
+    "165569_GS_EXECUTIVE": "2026-12-21",
     "165704_GS_MID_CAREER": "2026-12-04",
     "166054_GS_MID_CAREER": "2026-12-17",
     "166372_GS_MID_CAREER": "2026-12-07",
@@ -14795,6 +14798,7 @@
     "184226_GS_MID_CAREER": "2026-12-08",
     "184426_GS_EARLY_CAREER": "2026-12-18",
     "184439_GS_MID_CAREER": "2026-12-18",
+    "184458_GS_MID_CAREER": "2026-12-21",
     "184552_GS_MID_CAREER": "2026-12-21",
     "184556_GS_MID_CAREER": "2026-12-21",
     "184622_GS_MID_CAREER": "2026-12-21",
@@ -19195,7 +19199,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/datadog": {
-   "count": 391,
+   "count": 390,
    "fails": 0,
    "seen": {
     "1497543": "2026-12-21",
@@ -20440,7 +20444,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/elastic": {
-   "count": 320,
+   "count": 322,
    "fails": 0,
    "seen": {
     "7349982": "2026-12-21",
@@ -20823,6 +20827,7 @@
     "8493938": "2026-12-21",
     "8493942": "2026-12-21",
     "8494028": "2026-12-21",
+    "8494462": "2026-12-21",
     "8494540": "2026-12-21",
     "8495038": "2026-12-21",
     "8495042": "2026-12-21",
@@ -20842,7 +20847,8 @@
     "8501881": "2026-12-21",
     "8501889": "2026-12-21",
     "8501890": "2026-12-21",
-    "8501891": "2026-12-21"
+    "8501891": "2026-12-21",
+    "8507421": "2026-12-21"
    },
    "started": "2026-12-11"
   },
@@ -24374,7 +24380,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 732,
+   "count": 733,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-21",
@@ -25284,6 +25290,7 @@
     "8496305": "2026-12-21",
     "8496836": "2026-12-21",
     "8498667": "2026-12-21",
+    "8498670": "2026-12-21",
     "8499408": "2026-12-21",
     "8499999": "2026-12-21",
     "8501360": "2026-12-21",
@@ -25391,7 +25398,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/twilio": {
-   "count": 105,
+   "count": 106,
    "fails": 0,
    "seen": {
     "6372770": "2026-12-21",
@@ -25526,6 +25533,7 @@
     "8417808": "2026-12-10",
     "8419044": "2026-12-15",
     "8420905": "2026-12-21",
+    "8430759": "2026-12-21",
     "8433710": "2026-12-21",
     "8435213": "2026-12-21",
     "8437959": "2026-12-21",
@@ -26156,7 +26164,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/notion": {
-   "count": 175,
+   "count": 174,
    "fails": 0,
    "seen": {
     "00960f3c-46b6-4ad5-ae6b-4175035b3cb9": "2026-12-21",
@@ -28122,7 +28130,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 619,
+   "fails": 620,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -28631,6 +28639,7 @@
     "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-Plant-Operator-Student-%28Cold-Lake%2C-AB%29-AB-T0A-2E0/1456124900/": "2026-12-06",
     "https://jobs.exxonmobil.com/Imperial/job/Edmonton-Business-Planning-and-Performance-Advisor-AB-T6B-2T4/1415444500/": "2026-12-12",
     "https://jobs.exxonmobil.com/Imperial/job/Edmonton-Environmental-&-Regulatory-Advisor-Midstream-%28E&R-Advisor%29-AB-T6B-2T4/1459329700/": "2026-12-17",
+    "https://jobs.exxonmobil.com/Imperial/job/Edmonton-ExtractionTailings-Area-Engineer-Kearl-AB-T6B-2T4/1460513400/": "2026-12-21",
     "https://jobs.exxonmobil.com/Imperial/job/Edmonton-Opportunity-Management-Advisor-Mine-Water-AB-T6B-2T4/1456416600/": "2026-12-09",
     "https://jobs.exxonmobil.com/Imperial/job/Edmonton-Opportunity-Management-Advisor-Tailings-AB-T6B-2T4/1456433500/": "2026-12-09",
     "https://jobs.exxonmobil.com/Imperial/job/Edmonton-Planning-&-Stewardship-Advisor-AB-T6B-2T4/1415445100/": "2026-12-07",
@@ -28652,7 +28661,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.jobvite.com/nutanix/jobs": {
-   "count": 118,
+   "count": 119,
    "fails": 0,
    "seen": {
     "https://jobs.jobvite.com/nutanix/job/o06yAfwY": "2026-12-14",
@@ -28816,7 +28825,7 @@
     "https://jobs.jobvite.com/nutanix/job/ojw8Afwh": "2026-12-21",
     "https://jobs.jobvite.com/nutanix/job/ok15AfwK": "2026-12-21",
     "https://jobs.jobvite.com/nutanix/job/ok5dBfwX": "2026-12-16",
-    "https://jobs.jobvite.com/nutanix/job/oktOAfwV": "2026-12-15",
+    "https://jobs.jobvite.com/nutanix/job/oktOAfwV": "2026-12-21",
     "https://jobs.jobvite.com/nutanix/job/olJUAfwi": "2026-12-15",
     "https://jobs.jobvite.com/nutanix/job/olfIAfwC": "2026-12-21",
     "https://jobs.jobvite.com/nutanix/job/omDAAfwT": "2026-12-14",
@@ -32360,7 +32369,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 619,
+   "fails": 620,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -33954,6 +33963,7 @@
     "210816017": "2026-12-21",
     "210816022": "2026-12-15",
     "210816034": "2026-12-16",
+    "210816041": "2026-12-21",
     "210816056": "2026-12-15",
     "210816083": "2026-12-15",
     "210816085": "2026-12-16",
@@ -39512,6 +39522,7 @@
     "10634699": "2026-12-21",
     "10634700": "2026-12-21",
     "10634703": "2026-12-21",
+    "10634704": "2026-12-21",
     "10634708": "2026-12-21",
     "10634716": "2026-12-21",
     "10634736": "2026-12-21",
@@ -39519,6 +39530,7 @@
     "10634770": "2026-12-21",
     "10634773": "2026-12-21",
     "10634775": "2026-12-21",
+    "10634782": "2026-12-21",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
