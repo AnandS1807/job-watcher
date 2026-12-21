@@ -2008,7 +2008,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 528,
+   "fails": 529,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7607,6 +7607,7 @@
     "446722793113": "2026-12-21",
     "446722793262": "2026-12-21",
     "446722793513": "2026-12-21",
+    "446722794292": "2026-12-21",
     "446722794850": "2026-12-21",
     "446722797100": "2026-12-21",
     "446722801480": "2026-12-21",
@@ -7630,7 +7631,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 528,
+   "fails": 529,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11293,7 +11294,8 @@
     "744000168148035": "2026-12-21",
     "744000168156246": "2026-12-21",
     "744000168161939": "2026-12-21",
-    "744000168163559": "2026-12-21"
+    "744000168163559": "2026-12-21",
+    "744000168166269": "2026-12-21"
    },
    "started": "2026-12-03"
   },
@@ -11607,7 +11609,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/averydennison": {
-   "count": 423,
+   "count": 421,
    "fails": 0,
    "seen": {
     "743999878030532": "2026-12-21",
@@ -18812,7 +18814,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/datadog": {
-   "count": 392,
+   "count": 396,
    "fails": 0,
    "seen": {
     "1497543": "2026-12-21",
@@ -19247,12 +19249,12 @@
     "8438577": "2026-12-21",
     "8440033": "2026-12-21",
     "8440132": "2026-12-21",
-    "8440177": "2026-12-18",
+    "8440177": "2026-12-21",
     "8440361": "2026-12-21",
     "8441585": "2026-12-21",
     "8441588": "2026-12-21",
     "8442250": "2026-12-21",
-    "8442251": "2026-12-18",
+    "8442251": "2026-12-21",
     "8442831": "2026-12-21",
     "8443242": "2026-12-21",
     "8443249": "2026-12-21",
@@ -19298,7 +19300,9 @@
     "8494463": "2026-12-21",
     "8497765": "2026-12-21",
     "8500618": "2026-12-21",
-    "8501791": "2026-12-21"
+    "8501791": "2026-12-21",
+    "8505699": "2026-12-21",
+    "8505709": "2026-12-21"
    },
    "started": "2026-12-03"
   },
@@ -27663,7 +27667,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 528,
+   "fails": 529,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -27856,6 +27860,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Product-Performance-Advisor-KA-560066/1390945900/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Project-Contracts-Engineer-KA-560066/1386445300/": "2026-12-19",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Project-Control-Engineer-KA-560066/1382880300/": "2026-12-07",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Project-Controls-Advisor-Advanced-KA-560066/1460213600/": "2026-12-21",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Project-Engineer-KA-560066/1382867600/": "2026-12-07",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Project-Procurement-Advisor-KA-560066/1459081000/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Project-Quality-Advisor-Advanced-KA-560066/1458683600/": "2026-12-17",
@@ -31071,7 +31076,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 136,
+   "count": 135,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -31743,7 +31748,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 528,
+   "fails": 529,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -32647,7 +32652,7 @@
     "210809512": "2026-12-14",
     "210809514": "2026-12-16",
     "210809523": "2026-12-16",
-    "210809529": "2026-12-07",
+    "210809529": "2026-12-21",
     "210809552": "2026-12-14",
     "210809559": "2026-12-03",
     "210809585": "2026-12-19",
