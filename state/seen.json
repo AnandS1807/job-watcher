@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -581,7 +581,7 @@
     "1970393556985606": "2026-12-17",
     "1970393556986140": "2026-12-18",
     "1970393556988108": "2026-12-21",
-    "1970393556988939": "2026-12-03",
+    "1970393556988939": "2026-12-21",
     "1970393556989082": "2026-12-15",
     "1970393556989627": "2026-12-11",
     "1970393556989680": "2026-12-14",
@@ -1714,8 +1714,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 80,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-21",
     "05306D3DE2": "2026-12-21",
@@ -2021,7 +2020,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 556,
+   "fails": 557,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3507,8 +3506,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
-   "fails": 1,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.e",
+   "fails": 2,
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -7691,8 +7690,8 @@
   },
   "https://careers.se.com/jobs": {
    "count": 50,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 556,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.se.com/jobs",
+   "fails": 557,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11401,7 +11400,9 @@
     "744000168203838": "2026-12-21",
     "744000168203939": "2026-12-21",
     "744000168204449": "2026-12-21",
-    "744000168207018": "2026-12-21"
+    "744000168207018": "2026-12-21",
+    "744000168208732": "2026-12-21",
+    "744000168209124": "2026-12-21"
    },
    "started": "2026-12-03"
   },
@@ -14594,7 +14595,7 @@
     "184887_GS_MID_CAREER": "2026-12-08",
     "184915_GS_MID_CAREER": "2026-12-11",
     "184916_GS_MID_CAREER": "2026-12-09",
-    "184978_GS_MID_CAREER": "2026-12-17",
+    "184978_GS_MID_CAREER": "2026-12-21",
     "184985_GS_EARLY_CAREER": "2026-12-08",
     "185024_GS_MID_CAREER": "2026-12-10",
     "185122_GS_MID_CAREER": "2026-12-18",
@@ -14709,7 +14710,7 @@
     "189474_GS_MID_CAREER": "2026-12-14",
     "189476_GS_MID_CAREER": "2026-12-03",
     "189477_GS_MID_CAREER": "2026-12-03",
-    "189478_GS_MID_CAREER": "2026-12-10",
+    "189478_GS_MID_CAREER": "2026-12-21",
     "189480_GS_MID_CAREER": "2026-12-21",
     "189498_GS_MID_CAREER": "2026-12-16",
     "189500_GS_MID_CAREER": "2026-12-21",
@@ -16739,7 +16740,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/arcesiumllc": {
-   "count": 37,
+   "count": 38,
    "fails": 0,
    "seen": {
     "4325356007": "2026-12-15",
@@ -16789,7 +16790,8 @@
     "5309048007": "2026-12-21",
     "5319947007": "2026-12-11",
     "5326014007": "2026-12-21",
-    "5326999007": "2026-12-21"
+    "5326999007": "2026-12-21",
+    "5332945007": "2026-12-21"
    },
    "started": "2026-12-03"
   },
@@ -24089,7 +24091,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 735,
+   "count": 734,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-21",
@@ -25354,7 +25356,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/zscaler": {
-   "count": 340,
+   "count": 339,
    "fails": 0,
    "seen": {
     "4656399007": "2026-12-21",
@@ -27344,7 +27346,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/snowflake": {
-   "count": 403,
+   "count": 402,
    "fails": 0,
    "seen": {
     "02e9f023-ffc7-408e-b602-eb852a5a8e2e": "2026-12-16",
@@ -27818,7 +27820,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 556,
+   "fails": 557,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -28346,7 +28348,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.jobvite.com/nutanix/jobs": {
-   "count": 120,
+   "count": 121,
    "fails": 0,
    "seen": {
     "https://jobs.jobvite.com/nutanix/job/o06yAfwY": "2026-12-14",
@@ -28448,6 +28450,7 @@
     "https://jobs.jobvite.com/nutanix/job/oSHaBfw4": "2026-12-21",
     "https://jobs.jobvite.com/nutanix/job/oSK3AfwZ": "2026-12-14",
     "https://jobs.jobvite.com/nutanix/job/oSr5AfwI": "2026-12-21",
+    "https://jobs.jobvite.com/nutanix/job/oSz9BfwV": "2026-12-21",
     "https://jobs.jobvite.com/nutanix/job/oTW1Afwa": "2026-12-21",
     "https://jobs.jobvite.com/nutanix/job/oTX8Afwi": "2026-12-21",
     "https://jobs.jobvite.com/nutanix/job/oTtdBfwU": "2026-12-15",
@@ -29377,6 +29380,9 @@
    "fails": 0,
    "seen": {
     "744000158233259": "2026-12-17",
+    "744000161721979": "2026-12-21",
+    "744000161722589": "2026-12-21",
+    "744000161722669": "2026-12-21",
     "744000162024859": "2026-12-15",
     "744000164869179": "2026-12-03",
     "744000164870739": "2026-12-03",
@@ -30365,7 +30371,10 @@
     "744000168195033": "2026-12-21",
     "744000168198274": "2026-12-21",
     "744000168198959": "2026-12-21",
-    "744000168201229": "2026-12-21"
+    "744000168201229": "2026-12-21",
+    "744000168202279": "2026-12-21",
+    "744000168206956": "2026-12-21",
+    "744000168207629": "2026-12-21"
    },
    "started": "2026-12-03"
   },
@@ -31947,7 +31956,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 556,
+   "fails": 557,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -38929,6 +38938,9 @@
     "10634142": "2026-12-21",
     "10634145": "2026-12-21",
     "10634147": "2026-12-21",
+    "10634149": "2026-12-21",
+    "10634150": "2026-12-21",
+    "10634151": "2026-12-21",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -39968,6 +39980,7 @@
     "129486092775629510": "2026-12-09",
     "129512876191687366": "2026-12-11",
     "129684004868629190": "2026-12-09",
+    "129694308495172294": "2026-12-21",
     "129772339461006022": "2026-12-16",
     "129839602943828678": "2026-12-14",
     "129897705261408966": "2026-12-11",
@@ -40524,6 +40537,7 @@
     "82018251659190982": "2026-12-08",
     "82069112661910214": "2026-12-03",
     "82119415318880966": "2026-12-04",
+    "82147027663626950": "2026-12-21",
     "82214613268996806": "2026-12-17",
     "82241001548063430": "2026-12-17",
     "82332995452576454": "2026-12-03",
