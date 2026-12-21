@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2046,7 +2046,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 593,
+   "fails": 594,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7025,6 +7025,7 @@
     "354927": "2026-12-21",
     "354935": "2026-12-21",
     "354939": "2026-12-21",
+    "354943": "2026-12-21",
     "354944": "2026-12-21",
     "354945": "2026-12-21",
     "354946": "2026-12-21",
@@ -7039,8 +7040,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -7758,7 +7759,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 593,
+   "fails": 594,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -16941,7 +16942,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/block": {
-   "count": 178,
+   "count": 179,
    "fails": 0,
    "seen": {
     "4901418008": "2026-12-21",
@@ -17146,6 +17147,7 @@
     "5499748008": "2026-12-21",
     "5503646008": "2026-12-21",
     "5503686008": "2026-12-21",
+    "5503969008": "2026-12-21",
     "5504387008": "2026-12-21",
     "5505294008": "2026-12-21",
     "5505298008": "2026-12-21",
@@ -22573,7 +22575,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/okta": {
-   "count": 333,
+   "count": 334,
    "fails": 0,
    "seen": {
     "6671260": "2026-12-21",
@@ -22979,6 +22981,7 @@
     "8501352": "2026-12-21",
     "8501357": "2026-12-21",
     "8501519": "2026-12-21",
+    "8502571": "2026-12-21",
     "8505853": "2026-12-21",
     "8505863": "2026-12-21",
     "8505865": "2026-12-21",
@@ -24076,7 +24079,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/scaleai": {
-   "count": 152,
+   "count": 151,
    "fails": 0,
    "seen": {
     "4282118005": "2026-12-21",
@@ -24259,7 +24262,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 734,
+   "count": 733,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-21",
@@ -27993,7 +27996,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 593,
+   "fails": 594,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32200,7 +32203,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 593,
+   "fails": 594,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -32467,6 +32470,7 @@
     "210770938": "2026-12-04",
     "210771384": "2026-12-04",
     "210771508": "2026-12-11",
+    "210771548": "2026-12-21",
     "210771996": "2026-12-14",
     "210772060": "2026-12-07",
     "210772104": "2026-12-21",
@@ -32602,6 +32606,7 @@
     "210784360": "2026-12-04",
     "210784443": "2026-12-04",
     "210784574": "2026-12-04",
+    "210784644": "2026-12-21",
     "210784813": "2026-12-11",
     "210784881": "2026-12-07",
     "210784933": "2026-12-21",
@@ -32831,6 +32836,7 @@
     "210801553": "2026-12-04",
     "210801562": "2026-12-07",
     "210801656": "2026-12-08",
+    "210801691": "2026-12-21",
     "210801777": "2026-12-04",
     "210801874": "2026-12-16",
     "210801890": "2026-12-11",
@@ -33555,6 +33561,7 @@
     "210814007": "2026-12-21",
     "210814013": "2026-12-08",
     "210814021": "2026-12-16",
+    "210814033": "2026-12-21",
     "210814052": "2026-12-21",
     "210814053": "2026-12-14",
     "210814064": "2026-12-04",
@@ -39241,6 +39248,7 @@
     "10633909": "2026-12-21",
     "10633910": "2026-12-21",
     "10633939": "2026-12-21",
+    "10633990": "2026-12-21",
     "10633996": "2026-12-21",
     "10634007": "2026-12-21",
     "10634008": "2026-12-21",
