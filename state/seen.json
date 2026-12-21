@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -618,7 +618,7 @@
     "1970393557000677": "2026-12-08",
     "1970393557000927": "2026-12-08",
     "1970393557001395": "2026-12-14",
-    "1970393557001415": "2026-12-04",
+    "1970393557001415": "2026-12-21",
     "1970393557001463": "2026-12-18",
     "1970393557001607": "2026-12-17",
     "1970393557001650": "2026-12-19",
@@ -1762,7 +1762,8 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 80,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
+   "fails": 1,
    "seen": {
     "040BAFB8BE": "2026-12-21",
     "05306D3DE2": "2026-12-21",
@@ -2068,7 +2069,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 616,
+   "fails": 617,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3554,8 +3555,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "fails": 0,
-   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
+   "fails": 1,
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -5787,6 +5788,7 @@
     "163962": "2026-12-15",
     "163963": "2026-12-17",
     "163967": "2026-12-21",
+    "163975": "2026-12-21",
     "163978": "2026-12-16",
     "163984": "2026-12-18",
     "163988": "2026-12-17",
@@ -5953,6 +5955,7 @@
     "342758": "2026-12-09",
     "342761": "2026-12-09",
     "342762": "2026-12-09",
+    "342769": "2026-12-21",
     "342780": "2026-12-11",
     "342786": "2026-12-11",
     "342815": "2026-12-06",
@@ -7076,7 +7079,8 @@
     "354964": "2026-12-21",
     "354972": "2026-12-21",
     "354975": "2026-12-21",
-    "355017": "2026-12-21"
+    "355017": "2026-12-21",
+    "355028": "2026-12-21"
    },
    "started": "2026-12-03"
   },
@@ -7196,6 +7200,7 @@
     "446720780788": "2026-12-09",
     "446720841451": "2026-12-16",
     "446720845273": "2026-12-14",
+    "446720845422": "2026-12-21",
     "446720857909": "2026-12-03",
     "446720863657": "2026-12-16",
     "446720877661": "2026-12-08",
@@ -7276,7 +7281,7 @@
     "446721651086": "2026-12-08",
     "446721661838": "2026-12-15",
     "446721678122": "2026-12-09",
-    "446721689446": "2026-12-08",
+    "446721689446": "2026-12-21",
     "446721694272": "2026-12-16",
     "446721694951": "2026-12-08",
     "446721728491": "2026-12-08",
@@ -7811,7 +7816,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 616,
+   "fails": 617,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -14727,7 +14732,7 @@
     "177383_GS_MID_CAREER": "2026-12-16",
     "177430_GS_MID_CAREER": "2026-12-21",
     "177443_GS_MID_CAREER": "2026-12-17",
-    "177540_GS_MID_CAREER": "2026-12-07",
+    "177540_GS_MID_CAREER": "2026-12-21",
     "177645_GS_MID_CAREER": "2026-12-21",
     "177868_GS_EARLY_CAREER": "2026-12-09",
     "178281_GS_MID_CAREER": "2026-12-17",
@@ -14837,7 +14842,7 @@
     "186421_GS_MID_CAREER": "2026-12-07",
     "186503_GS_MID_CAREER": "2026-12-21",
     "186566_GS_MID_CAREER": "2026-12-17",
-    "186706_GS_MID_CAREER": "2026-12-19",
+    "186706_GS_MID_CAREER": "2026-12-21",
     "186795_GS_MID_CAREER": "2026-12-09",
     "186844_GS_MID_CAREER": "2026-12-18",
     "187139_GS_MID_CAREER": "2026-12-14",
@@ -16117,7 +16122,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/algolia": {
-   "count": 22,
+   "count": 21,
    "fails": 0,
    "seen": {
     "5256159004": "2026-12-21",
@@ -18294,7 +18299,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 733,
+   "count": 732,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-21",
@@ -26148,7 +26153,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/notion": {
-   "count": 174,
+   "count": 175,
    "fails": 0,
    "seen": {
     "00960f3c-46b6-4ad5-ae6b-4175035b3cb9": "2026-12-21",
@@ -26209,6 +26214,7 @@
     "499cda6b-522b-4596-8a4c-30efbb1e6b2a": "2026-12-21",
     "4bc0802c-b5e0-411c-be01-daaea2bc3ae0": "2026-12-21",
     "4f678608-f9f7-455d-b81c-9433ec974d0e": "2026-12-21",
+    "52fd9d0c-053f-4944-9a0d-edb699c58555": "2026-12-21",
     "576401b9-66e7-4407-a9e2-8aafaa590082": "2026-12-21",
     "57b88701-42ce-4c7d-901d-bf65a6256ebc": "2026-12-21",
     "58f8804f-0260-4f76-81d8-774e72f4a018": "2026-12-21",
@@ -28113,7 +28119,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 616,
+   "fails": 617,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32043,7 +32049,7 @@
     "304990": "2026-12-07",
     "305001": "2026-12-03",
     "305004": "2026-12-21",
-    "305005": "2026-12-15",
+    "305005": "2026-12-21",
     "305013": "2026-12-10",
     "305014": "2026-12-09",
     "305021": "2026-12-15",
@@ -32249,6 +32255,7 @@
     "305902": "2026-12-17",
     "305908": "2026-12-17",
     "305909": "2026-12-15",
+    "305913": "2026-12-21",
     "305915": "2026-12-14",
     "305922": "2026-12-09",
     "305923": "2026-12-21",
@@ -32349,7 +32356,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 616,
+   "fails": 617,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -33266,6 +33273,7 @@
     "210809063": "2026-12-14",
     "210809107": "2026-12-16",
     "210809128": "2026-12-14",
+    "210809147": "2026-12-21",
     "210809158": "2026-12-09",
     "210809187": "2026-12-09",
     "210809232": "2026-12-15",
@@ -39462,6 +39470,7 @@
     "10634204": "2026-12-21",
     "10634232": "2026-12-21",
     "10634254": "2026-12-21",
+    "10634272": "2026-12-21",
     "10634275": "2026-12-21",
     "10634286": "2026-12-21",
     "10634290": "2026-12-21",
@@ -39500,6 +39509,8 @@
     "10634703": "2026-12-21",
     "10634708": "2026-12-21",
     "10634716": "2026-12-21",
+    "10634736": "2026-12-21",
+    "10634739": "2026-12-21",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -41595,6 +41606,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=130795": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=130880": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=130960": "2026-12-11",
+    "https://careers.ibm.com/careers/JobDetail?jobId=131040": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=131135": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=131201": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=131437": "2026-12-07",
