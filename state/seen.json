@@ -887,6 +887,7 @@
     "1970393557074512": "2026-12-18",
     "1970393557074525": "2026-12-09",
     "1970393557074533": "2026-12-15",
+    "1970393557074615": "2026-12-21",
     "1970393557074618": "2026-12-04",
     "1970393557074627": "2026-12-11",
     "1970393557074632": "2026-12-16",
@@ -963,6 +964,7 @@
     "1970393557077598": "2026-12-06",
     "1970393557077599": "2026-12-03",
     "1970393557077605": "2026-12-06",
+    "1970393557077638": "2026-12-21",
     "1970393557078044": "2026-12-12",
     "1970393557078045": "2026-12-09",
     "1970393557078048": "2026-12-09",
@@ -2046,7 +2048,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 597,
+   "fails": 598,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -5829,7 +5831,8 @@
     "164367": "2026-12-21",
     "164387": "2026-12-21",
     "164415": "2026-12-21",
-    "164432": "2026-12-21"
+    "164432": "2026-12-21",
+    "164521": "2026-12-21"
    },
    "started": "2026-12-03"
   },
@@ -6974,6 +6977,7 @@
     "354646": "2026-12-17",
     "354648": "2026-12-17",
     "354651": "2026-12-17",
+    "354700": "2026-12-21",
     "354707": "2026-12-21",
     "354709": "2026-12-21",
     "354710": "2026-12-21",
@@ -7766,7 +7770,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 597,
+   "fails": 598,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -17195,7 +17199,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/cloudflare": {
-   "count": 559,
+   "count": 558,
    "fails": 0,
    "seen": {
     "5390243": "2026-12-21",
@@ -19675,7 +19679,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashusa": {
-   "count": 384,
+   "count": 385,
    "fails": 0,
    "seen": {
     "3547547": "2026-12-21",
@@ -20206,7 +20210,8 @@
     "8502176": "2026-12-21",
     "8502251": "2026-12-21",
     "8502431": "2026-12-18",
-    "8502481": "2026-12-21"
+    "8502481": "2026-12-21",
+    "8506709": "2026-12-21"
    },
    "started": "2026-12-03"
   },
@@ -21777,7 +21782,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/instacart": {
-   "count": 80,
+   "count": 77,
    "fails": 0,
    "seen": {
     "6819435": "2026-12-21",
@@ -26241,7 +26246,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 897,
+   "count": 898,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-21",
@@ -27088,6 +27093,7 @@
     "c7c5ef17-af83-483c-a825-f461f9f63b17": "2026-12-21",
     "c7f26e3d-7345-44a6-8e5a-3599679bfe9e": "2026-12-21",
     "c7fb8105-f760-40a6-84dc-0a49f9ed93da": "2026-12-21",
+    "c819f25d-cba3-4568-bfbf-570cf4ed5256": "2026-12-21",
     "c8270289-d73d-4ad6-8cae-2b537f8d9062": "2026-12-21",
     "c8b47444-79af-4d42-bcda-8fc8b3d4bec9": "2026-12-21",
     "c8eda1e9-10f9-4fc8-b88a-042ea6751d5b": "2026-12-21",
@@ -28015,7 +28021,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 597,
+   "fails": 598,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -28588,6 +28594,7 @@
     "https://jobs.jobvite.com/nutanix/job/oAlbBfwr": "2026-12-21",
     "https://jobs.jobvite.com/nutanix/job/oAo9Bfws": "2026-12-11",
     "https://jobs.jobvite.com/nutanix/job/oAyWAfwo": "2026-12-16",
+    "https://jobs.jobvite.com/nutanix/job/oBMcBfwU": "2026-12-21",
     "https://jobs.jobvite.com/nutanix/job/oBRdBfw0": "2026-12-17",
     "https://jobs.jobvite.com/nutanix/job/oBVXAfwN": "2026-12-21",
     "https://jobs.jobvite.com/nutanix/job/oC5dBfwf": "2026-12-21",
@@ -30985,7 +30992,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 410,
+   "count": 409,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-21",
@@ -32224,7 +32231,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 597,
+   "fails": 598,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -39331,6 +39338,8 @@
     "10634408": "2026-12-21",
     "10634443": "2026-12-21",
     "10634454": "2026-12-21",
+    "10634473": "2026-12-21",
+    "10634478": "2026-12-21",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
