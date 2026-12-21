@@ -2003,7 +2003,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 518,
+   "fails": 519,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7011,6 +7011,7 @@
     "446719953174": "2026-12-09",
     "446720121589": "2026-12-13",
     "446720174470": "2026-12-14",
+    "446720179723": "2026-12-21",
     "446720181055": "2026-12-15",
     "446720202486": "2026-12-20",
     "446720214294": "2026-12-20",
@@ -7465,6 +7466,8 @@
     "446722665078": "2026-12-16",
     "446722666169": "2026-12-17",
     "446722671845": "2026-12-21",
+    "446722671969": "2026-12-21",
+    "446722671999": "2026-12-21",
     "446722673371": "2026-12-15",
     "446722673429": "2026-12-16",
     "446722673558": "2026-12-16",
@@ -7606,7 +7609,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 518,
+   "fails": 519,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -27629,7 +27632,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 518,
+   "fails": 519,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -28121,7 +28124,7 @@
     "https://jobs.exxonmobil.com/Imperial/job/Calgary-Human-Resources-Labour-Advisor-Edmonton-AB-T2C-5N1/1448163700/": "2026-12-07",
     "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-ElectricianMillwright-Technician-%28Cold-Lake%2C-AB%29-AB-T0A-2E0/1456007300/": "2026-12-06",
     "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-Field-Operator-%284-Month-Student-Trainee%29-AB-T0A-2E0/1457918000/": "2026-12-14",
-    "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-Operations-Advisor-AB-T0A-2E0/1460056200/": "2026-12-20",
+    "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-Operations-Advisor-AB-T0A-2E0/1460056200/": "2026-12-21",
     "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-Plant-Operator-%28Cold-Lake%2C-AB%29-AB-T0A-2E0/1459694300/": "2026-12-18",
     "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-Plant-Operator-Student-%28Cold-Lake%2C-AB%29-AB-T0A-2E0/1456124900/": "2026-12-06",
     "https://jobs.exxonmobil.com/Imperial/job/Edmonton-Business-Planning-and-Performance-Advisor-AB-T6B-2T4/1415444500/": "2026-12-12",
@@ -31032,7 +31035,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 138,
+   "count": 134,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -31699,7 +31702,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 518,
+   "fails": 519,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
