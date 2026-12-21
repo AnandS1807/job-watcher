@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2082,7 +2082,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 634,
+   "fails": 635,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -5527,6 +5527,7 @@
     "163178": "2026-12-10",
     "163182": "2026-12-10",
     "163186": "2026-12-07",
+    "163189": "2026-12-21",
     "163199": "2026-12-18",
     "163200": "2026-12-07",
     "163201": "2026-12-16",
@@ -7850,7 +7851,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 634,
+   "fails": 635,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -15883,7 +15884,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/airbnb": {
-   "count": 195,
+   "count": 196,
    "fails": 0,
    "seen": {
     "6757302": "2026-12-21",
@@ -16146,6 +16147,7 @@
     "8499345": "2026-12-21",
     "8499353": "2026-12-21",
     "8499981": "2026-12-21",
+    "8501266": "2026-12-21",
     "8501288": "2026-12-21",
     "8501301": "2026-12-21",
     "8501392": "2026-12-21",
@@ -28200,7 +28202,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 634,
+   "fails": 635,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32443,7 +32445,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 634,
+   "fails": 635,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -39638,8 +39640,7 @@
   },
   "https://www.atlassian.com/company/careers/all-jobs": {
    "count": 208,
-   "error": "shows 0 jobs now, it had 208 before. The site may have changed",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "https://www.atlassian.com/company/careers/details/24831": "2026-12-11",
     "https://www.atlassian.com/company/careers/details/24899": "2026-12-21",
