@@ -2012,7 +2012,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 540,
+   "fails": 541,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3498,8 +3498,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -6910,6 +6910,7 @@
     "354710": "2026-12-21",
     "354711": "2026-12-21",
     "354712": "2026-12-21",
+    "354713": "2026-12-21",
     "354714": "2026-12-21",
     "354715": "2026-12-21",
     "354720": "2026-12-21",
@@ -7483,6 +7484,7 @@
     "446722651717": "2026-12-16",
     "446722663732": "2026-12-15",
     "446722664023": "2026-12-15",
+    "446722664413": "2026-12-21",
     "446722664417": "2026-12-15",
     "446722664430": "2026-12-15",
     "446722665078": "2026-12-16",
@@ -7581,6 +7583,7 @@
     "446722754427": "2026-12-21",
     "446722754453": "2026-12-21",
     "446722755976": "2026-12-17",
+    "446722755983": "2026-12-21",
     "446722756004": "2026-12-17",
     "446722756012": "2026-12-17",
     "446722756666": "2026-12-20",
@@ -7661,7 +7664,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 540,
+   "fails": 541,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11334,7 +11337,9 @@
     "744000168170689": "2026-12-21",
     "744000168172274": "2026-12-21",
     "744000168172389": "2026-12-21",
-    "744000168174154": "2026-12-21"
+    "744000168174154": "2026-12-21",
+    "744000168178398": "2026-12-21",
+    "744000168178445": "2026-12-21"
    },
    "started": "2026-12-03"
   },
@@ -14584,6 +14589,7 @@
     "188561_GS_MID_CAREER": "2026-12-18",
     "188575_GS_MID_CAREER": "2026-12-09",
     "188637_GS_EARLY_CAREER": "2026-12-09",
+    "188643_GS_MID_CAREER": "2026-12-21",
     "188689_GS_MID_CAREER": "2026-12-11",
     "188705_GS_MID_CAREER": "2026-12-07",
     "188712_GS_MID_CAREER": "2026-12-03",
@@ -15847,7 +15853,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 723,
+   "count": 722,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-21",
@@ -22359,6 +22365,7 @@
     "7982838": "2026-12-21",
     "7988286": "2026-12-21",
     "7992071": "2026-12-21",
+    "7992342": "2026-12-21",
     "8003027": "2026-12-14",
     "8007078": "2026-12-18",
     "8007091": "2026-12-21",
@@ -27718,7 +27725,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 540,
+   "fails": 541,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -28245,7 +28252,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.jobvite.com/nutanix/jobs": {
-   "count": 123,
+   "count": 120,
    "fails": 0,
    "seen": {
     "https://jobs.jobvite.com/nutanix/job/o06yAfwY": "2026-12-14",
@@ -30256,7 +30263,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.smartrecruiters.com/PHONEPELIMITED": {
-   "count": 189,
+   "count": 188,
    "fails": 0,
    "seen": {
     "1000000000001173": "2026-12-21",
@@ -31139,7 +31146,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 136,
+   "count": 137,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -31326,7 +31333,8 @@
     "6000000001664882": "2026-12-21",
     "6000000001664906": "2026-12-21",
     "6000000001665086": "2026-12-21",
-    "6000000001665299": "2026-12-21"
+    "6000000001665299": "2026-12-21",
+    "6000000001665418": "2026-12-21"
    },
    "started": "2026-12-11"
   },
@@ -31817,7 +31825,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 540,
+   "fails": 541,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
