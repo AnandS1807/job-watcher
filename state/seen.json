@@ -1696,8 +1696,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 81,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-21",
     "05306D3DE2": "2026-12-21",
@@ -2003,7 +2002,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 512,
+   "fails": 513,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6941,8 +6940,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -7605,7 +7604,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 512,
+   "fails": 513,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12210,6 +12209,7 @@
     "744000168000169": "2026-12-21",
     "744000168046829": "2026-12-21",
     "744000168102965": "2026-12-21",
+    "744000168159302": "2026-12-21",
     "744000168160069": "2026-12-21"
    },
    "started": "2026-12-03"
@@ -15096,7 +15096,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 297,
+   "count": 296,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-21",
@@ -17886,7 +17886,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 744,
+   "count": 745,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-21",
@@ -18772,7 +18772,8 @@
     "8990273002": "2026-12-21",
     "8990280002": "2026-12-21",
     "8990283002": "2026-12-21",
-    "8992199002": "2026-12-21"
+    "8992199002": "2026-12-21",
+    "8994844002": "2026-12-21"
    },
    "started": "2026-12-11"
   },
@@ -27625,7 +27626,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 512,
+   "fails": 513,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -28853,8 +28854,7 @@
   },
   "https://jobs.lever.co/pattern": {
    "count": 79,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "03f7f302-c31f-460b-a09d-ed0847524b20": "2026-12-21",
     "048881c9-9b97-4f7d-9e57-566420851525": "2026-12-21",
@@ -30500,7 +30500,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 410,
+   "count": 411,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-21",
@@ -31019,7 +31019,8 @@
     "744000168116309": "2026-12-21",
     "744000168116878": "2026-12-21",
     "744000168134922": "2026-12-21",
-    "744000168137832": "2026-12-21"
+    "744000168137832": "2026-12-21",
+    "744000168158915": "2026-12-21"
    },
    "started": "2026-12-11"
   },
@@ -31691,7 +31692,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 512,
+   "fails": 513,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -38614,6 +38615,7 @@
     "10633996": "2026-12-21",
     "10634007": "2026-12-21",
     "10634008": "2026-12-21",
+    "10634018": "2026-12-21",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
