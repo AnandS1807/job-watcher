@@ -1694,6 +1694,7 @@
     "1970393557139791": "2026-12-21",
     "1970393557139799": "2026-12-21",
     "1970393557139810": "2026-12-18",
+    "1970393557139811": "2026-12-21",
     "1970393557139818": "2026-12-19",
     "1970393557139841": "2026-12-18",
     "1970393557139860": "2026-12-19",
@@ -2059,7 +2060,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 604,
+   "fails": 605,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -2440,7 +2441,7 @@
    "started": "2026-12-03"
   },
   "https://careers.bcg.com/global/en/search-results": {
-   "count": 967,
+   "count": 964,
    "fails": 0,
    "feed": "phenom:[\"https://careers.bcg.com\", \"BCG1US\", \"en_global\", \"global\", \"page17\"]",
    "seen": {
@@ -7788,7 +7789,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 604,
+   "fails": 605,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -15802,7 +15803,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/airbnb": {
-   "count": 193,
+   "count": 192,
    "fails": 0,
    "seen": {
     "6757302": "2026-12-21",
@@ -19149,7 +19150,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/datadog": {
-   "count": 393,
+   "count": 392,
    "fails": 0,
    "seen": {
     "1497543": "2026-12-21",
@@ -19706,7 +19707,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashusa": {
-   "count": 385,
+   "count": 384,
    "fails": 0,
    "seen": {
     "3547547": "2026-12-21",
@@ -21810,7 +21811,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/instacart": {
-   "count": 70,
+   "count": 72,
    "fails": 0,
    "seen": {
     "6819435": "2026-12-21",
@@ -21957,6 +21958,8 @@
     "8499086": "2026-12-17",
     "8499294": "2026-12-21",
     "8499296": "2026-12-21",
+    "8506345": "2026-12-21",
+    "8506347": "2026-12-21",
     "8506888": "2026-12-21"
    },
    "started": "2026-12-03"
@@ -28059,7 +28062,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 604,
+   "fails": 605,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -28508,6 +28511,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Diesel-and-Jet-Fuel-Trading-Analyst-TX-77389/1440211800/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Electrical-Engineer-Advanced-TX-77389/1418139400/": "2026-12-08",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Environmental-Coordinator-TX-77389/1407493500/": "2026-12-03",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Environmental-Scientist-TX-77389/1460434300/": "2026-12-21",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Experienced-Reservoir-Simulation-Engineer-TX-77389/1399964000/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Experienced-Talent-Sourcer-TX-77389/1439277100/": "2026-12-12",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Experienced-Unconventional-Reservoir-Engineer-TX-77389/1421283900/": "2026-12-16",
@@ -31979,6 +31983,7 @@
     "305014": "2026-12-09",
     "305021": "2026-12-15",
     "305027": "2026-12-16",
+    "305034": "2026-12-21",
     "305035": "2026-12-09",
     "305036": "2026-12-20",
     "305045": "2026-12-09",
@@ -32276,7 +32281,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 604,
+   "fails": 605,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -33698,6 +33703,7 @@
     "210814468": "2026-12-08",
     "210814470": "2026-12-08",
     "210814473": "2026-12-15",
+    "210814475": "2026-12-21",
     "210814477": "2026-12-21",
     "210814481": "2026-12-15",
     "210814483": "2026-12-14",
@@ -39406,6 +39412,7 @@
     "10634526": "2026-12-21",
     "10634528": "2026-12-21",
     "10634531": "2026-12-21",
+    "10634660": "2026-12-21",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -40816,6 +40823,7 @@
     "72536355439026886": "2026-12-14",
     "72536553007522502": "2026-12-10",
     "72580250004792006": "2026-12-09",
+    "72704421804286662": "2026-12-21",
     "72746628447904454": "2026-12-03",
     "72784720512852678": "2026-12-18",
     "72795234592793286": "2026-12-21",
@@ -43581,7 +43589,7 @@
   }
  },
  "searches": [],
- "tg_offset": 127012723,
+ "tg_offset": 127012725,
  "workday": {
   "rate_limited": 0,
   "requests": 0,
