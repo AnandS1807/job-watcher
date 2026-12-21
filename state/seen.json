@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2008,7 +2008,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 531,
+   "fails": 532,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6948,8 +6948,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -7075,6 +7075,7 @@
     "446721035547": "2026-12-15",
     "446721035939": "2026-12-08",
     "446721046163": "2026-12-14",
+    "446721049044": "2026-12-21",
     "446721061005": "2026-12-07",
     "446721109383": "2026-12-10",
     "446721114778": "2026-12-03",
@@ -7632,7 +7633,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 531,
+   "fails": 532,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11298,7 +11299,9 @@
     "744000168163559": "2026-12-21",
     "744000168166269": "2026-12-21",
     "744000168166785": "2026-12-21",
-    "744000168167929": "2026-12-21"
+    "744000168167929": "2026-12-21",
+    "744000168168129": "2026-12-21",
+    "744000168168629": "2026-12-21"
    },
    "started": "2026-12-03"
   },
@@ -15135,7 +15138,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 297,
+   "count": 296,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-21",
@@ -15808,7 +15811,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 724,
+   "count": 723,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-21",
@@ -22944,7 +22947,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited": {
-   "count": 23,
+   "count": 22,
    "fails": 0,
    "seen": {
     "4715389005": "2026-12-16",
@@ -27672,7 +27675,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 531,
+   "fails": 532,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -30558,7 +30561,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 410,
+   "count": 411,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-21",
@@ -31078,7 +31081,8 @@
     "744000168116878": "2026-12-21",
     "744000168134922": "2026-12-21",
     "744000168137832": "2026-12-21",
-    "744000168158915": "2026-12-21"
+    "744000168158915": "2026-12-21",
+    "744000168168609": "2026-12-21"
    },
    "started": "2026-12-11"
   },
@@ -31733,6 +31737,7 @@
     "306277": "2026-12-17",
     "306329": "2026-12-21",
     "306331": "2026-12-21",
+    "306332": "2026-12-21",
     "306334": "2026-12-18",
     "306342": "2026-12-21",
     "306353": "2026-12-16",
@@ -31755,7 +31760,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 531,
+   "fails": 532,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
