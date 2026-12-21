@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1690,6 +1690,7 @@
     "1970393557139970": "2026-12-18",
     "1970393557139999": "2026-12-18",
     "1970393557140016": "2026-12-21",
+    "1970393557140133": "2026-12-21",
     "1970393557140177": "2026-12-21",
     "1970393557140206": "2026-12-20",
     "1970393557140244": "2026-12-19",
@@ -2027,7 +2028,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 573,
+   "fails": 574,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6998,8 +6999,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -7711,7 +7712,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 573,
+   "fails": 574,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11443,7 +11444,8 @@
     "744000168226829": "2026-12-21",
     "744000168228898": "2026-12-21",
     "744000168230089": "2026-12-21",
-    "744000168231745": "2026-12-21"
+    "744000168231745": "2026-12-21",
+    "744000168237959": "2026-12-21"
    },
    "started": "2026-12-03"
   },
@@ -13317,6 +13319,7 @@
     "71747": "2026-12-21",
     "71894": "2026-12-14",
     "72593": "2026-12-09",
+    "73182": "2026-12-21",
     "73198": "2026-12-21",
     "73330": "2026-12-21",
     "73544": "2026-12-10",
@@ -13393,7 +13396,7 @@
     "81336": "2026-12-09",
     "81548": "2026-12-21",
     "81558": "2026-12-14",
-    "81609": "2026-12-08",
+    "81609": "2026-12-21",
     "81635": "2026-12-16",
     "81652": "2026-12-21",
     "81683": "2026-12-15",
@@ -21957,7 +21960,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
-   "count": 454,
+   "count": 453,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-21",
@@ -27883,7 +27886,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 573,
+   "fails": 574,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -28411,7 +28414,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.jobvite.com/nutanix/jobs": {
-   "count": 121,
+   "count": 120,
    "fails": 0,
    "seen": {
     "https://jobs.jobvite.com/nutanix/job/o06yAfwY": "2026-12-14",
@@ -32056,7 +32059,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 573,
+   "fails": 574,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -32286,6 +32289,7 @@
     "210764629": "2026-12-03",
     "210764720": "2026-12-04",
     "210765001": "2026-12-03",
+    "210765078": "2026-12-21",
     "210765200": "2026-12-08",
     "210765273": "2026-12-09",
     "210765470": "2026-12-14",
@@ -32411,6 +32415,7 @@
     "210781890": "2026-12-11",
     "210781987": "2026-12-16",
     "210782000": "2026-12-08",
+    "210782001": "2026-12-21",
     "210782007": "2026-12-16",
     "210782036": "2026-12-16",
     "210782210": "2026-12-08",
@@ -32519,6 +32524,7 @@
     "210790376": "2026-12-10",
     "210790386": "2026-12-16",
     "210790493": "2026-12-15",
+    "210790526": "2026-12-21",
     "210790549": "2026-12-21",
     "210790612": "2026-12-08",
     "210790800": "2026-12-09",
@@ -33722,6 +33728,7 @@
     "210817382": "2026-12-16",
     "210817400": "2026-12-16",
     "210817407": "2026-12-16",
+    "210817427": "2026-12-21",
     "210817448": "2026-12-16",
     "210817483": "2026-12-16",
     "210817488": "2026-12-16",
@@ -36156,7 +36163,7 @@
    "started": "2026-12-11"
   },
   "https://talent.lowes.com/in/en": {
-   "count": 43,
+   "count": 42,
    "fails": 0,
    "feed": "phenom:[\"https://talent.lowes.com\", \"LOWEUS\", \"en_in\", \"in\", \"page13\"]",
    "seen": {
