@@ -21,7 +21,7 @@ import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 from html import escape, unescape
 from pathlib import Path
 from urllib.parse import quote, unquote, urljoin, urlparse
@@ -43,6 +43,8 @@ FAIL_WARN_AFTER = 6  # consecutive failed runs before a Telegram warning (~1 hou
 FORGET_AFTER_DAYS = 90  # drop remembered jobs not listed for this long
 MAX_JOBS_PER_ALERT = 15
 MAX_LOOKUPS = 150  # job detail pages opened per run, to learn real locations and experience asked
+PUBLIC = "PUBLIC"  # this profile's jobs go only into the WhatsApp digest, in the public Telegram group
+DIGEST_HOURS = (9, 18)  # when the WhatsApp digest is sent, India time
 OUTBOX_LIMIT = 200  # undelivered Telegram messages kept for the next run
 
 SESSION = requests.Session()
@@ -144,7 +146,7 @@ def _first_hit(words: list[str], text: str) -> str | None:
     text = text.lower()
 
     def has(part: str) -> bool:
-        end = r"(?:s)?(?![a-z0-9])" if len(part) <= 4 else ""
+        end = r"(?:s)?(?![a-z0-9])" if len(part) <= 4 or part == "intern" else ""  # intern isn't internal
         return bool(re.search(r"(?<![a-z0-9])" + re.escape(part) + end, text))
 
     return next((w for w in words if all(has(p.strip()) for p in re.split(r"\s\+\s", w))), None)
@@ -819,8 +821,8 @@ def guess_feed(c: Company, page_jobs: list[Job]) -> tuple[str, tuple[str, ...], 
 # --------------------------------------------------------------------------- telegram
 
 
-def _tg_post(text: str) -> None:
-    token, chat = os.environ["TELEGRAM_BOT_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]
+def _tg_post(text: str, chat: str) -> None:
+    token = os.environ["TELEGRAM_BOT_TOKEN"]
     data = {"chat_id": chat, "text": text, "parse_mode": "HTML", "disable_web_page_preview": "true"}
     for _ in range(4):
         r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage", data=data, timeout=TIMEOUT)
@@ -828,6 +830,8 @@ def _tg_post(text: str) -> None:
             return
         if r.status_code == 429:
             time.sleep(min(int(r.json().get("parameters", {}).get("retry_after", 5)), 60) + 1)
+        elif r.status_code == 400 and "migrate_to_chat_id" in r.text:  # a group gets a new id when it is made public
+            data["chat_id"] = r.json()["parameters"]["migrate_to_chat_id"]
         elif r.status_code == 400 and "parse entities" in r.text and "parse_mode" in data:
             del data["parse_mode"]  # Telegram dislikes the formatting: send it plain rather than not at all
             data["text"] = re.sub(r"<[^>]+>", "", text)
@@ -840,8 +844,9 @@ class Sender:
     """Sends Telegram messages without ever stopping the run. What can't be delivered is kept in the
     saved state (the outbox) and sent on the next run, so alerts are neither lost nor repeated."""
 
-    def __init__(self, state: dict, dry_run: bool):
-        self.outbox: list[str] = state.setdefault("outbox", [])
+    def __init__(self, state: dict, dry_run: bool, chat: str = "", outbox: str = "outbox"):
+        self.chat = chat
+        self.outbox: list[str] = state.setdefault(outbox, [])
         self.dry_run = dry_run
         self.down = False  # Telegram unreachable or refusing us: queue the rest without trying
         self.failed = False
@@ -868,7 +873,7 @@ class Sender:
     def _deliver(self, chunk: str) -> None:
         if not self.down:
             try:
-                return _tg_post(chunk)
+                return _tg_post(chunk, self.chat)
             except Exception as e:
                 self.failed = True
                 # A 400 can be about this one message; anything else will hit the others too.
@@ -952,6 +957,7 @@ Each profile has its own job titles, places and experience. Start with the profi
 /search A — everything open now for that profile
 /clear A — remove all its titles (its alerts pause)
 /list — show all profiles
+/digest — the WhatsApp post with PUBLIC's jobs since the last one, now instead of at 9:00 or 18:00
 /newprofile C · /deleteprofile C
 
 Commas separate several. 'engineer' also matches 'Engineering'; 'ai + engineer' needs both words, in any order.
@@ -977,7 +983,8 @@ def describe_profile(name: str, p: dict) -> str:
     def show(xs: list[str], empty: str) -> str:
         return ", ".join(escape(x) for x in xs) if xs else f"<i>{empty}</i>"
     years = p.get("experience")
-    return (f"👤 <b>Profile {escape(name)}</b>\n"
+    note = " (WhatsApp digest, no alerts here)" if name == PUBLIC else ""
+    return (f"👤 <b>Profile {escape(name)}</b>{note}\n"
             f"🔎 Titles: {show(p['keywords'], 'none: alerts paused, use /add')}\n"
             f"📍 Locations: {show(p['locations'], 'anywhere')}\n"
             f"🎓 Experience: {'<i>any</i>' if years is None else f'{years} years (shows jobs asking up to {years + 1})'}\n"
@@ -1096,6 +1103,77 @@ def search_message(name: str, terms: list[str], found: list[tuple[Company, Job, 
     return "\n".join(lines)
 
 
+# --------------------------------------------------------------------------- whatsapp digest
+
+
+def digest_slot(now: float) -> float:
+    """The latest digest time that has passed."""
+    t = datetime.fromtimestamp(now, timezone(timedelta(hours=5, minutes=30)))
+    slots = [(t - timedelta(days=d)).replace(hour=h, minute=0, second=0, microsecond=0) for d in (0, 1) for h in DIGEST_HOURS]
+    return max(s for s in slots if s <= t).timestamp()
+
+
+def digest_add(state: dict, c: Company, jobs: list[Job]) -> None:
+    """Keep jobs for the next digest, each once."""
+    queue = state.setdefault("digest", [])
+    have = {d["url"] for d in queue}
+    for j in jobs:
+        if j.url not in have:
+            have.add(j.url)
+            places = [p.strip() for p in j.location.split(";")]
+            place = "; ".join([p for p in places if _INDIA.search(p)] or places)  # a job in 9 countries: show the Indian cities
+            queue.append({"company": c.name, "title": j.title, "url": j.url, "location": place, "years": j.years})
+
+
+def digest_messages(queue: list[dict], limit: int = 3400) -> list[str]:
+    """The jobs as WhatsApp posts, each in its own box that Telegram copies with one tap. No profile
+    names or LinkedIn people links: these are for a public channel."""
+    def clean(text: str, size: int) -> str:  # * _ ~ ` are WhatsApp's formatting signs
+        return " ".join(re.sub(r"[*_~`]", " ", text).split())[:size].strip()
+
+    posts, post, last = [], "", None
+    for d in sorted(queue, key=lambda d: d["company"].lower()):
+        years = d["years"]
+        extra = [clean(d["location"], 80), "" if years is None else f"{years}+ yrs" if years else "no experience needed"]
+        job = f"\n▪️ {clean(d['title'], 150)}\n" + (f"📍 {' · '.join(x for x in extra if x)}\n" if any(extra) else "") + f"{d['url']}\n"
+        heading = f"\n*{clean(d['company'], 80)}*"
+        if post and len(escape(post + heading + job)) > limit:
+            posts.append(post)
+            post, last = "", None
+        if d["company"] != last:
+            post += heading
+            last = d["company"]
+        post += job
+    posts.append(post)
+    n = len(queue)
+    out = []
+    for i, post in enumerate(posts, 1):
+        part = f" ({i}/{len(posts)})" if len(posts) > 1 else ""
+        text = f"🆕 *{n} new job opening{'s' if n != 1 else ''}*{part}\n{post}".strip()
+        out.append(f"📋 <b>For WhatsApp</b>{part}: tap the box to copy, then paste it in your channel\n<pre>{escape(text, quote=False)}</pre>")
+    return out
+
+
+def send_digest(state: dict, send, reply, asked: bool, now: float, where: str = "") -> None:
+    """Send the digest to the public group when its time has come or somebody asked for it in the main group."""
+    last = state.setdefault("digest_at", now)  # the first time: start collecting, send at the next digest time
+    if not asked and last >= digest_slot(now):
+        return
+    state["digest_at"] = now
+    queue = state.get("digest", [])
+    if queue:
+        for message in digest_messages(queue):
+            send(message)
+        state["digest"] = []
+        if asked:
+            reply(f"📋 WhatsApp digest{where} sent to the public group: {len(queue)} jobs.")
+    elif asked:
+        reply(f"📋 No new jobs{where} for WhatsApp since the last digest.")
+
+
+# --------------------------------------------------------------------------- run
+
+
 def load_state(path: Path | None = None) -> dict:
     path = path or STATE_FILE
     if path.exists():
@@ -1183,17 +1261,27 @@ def run(check: bool, dry_run: bool, skip_workday: bool = False, pc: bool = False
     forget_before = (date.today() - timedelta(days=FORGET_AFTER_DAYS)).isoformat()
     profiles = load_profiles(shared)
 
-    tg_send = Sender(state, dry_run)
+    main_chat = os.environ.get("TELEGRAM_CHAT_ID", "")
+    tg_send = Sender(state, dry_run, main_chat)
+    public_send = Sender(state, dry_run, os.environ.get("TELEGRAM_PUBLIC_CHAT_ID") or main_chat, "public_outbox")
     searches: list[tuple[str, list[str]]] = []
+    digest_asked = False
     if not (check or dry_run):
         tg_send.flush()
+        public_send.flush()
     if pc:  # searches asked on Telegram since the last run here; GitHub noted them
         asked = [s for s in shared.get("searches", []) if s["at"] > state.get("searched", 0) and s["profile"] in profiles]
         searches = [(s["profile"], s["terms"]) for s in asked]
         state["searched"] = max([s["at"] for s in asked], default=state.get("searched", 0))
+        digest_asked = shared.get("digest_asked", 0) > state.get("digest_asked", 0)
+        state["digest_asked"] = shared.get("digest_asked", 0)
     elif not (check or dry_run):
         try:
-            searches = [s for s in apply_commands(read_commands(state), profiles, tg_send) if s[0] in profiles]
+            texts = read_commands(state)
+            others = [t for t in texts if not re.match(r"/digest\b", t, re.I)]
+            if len(others) < len(texts):
+                digest_asked, state["digest_asked"] = True, time.time()  # the saved time tells the PC to send its part
+            searches = [s for s in apply_commands(others, profiles, tg_send) if s[0] in profiles]
         except Exception as e:  # never let a Telegram hiccup stop the job check
             print(f"[warn] could not read Telegram commands: {type(e).__name__}")
         recent = [s for s in state.get("searches", []) if s["at"] > time.time() - 86400]
@@ -1227,8 +1315,12 @@ def run(check: bool, dry_run: bool, skip_workday: bool = False, pc: bool = False
     def maybe(c: Company, j: Job, p: dict) -> bool:
         return bool(title_keyword(c, j, p) if "/wday/cxs/" in j.detail else matched_keyword(c, j, p))
 
-    read_details([j for c, jobs, _, _ in results if "started" in seen_all.get(c.url, {}) for j in jobs or []
-                  if j.id not in c.known and j.fresh and any(maybe(c, j, p) for p in profiles.values())])
+    new_jobs = [(c, j) for c, jobs, _, _ in results if "started" in seen_all.get(c.url, {}) for j in jobs or []
+                if j.id not in c.known and j.fresh]
+    personal = [j for c, j in new_jobs if any(maybe(c, j, p) for name, p in profiles.items() if name != PUBLIC)]
+    ids = {id(j) for j in personal}
+    # PUBLIC is wide, so it comes after the personal profiles and trusts a place it can read in the list.
+    read_details(personal + [j for c, j in new_jobs if PUBLIC in profiles and id(j) not in ids and matched_keyword(c, j, profiles[PUBLIC])])
     # Then of those a search will list: enough to fill its message.
     for name, terms in searches:
         read_details([j for _, j, _ in search_hits(terms, results, profiles[name]) if not j.years and not (j.text and j.detail)][:80])
@@ -1274,6 +1366,9 @@ def run(check: bool, dry_run: bool, skip_workday: bool = False, pc: bool = False
 
         for name, p in profiles.items():
             hits = [(j, k) for j in new if j.fresh and (k := matched_keyword(c, j, p))]
+            if name == PUBLIC:  # strangers read these: leave out jobs whose place is unknown
+                digest_add(state, c, [j for j, _ in hits if not _location_unknown(j)])
+                continue
             if not hits:
                 continue
             alerts += len(hits)
@@ -1285,6 +1380,7 @@ def run(check: bool, dry_run: bool, skip_workday: bool = False, pc: bool = False
             lines.append("\n" + people_line(c, [k for _, k in hits]))
             tg_send("\n".join(lines))
 
+    send_digest(state, public_send, tg_send, digest_asked, time.time(), " from Workday companies" if pc else "")
     for name, terms in searches:
         found = search_hits(terms, results, profiles[name])
         if found or not pc:
@@ -1303,9 +1399,9 @@ def run(check: bool, dry_run: bool, skip_workday: bool = False, pc: bool = False
             del seen_all[url]
     if not dry_run:
         save_state(state, PC_STATE if pc else None)
-    print(f"done: {len(companies)} companies, {alerts} new matching jobs alerted")
-    if tg_send.failed:  # state is saved; the red run makes GitHub email you
-        print(f"[warn] {len(tg_send.outbox)} Telegram messages waiting for the next run")
+    print(f"done: {len(companies)} companies, {alerts} new matching jobs alerted, {len(state.get('digest', []))} waiting for the digest")
+    if tg_send.failed or public_send.failed:  # state is saved; the red run makes GitHub email you
+        print(f"[warn] {len(tg_send.outbox) + len(public_send.outbox)} Telegram messages waiting for the next run")
         return 1
     return 0
 

@@ -34,6 +34,7 @@ alerts say which profile they are for. Start every command with the profile's na
 | `/clear A` | remove all its titles; its alerts pause |
 | `/newprofile C` · `/deleteprofile C` | add or delete a profile |
 | `/list` | show all profiles · `/help` shows this list |
+| `/digest` | the WhatsApp post now, instead of at 9:00 or 18:00 (see below) |
 
 - **Titles:** `engineer` also matches `Engineering`. `ai + engineer` needs both words, in any order.
 - **Places:** `india` includes its main cities, `remote` (or `remote-all`) is remote anywhere, `remote-india` is
@@ -55,6 +56,21 @@ With no titles set, no alerts are sent.
 `/search` and the list after `/add` cover the jobs the watcher reads: everything for smaller boards,
 only the newest 50–200 for the big companies (Google, Amazon, ...), and the newest plus the 20 best matches on Workday sites. New postings
 are always caught; old ones deep in a big company's archive may not show up in a search.
+
+## Posting to a WhatsApp channel
+
+The **PUBLIC** profile is for followers, not for you: its jobs never alert the main group. At 9:00 and 18:00 India
+time the bot posts them to a second Telegram group as **📋 For WhatsApp** messages. Tap the box to copy it, then paste
+it in your WhatsApp channel. If there were no new jobs, nothing is sent. Workday jobs come in a separate message, from your PC.
+
+- Change what goes in from the main group, like any profile: `/add PUBLIC: product manager`, `/experience PUBLIC: 1`.
+  The bot ignores commands in the public group.
+- Jobs that don't say where they are are left out.
+- The group's chat id goes in `TELEGRAM_PUBLIC_CHAT_ID`: a GitHub secret, and a line in `.env` on the PC. To find it, add
+  the bot to the group, send `/start` there and run `--telegram-setup` within a few minutes. Without it, posts go to the main group.
+- To change the times, edit `DIGEST_HOURS` in `watcher.py`.
+
+Pasting is manual on purpose: tools that post to WhatsApp channels automatically are unofficial, and the number can be banned.
 
 ## 1. Company list: `companies.xlsx`
 
