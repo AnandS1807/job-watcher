@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2075,7 +2075,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 627,
+   "fails": 628,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3561,8 +3561,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -5460,6 +5460,7 @@
     "162988": "2026-12-09",
     "162991": "2026-12-16",
     "163001": "2026-12-14",
+    "163010": "2026-12-21",
     "163013": "2026-12-11",
     "163016": "2026-12-09",
     "163026": "2026-12-11",
@@ -7099,8 +7100,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -7332,7 +7333,7 @@
     "446722040241": "2026-12-21",
     "446722040680": "2026-12-21",
     "446722057312": "2026-12-20",
-    "446722057604": "2026-12-11",
+    "446722057604": "2026-12-21",
     "446722062302": "2026-12-15",
     "446722069611": "2026-12-21",
     "446722070494": "2026-12-15",
@@ -7822,14 +7823,15 @@
     "446722879084": "2026-12-21",
     "446722882220": "2026-12-21",
     "446722882248": "2026-12-21",
-    "446722882691": "2026-12-21"
+    "446722882691": "2026-12-21",
+    "446722886925": "2026-12-21"
    },
    "started": "2026-12-03"
   },
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 627,
+   "fails": 628,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -14703,6 +14705,7 @@
     "165569_GS_EXECUTIVE": "2026-12-21",
     "165704_GS_MID_CAREER": "2026-12-04",
     "166054_GS_MID_CAREER": "2026-12-17",
+    "166228_GS_MID_CAREER": "2026-12-21",
     "166372_GS_MID_CAREER": "2026-12-07",
     "166512_GS_MID_CAREER": "2026-12-17",
     "166515_GS_MID_CAREER": "2026-12-15",
@@ -14863,6 +14866,7 @@
     "186706_GS_MID_CAREER": "2026-12-21",
     "186795_GS_MID_CAREER": "2026-12-09",
     "186844_GS_MID_CAREER": "2026-12-18",
+    "187031_GS_MID_CAREER": "2026-12-21",
     "187139_GS_MID_CAREER": "2026-12-14",
     "187141_GS_MID_CAREER": "2026-12-16",
     "187220_GS_MID_CAREER": "2026-12-21",
@@ -16186,7 +16190,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 723,
+   "count": 724,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-21",
@@ -16990,7 +16994,8 @@
     "5515271008": "2026-12-21",
     "5515594008": "2026-12-21",
     "5515668008": "2026-12-21",
-    "5515771008": "2026-12-21"
+    "5515771008": "2026-12-21",
+    "5515831008": "2026-12-21"
    },
    "started": "2026-12-11"
   },
@@ -21055,7 +21060,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/gitlab": {
-   "count": 229,
+   "count": 230,
    "fails": 0,
    "seen": {
     "8478405002": "2026-12-21",
@@ -21371,6 +21376,7 @@
     "8985127002": "2026-12-21",
     "8986265002": "2026-12-21",
     "8986627002": "2026-12-21",
+    "8987314002": "2026-12-21",
     "8987324002": "2026-12-21",
     "8987667002": "2026-12-21",
     "8987961002": "2026-12-21",
@@ -23938,7 +23944,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/rubrik": {
-   "count": 239,
+   "count": 238,
    "fails": 0,
    "seen": {
     "2146030": "2026-12-21",
@@ -28163,7 +28169,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 627,
+   "fails": 628,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32404,7 +32410,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 627,
+   "fails": 628,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -33237,6 +33243,7 @@
     "210807292": "2026-12-04",
     "210807297": "2026-12-04",
     "210807310": "2026-12-14",
+    "210807318": "2026-12-21",
     "210807322": "2026-12-09",
     "210807361": "2026-12-04",
     "210807397": "2026-12-21",
@@ -33740,6 +33747,7 @@
     "210813750": "2026-12-15",
     "210813761": "2026-12-07",
     "210813782": "2026-12-21",
+    "210813788": "2026-12-21",
     "210813789": "2026-12-04",
     "210813798": "2026-12-21",
     "210813805": "2026-12-07",
