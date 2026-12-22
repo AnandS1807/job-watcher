@@ -2130,7 +2130,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 752,
+   "fails": 753,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7327,6 +7327,7 @@
     "354927": "2026-12-22",
     "354935": "2026-12-22",
     "354939": "2026-12-22",
+    "354942": "2026-12-22",
     "354943": "2026-12-22",
     "354944": "2026-12-22",
     "354945": "2026-12-22",
@@ -8118,7 +8119,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 752,
+   "fails": 753,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -14039,6 +14040,7 @@
     "82236": "2026-12-11",
     "82304": "2026-12-22",
     "82306": "2026-12-21",
+    "82348": "2026-12-22",
     "82359": "2026-12-10",
     "82392": "2026-12-15",
     "82398": "2026-12-22",
@@ -20303,7 +20305,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashindia": {
-   "count": 16,
+   "count": 15,
    "fails": 0,
    "seen": {
     "5803440": "2026-12-22",
@@ -22468,7 +22470,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/instacart": {
-   "count": 70,
+   "count": 73,
    "fails": 0,
    "seen": {
     "6819435": "2026-12-21",
@@ -22617,7 +22619,10 @@
     "8499296": "2026-12-22",
     "8506345": "2026-12-22",
     "8506347": "2026-12-22",
-    "8506888": "2026-12-22"
+    "8506888": "2026-12-22",
+    "8509099": "2026-12-22",
+    "8509125": "2026-12-22",
+    "8509712": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -23294,7 +23299,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/okta": {
-   "count": 329,
+   "count": 328,
    "fails": 0,
    "seen": {
     "6671260": "2026-12-22",
@@ -24268,7 +24273,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/robinhood": {
-   "count": 217,
+   "count": 216,
    "fails": 0,
    "seen": {
     "5616144": "2026-12-22",
@@ -25010,7 +25015,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 731,
+   "count": 730,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-22",
@@ -28796,7 +28801,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 752,
+   "fails": 753,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -29751,7 +29756,7 @@
   "https://jobs.lever.co/palantir": {
    "count": 315,
    "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
-   "fails": 1,
+   "fails": 2,
    "seen": {
     "00c2c97b-8514-4617-9883-e53e486b6dcd": "2026-12-22",
     "0492e9c4-9ba9-4da0-896f-75be5151bae9": "2026-12-22",
@@ -30077,7 +30082,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.lever.co/pattern": {
-   "count": 81,
+   "count": 80,
    "fails": 0,
    "seen": {
     "03f7f302-c31f-460b-a09d-ed0847524b20": "2026-12-22",
@@ -30185,7 +30190,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.lever.co/paytm": {
-   "count": 186,
+   "count": 185,
    "fails": 0,
    "seen": {
     "0110fe33-f00f-409b-bf8d-bd6486419077": "2026-12-22",
@@ -33168,7 +33173,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 752,
+   "fails": 753,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -40628,8 +40633,13 @@
     "10635480": "2026-12-22",
     "10635487": "2026-12-22",
     "10635500": "2026-12-22",
+    "10635768": "2026-12-22",
     "10635769": "2026-12-22",
     "10635772": "2026-12-22",
+    "10635775": "2026-12-22",
+    "10635779": "2026-12-22",
+    "10635780": "2026-12-22",
+    "10635781": "2026-12-22",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
