@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -718,6 +718,7 @@
     "1970393557043615": "2026-12-15",
     "1970393557043862": "2026-12-14",
     "1970393557043873": "2026-12-15",
+    "1970393557044172": "2026-12-22",
     "1970393557044219": "2026-12-11",
     "1970393557044224": "2026-12-14",
     "1970393557044272": "2026-12-11",
@@ -727,7 +728,7 @@
     "1970393557044879": "2026-12-15",
     "1970393557044890": "2026-12-14",
     "1970393557044985": "2026-12-03",
-    "1970393557045274": "2026-12-15",
+    "1970393557045274": "2026-12-22",
     "1970393557045446": "2026-12-16",
     "1970393557045475": "2026-12-11",
     "1970393557045507": "2026-12-17",
@@ -1691,6 +1692,7 @@
     "1970393557139340": "2026-12-17",
     "1970393557139343": "2026-12-17",
     "1970393557139344": "2026-12-18",
+    "1970393557139349": "2026-12-22",
     "1970393557139356": "2026-12-19",
     "1970393557139361": "2026-12-19",
     "1970393557139392": "2026-12-18",
@@ -2101,7 +2103,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 695,
+   "fails": 696,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8049,7 +8051,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 695,
+   "fails": 696,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11862,10 +11864,13 @@
     "744000168477589": "2026-12-22",
     "744000168477936": "2026-12-22",
     "744000168479372": "2026-12-22",
+    "744000168480765": "2026-12-22",
     "744000168481149": "2026-12-22",
     "744000168481572": "2026-12-22",
     "744000168482075": "2026-12-22",
-    "744000168483349": "2026-12-22"
+    "744000168483349": "2026-12-22",
+    "744000168486342": "2026-12-22",
+    "744000168486590": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -13060,7 +13065,7 @@
     "25020503": "2026-12-21",
     "25020504": "2026-12-19",
     "25020505": "2026-12-22",
-    "25020506": "2026-12-21",
+    "25020506": "2026-12-22",
     "25020507": "2026-12-10",
     "25020517": "2026-12-14",
     "25020518": "2026-12-14",
@@ -28527,7 +28532,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 695,
+   "fails": 696,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -28717,6 +28722,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Offsite-&-Utilities-Engineer-KA-560066/1451695800/": "2026-12-19",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Oilfield-Chemicals-Engineer-Advanced-KA-560066/1455458300/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-OpenText-Content-Server-Specialist-KA-560048/1391410500/": "2026-12-07",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Operations-Integrity-Advisor-Advanced-KA-560066/1460602200/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Operations-Research-Engineer-Advanced-KA-560066/1408170200/": "2026-12-08",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Ops-Tech-Engineer-KA-560066/1450448600/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Organizational-Design-&-Effectiveness-Advisor-KA-560066/1437130000/": "2026-12-06",
@@ -31199,7 +31205,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.smartrecruiters.com/PHONEPELIMITED": {
-   "count": 185,
+   "count": 186,
    "fails": 0,
    "seen": {
     "1000000000001173": "2026-12-22",
@@ -31409,7 +31415,8 @@
     "1000000000009003": "2026-12-22",
     "1000000000009008": "2026-12-22",
     "1000000000009013": "2026-12-21",
-    "1000000000009027": "2026-12-22"
+    "1000000000009027": "2026-12-22",
+    "1000000000009040": "2026-12-22"
    },
    "started": "2026-12-11"
   },
@@ -32833,7 +32840,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 695,
+   "fails": 696,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -40086,6 +40093,7 @@
     "10635054": "2026-12-22",
     "10635061": "2026-12-22",
     "10635062": "2026-12-22",
+    "10635066": "2026-12-22",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -44438,6 +44446,13 @@
    "title": "Software Engineer III - Fullstack, Insurance",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818986",
    "years": 3
+  },
+  {
+   "company": "PhonePe",
+   "location": "Bengaluru, India",
+   "title": "Business Analyst (2 to 4 Years)",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000009040",
+   "years": 2
   }
  ],
  "digest_at": 1797910345.6332016,
