@@ -2083,7 +2083,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 645,
+   "fails": 646,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7907,7 +7907,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 645,
+   "fails": 646,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -22299,7 +22299,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
-   "count": 448,
+   "count": 449,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-22",
@@ -22699,6 +22699,7 @@
     "8429653": "2026-12-22",
     "8429856": "2026-12-22",
     "8429878": "2026-12-22",
+    "8431398": "2026-12-22",
     "8431899": "2026-12-22",
     "8431904": "2026-12-22",
     "8431995": "2026-12-22",
@@ -26302,7 +26303,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/notion": {
-   "count": 175,
+   "count": 176,
    "fails": 0,
    "seen": {
     "00960f3c-46b6-4ad5-ae6b-4175035b3cb9": "2026-12-22",
@@ -26429,6 +26430,7 @@
     "a44f0b68-2840-4fe6-ab39-72fa3797ece4": "2026-12-22",
     "a8143379-6693-4046-b8cf-1528178d0f0f": "2026-12-22",
     "a92eb06e-8ef3-4118-b496-94f3cdf8005d": "2026-12-22",
+    "a944b470-18fc-4f78-985e-b1160d4cb882": "2026-12-22",
     "a9b33d2b-cfef-435f-8fff-5b79aad19d3b": "2026-12-22",
     "b06005d2-e24b-467b-b7ea-783bac7366da": "2026-12-22",
     "b21fef72-4864-4a3e-a627-91557a0f8a36": "2026-12-22",
@@ -28272,7 +28274,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 645,
+   "fails": 646,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32522,7 +32524,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 645,
+   "fails": 646,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
