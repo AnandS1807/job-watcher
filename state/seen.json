@@ -2110,7 +2110,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 708,
+   "fails": 709,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8069,7 +8069,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 708,
+   "fails": 709,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12222,7 +12222,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/averydennison": {
-   "count": 426,
+   "count": 427,
    "fails": 0,
    "seen": {
     "743999878030532": "2026-12-22",
@@ -12879,7 +12879,10 @@
     "744000168468334": "2026-12-22",
     "744000168469429": "2026-12-22",
     "744000168476194": "2026-12-22",
-    "744000168507889": "2026-12-22"
+    "744000168506625": "2026-12-22",
+    "744000168507889": "2026-12-22",
+    "744000168507946": "2026-12-22",
+    "744000168509708": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -15862,7 +15865,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 297,
+   "count": 296,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-22",
@@ -17669,7 +17672,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/cloudflare": {
-   "count": 557,
+   "count": 556,
    "fails": 0,
    "seen": {
     "5390243": "2026-12-22",
@@ -28584,7 +28587,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 708,
+   "fails": 709,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -28676,8 +28679,8 @@
   },
   "https://jobs.chargebee.com/": {
    "count": 0,
-   "fails": 0,
-   "feed": "successfactors:[\"https://jobs.chargebee.com/search/\"]",
+   "error": "ReadTimeout: HTTPSConnectionPool(host='jobs.chargebee.com', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "https://jobs.chargebee.com/job/Remote-Principal%2C-Revenue-Solutions-Field-CFO/59796044/": "2026-12-16"
    },
@@ -32910,7 +32913,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 708,
+   "fails": 709,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34338,7 +34341,9 @@
     "210814291": "2026-12-07",
     "210814292": "2026-12-04",
     "210814307": "2026-12-21",
+    "210814311": "2026-12-22",
     "210814312": "2026-12-07",
+    "210814313": "2026-12-22",
     "210814320": "2026-12-10",
     "210814322": "2026-12-14",
     "210814328": "2026-12-14",
@@ -41061,6 +41066,7 @@
     "119659138882904774": "2026-12-09",
     "119701946821944006": "2026-12-21",
     "119779977787777734": "2026-12-16",
+    "119788395923677894": "2026-12-22",
     "119824976160137926": "2026-12-14",
     "119826135801307846": "2026-12-07",
     "119889950425391814": "2026-12-11",
@@ -41515,6 +41521,7 @@
     "140659153843430086": "2026-12-16",
     "140674903488504518": "2026-12-18",
     "140686903627129542": "2026-12-15",
+    "140687912944444102": "2026-12-22",
     "140710259659285190": "2026-12-14",
     "140744572153012934": "2026-12-21",
     "140789892647920326": "2026-12-22",
@@ -41889,6 +41896,7 @@
     "82545222671573702": "2026-12-21",
     "82548027285217990": "2026-12-15",
     "82556746068828870": "2026-12-04",
+    "82589718532760262": "2026-12-22",
     "82602934147130054": "2026-12-14",
     "82624357444002502": "2026-12-10",
     "82638582375686854": "2026-12-09",
@@ -42182,6 +42190,7 @@
     "95274170002088646": "2026-12-09",
     "95313645046506182": "2026-12-16",
     "95355370653786822": "2026-12-03",
+    "95357247554495174": "2026-12-22",
     "95393290920043206": "2026-12-18",
     "95413120784048838": "2026-12-10",
     "95499655785128646": "2026-12-14",
@@ -44631,6 +44640,20 @@
    "title": "Data Engineer-Data Platforms-Google",
    "url": "https://careers.ibm.com/careers/JobDetail?jobId=150725",
    "years": null
+  },
+  {
+   "company": "JPMorgan Chase",
+   "location": "Hyderabad, Telangana, India",
+   "title": "Software Engineer III - Android",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814311",
+   "years": 3
+  },
+  {
+   "company": "JPMorgan Chase",
+   "location": "Bengaluru, Karnataka, India",
+   "title": "Software Engineer III - iOS",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814313",
+   "years": 3
   }
  ],
  "digest_at": 1797910345.6332016,
