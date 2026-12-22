@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1608,6 +1608,7 @@
     "1970393557138293": "2026-12-17",
     "1970393557138306": "2026-12-15",
     "1970393557138307": "2026-12-17",
+    "1970393557138316": "2026-12-22",
     "1970393557138340": "2026-12-17",
     "1970393557138346": "2026-12-18",
     "1970393557138350": "2026-12-18",
@@ -2130,7 +2131,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 756,
+   "fails": 757,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -5684,7 +5685,7 @@
     "163086": "2026-12-07",
     "163095": "2026-12-03",
     "163096": "2026-12-14",
-    "163099": "2026-12-11",
+    "163099": "2026-12-22",
     "163104": "2026-12-03",
     "163105": "2026-12-07",
     "163108": "2026-12-03",
@@ -6101,7 +6102,8 @@
     "164499": "2026-12-22",
     "164521": "2026-12-21",
     "164546": "2026-12-22",
-    "164568": "2026-12-22"
+    "164568": "2026-12-22",
+    "164590": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -7361,8 +7363,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -8112,14 +8114,15 @@
     "446722894824": "2026-12-22",
     "446722898458": "2026-12-22",
     "446722902373": "2026-12-22",
-    "446722914640": "2026-12-22"
+    "446722914640": "2026-12-22",
+    "446722918803": "2026-12-22"
    },
    "started": "2026-12-03"
   },
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 756,
+   "fails": 757,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12311,7 +12314,8 @@
     "744000168563206": "2026-12-22",
     "744000168566850": "2026-12-22",
     "744000168568008": "2026-12-22",
-    "744000168569666": "2026-12-22"
+    "744000168569666": "2026-12-22",
+    "744000168605885": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -12325,7 +12329,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/averydennison": {
-   "count": 428,
+   "count": 429,
    "fails": 0,
    "seen": {
     "743999878030532": "2026-12-22",
@@ -13001,7 +13005,8 @@
     "744000168602444": "2026-12-22",
     "744000168603414": "2026-12-22",
     "744000168604192": "2026-12-22",
-    "744000168606755": "2026-12-22"
+    "744000168606755": "2026-12-22",
+    "744000168608309": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -27016,7 +27021,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 892,
+   "count": 891,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-22",
@@ -28811,7 +28816,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 756,
+   "fails": 757,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -29366,7 +29371,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.jobvite.com/nutanix/jobs": {
-   "count": 120,
+   "count": 121,
    "fails": 0,
    "seen": {
     "https://jobs.jobvite.com/nutanix/job/o06yAfwY": "2026-12-14",
@@ -29494,6 +29499,7 @@
     "https://jobs.jobvite.com/nutanix/job/oYJVAfwW": "2026-12-22",
     "https://jobs.jobvite.com/nutanix/job/oYPRAfwY": "2026-12-22",
     "https://jobs.jobvite.com/nutanix/job/oYl7AfwK": "2026-12-22",
+    "https://jobs.jobvite.com/nutanix/job/oZ26Afwr": "2026-12-22",
     "https://jobs.jobvite.com/nutanix/job/oZU0Afwd": "2026-12-22",
     "https://jobs.jobvite.com/nutanix/job/oZVaBfwp": "2026-12-22",
     "https://jobs.jobvite.com/nutanix/job/oZeeBfwM": "2026-12-22",
@@ -33172,6 +33178,7 @@
     "306858": "2026-12-22",
     "306869": "2026-12-22",
     "306876": "2026-12-22",
+    "306877": "2026-12-22",
     "306887": "2026-12-22",
     "306917": "2026-12-22",
     "306931": "2026-12-22",
@@ -33183,7 +33190,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 756,
+   "fails": 757,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34980,6 +34987,7 @@
     "210817094": "2026-12-15",
     "210817125": "2026-12-15",
     "210817215": "2026-12-16",
+    "210817232": "2026-12-22",
     "210817276": "2026-12-16",
     "210817277": "2026-12-15",
     "210817290": "2026-12-16",
