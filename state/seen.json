@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -643,6 +643,7 @@
     "1970393557008741": "2026-12-12",
     "1970393557008794": "2026-12-16",
     "1970393557016356": "2026-12-22",
+    "1970393557016428": "2026-12-22",
     "1970393557016470": "2026-12-03",
     "1970393557017633": "2026-12-04",
     "1970393557018899": "2026-12-05",
@@ -1782,7 +1783,8 @@
     "1970393557141677": "2026-12-22",
     "1970393557141678": "2026-12-22",
     "1970393557141753": "2026-12-22",
-    "1970393557142536": "2026-12-22"
+    "1970393557142536": "2026-12-22",
+    "1970393557145638": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -2094,7 +2096,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 685,
+   "fails": 686,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -5804,6 +5806,7 @@
     "163466": "2026-12-10",
     "163469": "2026-12-18",
     "163470": "2026-12-16",
+    "163471": "2026-12-22",
     "163472": "2026-12-22",
     "163474": "2026-12-08",
     "163479": "2026-12-09",
@@ -5970,6 +5973,7 @@
     "164004": "2026-12-18",
     "164005": "2026-12-22",
     "164006": "2026-12-22",
+    "164013": "2026-12-22",
     "164015": "2026-12-22",
     "164018": "2026-12-18",
     "164019": "2026-12-22",
@@ -8024,7 +8028,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 685,
+   "fails": 686,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12147,7 +12151,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/averydennison": {
-   "count": 423,
+   "count": 424,
    "fails": 0,
    "seen": {
     "743999878030532": "2026-12-22",
@@ -12800,7 +12804,8 @@
     "744000168315544": "2026-12-22",
     "744000168317229": "2026-12-22",
     "744000168419946": "2026-12-22",
-    "744000168459429": "2026-12-22"
+    "744000168459429": "2026-12-22",
+    "744000168468334": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -13889,6 +13894,7 @@
     "83056": "2026-12-16",
     "83057": "2026-12-10",
     "83064": "2026-12-22",
+    "83066": "2026-12-22",
     "83072": "2026-12-22",
     "83076": "2026-12-10",
     "83078": "2026-12-17",
@@ -22105,7 +22111,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/inmobi": {
-   "count": 55,
+   "count": 54,
    "fails": 0,
    "seen": {
     "6898755": "2026-12-17",
@@ -28475,7 +28481,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 685,
+   "fails": 686,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -28583,6 +28589,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Alexander-Instrument%2C-Electrical-&-Controls-%28IE&C%29-Inspector-Operations-Readiness-&-Quality-Assurance-ND-58831/1458481300/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Alexander-Mechanical-Inspector-Operations-Readiness-&-Quality-Assurance-ND-58831/1458471000/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Altona-Mobil-Card-Strategy-and-Growth-Manager-VIC-3025/1456672800/": "2026-12-11",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Antwerpen-Elektrisch-Technieker-Antwerpen-Raffinaderij-VAN-2030/1382986300/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Antwerpen-Metal-Trades-Jobleader-Raffinaderij-Antwerpen-VAN-2030/1459380900/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Antwerpen-Process-Operator-Raffinaderij-Antwerpen-VAN-2030/1439930400/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Antwerpen-Senior-Ecotoxicologist-VAN-2030/1429303900/": "2026-12-10",
@@ -28611,12 +28618,14 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Concept-Development-Planner-KA-560066/1386444400/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Construction-LeadEngineer-KA-560066/1458822700/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Construction-Manager-KA-560066/1458679600/": "2026-12-17",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Contract-Analyst-KA-560066/1387907400/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Contracts-Lead-Chemical-Products-KA-560066/1459069600/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Contracts-Lead-Corporate-Procurement-KA-560066/1458688300/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Contracts-Lead-Craft-Labor-KA-560066/1459067500/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Contracts-Lead-Equipment-&-Material-KA-560066/1458691800/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Contracts-Lead-Transportation-&-Logistics-KA-560066/1458683300/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Contracts-Lead-Wells-KA-560066/1459075900/": "2026-12-17",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Contracts-Manager-KA-560066/1387665800/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Controls-&-Measurement-Advisor-KA-560066/1399671500/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Corporate-Travel-Operation-KA-560066/1382861800/": "2026-12-07",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Cost-&-Schedule-Advisor-KA-560066/1460579600/": "2026-12-22",
@@ -28647,6 +28656,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Identity-&-Access-Management-Technologist-Advanced-KA-560066/1458668800/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Instrumentation-&-Controls-Engineer-KA-560066/1390912000/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Intelligence-Advisor-KA-560066/1448419800/": "2026-12-08",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Lab-Quality-Advisor-KA-560066/1387679700/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Lead-Data-Steward-KA-560066/1401905600/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Lean-Advisor-KA-560066/1455488200/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Legal-Counsel-KA-560066/1455066000/": "2026-12-03",
@@ -28657,6 +28667,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Mechanical-Integrity-&-Heat-Transfer-Supervisor-KA-560066/1459449700/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Network-Automation-&-DevOps-Engineer-KA-560066/1459452700/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Network-Engineer-%28Site-Reliability-Engineer%29-KA-560066/1459452900/": "2026-12-18",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Offshore-Installation-Engineer-Coordinator-KA-560066/1395802200/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Offsite-&-Utilities-Engineer-KA-560066/1451695800/": "2026-12-19",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Oilfield-Chemicals-Engineer-Advanced-KA-560066/1455458300/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-OpenText-Content-Server-Specialist-KA-560048/1391410500/": "2026-12-07",
@@ -28708,6 +28719,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Software-Asset-Management-Advisor-KA-560066/1420448900/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Static-Equipment-Engineer-Piping-and-Valves-KA-560066/1390917900/": "2026-12-04",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Static-Equipment-Engineer-Pressure-Vessel-and-Heat-Exchanger-KA-560066/1390917000/": "2026-12-04",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Supplier-Development-Manager-KA-560066/1387656900/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Supply-Chain-Advanced-Analytics-Advisor-KA-560066/1387709400/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Supply-Chain-Process-Advisor-KA-560066/1439394500/": "2026-12-13",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Sustainability-Reporting-Analyst-KA-560066/1451232200/": "2026-12-17",
@@ -28791,6 +28803,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Gregory-Environmental-Advisor-TX-78359/1407489700/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Gregory-Process-Safety-Engineer-TX-78359/1459674200/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Grossenkneten-Facilities-Engineer-Advanced-NI-26197/1450478000/": "2026-12-15",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Gurgaon-Sales-Representative-Associate-HR-122002/1452879500/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Houston-Damage-Prevention-Technician-%28Friendswood%2C-TX%29-TX-77034/1458384200/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Huizhou-Advanced-Instrument-Engineer-GD-516281/1408525000/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Huizhou-Advanced-Machinery-Engineer-GD-516281/1420452500/": "2026-12-15",
@@ -28894,6 +28907,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Research-Scientist-SH-200241/1438944800/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Sales-Representative-Associate-SH-200241/1457838100/": "2026-12-13",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Shanghai-STEM-Early-Career-Full-Time-Opportunities-%282027-Campus%29-SH-200241/1432401300/": "2026-12-22",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Value-Chain-Advisor-SH-200241/1460592800/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Wage-Laboratory-Technician-SH-200241/1457160800/": "2026-12-12",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2026-Campus-Hire-Electrical-Mechanical-Instrumentation-Engineer-627596/1386870700/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2026-Campus-Hire-Process-Engineer-627596/1386450200/": "2026-12-19",
@@ -28905,6 +28919,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Industrial-Hygiene-Advisor-Associate-628498/1437658200/": "2026-12-06",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Internship-Trading-Analyst-%281H2027%29-98633/1432849900/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Manufacturing-Process-Engineer-Advanced-627596/1452113300/": "2026-12-22",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Mechanical-Apprentice-Technician-%28WSDip%29-628498/1414008500/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Operation-Technician-628498/1429468600/": "2026-12-13",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Process-Technician-%28Work-Study-Diploma-Program%29-1-627596/1455045900/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Quantitative-Analyst%2C-V&S-LNG-98633/1394377300/": "2026-12-17",
@@ -28916,8 +28931,10 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Trading-Market-Risk-Analyst-Crude-Asia-Pacific-98633/1440345900/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-2026USH-Geology-Specialist-TX-77389/1418426300/": "2026-12-08",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-2027USH-Commercial-&-Land-Advisor-Associate-TX-77389/1459958300/": "2026-12-21",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-2027USH-Completions-&-Well-Management-Research-Engineer-Advanced-TX-77389/1412363500/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-2027USH-Digital-Business-Product-Management-Advisor-Advanced-TX-77389/1459971800/": "2026-12-21",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-2027USH-Exploration-Geoscientist-Advanced-TX-77389/1455273400/": "2026-12-03",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Aviation-Fuels-and-Lubes-Product-Technologist-TX-77389/1452973400/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Battery-Materials-Customer-&-Application-Development-Engineer-TX-77389/1394564100/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Bio-Feedstock-Trader-TX-77389/1379500800/": "2026-12-08",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Biofuel-Trading-Analyst-TX-77389/1458339100/": "2026-12-16",
@@ -28944,6 +28961,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Logistics-Asset-Forward-Advisor-TX-77389/1450629600/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Market-Development-Manager-High-Performance-Polymers-&-Composites-TX-77389/1411706200/": "2026-12-08",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Market-Risk-Analyst-Crude-&-Freight-TX-77389/1384683000/": "2026-12-03",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Market-Risk-Analyst-North-America-Crude-&-Freight-TX-77389/1379604100/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Material-&-Catalyst-Testing-Technologist-TX-77389/1447961300/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Material-Synthesis-&-Characterization-Technologist-TX-77389/1449128100/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Mergers-&-Acquisitions-Counsel-TX-77389/1442316900/": "2026-12-22",
@@ -28981,6 +28999,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Upstream-Transactional-Attorney-TX-77389/1452553300/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Valuation-and-Structuring-Quant-Analyst%2C-Crude-and-Products-TX-77389/1379104000/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Valuation-and-Structuring-Quant-Analyst%2C-LNG-TX-77389/1411098300/": "2026-12-16",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Washington-Public-Policy-Advisor-DC-20006/1384904400/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Washington-Senior-Writer%2C-Brief-Writer-DC-DC-20006/1423258300/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Zwijndrecht-E&I-Technician-Antwerp-Polymers-Plant-VAN-2070/1382250300/": "2026-12-03",
     "https://jobs.exxonmobil.com/Imperial/job/Calgary-Human-Resources-Labour-Advisor-Edmonton-AB-T2C-5N1/1448163700/": "2026-12-07",
@@ -32756,7 +32775,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 685,
+   "fails": 686,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -44202,6 +44221,13 @@
    "location": "India, Telangana, Hyderabad",
    "title": "Software Engineer II - Front End",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557047625",
+   "years": null
+  },
+  {
+   "company": "EXXONMOBIL",
+   "location": "Bangalore, KA, IN, 560066",
+   "title": "Contract Analyst",
+   "url": "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Contract-Analyst-KA-560066/1387907400/",
    "years": null
   }
  ],
