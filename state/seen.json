@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2091,7 +2091,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 673,
+   "fails": 674,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8008,7 +8008,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 673,
+   "fails": 674,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11789,7 +11789,10 @@
     "744000168451689": "2026-12-22",
     "744000168453758": "2026-12-22",
     "744000168454729": "2026-12-22",
-    "744000168455830": "2026-12-22"
+    "744000168455830": "2026-12-22",
+    "744000168456389": "2026-12-22",
+    "744000168456469": "2026-12-22",
+    "744000168457169": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -14904,6 +14907,7 @@
     "155286_GS_MID_CAREER": "2026-12-21",
     "155682_GS_MID_CAREER": "2026-12-11",
     "158823_GS_MID_CAREER": "2026-12-17",
+    "159964_GS_MID_CAREER": "2026-12-22",
     "160096_GS_MID_CAREER": "2026-12-21",
     "161052_GS_MID_CAREER": "2026-12-22",
     "163039_GS_MID_CAREER": "2026-12-04",
@@ -26637,7 +26641,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 892,
+   "count": 893,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-22",
@@ -27242,6 +27246,7 @@
     "8afcc20f-c4ca-4c9e-959c-2447b1c5c8da": "2026-12-22",
     "8b237859-7e49-4e46-8850-575b78f76aee": "2026-12-22",
     "8c460221-77ba-4120-b74e-3b1ad7c82818": "2026-12-03",
+    "8c528169-a243-4145-9611-b1455fa269ac": "2026-12-22",
     "8c95db0d-982e-43cf-95e4-e30cb09e6c9c": "2026-12-22",
     "8caa3654-aa0e-48f3-a231-5e9dc276253d": "2026-12-22",
     "8d332d03-1f38-40e3-85be-b4c99231a896": "2026-12-22",
@@ -28421,7 +28426,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 673,
+   "fails": 674,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -28578,6 +28583,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Electrical-Engineer-KA-560066/1459448300/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Engineering-Lead-KA-560066/1452477500/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Entra-ID-Engineer-KA-560066/1391361700/": "2026-12-07",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Environment%2C-Climate-&-Regulatory-Engineer-Advanced-KA-560066/1460585400/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Fabrication-LeadEngineer-KA-560066/1458684500/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Fabrication-Manager-KA-560066/1458677900/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Facilities-Engineer-Advanced-KA-560066/1447136700/": "2026-12-03",
@@ -31967,7 +31973,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 139,
+   "count": 140,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -32163,7 +32169,8 @@
     "6000000001665749": "2026-12-22",
     "6000000001665759": "2026-12-22",
     "6000000001665804": "2026-12-22",
-    "6000000001668211": "2026-12-22"
+    "6000000001668211": "2026-12-22",
+    "6000000001668307": "2026-12-22"
    },
    "started": "2026-12-11"
   },
@@ -32689,7 +32696,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 673,
+   "fails": 674,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
