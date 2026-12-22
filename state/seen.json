@@ -1781,7 +1781,8 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 80,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
+   "fails": 1,
    "seen": {
     "040BAFB8BE": "2026-12-22",
     "05306D3DE2": "2026-12-22",
@@ -2087,7 +2088,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 654,
+   "fails": 655,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7993,7 +7994,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 654,
+   "fails": 655,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12076,7 +12077,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/averydennison": {
-   "count": 422,
+   "count": 423,
    "fails": 0,
    "seen": {
     "743999878030532": "2026-12-22",
@@ -12727,7 +12728,8 @@
     "744000168306736": "2026-12-22",
     "744000168308609": "2026-12-22",
     "744000168315544": "2026-12-22",
-    "744000168317229": "2026-12-22"
+    "744000168317229": "2026-12-22",
+    "744000168419946": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -23393,7 +23395,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/pinterest": {
-   "count": 126,
+   "count": 127,
    "fails": 0,
    "seen": {
     "5132899": "2026-12-22",
@@ -23587,6 +23589,7 @@
     "8470510": "2026-12-22",
     "8470797": "2026-12-22",
     "8470928": "2026-12-22",
+    "8474066": "2026-12-22",
     "8474621": "2026-12-22",
     "8475845": "2026-12-22",
     "8477738": "2026-12-22",
@@ -25632,7 +25635,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/twilio": {
-   "count": 108,
+   "count": 107,
    "fails": 0,
    "seen": {
     "6372770": "2026-12-22",
@@ -27893,7 +27896,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/snowflake": {
-   "count": 398,
+   "count": 399,
    "fails": 0,
    "seen": {
     "02e9f023-ffc7-408e-b602-eb852a5a8e2e": "2026-12-16",
@@ -27911,6 +27914,7 @@
     "0d7f4c12-fc1b-481d-b61b-4984ece8606d": "2026-12-22",
     "0ddafec6-21fb-4b2a-b7ba-7d137695340c": "2026-12-22",
     "0ddbb960-df61-4d19-82f1-e6cd5ab8dd64": "2026-12-22",
+    "0f1dcb79-cf16-4638-a372-e9f59df02a5d": "2026-12-22",
     "0f2d263b-37c1-4e5c-92b7-007818fbc0d5": "2026-12-22",
     "0feab5e1-6c73-4fe6-818f-22abfc064c14": "2026-12-22",
     "1073cd89-92b8-44cc-a7b1-678b480d9893": "2026-12-22",
@@ -28370,7 +28374,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 654,
+   "fails": 655,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32622,7 +32626,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 654,
+   "fails": 655,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
