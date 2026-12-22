@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1803,6 +1803,7 @@
     "1970393557141678": "2026-12-22",
     "1970393557141753": "2026-12-22",
     "1970393557142536": "2026-12-22",
+    "1970393557145044": "2026-12-22",
     "1970393557145638": "2026-12-22",
     "1970393557146555": "2026-12-22"
    },
@@ -2118,7 +2119,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 732,
+   "fails": 733,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3604,8 +3605,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "fails": 0,
-   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
+   "error": "ReadTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -5932,6 +5933,7 @@
     "163795": "2026-12-18",
     "163796": "2026-12-18",
     "163805": "2026-12-15",
+    "163806": "2026-12-22",
     "163809": "2026-12-21",
     "163812": "2026-12-21",
     "163813": "2026-12-21",
@@ -6090,7 +6092,7 @@
   "https://careers.oracle.com/en/sites/jobsearch": {
    "count": 100,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.oracle.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 6,
+   "fails": 7,
    "seen": {
     "304428": "2026-12-11",
     "310291": "2026-12-06",
@@ -7338,8 +7340,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -8093,7 +8095,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 732,
+   "fails": 733,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12953,7 +12955,8 @@
     "744000168540689": "2026-12-22",
     "744000168553129": "2026-12-22",
     "744000168561266": "2026-12-22",
-    "744000168563249": "2026-12-22"
+    "744000168563249": "2026-12-22",
+    "744000168569109": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -14300,6 +14303,7 @@
     "84775": "2026-12-22",
     "84777": "2026-12-15",
     "84782": "2026-12-22",
+    "84790": "2026-12-22",
     "84814": "2026-12-21",
     "84837": "2026-12-18",
     "84847": "2026-12-15",
@@ -18381,7 +18385,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/coinbase": {
-   "count": 220,
+   "count": 221,
    "fails": 0,
    "seen": {
     "6784618": "2026-12-22",
@@ -18698,12 +18702,13 @@
     "8502459": "2026-12-22",
     "8507335": "2026-12-22",
     "8507347": "2026-12-22",
-    "8508296": "2026-12-22"
+    "8508296": "2026-12-22",
+    "8509053": "2026-12-22"
    },
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/commvault": {
-   "count": 58,
+   "count": 57,
    "fails": 0,
    "seen": {
     "4609213008": "2026-12-22",
@@ -22104,7 +22109,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/hasbro": {
-   "count": 87,
+   "count": 88,
    "fails": 0,
    "seen": {
     "4293782009": "2026-12-22",
@@ -22217,6 +22222,7 @@
     "4538545009": "2026-12-22",
     "4538556009": "2026-12-22",
     "4538943009": "2026-12-22",
+    "4540149009": "2026-12-22",
     "4543605009": "2026-12-22",
     "4545590009": "2026-12-22",
     "4547316009": "2026-12-16",
@@ -28695,7 +28701,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 732,
+   "fails": 733,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -29148,6 +29154,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-2027USH-Commercial-&-Land-Advisor-Associate-TX-77389/1459958300/": "2026-12-21",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-2027USH-Completions-&-Well-Management-Research-Engineer-Advanced-TX-77389/1412363500/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-2027USH-Digital-Business-Product-Management-Advisor-Advanced-TX-77389/1459971800/": "2026-12-21",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-2027USH-Experienced-Reservoir-Simulation-Engineer-Advanced-TX-77389/1460694100/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-2027USH-Exploration-Geoscientist-Advanced-TX-77389/1455273400/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Aviation-Fuels-and-Lubes-Product-Technologist-TX-77389/1452973400/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Battery-Materials-Customer-&-Application-Development-Engineer-TX-77389/1394564100/": "2026-12-18",
@@ -31395,7 +31402,10 @@
     "744000168542659": "2026-12-22",
     "744000168544029": "2026-12-22",
     "744000168547048": "2026-12-22",
-    "744000168557019": "2026-12-22"
+    "744000168557019": "2026-12-22",
+    "744000168560983": "2026-12-22",
+    "744000168561079": "2026-12-22",
+    "744000168562189": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -33048,7 +33058,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 732,
+   "fails": 733,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -33389,7 +33399,7 @@
     "210780306": "2026-12-15",
     "210780567": "2026-12-10",
     "210780802": "2026-12-07",
-    "210780829": "2026-12-04",
+    "210780829": "2026-12-22",
     "210780862": "2026-12-10",
     "210781091": "2026-12-21",
     "210781161": "2026-12-15",
@@ -41078,6 +41088,7 @@
     "110022245882962630": "2026-12-11",
     "110038412139864774": "2026-12-11",
     "110070435416023750": "2026-12-11",
+    "110099499459715782": "2026-12-22",
     "110157159395664582": "2026-12-09",
     "110172616982962886": "2026-12-22",
     "110182546947351238": "2026-12-21",
@@ -41631,6 +41642,7 @@
     "133644107523203782": "2026-12-22",
     "133744256496870086": "2026-12-18",
     "133869845635572422": "2026-12-09",
+    "133932513503388358": "2026-12-22",
     "134024962674434758": "2026-12-15",
     "134072095645541062": "2026-12-04",
     "134106652952404678": "2026-12-07",
