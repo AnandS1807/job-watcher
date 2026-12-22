@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2088,7 +2088,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 665,
+   "fails": 666,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6020,6 +6020,7 @@
     "164432": "2026-12-22",
     "164469": "2026-12-22",
     "164475": "2026-12-22",
+    "164499": "2026-12-22",
     "164521": "2026-12-21"
    },
    "started": "2026-12-03"
@@ -7258,8 +7259,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -7997,7 +7998,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 665,
+   "fails": 666,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -15065,6 +15066,7 @@
     "187031_GS_MID_CAREER": "2026-12-22",
     "187139_GS_MID_CAREER": "2026-12-14",
     "187141_GS_MID_CAREER": "2026-12-16",
+    "187203_GS_MID_CAREER": "2026-12-22",
     "187220_GS_MID_CAREER": "2026-12-22",
     "187237_GS_MID_CAREER": "2026-12-21",
     "187271_GS_MID_CAREER": "2026-12-14",
@@ -15275,6 +15277,8 @@
     "191223_GS_MID_CAREER": "2026-12-17",
     "191278_GS_NOTICE_OF_FILING_LCA": "2026-12-17",
     "191279_GS_MID_CAREER": "2026-12-22",
+    "191280_GS_MID_CAREER": "2026-12-22",
+    "191281_GS_MID_CAREER": "2026-12-22",
     "191453_GS_MID_CAREER": "2026-12-17",
     "191454_GS_MID_CAREER": "2026-12-21",
     "191468_GS_MID_CAREER": "2026-12-18",
@@ -24639,7 +24643,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 731,
+   "count": 730,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-22",
@@ -25914,7 +25918,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/zscaler": {
-   "count": 338,
+   "count": 337,
    "fails": 0,
    "seen": {
     "4656399007": "2026-12-22",
@@ -26753,6 +26757,7 @@
     "1f68b933-1b7f-46dd-9c55-6fe09f47fab7": "2026-12-22",
     "1f7c6071-ad3a-4903-9b05-4684f5c1a7c8": "2026-12-22",
     "1f99d5d3-4512-4247-aaba-3133a3dabf5a": "2026-12-22",
+    "1f9c3666-82c8-45a7-8d4b-633a265ce996": "2026-12-22",
     "1faee5e7-3b2f-4d8c-9a6f-ff0f2a4a42a7": "2026-12-22",
     "1fcff8ac-eb85-47f9-9206-62937dcb1f3b": "2026-12-22",
     "1feb4383-2671-43f1-8ab6-6b06e63104ef": "2026-12-22",
@@ -28397,7 +28402,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 665,
+   "fails": 666,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32654,7 +32659,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 665,
+   "fails": 666,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -39863,6 +39868,7 @@
     "10634974": "2026-12-22",
     "10634975": "2026-12-22",
     "10634978": "2026-12-22",
+    "10634980": "2026-12-22",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -43980,7 +43986,22 @@
    "started": "2026-12-03"
   }
  },
- "digest": [],
+ "digest": [
+  {
+   "company": "GOLDMAN SACHS",
+   "location": "Bengaluru, India",
+   "title": "The Core Engineering-L2-Bengaluru-Associate-Software Engineering",
+   "url": "https://higher.gs.com/roles/191281",
+   "years": 3
+  },
+  {
+   "company": "HONEYWELL",
+   "location": "Bengaluru East, Karnataka, India",
+   "title": "IP Analyst I",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164499",
+   "years": 1
+  }
+ ],
  "digest_at": 1797910345.6332016,
  "outbox": [],
  "profiles": {
