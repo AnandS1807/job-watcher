@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2110,7 +2110,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 710,
+   "fails": 711,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7318,8 +7318,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -8069,7 +8069,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 710,
+   "fails": 711,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11905,7 +11905,9 @@
     "744000168506333": "2026-12-22",
     "744000168506840": "2026-12-22",
     "744000168507772": "2026-12-22",
-    "744000168509770": "2026-12-22"
+    "744000168509770": "2026-12-22",
+    "744000168511370": "2026-12-22",
+    "744000168512639": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -22592,7 +22594,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
-   "count": 450,
+   "count": 449,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-22",
@@ -23801,7 +23803,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited": {
-   "count": 25,
+   "count": 26,
    "fails": 0,
    "seen": {
     "4694507005": "2026-12-22",
@@ -23826,6 +23828,7 @@
     "4755657005": "2026-12-22",
     "4756464005": "2026-12-11",
     "4757185005": "2026-12-22",
+    "4759115005": "2026-12-22",
     "4759463005": "2026-12-22",
     "4759465005": "2026-12-22",
     "4759906005": "2026-12-22",
@@ -28589,7 +28592,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 710,
+   "fails": 711,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32184,7 +32187,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 131,
+   "count": 132,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -32382,7 +32385,8 @@
     "6000000001665804": "2026-12-22",
     "6000000001668211": "2026-12-22",
     "6000000001668307": "2026-12-22",
-    "6000000001668827": "2026-12-22"
+    "6000000001668827": "2026-12-22",
+    "6000000001668895": "2026-12-22"
    },
    "started": "2026-12-11"
   },
@@ -32915,7 +32919,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 710,
+   "fails": 711,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34739,6 +34743,7 @@
     "210817969": "2026-12-21",
     "210817987": "2026-12-21",
     "210818000": "2026-12-21",
+    "210818028": "2026-12-22",
     "210818077": "2026-12-21",
     "210818116": "2026-12-21",
     "210818126": "2026-12-21",
@@ -44432,233 +44437,8 @@
    "started": "2026-12-03"
   }
  },
- "digest": [
-  {
-   "company": "GOLDMAN SACHS",
-   "location": "Bengaluru, India",
-   "title": "The Core Engineering-L2-Bengaluru-Associate-Software Engineering",
-   "url": "https://higher.gs.com/roles/191281",
-   "years": 3
-  },
-  {
-   "company": "HONEYWELL",
-   "location": "Bengaluru East, Karnataka, India",
-   "title": "IP Analyst I",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164499",
-   "years": 1
-  },
-  {
-   "company": "BOSCH",
-   "location": "bangalore, India",
-   "title": "Software Specialist",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168453758",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "z/OS System Programmer, Z Security",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=144223",
-   "years": null
-  },
-  {
-   "company": "Lowe's",
-   "location": "Bengaluru 1499",
-   "title": "Software Engineer_Java_Springboot_Microservices_Kafka",
-   "url": "https://talent.lowes.com/in/en/job/JR-02611378",
-   "years": null
-  },
-  {
-   "company": "BOSCH",
-   "location": "bangalore, India",
-   "title": "Software Specialist",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168460369",
-   "years": null
-  },
-  {
-   "company": "Microsoft",
-   "location": "India, Telangana, Hyderabad",
-   "title": "Software Engineer II - Front End",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557047625",
-   "years": null
-  },
-  {
-   "company": "EXXONMOBIL",
-   "location": "Bangalore, KA, IN, 560066",
-   "title": "Contract Analyst",
-   "url": "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Contract-Analyst-KA-560066/1387907400/",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Business Systems Analyst, Billing",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=149723",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Application Developer-SAP UX",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=149978",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Data Engineer-Data Platforms-Databricks",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=138119",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Application Developer-Microsoft .NET Stack",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=150246",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "CHENNAI, IN",
-   "title": "Application Developer-Cloud FullStack",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=146992",
-   "years": null
-  },
-  {
-   "company": "HONEYWELL",
-   "location": "Bengaluru, Karnataka, India",
-   "title": "Software Engr II",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163914",
-   "years": 3
-  },
-  {
-   "company": "HONEYWELL",
-   "location": "Bengaluru, Karnataka, India",
-   "title": "Software Engr II",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163915",
-   "years": 3
-  },
-  {
-   "company": "Lowe's",
-   "location": "Bengaluru 1499",
-   "title": "Software Engineer",
-   "url": "https://talent.lowes.com/in/en/job/JR-02733400",
-   "years": null
-  },
-  {
-   "company": "HONEYWELL",
-   "location": "Bengaluru, Karnataka, India",
-   "title": "Software Engr II",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163913",
-   "years": 3
-  },
-  {
-   "company": "GOLDMAN SACHS",
-   "location": "Bengaluru, India",
-   "title": "GBM - Private Dept-Bengaluru-Associate-Software Engineering",
-   "url": "https://higher.gs.com/roles/191245",
-   "years": null
-  },
-  {
-   "company": "GOLDMAN SACHS",
-   "location": "Hyderabad, India",
-   "title": "The Core Engineering-L2-Hyderabad-Analyst-Software Engineering",
-   "url": "https://higher.gs.com/roles/188638",
-   "years": 1
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Application Developer-Microsoft .NET Stack",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=144602",
-   "years": null
-  },
-  {
-   "company": "Innovaccer",
-   "location": "Noida, India",
-   "title": "Apprentice- Procurement",
-   "url": "https://apply.workable.com/innovaccer-analytics/j/995613157E/",
-   "years": null
-  },
-  {
-   "company": "JPMorgan Chase",
-   "location": "Hyderabad, Telangana, India",
-   "title": "Software Engineer III - Fullstack, Insurance",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818986",
-   "years": 3
-  },
-  {
-   "company": "PhonePe",
-   "location": "Bengaluru, India",
-   "title": "Business Analyst (2 to 4 Years)",
-   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000009040",
-   "years": 2
-  },
-  {
-   "company": "Microsoft",
-   "location": "India, Telangana, Hyderabad",
-   "title": "Applied Scientist II - Machine Learning",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557045191",
-   "years": null
-  },
-  {
-   "company": "JPMorgan Chase",
-   "location": "Bengaluru, Karnataka, India",
-   "title": "Lending Advisor Support - Analyst",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817367",
-   "years": null
-  },
-  {
-   "company": "Lowe's",
-   "location": "Bengaluru 1499",
-   "title": "Engineer, Information Security_Java_Springboot_Microservices",
-   "url": "https://talent.lowes.com/in/en/job/JR-02685691",
-   "years": null
-  },
-  {
-   "company": "JPMorgan Chase",
-   "location": "Bengaluru, Karnataka, India",
-   "title": "Software Engineer II - Java, Spring, React, AWS",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800627",
-   "years": 2
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Application Developer-SAP ABAP HANA",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=142971",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Data Engineer-Data Platforms-SnowFlake",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=143725",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Hyderabad, IN",
-   "title": "Data Engineer-Data Platforms-Google",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=150725",
-   "years": null
-  },
-  {
-   "company": "JPMorgan Chase",
-   "location": "Hyderabad, Telangana, India",
-   "title": "Software Engineer III - Android",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814311",
-   "years": 3
-  },
-  {
-   "company": "JPMorgan Chase",
-   "location": "Bengaluru, Karnataka, India",
-   "title": "Software Engineer III - iOS",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814313",
-   "years": 3
-  }
- ],
- "digest_at": 1797910345.6332016,
+ "digest": [],
+ "digest_at": 1797942747.843303,
  "outbox": [],
  "profiles": {
   "A": {
