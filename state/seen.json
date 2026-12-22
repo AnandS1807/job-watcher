@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2097,7 +2097,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 690,
+   "fails": 691,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3583,8 +3583,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -5947,6 +5947,7 @@
     "163906": "2026-12-18",
     "163909": "2026-12-22",
     "163910": "2026-12-22",
+    "163911": "2026-12-22",
     "163912": "2026-12-22",
     "163913": "2026-12-22",
     "163914": "2026-12-22",
@@ -6025,6 +6026,7 @@
     "164291": "2026-12-21",
     "164293": "2026-12-22",
     "164295": "2026-12-21",
+    "164301": "2026-12-22",
     "164303": "2026-12-22",
     "164310": "2026-12-22",
     "164313": "2026-12-22",
@@ -7293,8 +7295,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -7604,6 +7606,7 @@
     "446722434076": "2026-12-09",
     "446722434801": "2026-12-08",
     "446722435492": "2026-12-03",
+    "446722436087": "2026-12-22",
     "446722437703": "2026-12-08",
     "446722437705": "2026-12-08",
     "446722438849": "2026-12-14",
@@ -8029,14 +8032,15 @@
     "446722886925": "2026-12-22",
     "446722887240": "2026-12-22",
     "446722888777": "2026-12-22",
-    "446722893318": "2026-12-22"
+    "446722893318": "2026-12-22",
+    "446722894824": "2026-12-22"
    },
    "started": "2026-12-03"
   },
   "https://careers.se.com/jobs": {
    "count": 50,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.se.com/jobs",
-   "fails": 690,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
+   "fails": 691,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -15180,7 +15184,8 @@
     "188557_GS_MID_CAREER": "2026-12-09",
     "188561_GS_MID_CAREER": "2026-12-18",
     "188575_GS_MID_CAREER": "2026-12-09",
-    "188637_GS_EARLY_CAREER": "2026-12-09",
+    "188637_GS_EARLY_CAREER": "2026-12-22",
+    "188638_GS_EARLY_CAREER": "2026-12-22",
     "188643_GS_MID_CAREER": "2026-12-22",
     "188689_GS_MID_CAREER": "2026-12-11",
     "188705_GS_MID_CAREER": "2026-12-07",
@@ -15356,6 +15361,7 @@
     "191219_GS_MID_CAREER": "2026-12-18",
     "191222_GS_EARLY_CAREER": "2026-12-17",
     "191223_GS_MID_CAREER": "2026-12-17",
+    "191245_GS_MID_CAREER": "2026-12-22",
     "191278_GS_NOTICE_OF_FILING_LCA": "2026-12-17",
     "191279_GS_MID_CAREER": "2026-12-22",
     "191280_GS_MID_CAREER": "2026-12-22",
@@ -28497,7 +28503,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 690,
+   "fails": 691,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31158,7 +31164,13 @@
     "744000168464041": "2026-12-22",
     "744000168464849": "2026-12-22",
     "744000168464969": "2026-12-22",
-    "744000168467519": "2026-12-22"
+    "744000168467519": "2026-12-22",
+    "744000168470796": "2026-12-22",
+    "744000168472219": "2026-12-22",
+    "744000168472649": "2026-12-22",
+    "744000168473670": "2026-12-22",
+    "744000168474459": "2026-12-22",
+    "744000168474509": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -31526,7 +31538,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 413,
+   "count": 414,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-22",
@@ -32793,7 +32805,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 690,
+   "fails": 691,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -40038,6 +40050,7 @@
     "10635002": "2026-12-22",
     "10635004": "2026-12-22",
     "10635024": "2026-12-22",
+    "10635051": "2026-12-22",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -40424,6 +40437,7 @@
     "100663847152427718": "2026-12-08",
     "100665505009803974": "2026-12-15",
     "100758070144967366": "2026-12-14",
+    "100780038902686406": "2026-12-22",
     "100782250810843846": "2026-12-07",
     "100852610965086918": "2026-12-08",
     "100908686058103494": "2026-12-09",
@@ -40497,6 +40511,7 @@
     "103983466030211782": "2026-12-22",
     "104006933731517126": "2026-12-16",
     "104007689645761222": "2026-12-21",
+    "104012603088347846": "2026-12-22",
     "104078058389938886": "2026-12-21",
     "104107440261210822": "2026-12-08",
     "104243865602400966": "2026-12-18",
@@ -40732,6 +40747,7 @@
     "112415620703625926": "2026-12-22",
     "112445341877314246": "2026-12-21",
     "112458042095608518": "2026-12-15",
+    "112470046529200838": "2026-12-22",
     "112482703797822150": "2026-12-03",
     "112530347870036678": "2026-12-16",
     "112594703659999942": "2026-12-21",
@@ -41687,7 +41703,7 @@
     "81061363010413254": "2026-12-18",
     "81151011862782662": "2026-12-08",
     "81347236033635014": "2026-12-18",
-    "81355070053982918": "2026-12-16",
+    "81355070053982918": "2026-12-22",
     "81457668232749766": "2026-12-18",
     "81458514341307078": "2026-12-14",
     "81483974907437766": "2026-12-15",
@@ -44110,6 +44126,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=149813": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=149814": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=149815": "2026-12-22",
+    "https://careers.ibm.com/careers/JobDetail?jobId=149818": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=149823": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=149825": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=149826": "2026-12-18",
@@ -44346,6 +44363,20 @@
    "title": "Software Engr II",
    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163913",
    "years": 3
+  },
+  {
+   "company": "GOLDMAN SACHS",
+   "location": "Bengaluru, India",
+   "title": "GBM - Private Dept-Bengaluru-Associate-Software Engineering",
+   "url": "https://higher.gs.com/roles/191245",
+   "years": null
+  },
+  {
+   "company": "GOLDMAN SACHS",
+   "location": "Hyderabad, India",
+   "title": "The Core Engineering-L2-Hyderabad-Analyst-Software Engineering",
+   "url": "https://higher.gs.com/roles/188638",
+   "years": 1
   }
  ],
  "digest_at": 1797910345.6332016,
