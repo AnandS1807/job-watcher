@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2126,7 +2126,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 737,
+   "fails": 738,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6098,8 +6098,8 @@
   },
   "https://careers.oracle.com/en/sites/jobsearch": {
    "count": 100,
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.oracle.com/splash/cloud/index.html",
-   "fails": 11,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='eeho.fa.us2.oraclecloud.com', port=443): Read timed out. (read timeout=25)",
+   "fails": 12,
    "seen": {
     "304428": "2026-12-11",
     "310291": "2026-12-06",
@@ -8104,7 +8104,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 737,
+   "fails": 738,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11978,7 +11978,8 @@
     "744000168559353": "2026-12-22",
     "744000168563575": "2026-12-22",
     "744000168572069": "2026-12-22",
-    "744000168575839": "2026-12-22"
+    "744000168575839": "2026-12-22",
+    "744000168576375": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -12302,7 +12303,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/averydennison": {
-   "count": 421,
+   "count": 423,
    "fails": 0,
    "seen": {
     "743999878030532": "2026-12-22",
@@ -12968,7 +12969,9 @@
     "744000168553129": "2026-12-22",
     "744000168561266": "2026-12-22",
     "744000168563249": "2026-12-22",
-    "744000168569109": "2026-12-22"
+    "744000168569109": "2026-12-22",
+    "744000168577955": "2026-12-22",
+    "744000168578450": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -17533,7 +17536,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/block": {
-   "count": 173,
+   "count": 172,
    "fails": 0,
    "seen": {
     "4901418008": "2026-12-22",
@@ -19715,7 +19718,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/datadog": {
-   "count": 393,
+   "count": 392,
    "fails": 0,
    "seen": {
     "1497543": "2026-12-22",
@@ -23237,7 +23240,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/okta": {
-   "count": 332,
+   "count": 331,
    "fails": 0,
    "seen": {
     "6671260": "2026-12-22",
@@ -28730,7 +28733,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 737,
+   "fails": 738,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -29185,6 +29188,8 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-2027USH-Digital-Business-Product-Management-Advisor-Advanced-TX-77389/1459971800/": "2026-12-21",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-2027USH-Experienced-Reservoir-Simulation-Engineer-Advanced-TX-77389/1460694100/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-2027USH-Exploration-Geoscientist-Advanced-TX-77389/1455273400/": "2026-12-03",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-2027USH-Heavy-Oil-Reservoir-Engineer-Advanced-TX-77389/1460715100/": "2026-12-22",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-2027USH-Unconventional-Reservoir-Engineer-Advanced-TX-77389/1460720500/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Aviation-Fuels-and-Lubes-Product-Technologist-TX-77389/1452973400/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Battery-Materials-Customer-&-Application-Development-Engineer-TX-77389/1394564100/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Bio-Feedstock-Trader-TX-77389/1379500800/": "2026-12-08",
@@ -32840,6 +32845,7 @@
     "305444": "2026-12-20",
     "305450": "2026-12-15",
     "305451": "2026-12-03",
+    "305452": "2026-12-22",
     "305455": "2026-12-03",
     "305459": "2026-12-08",
     "305460": "2026-12-20",
@@ -33088,7 +33094,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 737,
+   "fails": 738,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -33658,6 +33664,7 @@
     "210797149": "2026-12-16",
     "210797287": "2026-12-22",
     "210797364": "2026-12-09",
+    "210797370": "2026-12-22",
     "210797479": "2026-12-21",
     "210797512": "2026-12-09",
     "210797636": "2026-12-07",
@@ -40485,6 +40492,7 @@
     "10635186": "2026-12-22",
     "10635187": "2026-12-22",
     "10635188": "2026-12-22",
+    "10635192": "2026-12-22",
     "10635195": "2026-12-22",
     "10635215": "2026-12-22",
     "10635216": "2026-12-22",
@@ -40508,6 +40516,9 @@
     "10635376": "2026-12-22",
     "10635377": "2026-12-22",
     "10635380": "2026-12-22",
+    "10635384": "2026-12-22",
+    "10635385": "2026-12-22",
+    "10635387": "2026-12-22",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
