@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2088,7 +2088,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 660,
+   "fails": 661,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7994,7 +7994,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 660,
+   "fails": 661,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11769,7 +11769,8 @@
     "744000168445649": "2026-12-22",
     "744000168448311": "2026-12-22",
     "744000168448664": "2026-12-22",
-    "744000168450079": "2026-12-22"
+    "744000168450079": "2026-12-22",
+    "744000168450649": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -14940,7 +14941,7 @@
     "177868_GS_EARLY_CAREER": "2026-12-09",
     "178281_GS_MID_CAREER": "2026-12-17",
     "178282_GS_MID_CAREER": "2026-12-17",
-    "178287_GS_MID_CAREER": "2026-12-14",
+    "178287_GS_MID_CAREER": "2026-12-22",
     "178629_GS_MID_CAREER": "2026-12-11",
     "178630_GS_MID_CAREER": "2026-12-09",
     "178651_GS_EARLY_CAREER": "2026-12-22",
@@ -14965,7 +14966,7 @@
     "180700_GS_MID_CAREER": "2026-12-14",
     "180726_GS_MID_CAREER": "2026-12-08",
     "180779_GS_MID_CAREER": "2026-12-16",
-    "180909_GS_MID_CAREER": "2026-12-07",
+    "180909_GS_MID_CAREER": "2026-12-22",
     "180918_GS_EARLY_CAREER": "2026-12-09",
     "180981_GS_MID_CAREER": "2026-12-14",
     "180997_GS_MID_CAREER": "2026-12-09",
@@ -15154,7 +15155,7 @@
     "189844_GS_MID_CAREER": "2026-12-21",
     "189849_GS_MID_CAREER": "2026-12-07",
     "189850_GS_MID_CAREER": "2026-12-10",
-    "189852_GS_MID_CAREER": "2026-12-14",
+    "189852_GS_MID_CAREER": "2026-12-22",
     "189856_GS_MID_CAREER": "2026-12-03",
     "189857_GS_MID_CAREER": "2026-12-03",
     "189926_GS_MID_CAREER": "2026-12-16",
@@ -16377,7 +16378,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 730,
+   "count": 731,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-22",
@@ -17179,6 +17180,7 @@
     "5515203008": "2026-12-22",
     "5515221008": "2026-12-22",
     "5515236008": "2026-12-22",
+    "5515268008": "2026-12-22",
     "5515271008": "2026-12-22",
     "5515416008": "2026-12-22",
     "5515594008": "2026-12-22",
@@ -24625,7 +24627,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 732,
+   "count": 731,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-22",
@@ -27905,7 +27907,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/snowflake": {
-   "count": 399,
+   "count": 398,
    "fails": 0,
    "seen": {
     "02e9f023-ffc7-408e-b602-eb852a5a8e2e": "2026-12-16",
@@ -28383,7 +28385,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 660,
+   "fails": 661,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31910,7 +31912,8 @@
     "744000168290879": "2026-12-22",
     "744000168291109": "2026-12-22",
     "744000168291669": "2026-12-22",
-    "744000168293549": "2026-12-22"
+    "744000168293549": "2026-12-22",
+    "744000168450499": "2026-12-22"
    },
    "started": "2026-12-11"
   },
@@ -32636,7 +32639,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 660,
+   "fails": 661,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
