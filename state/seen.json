@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2083,7 +2083,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 643,
+   "fails": 644,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3569,8 +3569,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -4077,6 +4077,7 @@
     "https://careers.ey.com/ey/job/Chicago-US-Consulting-Transformation-Architecture-and-Delivery-Staff-2-IL-60606/1449169833/": "2026-12-18",
     "https://careers.ey.com/ey/job/Chisinau-Senior-Audit-Chisinau-2012/1456948233/": "2026-12-12",
     "https://careers.ey.com/ey/job/Christchurch-Senior-Associates-Audit-Christchurch-8013/1467515333/": "2026-12-18",
+    "https://careers.ey.com/ey/job/Christchurch-Senior-Manager-Corporate-Tax-8013/1468442833/": "2026-12-22",
     "https://careers.ey.com/ey/job/Cincinnati-Consulting-Tech-Cons-SAP-SCM-OTC-Engr-and-Sys-Int-Manager-Multiple-Positions-1758174-OH-45202/1454777233/": "2026-12-05",
     "https://careers.ey.com/ey/job/Ciudad-de-M%C3%A9xico-Abogado-Jr-de-Derecho-Laboral-Ciud-11520/1459039133/": "2026-12-19",
     "https://careers.ey.com/ey/job/Ciudad-de-M%C3%A9xico-Analista-Jr-de-cumplimiento-fiscal-Ciud-11520/1435078133/": "2026-12-05",
@@ -7905,7 +7906,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 643,
+   "fails": 644,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11665,7 +11666,9 @@
     "744000168301679": "2026-12-22",
     "744000168305209": "2026-12-22",
     "744000168328399": "2026-12-22",
-    "744000168329279": "2026-12-22"
+    "744000168329279": "2026-12-22",
+    "744000168338404": "2026-12-22",
+    "744000168341991": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -16269,7 +16272,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 729,
+   "count": 730,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-22",
@@ -17079,6 +17082,7 @@
     "5515831008": "2026-12-22",
     "5515838008": "2026-12-22",
     "5515849008": "2026-12-22",
+    "5515865008": "2026-12-22",
     "5517700008": "2026-12-22",
     "5517744008": "2026-12-22"
    },
@@ -18414,7 +18418,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 730,
+   "count": 729,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-22",
@@ -22294,7 +22298,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
-   "count": 449,
+   "count": 448,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-22",
@@ -23294,7 +23298,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/pinterest": {
-   "count": 127,
+   "count": 126,
    "fails": 0,
    "seen": {
     "5132899": "2026-12-22",
@@ -27790,7 +27794,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/snowflake": {
-   "count": 399,
+   "count": 398,
    "fails": 0,
    "seen": {
     "02e9f023-ffc7-408e-b602-eb852a5a8e2e": "2026-12-16",
@@ -28267,7 +28271,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 643,
+   "fails": 644,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -28359,8 +28363,8 @@
   },
   "https://jobs.chargebee.com/": {
    "count": 0,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='jobs.chargebee.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://jobs.chargebee.com/search/\"]",
    "seen": {
     "https://jobs.chargebee.com/job/Remote-Principal%2C-Revenue-Solutions-Field-CFO/59796044/": "2026-12-16"
    },
@@ -32517,7 +32521,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 643,
+   "fails": 644,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -39713,6 +39717,7 @@
     "10634869": "2026-12-22",
     "10634904": "2026-12-22",
     "10634915": "2026-12-22",
+    "10634926": "2026-12-22",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
