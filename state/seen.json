@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2088,7 +2088,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 668,
+   "fails": 669,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3574,8 +3574,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "fails": 0,
-   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
+   "fails": 1,
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -6301,6 +6301,7 @@
     "348712": "2026-12-12",
     "348715": "2026-12-10",
     "348768": "2026-12-15",
+    "348859": "2026-12-22",
     "348891": "2026-12-14",
     "348942": "2026-12-15",
     "348957": "2026-12-09",
@@ -7250,6 +7251,7 @@
     "354972": "2026-12-22",
     "354974": "2026-12-22",
     "354975": "2026-12-22",
+    "354977": "2026-12-22",
     "355017": "2026-12-22",
     "355028": "2026-12-22",
     "355035": "2026-12-22",
@@ -7352,7 +7354,7 @@
     "446720381541": "2026-12-09",
     "446720381542": "2026-12-09",
     "446720381547": "2026-12-17",
-    "446720429937": "2026-12-09",
+    "446720429937": "2026-12-22",
     "446720446607": "2026-12-07",
     "446720486593": "2026-12-07",
     "446720513977": "2026-12-14",
@@ -7543,6 +7545,7 @@
     "446722320408": "2026-12-03",
     "446722324004": "2026-12-03",
     "446722324305": "2026-12-08",
+    "446722326062": "2026-12-22",
     "446722326149": "2026-12-07",
     "446722328771": "2026-12-16",
     "446722333246": "2026-12-08",
@@ -7997,8 +8000,8 @@
   },
   "https://careers.se.com/jobs": {
    "count": 50,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.se.com/jobs",
-   "fails": 668,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
+   "fails": 669,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -15114,6 +15117,7 @@
     "188834_GS_MID_CAREER": "2026-12-09",
     "188835_GS_MID_CAREER": "2026-12-22",
     "188884_GS_MID_CAREER": "2026-12-22",
+    "188893_GS_MID_CAREER": "2026-12-22",
     "188991_GS_MID_CAREER": "2026-12-09",
     "189004_GS_MID_CAREER": "2026-12-21",
     "189085_GS_MID_CAREER": "2026-12-18",
@@ -15706,7 +15710,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 294,
+   "count": 295,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-22",
@@ -15753,6 +15757,7 @@
     "7543802": "2026-12-22",
     "7552542": "2026-12-22",
     "7737436": "2026-12-11",
+    "7767925": "2026-12-22",
     "7807745": "2026-12-14",
     "7817654": "2026-12-17",
     "7844475": "2026-12-22",
@@ -28405,7 +28410,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 668,
+   "fails": 669,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -29226,7 +29231,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.lever.co/meesho": {
-   "count": 63,
+   "count": 62,
    "fails": 0,
    "seen": {
     "00ce22b9-5185-4b21-a3c0-172a3fd74a30": "2026-12-22",
@@ -31043,7 +31048,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.smartrecruiters.com/PHONEPELIMITED": {
-   "count": 189,
+   "count": 188,
    "fails": 0,
    "seen": {
     "1000000000001173": "2026-12-22",
@@ -32663,7 +32668,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 668,
+   "fails": 669,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -33279,6 +33284,7 @@
     "210800810": "2026-12-08",
     "210800823": "2026-12-09",
     "210800855": "2026-12-21",
+    "210800887": "2026-12-22",
     "210800890": "2026-12-11",
     "210800956": "2026-12-22",
     "210800958": "2026-12-22",
@@ -39875,6 +39881,7 @@
     "10634978": "2026-12-22",
     "10634980": "2026-12-22",
     "10634986": "2026-12-22",
+    "10634990": "2026-12-22",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
