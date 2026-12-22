@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2131,7 +2131,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 757,
+   "fails": 758,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7357,7 +7357,9 @@
     "355080": "2026-12-22",
     "355086": "2026-12-22",
     "355093": "2026-12-22",
-    "355114": "2026-12-22"
+    "355114": "2026-12-22",
+    "355161": "2026-12-22",
+    "355168": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -8122,7 +8124,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 757,
+   "fails": 758,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -17590,7 +17592,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/block": {
-   "count": 172,
+   "count": 173,
    "fails": 0,
    "seen": {
     "4901418008": "2026-12-22",
@@ -17815,6 +17817,7 @@
     "5511920008": "2026-12-22",
     "5512586008": "2026-12-22",
     "5512715008": "2026-12-22",
+    "5513241008": "2026-12-22",
     "5513259008": "2026-12-22",
     "5513265008": "2026-12-22",
     "5514415008": "2026-12-22",
@@ -18782,7 +18785,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/commvault": {
-   "count": 57,
+   "count": 56,
    "fails": 0,
    "seen": {
     "4609213008": "2026-12-22",
@@ -21631,7 +21634,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/gitlab": {
-   "count": 231,
+   "count": 232,
    "fails": 0,
    "seen": {
     "8478405002": "2026-12-22",
@@ -21969,6 +21972,7 @@
     "8994161002": "2026-12-22",
     "8994171002": "2026-12-22",
     "8995056002": "2026-12-22",
+    "8995165002": "2026-12-22",
     "8995507002": "2026-12-22",
     "8995512002": "2026-12-22"
    },
@@ -25030,7 +25034,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 729,
+   "count": 728,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-22",
@@ -28123,7 +28127,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/plaid": {
-   "count": 127,
+   "count": 126,
    "fails": 0,
    "seen": {
     "018e6e4f-6ba9-4a79-879e-a8b778e14a51": "2026-12-22",
@@ -28816,7 +28820,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 757,
+   "fails": 758,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -29611,7 +29615,8 @@
   },
   "https://jobs.lever.co/entrata": {
    "count": 34,
-   "fails": 0,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "0402d7e4-15e8-4160-9445-c0e34fced898": "2026-12-22",
     "049439fd-829b-4f33-9154-0eed229ed795": "2026-12-22",
@@ -29771,7 +29776,8 @@
   },
   "https://jobs.lever.co/palantir": {
    "count": 315,
-   "fails": 0,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "00c2c97b-8514-4617-9883-e53e486b6dcd": "2026-12-22",
     "0492e9c4-9ba9-4da0-896f-75be5151bae9": "2026-12-22",
@@ -30206,7 +30212,8 @@
   },
   "https://jobs.lever.co/paytm": {
    "count": 185,
-   "fails": 0,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "0110fe33-f00f-409b-bf8d-bd6486419077": "2026-12-22",
     "0196d8f3-c3dd-40a0-b2d2-ef364c727733": "2026-12-22",
@@ -31532,7 +31539,8 @@
     "744000168578959": "2026-12-22",
     "744000168586989": "2026-12-22",
     "744000168590678": "2026-12-22",
-    "744000168594739": "2026-12-22"
+    "744000168594739": "2026-12-22",
+    "744000168605128": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -33190,7 +33198,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 757,
+   "fails": 758,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -40647,6 +40655,7 @@
     "10635416": "2026-12-22",
     "10635425": "2026-12-22",
     "10635432": "2026-12-22",
+    "10635439": "2026-12-22",
     "10635444": "2026-12-22",
     "10635465": "2026-12-22",
     "10635474": "2026-12-22",
