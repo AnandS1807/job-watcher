@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2090,7 +2090,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 671,
+   "fails": 672,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -4073,6 +4073,7 @@
     "https://careers.ey.com/ey/job/Chennai-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Chennai-TN-600113/1459522533/": "2026-12-21",
     "https://careers.ey.com/ey/job/Chennai-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Chennai-TN-600113/1459523233/": "2026-12-21",
     "https://careers.ey.com/ey/job/Chennai-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Chennai-TN-600113/1459523533/": "2026-12-21",
+    "https://careers.ey.com/ey/job/Chennai-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Chennai-TN-600113/1459546933/": "2026-12-22",
     "https://careers.ey.com/ey/job/Chennai-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Chennai-TN-600113/1459547533/": "2026-12-22",
     "https://careers.ey.com/ey/job/Chennai-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Chennai-TN-600113/1459548633/": "2026-12-22",
     "https://careers.ey.com/ey/job/Chennai-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Chennai-TN-600113/1459549333/": "2026-12-22",
@@ -6172,6 +6173,7 @@
     "344210": "2026-12-11",
     "344234": "2026-12-09",
     "344246": "2026-12-04",
+    "344349": "2026-12-22",
     "344533": "2026-12-09",
     "344671": "2026-12-08",
     "344694": "2026-12-05",
@@ -7265,8 +7267,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -8005,7 +8007,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 671,
+   "fails": 672,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11784,7 +11786,9 @@
     "744000168450649": "2026-12-22",
     "744000168451609": "2026-12-22",
     "744000168451689": "2026-12-22",
-    "744000168453758": "2026-12-22"
+    "744000168453758": "2026-12-22",
+    "744000168454729": "2026-12-22",
+    "744000168455830": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -12973,7 +12977,7 @@
     "25020502": "2026-12-18",
     "25020503": "2026-12-21",
     "25020504": "2026-12-19",
-    "25020505": "2026-12-21",
+    "25020505": "2026-12-22",
     "25020506": "2026-12-21",
     "25020507": "2026-12-10",
     "25020517": "2026-12-14",
@@ -15193,7 +15197,7 @@
     "190218_GS_MID_CAREER": "2026-12-11",
     "190221_GS_MID_CAREER": "2026-12-18",
     "190223_GS_MID_CAREER": "2026-12-11",
-    "190225_GS_MID_CAREER": "2026-12-16",
+    "190225_GS_MID_CAREER": "2026-12-22",
     "190226_GS_MID_CAREER": "2026-12-11",
     "190227_GS_MID_CAREER": "2026-12-11",
     "190228_GS_MID_CAREER": "2026-12-22",
@@ -15202,6 +15206,7 @@
     "190240_GS_MID_CAREER": "2026-12-07",
     "190242_GS_MID_CAREER": "2026-12-21",
     "190264_GS_MID_CAREER": "2026-12-07",
+    "190287_GS_MID_CAREER": "2026-12-22",
     "190383_GS_NOTICE_OF_FILING_LCA": "2026-12-21",
     "190387_GS_NOTICE_OF_FILING_LCA": "2026-12-21",
     "190410_GS_EARLY_CAREER": "2026-12-09",
@@ -15715,7 +15720,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 295,
+   "count": 294,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-22",
@@ -24654,7 +24659,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 731,
+   "count": 730,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-22",
@@ -28415,7 +28420,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 671,
+   "fails": 672,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -28566,6 +28571,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Data-Architect-KA-560066/1403283600/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Data-Platform-&-Integration-Engineer-KA-560066/1418520800/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Design-Lead-Plant-Modifications-KA-560066/1451240900/": "2026-12-18",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Development-Planning-Advisor-Advanced-KA-560066/1460585300/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Digital-Product-Management-Advisor-Advanced-KA-560066/1421835100/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Drilling-Engineer-%28India-ONLY%29-KA-560066/1459922200/": "2026-12-21",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Electrical-Engineer-KA-560066/1459448300/": "2026-12-18",
@@ -28617,6 +28623,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Project-Control-Engineer-KA-560066/1382880300/": "2026-12-07",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Project-Controls-Advisor-Advanced-KA-560066/1460213600/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Project-Engineer-KA-560066/1382867600/": "2026-12-07",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Project-Management-Advisor-Advanced-KA-560066/1460585100/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Project-Procurement-Advisor-KA-560066/1459081000/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Project-Quality-Advisor-Advanced-KA-560066/1458683600/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Python-AIML-Engineer-KA-560066/1459519200/": "2026-12-18",
@@ -31055,7 +31062,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.smartrecruiters.com/PHONEPELIMITED": {
-   "count": 188,
+   "count": 187,
    "fails": 0,
    "seen": {
     "1000000000001173": "2026-12-22",
@@ -31418,7 +31425,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 411,
+   "count": 412,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-22",
@@ -31951,7 +31958,8 @@
     "744000168450499": "2026-12-22",
     "744000168451919": "2026-12-22",
     "744000168453869": "2026-12-22",
-    "744000168454029": "2026-12-22"
+    "744000168454029": "2026-12-22",
+    "744000168454809": "2026-12-22"
    },
    "started": "2026-12-11"
   },
@@ -32678,7 +32686,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 671,
+   "fails": 672,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -39895,6 +39903,12 @@
     "10634986": "2026-12-22",
     "10634990": "2026-12-22",
     "10634991": "2026-12-22",
+    "10634995": "2026-12-22",
+    "10634996": "2026-12-22",
+    "10634997": "2026-12-22",
+    "10634998": "2026-12-22",
+    "10634999": "2026-12-22",
+    "10635000": "2026-12-22",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
