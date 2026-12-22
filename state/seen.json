@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2110,7 +2110,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 715,
+   "fails": 716,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3596,8 +3596,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "fails": 0,
-   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
+   "fails": 1,
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -8070,7 +8070,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 715,
+   "fails": 716,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11910,7 +11910,8 @@
     "744000168511370": "2026-12-22",
     "744000168512639": "2026-12-22",
     "744000168514995": "2026-12-22",
-    "744000168520599": "2026-12-22"
+    "744000168520599": "2026-12-22",
+    "744000168521880": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -12228,7 +12229,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/averydennison": {
-   "count": 427,
+   "count": 426,
    "fails": 0,
    "seen": {
     "743999878030532": "2026-12-22",
@@ -14233,6 +14234,7 @@
     "84814": "2026-12-21",
     "84837": "2026-12-18",
     "84847": "2026-12-15",
+    "84856": "2026-12-22",
     "84895": "2026-12-22",
     "84903": "2026-12-22",
     "84907": "2026-12-22",
@@ -18297,6 +18299,7 @@
     "8497397": "2026-12-22",
     "8497404": "2026-12-22",
     "8497560": "2026-12-22",
+    "8497756": "2026-12-22",
     "8497989": "2026-12-22",
     "8499831": "2026-12-22",
     "8499944": "2026-12-22",
@@ -19609,7 +19612,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/datadog": {
-   "count": 396,
+   "count": 395,
    "fails": 0,
    "seen": {
     "1497543": "2026-12-22",
@@ -27912,13 +27915,14 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/plaid": {
-   "count": 127,
+   "count": 126,
    "fails": 0,
    "seen": {
     "018e6e4f-6ba9-4a79-879e-a8b778e14a51": "2026-12-22",
     "027e260d-230b-4f7c-b145-dfade9d49bd6": "2026-12-18",
     "058c0896-18fb-47a5-8b34-2f1a78623312": "2026-12-22",
     "07cde72b-a127-48a8-b01a-570de5768340": "2026-12-22",
+    "09f6d74c-dc7c-4868-84c6-29fc24602767": "2026-12-22",
     "0f2f9ed3-7f45-4ce7-9b1f-d2823502aed1": "2026-12-12",
     "10c3bc9a-0c32-46c6-982e-89e66e0d0a89": "2026-12-18",
     "127d31ff-3a16-488b-ba01-6e87dbb96957": "2026-12-22",
@@ -28119,7 +28123,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/snowflake": {
-   "count": 397,
+   "count": 396,
    "fails": 0,
    "seen": {
     "02e9f023-ffc7-408e-b602-eb852a5a8e2e": "2026-12-16",
@@ -28598,7 +28602,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 715,
+   "fails": 716,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32201,7 +32205,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 132,
+   "count": 133,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -32400,7 +32404,8 @@
     "6000000001668211": "2026-12-22",
     "6000000001668307": "2026-12-22",
     "6000000001668827": "2026-12-22",
-    "6000000001668895": "2026-12-22"
+    "6000000001668895": "2026-12-22",
+    "6000000001668925": "2026-12-22"
    },
    "started": "2026-12-11"
   },
@@ -32692,7 +32697,7 @@
     "305459": "2026-12-08",
     "305460": "2026-12-20",
     "305465": "2026-12-07",
-    "305466": "2026-12-04",
+    "305466": "2026-12-22",
     "305467": "2026-12-09",
     "305470": "2026-12-04",
     "305471": "2026-12-14",
@@ -32933,7 +32938,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 715,
+   "fails": 716,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34770,6 +34775,7 @@
     "210818193": "2026-12-22",
     "210818198": "2026-12-22",
     "210818207": "2026-12-22",
+    "210818218": "2026-12-22",
     "210818228": "2026-12-21",
     "210818235": "2026-12-21",
     "210818240": "2026-12-21",
@@ -34817,6 +34823,7 @@
     "210819049": "2026-12-21",
     "210819163": "2026-12-22",
     "210819166": "2026-12-22",
+    "210819259": "2026-12-22",
     "210819386": "2026-12-22",
     "210819389": "2026-12-22",
     "210819401": "2026-12-22",
@@ -44468,7 +44475,22 @@
    "started": "2026-12-03"
   }
  },
- "digest": [],
+ "digest": [
+  {
+   "company": "JPMorgan Chase",
+   "location": "Bengaluru, Karnataka, India",
+   "title": "Software Engineer III - Java",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818218",
+   "years": 3
+  },
+  {
+   "company": "Swiggy",
+   "location": "Bengaluru, India",
+   "title": "Business Analyst",
+   "url": "https://jobs.smartrecruiters.com/swiggy/6000000001668925",
+   "years": 1
+  }
+ ],
  "digest_at": 1797942747.843303,
  "outbox": [],
  "profiles": {
