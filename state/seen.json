@@ -2106,7 +2106,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 701,
+   "fails": 702,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3592,8 +3592,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "fails": 0,
-   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
+   "fails": 1,
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -6076,6 +6076,7 @@
     "310291": "2026-12-06",
     "313133": "2026-12-14",
     "328320": "2026-12-08",
+    "332169": "2026-12-22",
     "333156": "2026-12-09",
     "333261": "2026-12-11",
     "333288": "2026-12-08",
@@ -8058,7 +8059,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 701,
+   "fails": 702,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11885,7 +11886,8 @@
     "744000168491509": "2026-12-22",
     "744000168491958": "2026-12-22",
     "744000168493609": "2026-12-22",
-    "744000168493869": "2026-12-22"
+    "744000168493869": "2026-12-22",
+    "744000168496043": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -14177,6 +14179,7 @@
     "84683": "2026-12-22",
     "84684": "2026-12-09",
     "84688": "2026-12-14",
+    "84689": "2026-12-22",
     "84692": "2026-12-14",
     "84693": "2026-12-14",
     "84695": "2026-12-14",
@@ -15464,6 +15467,8 @@
     "191826_GS_EARLY_CAREER": "2026-12-22",
     "191827_GS_EARLY_CAREER": "2026-12-22",
     "191829_GS_EARLY_CAREER": "2026-12-22",
+    "191834_GS_MID_CAREER": "2026-12-22",
+    "191836_GS_MID_CAREER": "2026-12-22",
     "191838_GS_NOTICE_OF_FILING_LCA": "2026-12-22",
     "191948_GS_MID_CAREER": "2026-12-22"
    },
@@ -18677,7 +18682,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 727,
+   "count": 726,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-22",
@@ -20823,7 +20828,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/elastic": {
-   "count": 329,
+   "count": 328,
    "fails": 0,
    "seen": {
     "7349982": "2026-12-22",
@@ -22559,7 +22564,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
-   "count": 449,
+   "count": 450,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-22",
@@ -22800,6 +22805,7 @@
     "8305915": "2026-12-22",
     "8306274": "2026-12-22",
     "8306655": "2026-12-22",
+    "8306658": "2026-12-22",
     "8311246": "2026-12-22",
     "8313374": "2026-12-22",
     "8313416": "2026-12-22",
@@ -28551,7 +28557,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 701,
+   "fails": 702,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -29499,7 +29505,8 @@
   },
   "https://jobs.lever.co/palantir": {
    "count": 315,
-   "fails": 0,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "00c2c97b-8514-4617-9883-e53e486b6dcd": "2026-12-22",
     "0492e9c4-9ba9-4da0-896f-75be5151bae9": "2026-12-22",
@@ -32866,7 +32873,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 701,
+   "fails": 702,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -33080,6 +33087,7 @@
     "210760828": "2026-12-16",
     "210760883": "2026-12-16",
     "210760981": "2026-12-10",
+    "210761189": "2026-12-22",
     "210761312": "2026-12-08",
     "210761327": "2026-12-11",
     "210761423": "2026-12-08",
@@ -34551,7 +34559,7 @@
     "210816591": "2026-12-21",
     "210816595": "2026-12-20",
     "210816597": "2026-12-20",
-    "210816601": "2026-12-15",
+    "210816601": "2026-12-22",
     "210816605": "2026-12-14",
     "210816606": "2026-12-15",
     "210816611": "2026-12-16",
@@ -40134,6 +40142,7 @@
     "10635084": "2026-12-22",
     "10635086": "2026-12-22",
     "10635092": "2026-12-22",
+    "10635104": "2026-12-22",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -44679,7 +44688,7 @@
  },
  "public_outbox": [],
  "searches": [],
- "tg_offset": 127012726,
+ "tg_offset": 127012728,
  "workday": {
   "rate_limited": 0,
   "requests": 0,
