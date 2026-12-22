@@ -1798,7 +1798,7 @@
    "started": "2026-12-03"
   },
   "https://apply.workable.com/innovaccer-analytics/": {
-   "count": 81,
+   "count": 82,
    "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-22",
@@ -1831,6 +1831,7 @@
     "43DD0CA467": "2026-12-22",
     "464CB254FF": "2026-12-22",
     "47D6179483": "2026-12-22",
+    "49B99EC5C1": "2026-12-22",
     "51C5A41A4C": "2026-12-22",
     "536764D921": "2026-12-22",
     "5A9296D573": "2026-12-22",
@@ -2106,7 +2107,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 703,
+   "fails": 704,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3592,8 +3593,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.e",
-   "fails": 2,
+   "fails": 0,
+   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -3620,6 +3621,7 @@
     "https://careers.ey.com/ey/job/Ahmedabad-Consultant-TAX-National-TAX-ITTS-Advisory-Ahmedabad-GJ-380059/1457337733/": "2026-12-13",
     "https://careers.ey.com/ey/job/Ahmedabad-Project-Manager-SaT-GOV-SaT-TCF-Infrastructure-Advisory-Ahmedabad-GJ-380059/1438199733/": "2026-12-14",
     "https://careers.ey.com/ey/job/Ahmedabad-Project-Manager-SaT-GOV-SaT-TCF-Infrastructure-Advisory-Ahmedabad-GJ-380059/1448743033/": "2026-12-15",
+    "https://careers.ey.com/ey/job/Almaty-Manager-in-Audit-Department-050060/1459554633/": "2026-12-22",
     "https://careers.ey.com/ey/job/Alpharetta-CT-Development-Manager-GA-30009/1420375633/": "2026-12-22",
     "https://careers.ey.com/ey/job/Alpharetta-CT_NITRO-Experimental-AI-Engineer-GA-30009/1448516633/": "2026-12-14",
     "https://careers.ey.com/ey/job/Alpharetta-Global-Integration-Architect-Lead-SAP-Platforms-GA-30009/1459316633/": "2026-12-20",
@@ -5882,6 +5884,7 @@
     "163688": "2026-12-16",
     "163691": "2026-12-09",
     "163692": "2026-12-16",
+    "163693": "2026-12-22",
     "163702": "2026-12-16",
     "163703": "2026-12-11",
     "163716": "2026-12-17",
@@ -6257,6 +6260,7 @@
     "346312": "2026-12-07",
     "346357": "2026-12-08",
     "346388": "2026-12-09",
+    "346396": "2026-12-22",
     "346528": "2026-12-12",
     "346560": "2026-12-04",
     "346645": "2026-12-08",
@@ -8053,6 +8057,7 @@
     "446722889080": "2026-12-22",
     "446722893318": "2026-12-22",
     "446722894824": "2026-12-22",
+    "446722898458": "2026-12-22",
     "446722902373": "2026-12-22"
    },
    "started": "2026-12-03"
@@ -8060,7 +8065,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 703,
+   "fails": 704,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13178,7 +13183,8 @@
     "25021006": "2026-12-22",
     "25021009": "2026-12-22",
     "25021018": "2026-12-22",
-    "25021023": "2026-12-22"
+    "25021023": "2026-12-22",
+    "25021037": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -24319,7 +24325,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/rubrik": {
-   "count": 238,
+   "count": 239,
    "fails": 0,
    "seen": {
     "2146030": "2026-12-22",
@@ -24599,6 +24605,7 @@
     "8492525": "2026-12-22",
     "8493923": "2026-12-22",
     "8494805": "2026-12-22",
+    "8494817": "2026-12-22",
     "8494864": "2026-12-21",
     "8498463": "2026-12-22",
     "8499028": "2026-12-22",
@@ -26072,7 +26079,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/zscaler": {
-   "count": 336,
+   "count": 337,
    "fails": 0,
    "seen": {
     "4656399007": "2026-12-22",
@@ -26396,6 +26403,7 @@
     "5298619007": "2026-12-22",
     "5298629007": "2026-12-22",
     "5298643007": "2026-12-22",
+    "5298653007": "2026-12-22",
     "5298663007": "2026-12-15",
     "5301028007": "2026-12-22",
     "5301030007": "2026-12-22",
@@ -28560,7 +28568,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 703,
+   "fails": 704,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32795,6 +32803,7 @@
     "306008": "2026-12-11",
     "306010": "2026-12-15",
     "306015": "2026-12-11",
+    "306026": "2026-12-22",
     "306027": "2026-12-22",
     "306028": "2026-12-21",
     "306045": "2026-12-17",
@@ -32878,7 +32887,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 703,
+   "fails": 704,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
