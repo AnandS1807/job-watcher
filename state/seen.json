@@ -547,6 +547,7 @@
     "1970393556945449": "2026-12-04",
     "1970393556945456": "2026-12-16",
     "1970393556950517": "2026-12-04",
+    "1970393556950586": "2026-12-22",
     "1970393556950907": "2026-12-14",
     "1970393556952667": "2026-12-22",
     "1970393556956379": "2026-12-18",
@@ -2104,7 +2105,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 698,
+   "fails": 699,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7306,8 +7307,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -8055,7 +8056,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 698,
+   "fails": 699,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11877,7 +11878,9 @@
     "744000168486590": "2026-12-22",
     "744000168487060": "2026-12-22",
     "744000168489608": "2026-12-22",
-    "744000168489679": "2026-12-22"
+    "744000168489679": "2026-12-22",
+    "744000168491509": "2026-12-22",
+    "744000168491958": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -15132,7 +15135,7 @@
     "184887_GS_MID_CAREER": "2026-12-08",
     "184915_GS_MID_CAREER": "2026-12-11",
     "184916_GS_MID_CAREER": "2026-12-09",
-    "184978_GS_MID_CAREER": "2026-12-21",
+    "184978_GS_MID_CAREER": "2026-12-22",
     "184985_GS_EARLY_CAREER": "2026-12-08",
     "185024_GS_MID_CAREER": "2026-12-10",
     "185122_GS_MID_CAREER": "2026-12-18",
@@ -15827,7 +15830,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 295,
+   "count": 296,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-22",
@@ -16184,12 +16187,13 @@
     "8500346": "2026-12-22",
     "8500348": "2026-12-22",
     "8505827": "2026-12-22",
-    "8508444": "2026-12-22"
+    "8508444": "2026-12-22",
+    "8508762": "2026-12-22"
    },
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/airbnb": {
-   "count": 195,
+   "count": 194,
    "fails": 0,
    "seen": {
     "6757302": "2026-12-22",
@@ -18577,7 +18581,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/commvault": {
-   "count": 56,
+   "count": 55,
    "fails": 0,
    "seen": {
     "4609213008": "2026-12-22",
@@ -28539,7 +28543,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 698,
+   "fails": 699,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32852,7 +32856,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 698,
+   "fails": 699,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34658,6 +34662,7 @@
     "210817829": "2026-12-16",
     "210817832": "2026-12-21",
     "210817833": "2026-12-21",
+    "210817835": "2026-12-22",
     "210817838": "2026-12-21",
     "210817845": "2026-12-21",
     "210817852": "2026-12-22",
@@ -34681,6 +34686,7 @@
     "210818242": "2026-12-21",
     "210818258": "2026-12-21",
     "210818281": "2026-12-22",
+    "210818282": "2026-12-22",
     "210818313": "2026-12-21",
     "210818332": "2026-12-21",
     "210818342": "2026-12-21",
