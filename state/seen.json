@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -713,7 +713,7 @@
     "1970393557042026": "2026-12-17",
     "1970393557042197": "2026-12-03",
     "1970393557042205": "2026-12-12",
-    "1970393557042226": "2026-12-11",
+    "1970393557042226": "2026-12-22",
     "1970393557042245": "2026-12-08",
     "1970393557042488": "2026-12-15",
     "1970393557043583": "2026-12-22",
@@ -990,7 +990,7 @@
     "1970393557078480": "2026-12-04",
     "1970393557078519": "2026-12-11",
     "1970393557078530": "2026-12-11",
-    "1970393557078537": "2026-12-07",
+    "1970393557078537": "2026-12-22",
     "1970393557078550": "2026-12-03",
     "1970393557078553": "2026-12-08",
     "1970393557078565": "2026-12-09",
@@ -1159,7 +1159,7 @@
     "1970393557113307": "2026-12-11",
     "1970393557113310": "2026-12-16",
     "1970393557113328": "2026-12-22",
-    "1970393557113347": "2026-12-08",
+    "1970393557113347": "2026-12-22",
     "1970393557113348": "2026-12-17",
     "1970393557113365": "2026-12-17",
     "1970393557113366": "2026-12-07",
@@ -1532,6 +1532,7 @@
     "1970393557135656": "2026-12-14",
     "1970393557135696": "2026-12-22",
     "1970393557135697": "2026-12-16",
+    "1970393557135702": "2026-12-22",
     "1970393557135709": "2026-12-14",
     "1970393557135771": "2026-12-18",
     "1970393557136275": "2026-12-16",
@@ -1712,6 +1713,7 @@
     "1970393557139515": "2026-12-20",
     "1970393557139516": "2026-12-19",
     "1970393557139530": "2026-12-18",
+    "1970393557139532": "2026-12-22",
     "1970393557139543": "2026-12-18",
     "1970393557139554": "2026-12-20",
     "1970393557139574": "2026-12-17",
@@ -2113,7 +2115,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 725,
+   "fails": 726,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -4099,6 +4101,7 @@
     "https://careers.ey.com/ey/job/Chennai-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Chennai-TN-600113/1459523533/": "2026-12-21",
     "https://careers.ey.com/ey/job/Chennai-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Chennai-TN-600113/1459546933/": "2026-12-22",
     "https://careers.ey.com/ey/job/Chennai-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Chennai-TN-600113/1459547533/": "2026-12-22",
+    "https://careers.ey.com/ey/job/Chennai-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Chennai-TN-600113/1459548233/": "2026-12-22",
     "https://careers.ey.com/ey/job/Chennai-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Chennai-TN-600113/1459548633/": "2026-12-22",
     "https://careers.ey.com/ey/job/Chennai-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Chennai-TN-600113/1459549333/": "2026-12-22",
     "https://careers.ey.com/ey/job/Chennai-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Chennai-TN-600113/1459550533/": "2026-12-22",
@@ -6014,6 +6017,7 @@
     "164089": "2026-12-22",
     "164093": "2026-12-17",
     "164096": "2026-12-15",
+    "164097": "2026-12-22",
     "164098": "2026-12-17",
     "164115": "2026-12-22",
     "164135": "2026-12-22",
@@ -7328,8 +7332,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -8081,7 +8085,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 725,
+   "fails": 726,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13922,6 +13926,7 @@
     "80363": "2026-12-17",
     "80501": "2026-12-22",
     "80551": "2026-12-15",
+    "80592": "2026-12-22",
     "80656": "2026-12-17",
     "80716": "2026-12-21",
     "80771": "2026-12-22",
@@ -15059,7 +15064,7 @@
    "fails": 0,
    "seen": {
     "113300_GS_MID_CAREER": "2026-12-09",
-    "124441_GS_MID_CAREER": "2026-12-09",
+    "124441_GS_MID_CAREER": "2026-12-22",
     "126158_GS_MID_CAREER": "2026-12-07",
     "137513_GS_MID_CAREER": "2026-12-15",
     "139020_GS_MID_CAREER": "2026-12-10",
@@ -15074,7 +15079,7 @@
     "151271_GS_MID_CAREER": "2026-12-22",
     "151533_GS_MID_CAREER": "2026-12-15",
     "151568_GS_MID_CAREER": "2026-12-08",
-    "152248_GS_MID_CAREER": "2026-12-11",
+    "152248_GS_MID_CAREER": "2026-12-22",
     "152429_GS_MID_CAREER": "2026-12-22",
     "152963_GS_MID_CAREER": "2026-12-15",
     "153098_GS_MID_CAREER": "2026-12-15",
@@ -17486,7 +17491,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/block": {
-   "count": 174,
+   "count": 173,
    "fails": 0,
    "seen": {
     "4901418008": "2026-12-22",
@@ -17725,7 +17730,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/cloudflare": {
-   "count": 556,
+   "count": 557,
    "fails": 0,
    "seen": {
     "5390243": "2026-12-22",
@@ -18345,13 +18350,14 @@
     "8497989": "2026-12-22",
     "8499831": "2026-12-22",
     "8499944": "2026-12-22",
+    "8502280": "2026-12-22",
     "8502397": "2026-12-22",
     "8502417": "2026-12-22"
    },
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/coinbase": {
-   "count": 218,
+   "count": 219,
    "fails": 0,
    "seen": {
     "6784618": "2026-12-22",
@@ -18666,6 +18672,7 @@
     "8499597": "2026-12-22",
     "8501912": "2026-12-22",
     "8502459": "2026-12-22",
+    "8507347": "2026-12-22",
     "8508296": "2026-12-22"
    },
    "started": "2026-12-03"
@@ -19656,7 +19663,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/datadog": {
-   "count": 395,
+   "count": 396,
    "fails": 0,
    "seen": {
     "1497543": "2026-12-22",
@@ -20147,6 +20154,7 @@
     "8498418": "2026-12-22",
     "8498663": "2026-12-22",
     "8500618": "2026-12-22",
+    "8500889": "2026-12-22",
     "8500950": "2026-12-22",
     "8501791": "2026-12-22",
     "8505699": "2026-12-22",
@@ -21503,7 +21511,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/gitlab": {
-   "count": 230,
+   "count": 231,
    "fails": 0,
    "seen": {
     "8478405002": "2026-12-22",
@@ -21836,7 +21844,8 @@
     "8992693002": "2026-12-22",
     "8993011002": "2026-12-22",
     "8993229002": "2026-12-22",
-    "8995056002": "2026-12-22"
+    "8995056002": "2026-12-22",
+    "8995512002": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -22649,7 +22658,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
-   "count": 449,
+   "count": 448,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-22",
@@ -23905,7 +23914,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/reddit": {
-   "count": 174,
+   "count": 173,
    "fails": 0,
    "seen": {
     "6469397": "2026-12-22",
@@ -25904,7 +25913,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/twilio": {
-   "count": 108,
+   "count": 109,
    "fails": 0,
    "seen": {
     "6372770": "2026-12-22",
@@ -25994,6 +26003,7 @@
     "8382226": "2026-12-22",
     "8383015": "2026-12-03",
     "8383319": "2026-12-15",
+    "8383479": "2026-12-22",
     "8384556": "2026-12-22",
     "8385420": "2026-12-22",
     "8385422": "2026-12-22",
@@ -28174,7 +28184,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/snowflake": {
-   "count": 398,
+   "count": 399,
    "fails": 0,
    "seen": {
     "02e9f023-ffc7-408e-b602-eb852a5a8e2e": "2026-12-16",
@@ -28608,6 +28618,7 @@
     "ed2af114-3dd7-4f9d-8c26-24dd4b26a754": "2026-12-22",
     "ed704306-6585-4a76-ba8c-d23565ae6b9c": "2026-12-22",
     "edb1a553-a554-4eac-9938-f4ec96d0f3f0": "2026-12-14",
+    "ee20dfe7-8ef1-4a5b-81fc-61c1d0cc8cce": "2026-12-22",
     "ee88e395-1dc9-49a2-80c3-d1726ddfcd09": "2026-12-22",
     "f05804eb-9392-47e4-9747-657dd539ee12": "2026-12-21",
     "f06268bb-40d8-4e57-82c5-31ec5844bf92": "2026-12-22",
@@ -28655,7 +28666,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 725,
+   "fails": 726,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -28747,8 +28758,8 @@
   },
   "https://jobs.chargebee.com/": {
    "count": 0,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='jobs.chargebee.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://jobs.chargebee.com/search/\"]",
    "seen": {
     "https://jobs.chargebee.com/job/Remote-Principal%2C-Revenue-Solutions-Field-CFO/59796044/": "2026-12-16"
    },
@@ -32992,6 +33003,7 @@
     "306828": "2026-12-20",
     "306831": "2026-12-22",
     "306858": "2026-12-22",
+    "306869": "2026-12-22",
     "306887": "2026-12-22",
     "306917": "2026-12-22",
     "306931": "2026-12-22",
@@ -33003,7 +33015,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 725,
+   "fails": 726,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -33317,6 +33329,7 @@
     "210776626": "2026-12-22",
     "210777394": "2026-12-10",
     "210777623": "2026-12-04",
+    "210777759": "2026-12-22",
     "210777962": "2026-12-10",
     "210778210": "2026-12-10",
     "210778218": "2026-12-10",
@@ -34580,6 +34593,7 @@
     "210815303": "2026-12-11",
     "210815308": "2026-12-11",
     "210815311": "2026-12-15",
+    "210815328": "2026-12-22",
     "210815330": "2026-12-21",
     "210815332": "2026-12-22",
     "210815340": "2026-12-11",
@@ -40385,6 +40399,7 @@
     "10635233": "2026-12-22",
     "10635247": "2026-12-22",
     "10635253": "2026-12-22",
+    "10635269": "2026-12-22",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -44710,6 +44725,13 @@
    "location": "Hyderabad, Telangana, India",
    "title": "Android Engineer II",
    "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306519",
+   "years": 3
+  },
+  {
+   "company": "Amazon",
+   "location": "Bengaluru, Karnataka, IND",
+   "title": "Software Development Engineer II, Prime Video Resilience, Prime Video App Experience",
+   "url": "https://www.amazon.jobs/en/jobs/10635269/software-development-engineer-ii-prime-video-resilience-prime-video-app-experience",
    "years": 3
   }
  ],
