@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2087,7 +2087,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 656,
+   "fails": 657,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7993,7 +7993,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 656,
+   "fails": 657,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11762,7 +11762,8 @@
     "744000168415408": "2026-12-22",
     "744000168425883": "2026-12-22",
     "744000168426502": "2026-12-22",
-    "744000168428047": "2026-12-22"
+    "744000168428047": "2026-12-22",
+    "744000168439055": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -28376,7 +28377,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 656,
+   "fails": 657,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32628,7 +32629,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 656,
+   "fails": 657,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -43949,44 +43950,8 @@
    "started": "2026-12-03"
   }
  },
- "digest": [
-  {
-   "company": "EY",
-   "location": "Mumbai, MH, IN, 400028",
-   "title": "Analyst - TAX - AMI - TAX - Indirect Tax - Core - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Analyst-TAX-AMI-TAX-Indirect-Tax-Core-Mumbai-MH-400028/1459864733/",
-   "years": 1
-  },
-  {
-   "company": "EY",
-   "location": "Mumbai, MH, IN, 400028",
-   "title": "Industrial Trainee - SaT - National - SaT - TCF - Valuation - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Industrial-Trainee-SaT-National-SaT-TCF-Valuation-Mumbai-MH-400028/1420901233/",
-   "years": 0
-  },
-  {
-   "company": "EY",
-   "location": "Ahmedabad, GJ, IN, 380015",
-   "title": "Analyst - Business Consulting Risk - AMI - CNS - Risk - Process & Controls - Ahmedabad",
-   "url": "https://careers.ey.com/ey/job/Ahmedabad-Analyst-Business-Consulting-Risk-AMI-CNS-Risk-Process-&-Controls-Ahmedabad-GJ-380015/1456876933/",
-   "years": null
-  },
-  {
-   "company": "EY",
-   "location": "Bengaluru, KA, IN, 560048",
-   "title": "Security Engineer",
-   "url": "https://careers.ey.com/ey/job/Bengaluru-Security-Engineer-KA-560048/1459553533/",
-   "years": 3
-  },
-  {
-   "company": "Microsoft",
-   "location": "India, Telangana, Hyderabad",
-   "title": "Consultant - Dotnet Fullstack & AI",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557131679",
-   "years": null
-  }
- ],
- "digest_at": 1797880456.3727453,
+ "digest": [],
+ "digest_at": 1797910345.6332016,
  "outbox": [],
  "profiles": {
   "A": {
