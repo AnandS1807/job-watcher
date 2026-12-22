@@ -1244,6 +1244,7 @@
     "1970393557114631": "2026-12-06",
     "1970393557114633": "2026-12-15",
     "1970393557114642": "2026-12-16",
+    "1970393557114656": "2026-12-22",
     "1970393557114661": "2026-12-04",
     "1970393557114664": "2026-12-08",
     "1970393557114678": "2026-12-08",
@@ -2087,7 +2088,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 659,
+   "fails": 660,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7993,7 +7994,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 659,
+   "fails": 660,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11767,7 +11768,8 @@
     "744000168444873": "2026-12-22",
     "744000168445649": "2026-12-22",
     "744000168448311": "2026-12-22",
-    "744000168448664": "2026-12-22"
+    "744000168448664": "2026-12-22",
+    "744000168450079": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -15687,7 +15689,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 296,
+   "count": 295,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-22",
@@ -28381,7 +28383,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 659,
+   "fails": 660,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32463,6 +32465,7 @@
     "305669": "2026-12-14",
     "305670": "2026-12-21",
     "305676": "2026-12-03",
+    "305682": "2026-12-22",
     "305690": "2026-12-22",
     "305698": "2026-12-18",
     "305699": "2026-12-18",
@@ -32633,7 +32636,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 659,
+   "fails": 660,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
