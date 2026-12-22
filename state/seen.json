@@ -1404,6 +1404,8 @@
     "1970393557131587": "2026-12-11",
     "1970393557131599": "2026-12-15",
     "1970393557131642": "2026-12-16",
+    "1970393557131679": "2026-12-22",
+    "1970393557131686": "2026-12-22",
     "1970393557131701": "2026-12-17",
     "1970393557131716": "2026-12-22",
     "1970393557131720": "2026-12-18",
@@ -2085,7 +2087,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 652,
+   "fails": 653,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7991,7 +7993,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 652,
+   "fails": 653,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -14874,6 +14876,7 @@
     "165704_GS_MID_CAREER": "2026-12-04",
     "166054_GS_MID_CAREER": "2026-12-17",
     "166228_GS_MID_CAREER": "2026-12-22",
+    "166367_GS_EARLY_CAREER": "2026-12-22",
     "166372_GS_MID_CAREER": "2026-12-07",
     "166512_GS_MID_CAREER": "2026-12-17",
     "166515_GS_MID_CAREER": "2026-12-15",
@@ -28366,7 +28369,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 652,
+   "fails": 653,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32618,7 +32621,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 652,
+   "fails": 653,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -39819,6 +39822,7 @@
     "10634926": "2026-12-22",
     "10634935": "2026-12-22",
     "10634951": "2026-12-22",
+    "10634954": "2026-12-22",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -43964,6 +43968,13 @@
    "title": "Security Engineer",
    "url": "https://careers.ey.com/ey/job/Bengaluru-Security-Engineer-KA-560048/1459553533/",
    "years": 3
+  },
+  {
+   "company": "Microsoft",
+   "location": "India, Telangana, Hyderabad",
+   "title": "Consultant - Dotnet Fullstack & AI",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557131679",
+   "years": null
   }
  ],
  "digest_at": 1797880456.3727453,
