@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -766,6 +766,7 @@
     "1970393557050999": "2026-12-04",
     "1970393557051005": "2026-12-18",
     "1970393557051017": "2026-12-15",
+    "1970393557051029": "2026-12-22",
     "1970393557051068": "2026-12-17",
     "1970393557051130": "2026-12-03",
     "1970393557051380": "2026-12-11",
@@ -1790,8 +1791,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 80,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-22",
     "05306D3DE2": "2026-12-22",
@@ -2097,7 +2097,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 688,
+   "fails": 689,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -5947,6 +5947,8 @@
     "163906": "2026-12-18",
     "163909": "2026-12-22",
     "163910": "2026-12-22",
+    "163914": "2026-12-22",
+    "163915": "2026-12-22",
     "163916": "2026-12-17",
     "163920": "2026-12-15",
     "163922": "2026-12-15",
@@ -8032,7 +8034,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 688,
+   "fails": 689,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12914,6 +12916,7 @@
     "25016337": "2026-12-14",
     "25016339": "2026-12-03",
     "25016340": "2026-12-04",
+    "25016557": "2026-12-22",
     "25016636": "2026-12-03",
     "25016639": "2026-12-08",
     "25016650": "2026-12-16",
@@ -13802,7 +13805,7 @@
     "80236": "2026-12-22",
     "80331": "2026-12-22",
     "80363": "2026-12-17",
-    "80501": "2026-12-15",
+    "80501": "2026-12-22",
     "80551": "2026-12-15",
     "80656": "2026-12-17",
     "80716": "2026-12-21",
@@ -28490,7 +28493,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 688,
+   "fails": 689,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32786,7 +32789,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 688,
+   "fails": 689,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -37019,7 +37022,7 @@
    "started": "2026-12-11"
   },
   "https://talent.lowes.com/in/en": {
-   "count": 43,
+   "count": 42,
    "fails": 0,
    "feed": "phenom:[\"https://talent.lowes.com\", \"LOWEUS\", \"en_in\", \"in\", \"page13\"]",
    "seen": {
@@ -37090,7 +37093,8 @@
     "LOWEUSJR02727978EXTERNALENIN": "2026-12-22",
     "LOWEUSJR02729203EXTERNALENIN": "2026-12-22",
     "LOWEUSJR02731121EXTERNALENIN": "2026-12-16",
-    "LOWEUSJR02731131EXTERNALENIN": "2026-12-22"
+    "LOWEUSJR02731131EXTERNALENIN": "2026-12-22",
+    "LOWEUSJR02733400EXTERNALENIN": "2026-12-22"
    },
    "started": "2026-12-11"
   },
@@ -43342,6 +43346,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=146970": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=146978": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=146981": "2026-12-18",
+    "https://careers.ibm.com/careers/JobDetail?jobId=146992": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=146995": "2026-12-10",
     "https://careers.ibm.com/careers/JobDetail?jobId=147021": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=147022": "2026-12-15",
@@ -43492,6 +43497,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=147585": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=147588": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=147590": "2026-12-22",
+    "https://careers.ibm.com/careers/JobDetail?jobId=147591": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=147595": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=147597": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=147598": "2026-12-03",
@@ -44082,6 +44088,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=149720": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=149723": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=149725": "2026-12-18",
+    "https://careers.ibm.com/careers/JobDetail?jobId=149727": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=149732": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=149759": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=149769": "2026-12-21",
@@ -44132,6 +44139,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=149938": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=149941": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=149943": "2026-12-18",
+    "https://careers.ibm.com/careers/JobDetail?jobId=149948": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=149954": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=149957": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=149958": "2026-12-18",
@@ -44169,19 +44177,25 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150172": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=150174": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=150175": "2026-12-19",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150181": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150182": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150217": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=150223": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150225": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=150231": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150235": "2026-12-22",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150236": "2026-12-22",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150237": "2026-12-22",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150239": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150241": "2026-12-22",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150246": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150251": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150272": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150276": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=150278": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=150280": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150288": "2026-12-22",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150294": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150314": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150349": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150353": "2026-12-22",
@@ -44283,6 +44297,41 @@
    "location": "Bangalore, IN",
    "title": "Data Engineer-Data Platforms-Databricks",
    "url": "https://careers.ibm.com/careers/JobDetail?jobId=138119",
+   "years": null
+  },
+  {
+   "company": "IBM",
+   "location": "Bangalore, IN",
+   "title": "Application Developer-Microsoft .NET Stack",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=150246",
+   "years": null
+  },
+  {
+   "company": "IBM",
+   "location": "CHENNAI, IN",
+   "title": "Application Developer-Cloud FullStack",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=146992",
+   "years": null
+  },
+  {
+   "company": "HONEYWELL",
+   "location": "Bengaluru, Karnataka, India",
+   "title": "Software Engr II",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163914",
+   "years": 3
+  },
+  {
+   "company": "HONEYWELL",
+   "location": "Bengaluru, Karnataka, India",
+   "title": "Software Engr II",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163915",
+   "years": 3
+  },
+  {
+   "company": "Lowe's",
+   "location": "Bengaluru 1499",
+   "title": "Software Engineer",
+   "url": "https://talent.lowes.com/in/en/job/JR-02733400",
    "years": null
   }
  ],
