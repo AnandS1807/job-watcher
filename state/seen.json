@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2111,7 +2111,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 718,
+   "fails": 719,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7321,8 +7321,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -8072,7 +8072,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 718,
+   "fails": 719,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11915,7 +11915,8 @@
     "744000168520599": "2026-12-22",
     "744000168521880": "2026-12-22",
     "744000168526040": "2026-12-22",
-    "744000168528184": "2026-12-22"
+    "744000168528184": "2026-12-22",
+    "744000168528780": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -12233,7 +12234,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/averydennison": {
-   "count": 426,
+   "count": 425,
    "fails": 0,
    "seen": {
     "743999878030532": "2026-12-22",
@@ -14178,6 +14179,7 @@
     "84343": "2026-12-21",
     "84350": "2026-12-16",
     "84367": "2026-12-22",
+    "84380": "2026-12-22",
     "84405": "2026-12-08",
     "84418": "2026-12-21",
     "84422": "2026-12-22",
@@ -14247,7 +14249,8 @@
     "84934": "2026-12-22",
     "84968": "2026-12-22",
     "84992": "2026-12-22",
-    "84994": "2026-12-22"
+    "84994": "2026-12-22",
+    "85010": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -18633,7 +18636,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/commvault": {
-   "count": 55,
+   "count": 56,
    "fails": 0,
    "seen": {
     "4609213008": "2026-12-22",
@@ -18656,7 +18659,7 @@
     "5418243008": "2026-12-17",
     "5424982008": "2026-12-17",
     "5436608008": "2026-12-07",
-    "5444266008": "2026-12-17",
+    "5444266008": "2026-12-22",
     "5444436008": "2026-12-22",
     "5444439008": "2026-12-22",
     "5444882008": "2026-12-22",
@@ -28608,7 +28611,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 718,
+   "fails": 719,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -29160,7 +29163,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.jobvite.com/nutanix/jobs": {
-   "count": 119,
+   "count": 120,
    "fails": 0,
    "seen": {
     "https://jobs.jobvite.com/nutanix/job/o06yAfwY": "2026-12-14",
@@ -29250,6 +29253,7 @@
     "https://jobs.jobvite.com/nutanix/job/oL6dBfwp": "2026-12-18",
     "https://jobs.jobvite.com/nutanix/job/oLzYAfwC": "2026-12-22",
     "https://jobs.jobvite.com/nutanix/job/oM46Afwg": "2026-12-17",
+    "https://jobs.jobvite.com/nutanix/job/oMdbBfwv": "2026-12-22",
     "https://jobs.jobvite.com/nutanix/job/oNf4Afwq": "2026-12-16",
     "https://jobs.jobvite.com/nutanix/job/oNvbBfwO": "2026-12-17",
     "https://jobs.jobvite.com/nutanix/job/oO81Afwh": "2026-12-22",
@@ -29288,6 +29292,7 @@
     "https://jobs.jobvite.com/nutanix/job/oYl7AfwK": "2026-12-22",
     "https://jobs.jobvite.com/nutanix/job/oZU0Afwd": "2026-12-22",
     "https://jobs.jobvite.com/nutanix/job/oZVaBfwp": "2026-12-22",
+    "https://jobs.jobvite.com/nutanix/job/oZeeBfwM": "2026-12-22",
     "https://jobs.jobvite.com/nutanix/job/oZx7AfwX": "2026-12-22",
     "https://jobs.jobvite.com/nutanix/job/oa8cBfwP": "2026-12-22",
     "https://jobs.jobvite.com/nutanix/job/oajSAfwF": "2026-12-22",
@@ -29556,7 +29561,8 @@
   },
   "https://jobs.lever.co/palantir": {
    "count": 315,
-   "fails": 0,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "00c2c97b-8514-4617-9883-e53e486b6dcd": "2026-12-22",
     "0492e9c4-9ba9-4da0-896f-75be5151bae9": "2026-12-22",
@@ -32944,7 +32950,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 718,
+   "fails": 719,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -33294,6 +33300,7 @@
     "210781303": "2026-12-10",
     "210781308": "2026-12-22",
     "210781309": "2026-12-16",
+    "210781310": "2026-12-22",
     "210781311": "2026-12-10",
     "210781312": "2026-12-16",
     "210781313": "2026-12-03",
@@ -34836,7 +34843,8 @@
     "210819386": "2026-12-22",
     "210819389": "2026-12-22",
     "210819401": "2026-12-22",
-    "210819411": "2026-12-22"
+    "210819411": "2026-12-22",
+    "210819432": "2026-12-22"
    },
    "started": "2026-12-03"
   },
