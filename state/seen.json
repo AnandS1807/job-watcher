@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2139,7 +2139,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 765,
+   "fails": 766,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3625,8 +3625,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -6016,6 +6016,7 @@
     "163943": "2026-12-15",
     "163947": "2026-12-11",
     "163948": "2026-12-17",
+    "163957": "2026-12-22",
     "163959": "2026-12-11",
     "163962": "2026-12-15",
     "163963": "2026-12-17",
@@ -8141,7 +8142,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 765,
+   "fails": 766,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -16744,7 +16745,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 732,
+   "count": 733,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-22",
@@ -17562,7 +17563,8 @@
     "5516268008": "2026-12-22",
     "5517542008": "2026-12-22",
     "5517700008": "2026-12-22",
-    "5517744008": "2026-12-22"
+    "5517744008": "2026-12-22",
+    "5517985008": "2026-12-22"
    },
    "started": "2026-12-11"
   },
@@ -17866,7 +17868,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/cloudflare": {
-   "count": 558,
+   "count": 559,
    "fails": 0,
    "seen": {
     "5390243": "2026-12-22",
@@ -18491,7 +18493,8 @@
     "8502397": "2026-12-22",
     "8502417": "2026-12-22",
     "8506859": "2026-12-22",
-    "8506881": "2026-12-22"
+    "8506881": "2026-12-22",
+    "8510090": "2026-12-22"
    },
    "started": "2026-12-11"
   },
@@ -18913,7 +18916,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 730,
+   "count": 728,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-22",
@@ -20380,7 +20383,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashusa": {
-   "count": 394,
+   "count": 395,
    "fails": 0,
    "seen": {
     "3547547": "2026-12-22",
@@ -20926,6 +20929,7 @@
     "8509384": "2026-12-22",
     "8509688": "2026-12-22",
     "8509858": "2026-12-22",
+    "8509875": "2026-12-22",
     "8509962": "2026-12-22",
     "8509974": "2026-12-22"
    },
@@ -21673,7 +21677,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/gitlab": {
-   "count": 232,
+   "count": 231,
    "fails": 0,
    "seen": {
     "8478405002": "2026-12-22",
@@ -24094,7 +24098,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/reddit": {
-   "count": 172,
+   "count": 171,
    "fails": 0,
    "seen": {
     "6469397": "2026-12-22",
@@ -28378,7 +28382,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/snowflake": {
-   "count": 402,
+   "count": 401,
    "fails": 0,
    "seen": {
     "02e9f023-ffc7-408e-b602-eb852a5a8e2e": "2026-12-16",
@@ -28863,7 +28867,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 765,
+   "fails": 766,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -33241,7 +33245,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 765,
+   "fails": 766,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
