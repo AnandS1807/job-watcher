@@ -2092,7 +2092,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 677,
+   "fails": 678,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -5945,6 +5945,7 @@
     "163930": "2026-12-22",
     "163933": "2026-12-22",
     "163937": "2026-12-21",
+    "163938": "2026-12-22",
     "163939": "2026-12-16",
     "163940": "2026-12-22",
     "163943": "2026-12-15",
@@ -7272,8 +7273,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -8013,7 +8014,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 677,
+   "fails": 678,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11801,7 +11802,10 @@
     "744000168457349": "2026-12-22",
     "744000168457379": "2026-12-22",
     "744000168457429": "2026-12-22",
-    "744000168458249": "2026-12-22"
+    "744000168458249": "2026-12-22",
+    "744000168458770": "2026-12-22",
+    "744000168459199": "2026-12-22",
+    "744000168459739": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -12118,7 +12122,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/averydennison": {
-   "count": 423,
+   "count": 424,
    "fails": 0,
    "seen": {
     "743999878030532": "2026-12-22",
@@ -12770,7 +12774,8 @@
     "744000168308609": "2026-12-22",
     "744000168315544": "2026-12-22",
     "744000168317229": "2026-12-22",
-    "744000168419946": "2026-12-22"
+    "744000168419946": "2026-12-22",
+    "744000168459429": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -15735,7 +15740,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 294,
+   "count": 293,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-22",
@@ -23658,9 +23663,10 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited": {
-   "count": 24,
+   "count": 25,
    "fails": 0,
    "seen": {
+    "4694507005": "2026-12-22",
     "4715389005": "2026-12-22",
     "4725604005": "2026-12-22",
     "4727236005": "2026-12-22",
@@ -26652,7 +26658,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 893,
+   "count": 892,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-22",
@@ -28437,7 +28443,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 677,
+   "fails": 678,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31448,7 +31454,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 411,
+   "count": 412,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-22",
@@ -31983,12 +31989,13 @@
     "744000168453869": "2026-12-22",
     "744000168454029": "2026-12-22",
     "744000168454809": "2026-12-22",
-    "744000168457709": "2026-12-22"
+    "744000168457709": "2026-12-22",
+    "744000168459479": "2026-12-22"
    },
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 140,
+   "count": 139,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -32711,7 +32718,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 677,
+   "fails": 678,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34373,6 +34380,8 @@
     "210816555": "2026-12-16",
     "210816556": "2026-12-16",
     "210816558": "2026-12-16",
+    "210816560": "2026-12-22",
+    "210816561": "2026-12-22",
     "210816565": "2026-12-16",
     "210816567": "2026-12-21",
     "210816571": "2026-12-15",
@@ -36931,7 +36940,7 @@
    "started": "2026-12-11"
   },
   "https://talent.lowes.com/in/en": {
-   "count": 41,
+   "count": 43,
    "fails": 0,
    "feed": "phenom:[\"https://talent.lowes.com\", \"LOWEUS\", \"en_in\", \"in\", \"page13\"]",
    "seen": {
@@ -36940,6 +36949,7 @@
     "LOWEUSJR02597303EXTERNALENIN": "2026-12-22",
     "LOWEUSJR02597328EXTERNALENIN": "2026-12-21",
     "LOWEUSJR02599083EXTERNALENIN": "2026-12-22",
+    "LOWEUSJR02611378EXTERNALENIN": "2026-12-22",
     "LOWEUSJR02614343EXTERNALENIN": "2026-12-22",
     "LOWEUSJR02615382EXTERNALENIN": "2026-12-22",
     "LOWEUSJR02615386EXTERNALENIN": "2026-12-22",
@@ -36987,7 +36997,7 @@
     "LOWEUSJR02712639EXTERNALENIN": "2026-12-22",
     "LOWEUSJR02712665EXTERNALENIN": "2026-12-22",
     "LOWEUSJR02712724EXTERNALENIN": "2026-12-22",
-    "LOWEUSJR02722638EXTERNALENIN": "2026-12-17",
+    "LOWEUSJR02722638EXTERNALENIN": "2026-12-22",
     "LOWEUSJR02723435EXTERNALENIN": "2026-12-22",
     "LOWEUSJR02723436EXTERNALENIN": "2026-12-22",
     "LOWEUSJR02723440EXTERNALENIN": "2026-12-22",
@@ -44106,6 +44116,13 @@
    "location": "Bangalore, IN",
    "title": "z/OS System Programmer, Z Security",
    "url": "https://careers.ibm.com/careers/JobDetail?jobId=144223",
+   "years": null
+  },
+  {
+   "company": "Lowe's",
+   "location": "Bengaluru 1499",
+   "title": "Software Engineer_Java_Springboot_Microservices_Kafka",
+   "url": "https://talent.lowes.com/in/en/job/JR-02611378",
    "years": null
   }
  ],
