@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2110,7 +2110,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 711,
+   "fails": 712,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7318,8 +7318,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -8069,7 +8069,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 711,
+   "fails": 712,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11907,7 +11907,8 @@
     "744000168507772": "2026-12-22",
     "744000168509770": "2026-12-22",
     "744000168511370": "2026-12-22",
-    "744000168512639": "2026-12-22"
+    "744000168512639": "2026-12-22",
+    "744000168514995": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -23114,7 +23115,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/okta": {
-   "count": 335,
+   "count": 334,
    "fails": 0,
    "seen": {
     "6671260": "2026-12-22",
@@ -28592,7 +28593,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 711,
+   "fails": 712,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31271,12 +31272,14 @@
     "744000168497649": "2026-12-22",
     "744000168498819": "2026-12-22",
     "744000168499949": "2026-12-22",
-    "744000168500018": "2026-12-22"
+    "744000168500018": "2026-12-22",
+    "744000168511419": "2026-12-22",
+    "744000168513299": "2026-12-22"
    },
    "started": "2026-12-03"
   },
   "https://jobs.smartrecruiters.com/PHONEPELIMITED": {
-   "count": 185,
+   "count": 186,
    "fails": 0,
    "seen": {
     "1000000000001173": "2026-12-22",
@@ -31487,7 +31490,8 @@
     "1000000000009008": "2026-12-22",
     "1000000000009013": "2026-12-21",
     "1000000000009027": "2026-12-22",
-    "1000000000009040": "2026-12-22"
+    "1000000000009040": "2026-12-22",
+    "1000000000009046": "2026-12-22"
    },
    "started": "2026-12-11"
   },
@@ -32919,7 +32923,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 711,
+   "fails": 712,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34312,6 +34316,7 @@
     "210813971": "2026-12-04",
     "210813975": "2026-12-14",
     "210813977": "2026-12-07",
+    "210813980": "2026-12-22",
     "210813984": "2026-12-07",
     "210813991": "2026-12-07",
     "210813994": "2026-12-08",
@@ -40197,6 +40202,11 @@
     "10635086": "2026-12-22",
     "10635092": "2026-12-22",
     "10635104": "2026-12-22",
+    "10635132": "2026-12-22",
+    "10635144": "2026-12-22",
+    "10635151": "2026-12-22",
+    "10635154": "2026-12-22",
+    "10635157": "2026-12-22",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -41501,6 +41511,7 @@
     "139521816438678214": "2026-12-10",
     "139622284313666246": "2026-12-10",
     "139639069045859014": "2026-12-15",
+    "139729138805023430": "2026-12-22",
     "139733274858529478": "2026-12-03",
     "139775490092081862": "2026-12-18",
     "139786798740972230": "2026-12-09",
@@ -41812,6 +41823,7 @@
     "79149900700230342": "2026-12-08",
     "79180085730386630": "2026-12-16",
     "79214582907708102": "2026-12-17",
+    "79255999277343430": "2026-12-22",
     "79276155558863558": "2026-12-15",
     "79284964536787654": "2026-12-16",
     "79342323825025734": "2026-12-03",
@@ -44075,6 +44087,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=148958": "2026-12-16",
     "https://careers.ibm.com/careers/JobDetail?jobId=148966": "2026-12-16",
     "https://careers.ibm.com/careers/JobDetail?jobId=148967": "2026-12-17",
+    "https://careers.ibm.com/careers/JobDetail?jobId=148980": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=148981": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=148982": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=148983": "2026-12-15",
