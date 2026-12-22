@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1793,7 +1793,7 @@
    "started": "2026-12-03"
   },
   "https://apply.workable.com/innovaccer-analytics/": {
-   "count": 80,
+   "count": 81,
    "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-22",
@@ -1847,6 +1847,7 @@
     "80F953F9CD": "2026-12-22",
     "848766CC73": "2026-12-22",
     "8EE4D3922D": "2026-12-22",
+    "995613157E": "2026-12-22",
     "A3C6D2721C": "2026-12-22",
     "A7231654F0": "2026-12-22",
     "A7FA82D807": "2026-12-22",
@@ -2100,7 +2101,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 692,
+   "fails": 693,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8045,7 +8046,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 692,
+   "fails": 693,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11856,7 +11857,8 @@
     "744000168470923": "2026-12-22",
     "744000168471169": "2026-12-22",
     "744000168477589": "2026-12-22",
-    "744000168477936": "2026-12-22"
+    "744000168477936": "2026-12-22",
+    "744000168479372": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -15803,7 +15805,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 292,
+   "count": 295,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-22",
@@ -15838,6 +15840,7 @@
     "7388078": "2026-12-22",
     "7396581": "2026-12-22",
     "7483441": "2026-12-22",
+    "7491347": "2026-12-22",
     "7504371": "2026-12-22",
     "7510683": "2026-12-22",
     "7510684": "2026-12-22",
@@ -16158,7 +16161,8 @@
     "8497754": "2026-12-22",
     "8500346": "2026-12-22",
     "8500348": "2026-12-22",
-    "8505827": "2026-12-22"
+    "8505827": "2026-12-22",
+    "8508444": "2026-12-22"
    },
    "started": "2026-12-11"
   },
@@ -17606,7 +17610,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/cloudflare": {
-   "count": 558,
+   "count": 557,
    "fails": 0,
    "seen": {
     "5390243": "2026-12-22",
@@ -21714,7 +21718,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/gleanwork": {
-   "count": 113,
+   "count": 112,
    "fails": 0,
    "seen": {
     "4006731005": "2026-12-22",
@@ -23728,7 +23732,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited": {
-   "count": 26,
+   "count": 27,
    "fails": 0,
    "seen": {
     "4694507005": "2026-12-22",
@@ -23750,7 +23754,7 @@
     "4753012005": "2026-12-17",
     "4753870005": "2026-12-22",
     "4754926005": "2026-12-22",
-    "4755657005": "2026-12-11",
+    "4755657005": "2026-12-22",
     "4756464005": "2026-12-11",
     "4757185005": "2026-12-22",
     "4759463005": "2026-12-22",
@@ -28511,7 +28515,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 692,
+   "fails": 693,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32796,6 +32800,7 @@
     "306710": "2026-12-22",
     "306711": "2026-12-22",
     "306712": "2026-12-22",
+    "306714": "2026-12-22",
     "306715": "2026-12-22",
     "306717": "2026-12-22",
     "306723": "2026-12-22",
@@ -32816,7 +32821,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 692,
+   "fails": 693,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -43096,6 +43101,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=144583": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=144597": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=144599": "2026-12-22",
+    "https://careers.ibm.com/careers/JobDetail?jobId=144602": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=144612": "2026-12-16",
     "https://careers.ibm.com/careers/JobDetail?jobId=144614": "2026-12-16",
     "https://careers.ibm.com/careers/JobDetail?jobId=144630": "2026-12-03",
@@ -44392,6 +44398,20 @@
    "title": "The Core Engineering-L2-Hyderabad-Analyst-Software Engineering",
    "url": "https://higher.gs.com/roles/188638",
    "years": 1
+  },
+  {
+   "company": "IBM",
+   "location": "Bangalore, IN",
+   "title": "Application Developer-Microsoft .NET Stack",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=144602",
+   "years": null
+  },
+  {
+   "company": "Innovaccer",
+   "location": "Noida, India",
+   "title": "Apprentice- Procurement",
+   "url": "https://apply.workable.com/innovaccer-analytics/j/995613157E/",
+   "years": null
   }
  ],
  "digest_at": 1797910345.6332016,
