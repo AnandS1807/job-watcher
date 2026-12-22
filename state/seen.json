@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1782,6 +1782,7 @@
     "1970393557140520": "2026-12-21",
     "1970393557140529": "2026-12-21",
     "1970393557140531": "2026-12-21",
+    "1970393557140540": "2026-12-22",
     "1970393557140543": "2026-12-21",
     "1970393557140544": "2026-12-21",
     "1970393557140545": "2026-12-21",
@@ -2129,7 +2130,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 748,
+   "fails": 749,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -4310,6 +4311,7 @@
     "https://careers.ey.com/ey/job/Gurugram-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Gurgaon-HR-122003/1428922033/": "2026-12-15",
     "https://careers.ey.com/ey/job/Gurugram-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Gurgaon-HR-122003/1448756333/": "2026-12-15",
     "https://careers.ey.com/ey/job/Gurugram-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Gurgaon-HR-122003/1458578633/": "2026-12-17",
+    "https://careers.ey.com/ey/job/Gurugram-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Gurgaon-HR-122003/1459693133/": "2026-12-22",
     "https://careers.ey.com/ey/job/Gurugram-Consultant-TAX-National-TAX-GCR-Global-Compliance-&-Reporting-Gurgaon-HR-122003/1428097633/": "2026-12-15",
     "https://careers.ey.com/ey/job/Gurugram-Consultant-TAX-National-TAX-ITTS-Advisory-Gurgaon-HR-122003/1456477033/": "2026-12-10",
     "https://careers.ey.com/ey/job/Gurugram-Consultant-Tech-Consulting-National-CNS-TC-AI-AND-DATA-Gurgaon-HR-122003/1446519033/": "2026-12-17",
@@ -5476,7 +5478,7 @@
     "160446": "2026-12-08",
     "160449": "2026-12-16",
     "160460": "2026-12-21",
-    "160498": "2026-12-03",
+    "160498": "2026-12-22",
     "160507": "2026-12-08",
     "160508": "2026-12-07",
     "160509": "2026-12-08",
@@ -7171,6 +7173,7 @@
     "354168": "2026-12-21",
     "354172": "2026-12-18",
     "354175": "2026-12-21",
+    "354184": "2026-12-22",
     "354185": "2026-12-18",
     "354193": "2026-12-18",
     "354197": "2026-12-18",
@@ -8111,7 +8114,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 748,
+   "fails": 749,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -11991,7 +11994,8 @@
     "744000168589749": "2026-12-22",
     "744000168589847": "2026-12-22",
     "744000168591730": "2026-12-22",
-    "744000168594549": "2026-12-22"
+    "744000168594549": "2026-12-22",
+    "744000168595639": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -16682,7 +16686,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 730,
+   "count": 729,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-22",
@@ -20287,7 +20291,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashindia": {
-   "count": 15,
+   "count": 16,
    "fails": 0,
    "seen": {
     "5803440": "2026-12-22",
@@ -20305,7 +20309,8 @@
     "8430119": "2026-12-22",
     "8443750": "2026-12-22",
     "8495558": "2026-12-22",
-    "8497947": "2026-12-22"
+    "8497947": "2026-12-22",
+    "8509387": "2026-12-22"
    },
    "started": "2026-12-11"
   },
@@ -23274,7 +23279,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/okta": {
-   "count": 330,
+   "count": 329,
    "fails": 0,
    "seen": {
     "6671260": "2026-12-22",
@@ -23762,7 +23767,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/pinterest": {
-   "count": 124,
+   "count": 123,
    "fails": 0,
    "seen": {
     "5132899": "2026-12-22",
@@ -24806,7 +24811,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/scaleai": {
-   "count": 150,
+   "count": 151,
    "fails": 0,
    "seen": {
     "4282118005": "2026-12-22",
@@ -24984,12 +24989,13 @@
     "4764248005": "2026-12-22",
     "4764342005": "2026-12-22",
     "4764483005": "2026-12-22",
-    "4765385005": "2026-12-22"
+    "4765385005": "2026-12-22",
+    "4766564005": "2026-12-22"
    },
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 732,
+   "count": 733,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-22",
@@ -25904,6 +25910,7 @@
     "8496836": "2026-12-22",
     "8498667": "2026-12-22",
     "8498670": "2026-12-22",
+    "8498676": "2026-12-22",
     "8499408": "2026-12-22",
     "8499999": "2026-12-22",
     "8501360": "2026-12-22",
@@ -28773,7 +28780,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 748,
+   "fails": 749,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31486,7 +31493,9 @@
     "744000168575469": "2026-12-22",
     "744000168575534": "2026-12-22",
     "744000168578959": "2026-12-22",
-    "744000168586989": "2026-12-22"
+    "744000168586989": "2026-12-22",
+    "744000168590678": "2026-12-22",
+    "744000168594739": "2026-12-22"
    },
    "started": "2026-12-03"
   },
@@ -33142,7 +33151,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 748,
+   "fails": 749,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -33412,6 +33421,7 @@
     "210770315": "2026-12-04",
     "210770476": "2026-12-16",
     "210770493": "2026-12-04",
+    "210770726": "2026-12-22",
     "210770812": "2026-12-15",
     "210770938": "2026-12-04",
     "210771384": "2026-12-04",
@@ -34077,7 +34087,7 @@
     "210808704": "2026-12-21",
     "210808705": "2026-12-15",
     "210808725": "2026-12-22",
-    "210808735": "2026-12-11",
+    "210808735": "2026-12-22",
     "210808743": "2026-12-09",
     "210808750": "2026-12-21",
     "210808775": "2026-12-22",
