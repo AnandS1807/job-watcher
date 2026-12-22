@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2129,7 +2129,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 746,
+   "fails": 747,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3615,8 +3615,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -7353,8 +7353,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -8110,7 +8110,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 746,
+   "fails": 747,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -28234,7 +28234,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/replit": {
-   "count": 33,
+   "count": 31,
    "fails": 0,
    "seen": {
     "0170f630-f7c9-4471-8d2f-8c55fb184206": "2026-12-10",
@@ -28767,7 +28767,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 746,
+   "fails": 747,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -33135,7 +33135,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 746,
+   "fails": 747,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -33639,6 +33639,7 @@
     "210791929": "2026-12-15",
     "210791973": "2026-12-15",
     "210791975": "2026-12-10",
+    "210791979": "2026-12-22",
     "210792004": "2026-12-16",
     "210792529": "2026-12-21",
     "210792600": "2026-12-03",
@@ -34183,6 +34184,7 @@
     "210810703": "2026-12-22",
     "210810707": "2026-12-06",
     "210810775": "2026-12-16",
+    "210810778": "2026-12-22",
     "210810837": "2026-12-16",
     "210810849": "2026-12-09",
     "210810850": "2026-12-03",
@@ -34405,7 +34407,7 @@
     "210812931": "2026-12-04",
     "210812970": "2026-12-03",
     "210812977": "2026-12-11",
-    "210813003": "2026-12-11",
+    "210813003": "2026-12-22",
     "210813010": "2026-12-11",
     "210813027": "2026-12-22",
     "210813036": "2026-12-04",
@@ -34797,6 +34799,7 @@
     "210816085": "2026-12-16",
     "210816106": "2026-12-22",
     "210816113": "2026-12-22",
+    "210816131": "2026-12-22",
     "210816150": "2026-12-16",
     "210816155": "2026-12-15",
     "210816159": "2026-12-15",
