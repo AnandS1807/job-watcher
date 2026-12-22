@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2083,7 +2083,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 644,
+   "fails": 645,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -4077,6 +4077,7 @@
     "https://careers.ey.com/ey/job/Chicago-US-Consulting-Transformation-Architecture-and-Delivery-Staff-2-IL-60606/1449169833/": "2026-12-18",
     "https://careers.ey.com/ey/job/Chisinau-Senior-Audit-Chisinau-2012/1456948233/": "2026-12-12",
     "https://careers.ey.com/ey/job/Christchurch-Senior-Associates-Audit-Christchurch-8013/1467515333/": "2026-12-18",
+    "https://careers.ey.com/ey/job/Christchurch-Senior-Consultant-Corporate-Tax-8013/1468443033/": "2026-12-22",
     "https://careers.ey.com/ey/job/Christchurch-Senior-Manager-Corporate-Tax-8013/1468442833/": "2026-12-22",
     "https://careers.ey.com/ey/job/Cincinnati-Consulting-Tech-Cons-SAP-SCM-OTC-Engr-and-Sys-Int-Manager-Multiple-Positions-1758174-OH-45202/1454777233/": "2026-12-05",
     "https://careers.ey.com/ey/job/Ciudad-de-M%C3%A9xico-Abogado-Jr-de-Derecho-Laboral-Ciud-11520/1459039133/": "2026-12-19",
@@ -7834,7 +7835,7 @@
     "446722761696": "2026-12-22",
     "446722761703": "2026-12-22",
     "446722762005": "2026-12-22",
-    "446722762485": "2026-12-21",
+    "446722762485": "2026-12-22",
     "446722762591": "2026-12-21",
     "446722763438": "2026-12-22",
     "446722763445": "2026-12-22",
@@ -7906,7 +7907,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 644,
+   "fails": 645,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -14775,7 +14776,7 @@
     "155682_GS_MID_CAREER": "2026-12-11",
     "158823_GS_MID_CAREER": "2026-12-17",
     "160096_GS_MID_CAREER": "2026-12-21",
-    "161052_GS_MID_CAREER": "2026-12-15",
+    "161052_GS_MID_CAREER": "2026-12-22",
     "163039_GS_MID_CAREER": "2026-12-04",
     "163530_GS_MID_CAREER": "2026-12-09",
     "164878_GS_MID_CAREER": "2026-12-16",
@@ -28271,7 +28272,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 644,
+   "fails": 645,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31267,7 +31268,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 411,
+   "count": 410,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-22",
@@ -32521,7 +32522,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 644,
+   "fails": 645,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
