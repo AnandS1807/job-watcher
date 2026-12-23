@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2148,7 +2148,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 822,
+   "fails": 823,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -4318,6 +4318,7 @@
     "https://careers.ey.com/ey/job/Gda%C5%84sk-Do%C5%9Bwiadczony_a-Asystent_ka-w-Dziale-Audytu-Gda%C5%84sk-PM-80-864/1456166933/": "2026-12-09",
     "https://careers.ey.com/ey/job/GenAI-Data-Project-Lead-%28Financial-Services%29-Senior-Manager%2C-Technology-Consulting-048583/1186255601/": "2026-12-08",
     "https://careers.ey.com/ey/job/Gestionnaire-en-Finance-HF/1412427533/": "2026-12-06",
+    "https://careers.ey.com/ey/job/Goiania-Pessoa-Assessora-Tribut%C3%A1rio-S%C3%AAnior-Impostos-diretos%2C-Goi%C3%A2nia-1-GO-74215-170/1451233033/": "2026-12-23",
     "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Assistant%28e%29-Audit-Industries-Octobre-2027-Gen%C3%A8ve-%28Graduate%29-1212/1439951933/": "2026-12-18",
     "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Consultant-Technology-Risk-EMEIA-Financial-Services-in-Geneva-%28Graduate%29-1212/1080295501/": "2026-12-08",
     "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Senior-Asset-Management-Audit-1212/1459801933/": "2026-12-22",
@@ -8316,7 +8317,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 822,
+   "fails": 823,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12215,7 +12216,8 @@
     "744000168678530": "2026-12-23",
     "744000168678639": "2026-12-23",
     "744000168679978": "2026-12-23",
-    "744000168680679": "2026-12-23"
+    "744000168680679": "2026-12-23",
+    "744000168683569": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -16252,7 +16254,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 299,
+   "count": 298,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-23",
@@ -29119,7 +29121,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 822,
+   "fails": 823,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31852,7 +31854,12 @@
     "744000168678689": "2026-12-23",
     "744000168678729": "2026-12-23",
     "744000168679939": "2026-12-23",
-    "744000168680744": "2026-12-23"
+    "744000168680744": "2026-12-23",
+    "744000168681655": "2026-12-23",
+    "744000168681789": "2026-12-23",
+    "744000168681839": "2026-12-23",
+    "744000168681859": "2026-12-23",
+    "744000168682080": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -33523,7 +33530,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 822,
+   "fails": 823,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -35493,6 +35500,7 @@
     "210818550": "2026-12-23",
     "210818622": "2026-12-21",
     "210818629": "2026-12-23",
+    "210818641": "2026-12-23",
     "210818649": "2026-12-21",
     "210818654": "2026-12-21",
     "210818658": "2026-12-21",
@@ -35548,6 +35556,7 @@
     "210819401": "2026-12-22",
     "210819411": "2026-12-22",
     "210819421": "2026-12-22",
+    "210819426": "2026-12-23",
     "210819432": "2026-12-22",
     "210819443": "2026-12-22"
    },
