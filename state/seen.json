@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2177,7 +2177,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 893,
+   "fails": 894,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8405,7 +8405,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 893,
+   "fails": 894,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -24800,7 +24800,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/robinhood": {
-   "count": 217,
+   "count": 216,
    "fails": 0,
    "seen": {
     "5616144": "2026-12-23",
@@ -25069,7 +25069,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/rubrik": {
-   "count": 236,
+   "count": 235,
    "fails": 0,
    "seen": {
     "2146030": "2026-12-23",
@@ -29364,7 +29364,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 893,
+   "fails": 894,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -29639,6 +29639,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Industrial-Control-Systems-Specialist-TX-77520/1452721200/": "2026-12-23",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Instrumentation-&-Controls-Engineer-TX-77520/1428278700/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Manufacturing-Process-Engineer-TX-77520/1460997800/": "2026-12-23",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Manufacturing-Process-Engineer-TX-77520/1461052400/": "2026-12-23",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Process-Control-Applications-Engineer-TX-77520/1455338900/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Process-Engineer-TX-77520/1455340000/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Venture-Planning-Advisor-TX-77520/1455324600/": "2026-12-03",
@@ -33875,7 +33876,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 893,
+   "fails": 894,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34392,7 +34393,7 @@
     "210791927": "2026-12-15",
     "210791929": "2026-12-15",
     "210791973": "2026-12-15",
-    "210791975": "2026-12-10",
+    "210791975": "2026-12-23",
     "210791979": "2026-12-23",
     "210792004": "2026-12-16",
     "210792529": "2026-12-21",
@@ -34799,6 +34800,7 @@
     "210808240": "2026-12-11",
     "210808265": "2026-12-07",
     "210808270": "2026-12-09",
+    "210808278": "2026-12-23",
     "210808280": "2026-12-07",
     "210808291": "2026-12-09",
     "210808309": "2026-12-23",
