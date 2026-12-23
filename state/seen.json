@@ -2144,7 +2144,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 797,
+   "fails": 798,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6334,6 +6334,7 @@
     "342816": "2026-12-17",
     "342833": "2026-12-14",
     "342834": "2026-12-14",
+    "342835": "2026-12-23",
     "342844": "2026-12-22",
     "342845": "2026-12-08",
     "342847": "2026-12-14",
@@ -7475,12 +7476,15 @@
     "354960": "2026-12-23",
     "354964": "2026-12-23",
     "354967": "2026-12-23",
+    "354968": "2026-12-23",
     "354972": "2026-12-23",
     "354974": "2026-12-23",
     "354975": "2026-12-23",
     "354977": "2026-12-23",
     "354981": "2026-12-23",
     "354997": "2026-12-23",
+    "355004": "2026-12-23",
+    "355009": "2026-12-23",
     "355017": "2026-12-23",
     "355028": "2026-12-23",
     "355035": "2026-12-23",
@@ -7496,11 +7500,13 @@
     "355161": "2026-12-23",
     "355168": "2026-12-23",
     "355173": "2026-12-23",
+    "355180": "2026-12-23",
     "355198": "2026-12-23",
     "355201": "2026-12-23",
     "355208": "2026-12-23",
     "355217": "2026-12-23",
-    "355225": "2026-12-23"
+    "355225": "2026-12-23",
+    "355270": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -8193,6 +8199,11 @@
     "446722764720": "2026-12-21",
     "446722764732": "2026-12-20",
     "446722765024": "2026-12-21",
+    "446722765387": "2026-12-23",
+    "446722765664": "2026-12-23",
+    "446722765688": "2026-12-23",
+    "446722766527": "2026-12-23",
+    "446722766658": "2026-12-23",
     "446722771399": "2026-12-21",
     "446722771417": "2026-12-22",
     "446722778317": "2026-12-21",
@@ -8237,6 +8248,7 @@
     "446722818022": "2026-12-21",
     "446722855354": "2026-12-23",
     "446722862990": "2026-12-23",
+    "446722863049": "2026-12-23",
     "446722863286": "2026-12-22",
     "446722864089": "2026-12-23",
     "446722866111": "2026-12-23",
@@ -8271,7 +8283,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 797,
+   "fails": 798,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -29046,7 +29058,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 797,
+   "fails": 798,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31768,7 +31780,8 @@
     "744000168590678": "2026-12-23",
     "744000168594739": "2026-12-23",
     "744000168605128": "2026-12-23",
-    "744000168652809": "2026-12-23"
+    "744000168652809": "2026-12-23",
+    "744000168674259": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -33433,7 +33446,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 797,
+   "fails": 798,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -40983,6 +40996,7 @@
     "10636263": "2026-12-23",
     "10636265": "2026-12-23",
     "10636270": "2026-12-23",
+    "10636288": "2026-12-23",
     "10636290": "2026-12-23",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
@@ -45306,7 +45320,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150626": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150627": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150649": "2026-12-23",
-    "https://careers.ibm.com/careers/JobDetail?jobId=150650": "2026-12-22",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150650": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150653": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150662": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150663": "2026-12-23",
@@ -45384,6 +45398,13 @@
    "location": "Mumbai, MH, IN, 400028",
    "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - Mumbai",
    "url": "https://careers.ey.com/ey/job/Mumbai-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1451054533/",
+   "years": 0
+  },
+  {
+   "company": "ORACLE",
+   "location": "India",
+   "title": "Support Engineer 1",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354968",
    "years": 0
   }
  ],
