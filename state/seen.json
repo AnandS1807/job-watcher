@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1840,8 +1840,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 82,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-23",
     "05306D3DE2": "2026-12-23",
@@ -2149,7 +2148,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 829,
+   "fails": 830,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7532,8 +7531,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -8328,7 +8327,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 829,
+   "fails": 830,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13569,7 +13568,8 @@
     "25021038": "2026-12-23",
     "25021040": "2026-12-23",
     "25021047": "2026-12-23",
-    "25021052": "2026-12-23"
+    "25021052": "2026-12-23",
+    "25021055": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -14604,6 +14604,7 @@
     "84720": "2026-12-23",
     "84723": "2026-12-18",
     "84740": "2026-12-18",
+    "84743": "2026-12-23",
     "84750": "2026-12-12",
     "84755": "2026-12-21",
     "84760": "2026-12-18",
@@ -23621,7 +23622,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/okta": {
-   "count": 327,
+   "count": 328,
    "fails": 0,
    "seen": {
     "6671260": "2026-12-23",
@@ -23791,7 +23792,7 @@
     "8258366": "2026-12-23",
     "8258402": "2026-12-23",
     "8260950": "2026-12-21",
-    "8260972": "2026-12-17",
+    "8260972": "2026-12-23",
     "8262963": "2026-12-23",
     "8264443": "2026-12-23",
     "8266577": "2026-12-23",
@@ -29146,7 +29147,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 829,
+   "fails": 830,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31894,7 +31895,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.smartrecruiters.com/PHONEPELIMITED": {
-   "count": 186,
+   "count": 185,
    "fails": 0,
    "seen": {
     "1000000000001173": "2026-12-23",
@@ -32260,7 +32261,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 414,
+   "count": 415,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-23",
@@ -32807,12 +32808,13 @@
     "744000168676209": "2026-12-23",
     "744000168676249": "2026-12-23",
     "744000168679526": "2026-12-23",
-    "744000168682069": "2026-12-23"
+    "744000168682069": "2026-12-23",
+    "744000168687819": "2026-12-23"
    },
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 131,
+   "count": 132,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -33014,7 +33016,8 @@
     "6000000001668895": "2026-12-23",
     "6000000001668925": "2026-12-23",
     "6000000001671368": "2026-12-23",
-    "6000000001671391": "2026-12-23"
+    "6000000001671391": "2026-12-23",
+    "6000000001671441": "2026-12-23"
    },
    "started": "2026-12-11"
   },
@@ -33562,7 +33565,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 829,
+   "fails": 830,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -35436,6 +35439,7 @@
     "210817506": "2026-12-16",
     "210817515": "2026-12-16",
     "210817521": "2026-12-16",
+    "210817522": "2026-12-23",
     "210817524": "2026-12-16",
     "210817526": "2026-12-16",
     "210817557": "2026-12-16",
@@ -45583,6 +45587,13 @@
    "title": "Test Engineer",
    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25021052",
    "years": null
+  },
+  {
+   "company": "BNY MELLON",
+   "location": "Pune, MH, India",
+   "title": "Associate, Full-Stack Engineer",
+   "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/84743",
+   "years": 0
   }
  ],
  "digest_at": 1797996640.267128,
