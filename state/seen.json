@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.careers.microsoft.com/careers",
-   "fails": 3,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -684,7 +684,7 @@
     "1970393557027389": "2026-12-07",
     "1970393557027529": "2026-12-21",
     "1970393557027538": "2026-12-09",
-    "1970393557031030": "2026-12-15",
+    "1970393557031030": "2026-12-23",
     "1970393557037550": "2026-12-21",
     "1970393557037568": "2026-12-08",
     "1970393557037836": "2026-12-14",
@@ -1798,6 +1798,7 @@
     "1970393557140421": "2026-12-23",
     "1970393557140424": "2026-12-21",
     "1970393557140429": "2026-12-23",
+    "1970393557140431": "2026-12-23",
     "1970393557140503": "2026-12-23",
     "1970393557140504": "2026-12-23",
     "1970393557140506": "2026-12-21",
@@ -2160,7 +2161,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 858,
+   "fails": 859,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6115,6 +6116,7 @@
     "163851": "2026-12-23",
     "163857": "2026-12-21",
     "163864": "2026-12-18",
+    "163867": "2026-12-23",
     "163868": "2026-12-16",
     "163870": "2026-12-22",
     "163871": "2026-12-21",
@@ -8365,7 +8367,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 858,
+   "fails": 859,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -14652,6 +14654,7 @@
     "84564": "2026-12-07",
     "84567": "2026-12-07",
     "84570": "2026-12-09",
+    "84582": "2026-12-23",
     "84584": "2026-12-10",
     "84587": "2026-12-22",
     "84591": "2026-12-15",
@@ -22024,7 +22027,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/gitlab": {
-   "count": 233,
+   "count": 232,
    "fails": 0,
    "seen": {
     "8478405002": "2026-12-23",
@@ -29243,7 +29246,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 858,
+   "fails": 859,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -33159,7 +33162,8 @@
     "6000000001671673": "2026-12-23",
     "6000000001672095": "2026-12-23",
     "6000000001672167": "2026-12-23",
-    "6000000001672388": "2026-12-23"
+    "6000000001672388": "2026-12-23",
+    "6000000001672415": "2026-12-23"
    },
    "started": "2026-12-11"
   },
@@ -33709,7 +33713,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 858,
+   "fails": 859,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -35586,6 +35590,7 @@
     "210817488": "2026-12-16",
     "210817494": "2026-12-16",
     "210817498": "2026-12-22",
+    "210817501": "2026-12-23",
     "210817504": "2026-12-22",
     "210817506": "2026-12-16",
     "210817515": "2026-12-16",
@@ -35619,6 +35624,7 @@
     "210817807": "2026-12-22",
     "210817818": "2026-12-16",
     "210817824": "2026-12-21",
+    "210817826": "2026-12-23",
     "210817829": "2026-12-16",
     "210817832": "2026-12-21",
     "210817833": "2026-12-21",
@@ -41321,6 +41327,7 @@
     "10636431": "2026-12-23",
     "10636445": "2026-12-23",
     "10636468": "2026-12-23",
+    "10636473": "2026-12-23",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -45885,254 +45892,8 @@
    "started": "2026-12-03"
   }
  },
- "digest": [
-  {
-   "company": "Microsoft",
-   "location": "India, Telangana, Hyderabad",
-   "title": "Software Engineer 2",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556919643",
-   "years": null
-  },
-  {
-   "company": "BOSCH",
-   "location": "coimbatore, India",
-   "title": "Software Engineer_Full_Stack",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168678530",
-   "years": 3
-  },
-  {
-   "company": "Qualcomm",
-   "location": "Bangalore, India",
-   "title": "Financial Analyst",
-   "url": "https://careers.qualcomm.com/careers/job/446722928379",
-   "years": null
-  },
-  {
-   "company": "GOLDMAN SACHS",
-   "location": "Bengaluru, India",
-   "title": "Asset & Wealth Management - Pwm Ops Trade Management & Settlement - Analyst - Bengaluru",
-   "url": "https://higher.gs.com/roles/190232",
-   "years": 1
-  },
-  {
-   "company": "IBM",
-   "location": "GURGAON, IN",
-   "title": "Process Analyst Finance & Administration Delivery - Order to Cash",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=147843",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Kolkata, IN",
-   "title": "Package Consultant-SAP HANA Analytics",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=150184",
-   "years": null
-  },
-  {
-   "company": "HONEYWELL",
-   "location": "Bengaluru, Karnataka, India",
-   "title": "Intern Masters Embedded Eng",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163128",
-   "years": null
-  },
-  {
-   "company": "Lowe's",
-   "location": "Bengaluru 1499",
-   "title": "Associate Software Engineer",
-   "url": "https://talent.lowes.com/in/en/job/JR-02707305",
-   "years": null
-  },
-  {
-   "company": "TEXAS INSTRUMENTS",
-   "location": "Bengaluru, Karnataka, India",
-   "title": "Test Engineer",
-   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25021052",
-   "years": null
-  },
-  {
-   "company": "BNY MELLON",
-   "location": "Pune, MH, India",
-   "title": "Associate, Full-Stack Engineer",
-   "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/84743",
-   "years": 0
-  },
-  {
-   "company": "ORACLE",
-   "location": "BENGALURU, KARNATAKA, India; HYDERABAD, TELANGANA, India; NOIDA, UTTAR PRADESH, India",
-   "title": "Student / Intern",
-   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355116",
-   "years": 0
-  },
-  {
-   "company": "IBM",
-   "location": "PUNE, IN",
-   "title": "Application Developer-AWS Cloud FullStack",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=149455",
-   "years": null
-  },
-  {
-   "company": "Google",
-   "location": "Hyderabad, Telangana, India; Bengaluru, Karnataka, India",
-   "title": "Data and AI Engineer",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/88935756050899654",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Data Engineer-Data Platforms-SnowFlake",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=147664",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Application Developer-AWS Cloud Fullstack",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=149686",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Application Developer-Open Source",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=150864",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Kolkata, IN",
-   "title": "Package Consultant-SAP HANA Analytics",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=133243",
-   "years": null
-  },
-  {
-   "company": "EXXONMOBIL",
-   "location": "Bangalore, KA, IN, 560066",
-   "title": "DocuSign CLM Technical Analyst",
-   "url": "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-DocuSign-CLM-Technical-Analyst-KA-560066/1388014600/",
-   "years": 2
-  },
-  {
-   "company": "JPMorgan Chase",
-   "location": "Hyderabad, Telangana, India",
-   "title": "Software Engineer III - Java, AWS",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818703",
-   "years": 3
-  },
-  {
-   "company": "JPMorgan Chase",
-   "location": "Hyderabad, Telangana, India; Bengaluru, Karnataka, India",
-   "title": "Software Engineer III - Java, AWS",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819013",
-   "years": 3
-  },
-  {
-   "company": "HONEYWELL",
-   "location": "Pune, Maharashtra, India",
-   "title": "Intern Bachelors AI",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164588",
-   "years": null
-  },
-  {
-   "company": "JPMorgan Chase",
-   "location": "Mumbai, Maharashtra, India",
-   "title": "Software Engineer II - Java Spring Boot + React + AWS",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819007",
-   "years": 2
-  },
-  {
-   "company": "GitLab",
-   "location": "Bangalore, India",
-   "title": "Associate Data Engineer",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8924952002",
-   "years": null
-  },
-  {
-   "company": "Lowe's",
-   "location": "Bengaluru 1499",
-   "title": "Associate Software Engineer",
-   "url": "https://talent.lowes.com/in/en/job/JR-02734379",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "PUNE, IN",
-   "title": "Package Specialist-SAP BW HANA Analytics",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=143242",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Application Developer-AWS Cloud Fullstack",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=149690",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Application Developer-Microsoft Dynamics 365 Customer Engagement",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=150213",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Application Developer-AWS Cloud Fullstack",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=149694",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "PUNE, IN",
-   "title": "Application Developer-SAP ABAP HANA",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=142917",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Application Developer-Open Source",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=150863",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Kolkata, IN",
-   "title": "Package Consultant-SAP HANA Analytics",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=142353",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Hyderabad, IN",
-   "title": "Package Specialist-SAP BW HANA Analytics",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=143239",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Application Developer-AWS Cloud Fullstack",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=149687",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Kolkata, IN",
-   "title": "Package Consultant-SAP HANA Analytics",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=142342",
-   "years": null
-  },
-  {
-   "company": "JPMorgan Chase",
-   "location": "Hyderabad, Telangana, India",
-   "title": "Software Engineer III - Performance Engineer",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819010",
-   "years": 3
-  }
- ],
- "digest_at": 1797996640.267128,
+ "digest": [],
+ "digest_at": 1798029160.8263009,
  "outbox": [],
  "profiles": {
   "A": {
