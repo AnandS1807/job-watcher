@@ -2144,7 +2144,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 801,
+   "fails": 802,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8290,7 +8290,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 801,
+   "fails": 802,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12182,7 +12182,8 @@
     "744000168673969": "2026-12-23",
     "744000168673974": "2026-12-23",
     "744000168674009": "2026-12-23",
-    "744000168674269": "2026-12-23"
+    "744000168674269": "2026-12-23",
+    "744000168675959": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -18998,7 +18999,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/commvault": {
-   "count": 56,
+   "count": 55,
    "fails": 0,
    "seen": {
     "4609213008": "2026-12-23",
@@ -29067,7 +29068,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 801,
+   "fails": 802,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32704,7 +32705,8 @@
     "744000168476689": "2026-12-23",
     "744000168476864": "2026-12-23",
     "744000168495279": "2026-12-22",
-    "744000168499349": "2026-12-23"
+    "744000168499349": "2026-12-23",
+    "744000168675879": "2026-12-23"
    },
    "started": "2026-12-11"
   },
@@ -33457,7 +33459,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 801,
+   "fails": 802,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
