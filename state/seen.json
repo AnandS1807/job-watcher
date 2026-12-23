@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2144,7 +2144,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 804,
+   "fails": 805,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7513,8 +7513,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -8292,7 +8292,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 804,
+   "fails": 805,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -14483,6 +14483,7 @@
     "84315": "2026-12-09",
     "84316": "2026-12-07",
     "84317": "2026-12-14",
+    "84319": "2026-12-23",
     "84322": "2026-12-14",
     "84323": "2026-12-10",
     "84328": "2026-12-23",
@@ -29071,7 +29072,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 804,
+   "fails": 805,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -29870,8 +29871,7 @@
   },
   "https://jobs.lever.co/entrata": {
    "count": 34,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "0402d7e4-15e8-4160-9445-c0e34fced898": "2026-12-23",
     "049439fd-829b-4f33-9154-0eed229ed795": "2026-12-23",
@@ -32711,7 +32711,8 @@
     "744000168495279": "2026-12-22",
     "744000168499349": "2026-12-23",
     "744000168675879": "2026-12-23",
-    "744000168676209": "2026-12-23"
+    "744000168676209": "2026-12-23",
+    "744000168676249": "2026-12-23"
    },
    "started": "2026-12-11"
   },
@@ -33464,7 +33465,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 804,
+   "fails": 805,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
