@@ -539,6 +539,7 @@
     "1970393556939567": "2026-12-14",
     "1970393556940454": "2026-12-16",
     "1970393556940469": "2026-12-16",
+    "1970393556943705": "2026-12-23",
     "1970393556943764": "2026-12-04",
     "1970393556943776": "2026-12-23",
     "1970393556943987": "2026-12-23",
@@ -2144,7 +2145,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 807,
+   "fails": 808,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6222,6 +6223,7 @@
     "164469": "2026-12-23",
     "164475": "2026-12-23",
     "164491": "2026-12-23",
+    "164498": "2026-12-23",
     "164499": "2026-12-23",
     "164521": "2026-12-21",
     "164546": "2026-12-23",
@@ -8292,7 +8294,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 807,
+   "fails": 808,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -16219,7 +16221,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 299,
+   "count": 298,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-23",
@@ -19097,7 +19099,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 729,
+   "count": 728,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-23",
@@ -29073,7 +29075,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 807,
+   "fails": 808,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31798,7 +31800,8 @@
     "744000168652809": "2026-12-23",
     "744000168674259": "2026-12-23",
     "744000168674439": "2026-12-23",
-    "744000168674889": "2026-12-23"
+    "744000168674889": "2026-12-23",
+    "744000168677179": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -32168,7 +32171,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 413,
+   "count": 412,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-23",
@@ -33466,7 +33469,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 807,
+   "fails": 808,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -41021,6 +41024,7 @@
     "10636288": "2026-12-23",
     "10636290": "2026-12-23",
     "10636296": "2026-12-23",
+    "10636307": "2026-12-23",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
