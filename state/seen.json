@@ -2147,7 +2147,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 815,
+   "fails": 816,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7519,8 +7519,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -8304,7 +8304,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 815,
+   "fails": 816,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -16604,7 +16604,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/airbnb": {
-   "count": 196,
+   "count": 198,
    "fails": 0,
    "seen": {
     "6757302": "2026-12-23",
@@ -16886,7 +16886,9 @@
     "8507143": "2026-12-23",
     "8507363": "2026-12-23",
     "8507404": "2026-12-23",
-    "8507536": "2026-12-23"
+    "8507536": "2026-12-23",
+    "8510573": "2026-12-23",
+    "8510575": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -17766,7 +17768,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/arcesiumllc": {
-   "count": 41,
+   "count": 42,
    "fails": 0,
    "seen": {
     "4325356007": "2026-12-15",
@@ -17817,6 +17819,7 @@
     "5319947007": "2026-12-23",
     "5326014007": "2026-12-23",
     "5326999007": "2026-12-23",
+    "5332917007": "2026-12-23",
     "5332945007": "2026-12-23",
     "5334364007": "2026-12-23"
    },
@@ -24818,7 +24821,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/rubrik": {
-   "count": 239,
+   "count": 238,
    "fails": 0,
    "seen": {
     "2146030": "2026-12-23",
@@ -27294,7 +27297,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 891,
+   "count": 892,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-23",
@@ -28014,6 +28017,7 @@
     "a2e1c212-4512-4261-a653-73c22e38eea9": "2026-12-23",
     "a36322aa-829e-47b0-821d-d15a40733b83": "2026-12-23",
     "a3825ab9-72b7-4ce3-89f0-9def7b7b15af": "2026-12-23",
+    "a419f833-613c-4530-9c34-bcd578cd27c3": "2026-12-23",
     "a4332746-163e-4506-b62a-90758fb7a950": "2026-12-09",
     "a433a2d5-dda5-434f-aae2-4675a90a0d3f": "2026-12-23",
     "a4453a40-6853-4361-a7c0-99accafae797": "2026-12-23",
@@ -29095,7 +29099,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 815,
+   "fails": 816,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32195,7 +32199,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 412,
+   "count": 413,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-23",
@@ -32740,7 +32744,8 @@
     "744000168499349": "2026-12-23",
     "744000168675879": "2026-12-23",
     "744000168676209": "2026-12-23",
-    "744000168676249": "2026-12-23"
+    "744000168676249": "2026-12-23",
+    "744000168679526": "2026-12-23"
    },
    "started": "2026-12-11"
   },
@@ -33493,7 +33498,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 815,
+   "fails": 816,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -41054,6 +41059,7 @@
     "10636310": "2026-12-23",
     "10636311": "2026-12-23",
     "10636312": "2026-12-23",
+    "10636320": "2026-12-23",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
