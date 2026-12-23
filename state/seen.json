@@ -2144,7 +2144,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 789,
+   "fails": 790,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8190,7 +8190,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 789,
+   "fails": 790,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12095,7 +12095,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/aristanetworks": {
-   "count": 195,
+   "count": 191,
    "fails": 0,
    "seen": {
     "743999993629460": "2026-12-14",
@@ -25158,7 +25158,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 727,
+   "count": 726,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-23",
@@ -26961,7 +26961,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/notion": {
-   "count": 176,
+   "count": 174,
    "fails": 0,
    "seen": {
     "00960f3c-46b6-4ad5-ae6b-4175035b3cb9": "2026-12-23",
@@ -28953,7 +28953,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 789,
+   "fails": 790,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -33338,7 +33338,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 789,
+   "fails": 790,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -40886,6 +40886,7 @@
     "10636260": "2026-12-23",
     "10636261": "2026-12-23",
     "10636263": "2026-12-23",
+    "10636265": "2026-12-23",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
