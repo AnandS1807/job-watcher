@@ -1841,7 +1841,8 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 82,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
+   "fails": 1,
    "seen": {
     "040BAFB8BE": "2026-12-23",
     "05306D3DE2": "2026-12-23",
@@ -2149,7 +2150,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 832,
+   "fails": 833,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6941,7 +6942,7 @@
     "352844": "2026-12-07",
     "352846": "2026-12-09",
     "352847": "2026-12-09",
-    "352848": "2026-12-07",
+    "352848": "2026-12-23",
     "352849": "2026-12-07",
     "352850": "2026-12-07",
     "352858": "2026-12-07",
@@ -7513,6 +7514,7 @@
     "355086": "2026-12-23",
     "355093": "2026-12-23",
     "355114": "2026-12-23",
+    "355116": "2026-12-23",
     "355117": "2026-12-23",
     "355121": "2026-12-23",
     "355137": "2026-12-23",
@@ -8329,7 +8331,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 832,
+   "fails": 833,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12240,7 +12242,11 @@
     "744000168688739": "2026-12-23",
     "744000168689008": "2026-12-23",
     "744000168689239": "2026-12-23",
-    "744000168689889": "2026-12-23"
+    "744000168689889": "2026-12-23",
+    "744000168690841": "2026-12-23",
+    "744000168691768": "2026-12-23",
+    "744000168692684": "2026-12-23",
+    "744000168692768": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -14588,6 +14594,7 @@
     "84603": "2026-12-23",
     "84613": "2026-12-14",
     "84621": "2026-12-10",
+    "84627": "2026-12-23",
     "84630": "2026-12-23",
     "84645": "2026-12-22",
     "84647": "2026-12-10",
@@ -29159,7 +29166,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 832,
+   "fails": 833,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -33582,7 +33589,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 832,
+   "fails": 833,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -45621,6 +45628,13 @@
    "location": "Pune, MH, India",
    "title": "Associate, Full-Stack Engineer",
    "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/84743",
+   "years": 0
+  },
+  {
+   "company": "ORACLE",
+   "location": "BENGALURU, KARNATAKA, India; HYDERABAD, TELANGANA, India; NOIDA, UTTAR PRADESH, India",
+   "title": "Student / Intern",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355116",
    "years": 0
   }
  ],
