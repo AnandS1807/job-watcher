@@ -2157,7 +2157,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 845,
+   "fails": 846,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7552,8 +7552,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -8350,7 +8350,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 845,
+   "fails": 846,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12276,7 +12276,9 @@
     "744000168699209": "2026-12-23",
     "744000168703809": "2026-12-23",
     "744000168704849": "2026-12-23",
-    "744000168706195": "2026-12-23"
+    "744000168706195": "2026-12-23",
+    "744000168714929": "2026-12-23",
+    "744000168715129": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -15616,6 +15618,7 @@
     "184674_GS_EARLY_CAREER": "2026-12-18",
     "184720_GS_MID_CAREER": "2026-12-15",
     "184738_GS_MID_CAREER": "2026-12-22",
+    "184757_GS_MID_CAREER": "2026-12-23",
     "184831_GS_MID_CAREER": "2026-12-16",
     "184854_GS_MID_CAREER": "2026-12-14",
     "184887_GS_MID_CAREER": "2026-12-08",
@@ -18170,7 +18173,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/cloudflare": {
-   "count": 549,
+   "count": 548,
    "fails": 0,
    "seen": {
     "5390243": "2026-12-23",
@@ -20673,7 +20676,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashindia": {
-   "count": 17,
+   "count": 16,
    "fails": 0,
    "seen": {
     "5803440": "2026-12-23",
@@ -21369,7 +21372,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/druva": {
-   "count": 18,
+   "count": 17,
    "fails": 0,
    "seen": {
     "7679725002": "2026-12-23",
@@ -26697,7 +26700,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/zscaler": {
-   "count": 331,
+   "count": 330,
    "fails": 0,
    "seen": {
     "4656399007": "2026-12-23",
@@ -29209,7 +29212,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 845,
+   "fails": 846,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -33662,7 +33665,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 845,
+   "fails": 846,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -33794,6 +33797,7 @@
    "count": 100,
    "fails": 0,
    "seen": {
+    "210571410": "2026-12-23",
     "210574371": "2026-12-07",
     "210591504": "2026-12-21",
     "210619687": "2026-12-21",
@@ -35630,6 +35634,7 @@
     "210818431": "2026-12-21",
     "210818456": "2026-12-21",
     "210818459": "2026-12-22",
+    "210818461": "2026-12-23",
     "210818494": "2026-12-23",
     "210818502": "2026-12-21",
     "210818521": "2026-12-21",
@@ -35677,10 +35682,12 @@
     "210818985": "2026-12-22",
     "210818986": "2026-12-22",
     "210818996": "2026-12-22",
+    "210819007": "2026-12-23",
     "210819009": "2026-12-21",
     "210819013": "2026-12-23",
     "210819015": "2026-12-23",
     "210819021": "2026-12-23",
+    "210819024": "2026-12-23",
     "210819026": "2026-12-23",
     "210819049": "2026-12-21",
     "210819068": "2026-12-22",
@@ -35702,6 +35709,7 @@
     "210819411": "2026-12-22",
     "210819421": "2026-12-22",
     "210819426": "2026-12-23",
+    "210819427": "2026-12-23",
     "210819432": "2026-12-22",
     "210819439": "2026-12-23",
     "210819443": "2026-12-22",
@@ -45899,6 +45907,13 @@
    "title": "Intern Bachelors AI",
    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164588",
    "years": null
+  },
+  {
+   "company": "JPMorgan Chase",
+   "location": "Mumbai, Maharashtra, India",
+   "title": "Software Engineer II - Java Spring Boot + React + AWS",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819007",
+   "years": 2
   }
  ],
  "digest_at": 1797996640.267128,
