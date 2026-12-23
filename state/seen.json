@@ -2184,7 +2184,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 909,
+   "fails": 910,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7612,7 +7612,8 @@
     "355321": "2026-12-23",
     "355369": "2026-12-23",
     "355370": "2026-12-23",
-    "355374": "2026-12-23"
+    "355374": "2026-12-23",
+    "355380": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -8426,7 +8427,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 909,
+   "fails": 910,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13407,7 +13408,8 @@
     "744000168798794": "2026-12-23",
     "744000168799269": "2026-12-23",
     "744000168799319": "2026-12-23",
-    "744000168803953": "2026-12-23"
+    "744000168803953": "2026-12-23",
+    "744000168811989": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -16477,7 +16479,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 300,
+   "count": 298,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-23",
@@ -21561,7 +21563,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/elastic": {
-   "count": 317,
+   "count": 315,
    "fails": 0,
    "seen": {
     "7349982": "2026-12-23",
@@ -24848,7 +24850,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/robinhood": {
-   "count": 218,
+   "count": 217,
    "fails": 0,
    "seen": {
     "5616144": "2026-12-23",
@@ -29417,7 +29419,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 909,
+   "fails": 910,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -33917,6 +33919,7 @@
     "306723": "2026-12-23",
     "306724": "2026-12-23",
     "306779": "2026-12-22",
+    "306786": "2026-12-23",
     "306794": "2026-12-23",
     "306796": "2026-12-23",
     "306802": "2026-12-22",
@@ -33940,7 +33943,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 909,
+   "fails": 910,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
