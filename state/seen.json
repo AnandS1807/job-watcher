@@ -2144,7 +2144,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 802,
+   "fails": 803,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -4838,6 +4838,7 @@
     "https://careers.ey.com/ey/job/Mumbai-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1448754933/": "2026-12-15",
     "https://careers.ey.com/ey/job/Mumbai-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1448768633/": "2026-12-15",
     "https://careers.ey.com/ey/job/Mumbai-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1450017333/": "2026-12-19",
+    "https://careers.ey.com/ey/job/Mumbai-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1451291233/": "2026-12-23",
     "https://careers.ey.com/ey/job/Mumbai-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1454854333/": "2026-12-05",
     "https://careers.ey.com/ey/job/Mumbai-Consultant-TAX-CHS-TAX-ITTS-Transfer-Pricing-Mumbai-MH-400028/1456341433/": "2026-12-10",
     "https://careers.ey.com/ey/job/Mumbai-Consultant-TAX-CHS-TAX-ITTS-Transfer-Pricing-Mumbai-MH-400028/1456347433/": "2026-12-10",
@@ -8290,7 +8291,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 802,
+   "fails": 803,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -29068,7 +29069,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 802,
+   "fails": 803,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -33459,7 +33460,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 802,
+   "fails": 803,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -45352,79 +45353,8 @@
    "started": "2026-12-03"
   }
  },
- "digest": [
-  {
-   "company": "JPMorgan Chase",
-   "location": "Bengaluru, Karnataka, India",
-   "title": "Software Engineer III - Java",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818218",
-   "years": 3
-  },
-  {
-   "company": "Swiggy",
-   "location": "Bengaluru, India",
-   "title": "Business Analyst",
-   "url": "https://jobs.smartrecruiters.com/swiggy/6000000001668925",
-   "years": 1
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Quote to Cash Intern",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=138718",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "PUNE, IN",
-   "title": "Application Developer-AWS Cloud FullStack",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=150669",
-   "years": null
-  },
-  {
-   "company": "Uber",
-   "location": "Hyderabad, Telangana, India",
-   "title": "Android Engineer II",
-   "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306519",
-   "years": 3
-  },
-  {
-   "company": "Amazon",
-   "location": "Bengaluru, Karnataka, IND",
-   "title": "Software Development Engineer II, Prime Video Resilience, Prime Video App Experience",
-   "url": "https://www.amazon.jobs/en/jobs/10635269/software-development-engineer-ii-prime-video-resilience-prime-video-app-experience",
-   "years": 3
-  },
-  {
-   "company": "EY",
-   "location": "Mumbai, MH, IN, 400028",
-   "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1451071533/",
-   "years": 0
-  },
-  {
-   "company": "EY",
-   "location": "Mumbai, MH, IN, 400028",
-   "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1451051833/",
-   "years": 0
-  },
-  {
-   "company": "EY",
-   "location": "Mumbai, MH, IN, 400028",
-   "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1451054533/",
-   "years": 0
-  },
-  {
-   "company": "ORACLE",
-   "location": "India",
-   "title": "Support Engineer 1",
-   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354968",
-   "years": 0
-  }
- ],
- "digest_at": 1797942747.843303,
+ "digest": [],
+ "digest_at": 1797996640.267128,
  "outbox": [],
  "profiles": {
   "A": {
