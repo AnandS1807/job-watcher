@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.careers.microsoft.com/careers",
+   "fails": 2,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2163,7 +2163,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 871,
+   "fails": 872,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6541,6 +6541,7 @@
     "348499": "2026-12-05",
     "348525": "2026-12-07",
     "348536": "2026-12-08",
+    "348579": "2026-12-23",
     "348582": "2026-12-12",
     "348584": "2026-12-11",
     "348585": "2026-12-11",
@@ -7544,6 +7545,8 @@
     "355080": "2026-12-23",
     "355086": "2026-12-23",
     "355093": "2026-12-23",
+    "355094": "2026-12-23",
+    "355095": "2026-12-23",
     "355114": "2026-12-23",
     "355116": "2026-12-23",
     "355117": "2026-12-23",
@@ -7565,7 +7568,12 @@
     "355261": "2026-12-23",
     "355270": "2026-12-23",
     "355271": "2026-12-23",
-    "355313": "2026-12-23"
+    "355306": "2026-12-23",
+    "355312": "2026-12-23",
+    "355313": "2026-12-23",
+    "355314": "2026-12-23",
+    "355319": "2026-12-23",
+    "355320": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -8373,7 +8381,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 871,
+   "fails": 872,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -23739,7 +23747,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/okta": {
-   "count": 326,
+   "count": 327,
    "fails": 0,
    "seen": {
     "6671260": "2026-12-23",
@@ -24155,7 +24163,8 @@
     "8505863": "2026-12-23",
     "8505865": "2026-12-23",
     "8505874": "2026-12-23",
-    "8508640": "2026-12-23"
+    "8508640": "2026-12-23",
+    "8511390": "2026-12-23"
    },
    "started": "2026-12-11"
   },
@@ -24229,7 +24238,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/pinterest": {
-   "count": 124,
+   "count": 125,
    "fails": 0,
    "seen": {
     "5132899": "2026-12-22",
@@ -24397,6 +24406,7 @@
     "8401528": "2026-12-03",
     "8402429": "2026-12-23",
     "8402791": "2026-12-23",
+    "8403647": "2026-12-23",
     "8410813": "2026-12-23",
     "8413811": "2026-12-23",
     "8414366": "2026-12-08",
@@ -29274,7 +29284,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 871,
+   "fails": 872,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32059,7 +32069,11 @@
     "744000168745590": "2026-12-23",
     "744000168746729": "2026-12-23",
     "744000168747080": "2026-12-23",
-    "744000168747460": "2026-12-23"
+    "744000168747460": "2026-12-23",
+    "744000168752229": "2026-12-23",
+    "744000168754808": "2026-12-23",
+    "744000168755589": "2026-12-23",
+    "744000168758479": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -32433,7 +32447,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 417,
+   "count": 418,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-23",
@@ -32985,7 +32999,8 @@
     "744000168700864": "2026-12-23",
     "744000168702172": "2026-12-23",
     "744000168704724": "2026-12-23",
-    "744000168705989": "2026-12-23"
+    "744000168705989": "2026-12-23",
+    "744000168758931": "2026-12-23"
    },
    "started": "2026-12-11"
   },
@@ -33750,7 +33765,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 871,
+   "fails": 872,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -41845,6 +41860,7 @@
     "100920776391041734": "2026-12-22",
     "100993348453442246": "2026-12-08",
     "101006611312452294": "2026-12-11",
+    "101065568328524486": "2026-12-23",
     "101111919615582918": "2026-12-16",
     "101125375748121286": "2026-12-18",
     "101184946944516806": "2026-12-04",
@@ -42213,7 +42229,7 @@
     "114101628369281734": "2026-12-15",
     "114142816031908550": "2026-12-21",
     "114164806264464070": "2026-12-22",
-    "114168242238300870": "2026-12-22",
+    "114168242238300870": "2026-12-23",
     "114273060915159750": "2026-12-15",
     "114292560066683590": "2026-12-11",
     "114331244837118662": "2026-12-22",
@@ -42564,6 +42580,7 @@
     "128178447032689350": "2026-12-14",
     "128179696868172486": "2026-12-16",
     "128273739472085702": "2026-12-21",
+    "128281229895049926": "2026-12-23",
     "128318806563922630": "2026-12-11",
     "128318969772679878": "2026-12-03",
     "128359643112972998": "2026-12-08",
@@ -42867,6 +42884,7 @@
     "141220166766600902": "2026-12-15",
     "141247654557295302": "2026-12-22",
     "141322983988699846": "2026-12-16",
+    "141327485114426054": "2026-12-23",
     "141343312068911814": "2026-12-15",
     "141356416014131910": "2026-12-23",
     "141373149206717126": "2026-12-22",
@@ -43145,7 +43163,7 @@
     "78839696687276742": "2026-12-21",
     "78886413046555334": "2026-12-11",
     "78912389008761542": "2026-12-11",
-    "78936131587973830": "2026-12-17",
+    "78936131587973830": "2026-12-23",
     "78957297186808518": "2026-12-15",
     "78985004020835014": "2026-12-23",
     "78991257493217990": "2026-12-17",
@@ -43611,6 +43629,7 @@
     "96527093566710470": "2026-12-17",
     "96632169941607110": "2026-12-07",
     "96634592303162054": "2026-12-11",
+    "96817055398798022": "2026-12-23",
     "96822634561315526": "2026-12-03",
     "96840424315855558": "2026-12-09",
     "96846064681657030": "2026-12-08",
@@ -43724,6 +43743,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=128341": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=128382": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=128497": "2026-12-16",
+    "https://careers.ibm.com/careers/JobDetail?jobId=128644": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=129321": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=129406": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=129472": "2026-12-15",
@@ -44810,6 +44830,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=145541": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=145545": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=145557": "2026-12-09",
+    "https://careers.ibm.com/careers/JobDetail?jobId=145568": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=145584": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=145592": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=145600": "2026-12-11",
@@ -45481,6 +45502,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=148671": "2026-12-10",
     "https://careers.ibm.com/careers/JobDetail?jobId=148675": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=148680": "2026-12-15",
+    "https://careers.ibm.com/careers/JobDetail?jobId=148689": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=148691": "2026-12-10",
     "https://careers.ibm.com/careers/JobDetail?jobId=148696": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=148697": "2026-12-15",
@@ -45926,6 +45948,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150097": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=150100": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150104": "2026-12-23",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150110": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150121": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150123": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150142": "2026-12-21",
@@ -45941,6 +45964,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150191": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150213": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150217": "2026-12-21",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150218": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150223": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150225": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=150231": "2026-12-22",
@@ -45955,6 +45979,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150247": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150248": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150251": "2026-12-22",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150255": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150272": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150276": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=150278": "2026-12-21",
@@ -45967,6 +45992,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150311": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150314": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150320": "2026-12-23",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150331": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150349": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150353": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150368": "2026-12-23",
@@ -45995,6 +46021,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150572": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=150599": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150608": "2026-12-22",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150610": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150622": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150626": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150627": "2026-12-22",
@@ -46014,8 +46041,12 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150720": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150725": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150738": "2026-12-23",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150758": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150761": "2026-12-23",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150765": "2026-12-23",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150768": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150782": "2026-12-23",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150789": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150792": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150809": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150810": "2026-12-23",
