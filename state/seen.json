@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1557,6 +1557,7 @@
     "1970393557136317": "2026-12-15",
     "1970393557136331": "2026-12-21",
     "1970393557136332": "2026-12-15",
+    "1970393557136334": "2026-12-23",
     "1970393557136350": "2026-12-18",
     "1970393557136353": "2026-12-17",
     "1970393557136355": "2026-12-18",
@@ -1853,6 +1854,7 @@
     "1970393557146746": "2026-12-23",
     "1970393557150457": "2026-12-23",
     "1970393557150925": "2026-12-23",
+    "1970393557153540": "2026-12-23",
     "1970393557157433": "2026-12-23"
    },
    "started": "2026-12-03"
@@ -2167,7 +2169,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 880,
+   "fails": 881,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7585,8 +7587,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -7805,6 +7807,7 @@
     "446721807877": "2026-12-10",
     "446721829892": "2026-12-14",
     "446721834810": "2026-12-08",
+    "446721846554": "2026-12-23",
     "446721871291": "2026-12-08",
     "446721879374": "2026-12-08",
     "446721910006": "2026-12-09",
@@ -8388,7 +8391,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 880,
+   "fails": 881,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12329,7 +12332,10 @@
     "744000168730490": "2026-12-23",
     "744000168736379": "2026-12-23",
     "744000168738159": "2026-12-23",
-    "744000168768899": "2026-12-23"
+    "744000168768899": "2026-12-23",
+    "744000168777246": "2026-12-23",
+    "744000168778819": "2026-12-23",
+    "744000168778909": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -24264,7 +24270,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/pinterest": {
-   "count": 126,
+   "count": 127,
    "fails": 0,
    "seen": {
     "5132899": "2026-12-22",
@@ -24468,7 +24474,8 @@
     "8495523": "2026-12-23",
     "8499452": "2026-12-23",
     "8505947": "2026-12-23",
-    "8510415": "2026-12-23"
+    "8510415": "2026-12-23",
+    "8510427": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -25509,7 +25516,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 728,
+   "count": 727,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-23",
@@ -29313,7 +29320,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 880,
+   "fails": 881,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32105,7 +32112,12 @@
     "744000168755589": "2026-12-23",
     "744000168758479": "2026-12-23",
     "744000168759814": "2026-12-23",
-    "744000168763072": "2026-12-23"
+    "744000168763072": "2026-12-23",
+    "744000168774259": "2026-12-23",
+    "744000168774419": "2026-12-23",
+    "744000168775741": "2026-12-23",
+    "744000168776758": "2026-12-23",
+    "744000168777859": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -32479,7 +32491,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 418,
+   "count": 417,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-23",
@@ -33754,6 +33766,7 @@
     "306393": "2026-12-18",
     "306402": "2026-12-23",
     "306412": "2026-12-21",
+    "306428": "2026-12-23",
     "306434": "2026-12-23",
     "306481": "2026-12-22",
     "306519": "2026-12-23",
@@ -33799,7 +33812,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 880,
+   "fails": 881,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -35890,6 +35903,8 @@
     "210819708": "2026-12-23",
     "210819730": "2026-12-23",
     "210819743": "2026-12-23",
+    "210819757": "2026-12-23",
+    "210819759": "2026-12-23",
     "210819780": "2026-12-23",
     "210819797": "2026-12-23"
    },
@@ -42900,6 +42915,7 @@
     "139622284313666246": "2026-12-10",
     "139639069045859014": "2026-12-15",
     "139729138805023430": "2026-12-23",
+    "139733193254150854": "2026-12-23",
     "139733274858529478": "2026-12-03",
     "139775490092081862": "2026-12-18",
     "139786798740972230": "2026-12-09",
@@ -46147,6 +46163,13 @@
    "location": "GURGAON, IN",
    "title": "Application Developer-Google Cloud FullStack",
    "url": "https://careers.ibm.com/careers/JobDetail?jobId=137164",
+   "years": null
+  },
+  {
+   "company": "SAP",
+   "location": "Bangalore, India",
+   "title": "AI Engineer \u2013 Infrastructure & DevOps",
+   "url": "https://jobs.sap.com/en/jobs/744000168774259/ai-engineer-infrastructure-devops/",
    "years": null
   }
  ],
