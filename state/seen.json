@@ -1841,8 +1841,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 82,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-23",
     "05306D3DE2": "2026-12-23",
@@ -2150,7 +2149,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 833,
+   "fails": 834,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -5527,7 +5526,7 @@
    "started": "2026-12-03"
   },
   "https://careers.honeywell.com/en/sites/Honeywell/jobs": {
-   "count": 100,
+   "count": 99,
    "fails": 0,
    "feed": "oracle:[\"ibqbjb.fa.ocs.oraclecloud.com\", \"CX_1\"]",
    "seen": {
@@ -7601,6 +7600,7 @@
     "446719663891": "2026-12-14",
     "446719672552": "2026-12-20",
     "446719744020": "2026-12-16",
+    "446719749703": "2026-12-23",
     "446719771994": "2026-12-08",
     "446719785836": "2026-12-14",
     "446719814299": "2026-12-16",
@@ -8331,7 +8331,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 833,
+   "fails": 834,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12246,7 +12246,9 @@
     "744000168690841": "2026-12-23",
     "744000168691768": "2026-12-23",
     "744000168692684": "2026-12-23",
-    "744000168692768": "2026-12-23"
+    "744000168692768": "2026-12-23",
+    "744000168693050": "2026-12-23",
+    "744000168694379": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -12573,7 +12575,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/averydennison": {
-   "count": 431,
+   "count": 433,
    "fails": 0,
    "seen": {
     "743999878030532": "2026-12-23",
@@ -13258,7 +13260,9 @@
     "744000168625859": "2026-12-23",
     "744000168628839": "2026-12-23",
     "744000168677629": "2026-12-23",
-    "744000168686729": "2026-12-23"
+    "744000168686729": "2026-12-23",
+    "744000168693464": "2026-12-23",
+    "744000168694369": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -21359,7 +21363,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/elastic": {
-   "count": 319,
+   "count": 318,
    "fails": 0,
    "seen": {
     "7349982": "2026-12-23",
@@ -21954,7 +21958,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/gitlab": {
-   "count": 231,
+   "count": 232,
    "fails": 0,
    "seen": {
     "8478405002": "2026-12-23",
@@ -22106,7 +22110,7 @@
     "8912848002": "2026-12-15",
     "8912969002": "2026-12-23",
     "8913412002": "2026-12-23",
-    "8916232002": "2026-12-16",
+    "8916232002": "2026-12-23",
     "8916753002": "2026-12-18",
     "8918853002": "2026-12-23",
     "8920177002": "2026-12-14",
@@ -26656,7 +26660,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/zscaler": {
-   "count": 330,
+   "count": 331,
    "fails": 0,
    "seen": {
     "4656399007": "2026-12-23",
@@ -27033,6 +27037,7 @@
     "5316686007": "2026-12-23",
     "5316746007": "2026-12-23",
     "5316748007": "2026-12-23",
+    "5316968007": "2026-12-23",
     "5318256007": "2026-12-23",
     "5318468007": "2026-12-23",
     "5318978007": "2026-12-23",
@@ -29166,7 +29171,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 833,
+   "fails": 834,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -33589,7 +33594,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 833,
+   "fails": 834,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -35622,6 +35627,7 @@
     "210819421": "2026-12-22",
     "210819426": "2026-12-23",
     "210819432": "2026-12-22",
+    "210819439": "2026-12-23",
     "210819443": "2026-12-22"
    },
    "started": "2026-12-03"
