@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.careers.microsoft.com/careers",
+   "fails": 2,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2152,7 +2152,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 841,
+   "fails": 842,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3638,8 +3638,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -6182,6 +6182,7 @@
     "164139": "2026-12-22",
     "164143": "2026-12-21",
     "164148": "2026-12-23",
+    "164156": "2026-12-23",
     "164168": "2026-12-22",
     "164181": "2026-12-21",
     "164197": "2026-12-18",
@@ -7544,8 +7545,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -8342,7 +8343,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 841,
+   "fails": 842,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -16323,7 +16324,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 299,
+   "count": 300,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-23",
@@ -16687,7 +16688,8 @@
     "8508444": "2026-12-23",
     "8508762": "2026-12-23",
     "8509730": "2026-12-23",
-    "8510559": "2026-12-23"
+    "8510559": "2026-12-23",
+    "8511076": "2026-12-23"
    },
    "started": "2026-12-11"
   },
@@ -19116,7 +19118,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/commvault": {
-   "count": 55,
+   "count": 54,
    "fails": 0,
    "seen": {
     "4609213008": "2026-12-23",
@@ -20114,7 +20116,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/datadog": {
-   "count": 390,
+   "count": 387,
    "fails": 0,
    "seen": {
     "1497543": "2026-12-23",
@@ -29196,7 +29198,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 841,
+   "fails": 842,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -33259,7 +33261,7 @@
     "304518": "2026-12-18",
     "304532": "2026-12-10",
     "304534": "2026-12-15",
-    "304540": "2026-12-09",
+    "304540": "2026-12-23",
     "304546": "2026-12-18",
     "304552": "2026-12-23",
     "304569": "2026-12-08",
@@ -33623,7 +33625,7 @@
     "306717": "2026-12-23",
     "306718": "2026-12-23",
     "306723": "2026-12-23",
-    "306724": "2026-12-21",
+    "306724": "2026-12-23",
     "306779": "2026-12-22",
     "306794": "2026-12-23",
     "306796": "2026-12-23",
@@ -33646,7 +33648,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 841,
+   "fails": 842,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -35635,6 +35637,7 @@
     "210818678": "2026-12-21",
     "210818679": "2026-12-21",
     "210818680": "2026-12-22",
+    "210818703": "2026-12-23",
     "210818718": "2026-12-21",
     "210818741": "2026-12-22",
     "210818748": "2026-12-22",
@@ -35660,6 +35663,8 @@
     "210818986": "2026-12-22",
     "210818996": "2026-12-22",
     "210819009": "2026-12-21",
+    "210819013": "2026-12-23",
+    "210819015": "2026-12-23",
     "210819021": "2026-12-23",
     "210819026": "2026-12-23",
     "210819049": "2026-12-21",
@@ -45850,6 +45855,20 @@
    "title": "DocuSign CLM Technical Analyst",
    "url": "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-DocuSign-CLM-Technical-Analyst-KA-560066/1388014600/",
    "years": 2
+  },
+  {
+   "company": "JPMorgan Chase",
+   "location": "Hyderabad, Telangana, India",
+   "title": "Software Engineer III - Java, AWS",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818703",
+   "years": 3
+  },
+  {
+   "company": "JPMorgan Chase",
+   "location": "Hyderabad, Telangana, India; Bengaluru, Karnataka, India",
+   "title": "Software Engineer III - Java, AWS",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819013",
+   "years": 3
   }
  ],
  "digest_at": 1797996640.267128,
