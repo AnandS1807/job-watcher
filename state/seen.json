@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2179,7 +2179,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 897,
+   "fails": 898,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6297,6 +6297,7 @@
     "304428": "2026-12-11",
     "310291": "2026-12-06",
     "313133": "2026-12-14",
+    "322167": "2026-12-23",
     "328320": "2026-12-08",
     "332169": "2026-12-23",
     "333156": "2026-12-09",
@@ -7602,8 +7603,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -8408,7 +8409,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 897,
+   "fails": 898,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12359,6 +12360,7 @@
     "744000168793089": "2026-12-23",
     "744000168796569": "2026-12-23",
     "744000168798809": "2026-12-23",
+    "744000168799764": "2026-12-23",
     "744000168800359": "2026-12-23"
    },
    "started": "2026-12-03"
@@ -14773,6 +14775,7 @@
     "84814": "2026-12-21",
     "84837": "2026-12-18",
     "84847": "2026-12-15",
+    "84852": "2026-12-23",
     "84856": "2026-12-23",
     "84888": "2026-12-23",
     "84892": "2026-12-23",
@@ -17157,7 +17160,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 736,
+   "count": 735,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-23",
@@ -23295,7 +23298,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
-   "count": 446,
+   "count": 445,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-23",
@@ -29379,7 +29382,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 897,
+   "fails": 898,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32420,7 +32423,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/freshworks": {
-   "count": 114,
+   "count": 116,
    "fails": 0,
    "seen": {
     "744000121531857": "2026-12-23",
@@ -32564,7 +32567,9 @@
     "744000167947439": "2026-12-23",
     "744000168162185": "2026-12-23",
     "744000168299699": "2026-12-23",
-    "744000168700409": "2026-12-23"
+    "744000168700409": "2026-12-23",
+    "744000168800351": "2026-12-23",
+    "744000168800479": "2026-12-23"
    },
    "started": "2026-12-11"
   },
@@ -33898,7 +33903,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 897,
+   "fails": 898,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -35746,6 +35751,7 @@
     "210817074": "2026-12-22",
     "210817085": "2026-12-22",
     "210817094": "2026-12-15",
+    "210817106": "2026-12-23",
     "210817125": "2026-12-15",
     "210817133": "2026-12-22",
     "210817172": "2026-12-23",
@@ -41570,6 +41576,7 @@
     "10636192": "2026-12-23",
     "10636193": "2026-12-23",
     "10636202": "2026-12-23",
+    "10636211": "2026-12-23",
     "10636212": "2026-12-23",
     "10636216": "2026-12-23",
     "10636257": "2026-12-23",
