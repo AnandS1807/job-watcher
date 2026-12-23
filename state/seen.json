@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1570,6 +1570,7 @@
     "1970393557136787": "2026-12-15",
     "1970393557136809": "2026-12-21",
     "1970393557136815": "2026-12-18",
+    "1970393557136820": "2026-12-23",
     "1970393557136829": "2026-12-16",
     "1970393557136832": "2026-12-18",
     "1970393557136838": "2026-12-14",
@@ -2142,7 +2143,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 783,
+   "fails": 784,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3628,8 +3629,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -7422,8 +7423,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -8184,7 +8185,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 783,
+   "fails": 784,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12089,7 +12090,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/aristanetworks": {
-   "count": 209,
+   "count": 208,
    "fails": 0,
    "seen": {
     "743999993629460": "2026-12-14",
@@ -15503,7 +15504,7 @@
     "189174_GS_MID_CAREER": "2026-12-23",
     "189175_GS_MID_CAREER": "2026-12-09",
     "189177_GS_MID_CAREER": "2026-12-09",
-    "189181_GS_MID_CAREER": "2026-12-22",
+    "189181_GS_MID_CAREER": "2026-12-23",
     "189185_GS_MID_CAREER": "2026-12-09",
     "189256_GS_MID_CAREER": "2026-12-03",
     "189298_GS_MID_CAREER": "2026-12-15",
@@ -23912,7 +23913,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/pinterest": {
-   "count": 121,
+   "count": 122,
    "fails": 0,
    "seen": {
     "5132899": "2026-12-22",
@@ -24111,7 +24112,8 @@
     "8475845": "2026-12-23",
     "8477738": "2026-12-23",
     "8486227": "2026-12-23",
-    "8495523": "2026-12-23"
+    "8495523": "2026-12-23",
+    "8499452": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -26870,7 +26872,7 @@
     "114438029": "2026-12-23",
     "114438030": "2026-12-23",
     "114438043": "2026-12-23",
-    "114438049": "2026-12-22",
+    "114438049": "2026-12-23",
     "114438056": "2026-12-23",
     "114438069": "2026-12-23",
     "114438082": "2026-12-22",
@@ -27139,7 +27141,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 893,
+   "count": 891,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-23",
@@ -28595,6 +28597,7 @@
     "4f3d0a5c-54b9-408a-8252-fc7fddcf7b8a": "2026-12-23",
     "4f5cafd6-c780-424b-8d69-acd683b3c1fd": "2026-12-23",
     "4f97d4c5-3a6a-4e67-8ef1-be26e36e473c": "2026-12-23",
+    "4ffb5b40-44ea-4a69-80c9-bf015d61c8b9": "2026-12-23",
     "5007110a-cc07-475f-ad81-8c1e5f4fee94": "2026-12-23",
     "5008c8de-ee9b-48d0-bede-b0ed77c67af3": "2026-12-23",
     "50618cb1-bd34-4b5b-99b1-dd51a4a3c457": "2026-12-23",
@@ -28939,7 +28942,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 783,
+   "fails": 784,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -33323,7 +33326,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 783,
+   "fails": 784,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -35146,6 +35149,7 @@
     "210817094": "2026-12-15",
     "210817125": "2026-12-15",
     "210817133": "2026-12-22",
+    "210817172": "2026-12-23",
     "210817215": "2026-12-16",
     "210817217": "2026-12-22",
     "210817232": "2026-12-22",
@@ -35234,6 +35238,7 @@
     "210817969": "2026-12-21",
     "210817987": "2026-12-21",
     "210818000": "2026-12-21",
+    "210818004": "2026-12-23",
     "210818028": "2026-12-22",
     "210818035": "2026-12-22",
     "210818039": "2026-12-22",
@@ -35269,6 +35274,7 @@
     "210818386": "2026-12-21",
     "210818399": "2026-12-21",
     "210818401": "2026-12-21",
+    "210818403": "2026-12-23",
     "210818424": "2026-12-21",
     "210818426": "2026-12-22",
     "210818428": "2026-12-21",
@@ -35280,6 +35286,7 @@
     "210818521": "2026-12-21",
     "210818533": "2026-12-22",
     "210818537": "2026-12-22",
+    "210818550": "2026-12-23",
     "210818622": "2026-12-21",
     "210818649": "2026-12-21",
     "210818654": "2026-12-21",
