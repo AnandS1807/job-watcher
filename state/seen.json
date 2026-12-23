@@ -2157,7 +2157,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 844,
+   "fails": 845,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8350,7 +8350,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 844,
+   "fails": 845,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13375,6 +13375,7 @@
     "25014077": "2026-12-23",
     "25014082": "2026-12-23",
     "25014098": "2026-12-23",
+    "25014105": "2026-12-23",
     "25014489": "2026-12-23",
     "25014494": "2026-12-17",
     "25014498": "2026-12-14",
@@ -20672,7 +20673,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashindia": {
-   "count": 16,
+   "count": 17,
    "fails": 0,
    "seen": {
     "5803440": "2026-12-23",
@@ -20689,6 +20690,7 @@
     "8417867": "2026-12-23",
     "8430119": "2026-12-23",
     "8443750": "2026-12-23",
+    "8471529": "2026-12-23",
     "8495558": "2026-12-23",
     "8497947": "2026-12-23",
     "8509387": "2026-12-23"
@@ -24926,7 +24928,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/rubrik": {
-   "count": 232,
+   "count": 233,
    "fails": 0,
    "seen": {
     "2146030": "2026-12-23",
@@ -25196,6 +25198,7 @@
     "8484969": "2026-12-23",
     "8485356": "2026-12-23",
     "8485739": "2026-12-19",
+    "8486852": "2026-12-23",
     "8487158": "2026-12-23",
     "8487202": "2026-12-23",
     "8487205": "2026-12-23",
@@ -29206,7 +29209,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 844,
+   "fails": 845,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32905,7 +32908,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 133,
+   "count": 134,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -33109,7 +33112,8 @@
     "6000000001671368": "2026-12-23",
     "6000000001671391": "2026-12-23",
     "6000000001671441": "2026-12-23",
-    "6000000001671673": "2026-12-23"
+    "6000000001671673": "2026-12-23",
+    "6000000001672095": "2026-12-23"
    },
    "started": "2026-12-11"
   },
@@ -33658,7 +33662,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 844,
+   "fails": 845,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
