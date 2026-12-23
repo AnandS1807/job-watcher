@@ -521,6 +521,7 @@
     "1970393556899322": "2026-12-09",
     "1970393556913319": "2026-12-11",
     "1970393556917519": "2026-12-14",
+    "1970393556919643": "2026-12-23",
     "1970393556927732": "2026-12-08",
     "1970393556928710": "2026-12-04",
     "1970393556932425": "2026-12-23",
@@ -2145,7 +2146,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 809,
+   "fails": 810,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8216,6 +8217,7 @@
     "446722767313": "2026-12-23",
     "446722771399": "2026-12-21",
     "446722771417": "2026-12-22",
+    "446722775854": "2026-12-23",
     "446722778317": "2026-12-21",
     "446722778406": "2026-12-21",
     "446722778841": "2026-12-21",
@@ -8272,6 +8274,8 @@
     "446722871486": "2026-12-23",
     "446722873790": "2026-12-23",
     "446722879084": "2026-12-23",
+    "446722879408": "2026-12-23",
+    "446722879463": "2026-12-23",
     "446722882220": "2026-12-23",
     "446722882248": "2026-12-23",
     "446722882691": "2026-12-22",
@@ -8294,7 +8298,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 809,
+   "fails": 810,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -23033,7 +23037,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
-   "count": 445,
+   "count": 446,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-23",
@@ -23551,7 +23555,8 @@
     "8495000": "2026-12-23",
     "8499562": "2026-12-23",
     "8500222": "2026-12-23",
-    "8500534": "2026-12-23"
+    "8500534": "2026-12-23",
+    "8500971": "2026-12-23"
    },
    "started": "2026-12-11"
   },
@@ -29078,7 +29083,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 809,
+   "fails": 810,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -33472,7 +33477,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 809,
+   "fails": 810,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -41029,6 +41034,7 @@
     "10636296": "2026-12-23",
     "10636307": "2026-12-23",
     "10636310": "2026-12-23",
+    "10636311": "2026-12-23",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -45367,7 +45373,15 @@
    "started": "2026-12-03"
   }
  },
- "digest": [],
+ "digest": [
+  {
+   "company": "Microsoft",
+   "location": "India, Telangana, Hyderabad",
+   "title": "Software Engineer 2",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556919643",
+   "years": null
+  }
+ ],
  "digest_at": 1797996640.267128,
  "outbox": [],
  "profiles": {
