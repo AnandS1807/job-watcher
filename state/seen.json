@@ -1840,7 +1840,7 @@
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 82,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 2,
    "seen": {
     "040BAFB8BE": "2026-12-23",
     "05306D3DE2": "2026-12-23",
@@ -2148,7 +2148,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 818,
+   "fails": 819,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -5816,6 +5816,7 @@
     "163118": "2026-12-21",
     "163126": "2026-12-17",
     "163127": "2026-12-16",
+    "163128": "2026-12-23",
     "163131": "2026-12-08",
     "163133": "2026-12-03",
     "163136": "2026-12-18",
@@ -6224,6 +6225,7 @@
     "164389": "2026-12-23",
     "164415": "2026-12-23",
     "164432": "2026-12-23",
+    "164435": "2026-12-23",
     "164438": "2026-12-23",
     "164469": "2026-12-23",
     "164475": "2026-12-23",
@@ -8310,7 +8312,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 818,
+   "fails": 819,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12208,7 +12210,8 @@
     "744000168678094": "2026-12-23",
     "744000168678530": "2026-12-23",
     "744000168678639": "2026-12-23",
-    "744000168679978": "2026-12-23"
+    "744000168679978": "2026-12-23",
+    "744000168680679": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -12534,7 +12537,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/averydennison": {
-   "count": 431,
+   "count": 430,
    "fails": 0,
    "seen": {
     "743999878030532": "2026-12-23",
@@ -29110,7 +29113,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 818,
+   "fails": 819,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32763,7 +32766,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 130,
+   "count": 129,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -33511,7 +33514,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 818,
+   "fails": 819,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -41075,6 +41078,7 @@
     "10636320": "2026-12-23",
     "10636328": "2026-12-23",
     "10636329": "2026-12-23",
+    "10636330": "2026-12-23",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -45476,6 +45480,13 @@
    "location": "Kolkata, IN",
    "title": "Package Consultant-SAP HANA Analytics",
    "url": "https://careers.ibm.com/careers/JobDetail?jobId=150184",
+   "years": null
+  },
+  {
+   "company": "HONEYWELL",
+   "location": "Bengaluru, Karnataka, India",
+   "title": "Intern Masters Embedded Eng",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163128",
    "years": null
   }
  ],
