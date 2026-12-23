@@ -504,7 +504,7 @@
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.careers.microsoft.com/careers",
-   "fails": 2,
+   "fails": 3,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2160,7 +2160,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 857,
+   "fails": 858,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -2541,7 +2541,7 @@
    "started": "2026-12-03"
   },
   "https://careers.bcg.com/global/en/search-results": {
-   "count": 965,
+   "count": 966,
    "fails": 0,
    "feed": "phenom:[\"https://careers.bcg.com\", \"BCG1US\", \"en_global\", \"global\", \"page17\"]",
    "seen": {
@@ -3640,7 +3640,8 @@
     "BCG1US834EXTERNALENGLOBAL": "2026-12-04",
     "BCG1US835EXTERNALENGLOBAL": "2026-12-23",
     "BCG1US836EXTERNALENGLOBAL": "2026-12-18",
-    "BCG1US840EXTERNALENGLOBAL": "2026-12-23"
+    "BCG1US840EXTERNALENGLOBAL": "2026-12-23",
+    "BCG1US843EXTERNALENGLOBAL": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -5172,6 +5173,7 @@
     "https://careers.ey.com/ey/job/Prague-Junior-konzultant-People-Advisory-Services-110-00/1444766933/": "2026-12-03",
     "https://careers.ey.com/ey/job/Prague-Senior-Consultant-Strategy-&-Execution-110-00/1431148933/": "2026-12-22",
     "https://careers.ey.com/ey/job/Prague-Senior-konzultantka-Finan%C4%8Dn%C3%AD-instituce-110-00/1419638433/": "2026-12-20",
+    "https://careers.ey.com/ey/job/Puerto-La-Cruz-VEN-Pto_-La-Cruz-Assurance-Audit-Services-Senior-Anzo/1451254933/": "2026-12-23",
     "https://careers.ey.com/ey/job/Pune-Associate-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Pune-MH-411001/1454644333/": "2026-12-05",
     "https://careers.ey.com/ey/job/Pune-Consultant-Business-Consulting-Risk-National-CNS-Risk-Risk-Management-Pune-MH-411001/1459665733/": "2026-12-22",
     "https://careers.ey.com/ey/job/Pune-Consultant-TAX-National-TAX-GCR-Global-Compliance-&-Reporting-Pune-MH-411001/1439282533/": "2026-12-17",
@@ -7540,6 +7542,7 @@
     "355114": "2026-12-23",
     "355116": "2026-12-23",
     "355117": "2026-12-23",
+    "355119": "2026-12-23",
     "355121": "2026-12-23",
     "355130": "2026-12-23",
     "355137": "2026-12-23",
@@ -8362,7 +8365,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 857,
+   "fails": 858,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -23185,7 +23188,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
-   "count": 446,
+   "count": 447,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-23",
@@ -23705,7 +23708,8 @@
     "8499562": "2026-12-23",
     "8500222": "2026-12-23",
     "8500534": "2026-12-23",
-    "8500971": "2026-12-23"
+    "8500971": "2026-12-23",
+    "8501248": "2026-12-23"
    },
    "started": "2026-12-11"
   },
@@ -29239,7 +29243,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 857,
+   "fails": 858,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32948,7 +32952,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 132,
+   "count": 133,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -33154,7 +33158,8 @@
     "6000000001671441": "2026-12-23",
     "6000000001671673": "2026-12-23",
     "6000000001672095": "2026-12-23",
-    "6000000001672167": "2026-12-23"
+    "6000000001672167": "2026-12-23",
+    "6000000001672388": "2026-12-23"
    },
    "started": "2026-12-11"
   },
@@ -33704,7 +33709,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 857,
+   "fails": 858,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -35727,6 +35732,7 @@
     "210818996": "2026-12-22",
     "210819007": "2026-12-23",
     "210819009": "2026-12-21",
+    "210819010": "2026-12-23",
     "210819013": "2026-12-23",
     "210819015": "2026-12-23",
     "210819021": "2026-12-23",
@@ -41314,6 +41320,7 @@
     "10636423": "2026-12-23",
     "10636431": "2026-12-23",
     "10636445": "2026-12-23",
+    "10636468": "2026-12-23",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -46116,6 +46123,13 @@
    "title": "Package Consultant-SAP HANA Analytics",
    "url": "https://careers.ibm.com/careers/JobDetail?jobId=142342",
    "years": null
+  },
+  {
+   "company": "JPMorgan Chase",
+   "location": "Hyderabad, Telangana, India",
+   "title": "Software Engineer III - Performance Engineer",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819010",
+   "years": 3
   }
  ],
  "digest_at": 1797996640.267128,
