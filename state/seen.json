@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2161,7 +2161,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 859,
+   "fails": 860,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8367,7 +8367,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 859,
+   "fails": 860,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12305,7 +12305,8 @@
     "744000168727952": "2026-12-23",
     "744000168728714": "2026-12-23",
     "744000168729320": "2026-12-23",
-    "744000168730490": "2026-12-23"
+    "744000168730490": "2026-12-23",
+    "744000168736379": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -18202,7 +18203,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/cloudflare": {
-   "count": 547,
+   "count": 548,
    "fails": 0,
    "seen": {
     "5390243": "2026-12-23",
@@ -18830,7 +18831,8 @@
     "8502417": "2026-12-23",
     "8506859": "2026-12-23",
     "8506881": "2026-12-23",
-    "8510090": "2026-12-23"
+    "8510090": "2026-12-23",
+    "8510106": "2026-12-23"
    },
    "started": "2026-12-11"
   },
@@ -23191,7 +23193,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
-   "count": 447,
+   "count": 448,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-23",
@@ -23712,7 +23714,8 @@
     "8500222": "2026-12-23",
     "8500534": "2026-12-23",
     "8500971": "2026-12-23",
-    "8501248": "2026-12-23"
+    "8501248": "2026-12-23",
+    "8511228": "2026-12-23"
    },
    "started": "2026-12-11"
   },
@@ -27442,7 +27445,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/openai": {
-   "count": 891,
+   "count": 890,
    "fails": 0,
    "seen": {
     "00207abc-49b7-465c-a219-f7c1140f8047": "2026-12-23",
@@ -29246,7 +29249,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 859,
+   "fails": 860,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32024,7 +32027,9 @@
     "744000168718579": "2026-12-23",
     "744000168718624": "2026-12-23",
     "744000168719954": "2026-12-23",
-    "744000168719977": "2026-12-23"
+    "744000168719977": "2026-12-23",
+    "744000168731229": "2026-12-23",
+    "744000168733130": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -33713,7 +33718,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 859,
+   "fails": 860,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -41326,6 +41331,7 @@
     "10636423": "2026-12-23",
     "10636431": "2026-12-23",
     "10636445": "2026-12-23",
+    "10636453": "2026-12-23",
     "10636468": "2026-12-23",
     "10636473": "2026-12-23",
     "SF260126689": "2026-12-03",
