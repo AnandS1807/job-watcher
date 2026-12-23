@@ -2144,7 +2144,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 796,
+   "fails": 797,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8271,7 +8271,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 796,
+   "fails": 797,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12161,7 +12161,9 @@
     "744000168671200": "2026-12-23",
     "744000168673352": "2026-12-23",
     "744000168673969": "2026-12-23",
-    "744000168674009": "2026-12-23"
+    "744000168673974": "2026-12-23",
+    "744000168674009": "2026-12-23",
+    "744000168674269": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -16192,7 +16194,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 298,
+   "count": 299,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-23",
@@ -16551,6 +16553,7 @@
     "8500348": "2026-12-23",
     "8505642": "2026-12-23",
     "8505827": "2026-12-23",
+    "8505872": "2026-12-23",
     "8508444": "2026-12-23",
     "8508762": "2026-12-23",
     "8509730": "2026-12-23"
@@ -29043,7 +29046,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 796,
+   "fails": 797,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -33430,7 +33433,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 796,
+   "fails": 797,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -40980,6 +40983,7 @@
     "10636263": "2026-12-23",
     "10636265": "2026-12-23",
     "10636270": "2026-12-23",
+    "10636290": "2026-12-23",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -45016,7 +45020,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=149263": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=149265": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=149274": "2026-12-15",
-    "https://careers.ibm.com/careers/JobDetail?jobId=149276": "2026-12-22",
+    "https://careers.ibm.com/careers/JobDetail?jobId=149276": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=149277": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=149281": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=149292": "2026-12-16",
