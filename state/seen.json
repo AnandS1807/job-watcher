@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1728,6 +1728,7 @@
     "1970393557139340": "2026-12-17",
     "1970393557139343": "2026-12-17",
     "1970393557139344": "2026-12-18",
+    "1970393557139345": "2026-12-23",
     "1970393557139349": "2026-12-23",
     "1970393557139356": "2026-12-19",
     "1970393557139361": "2026-12-19",
@@ -2162,7 +2163,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 869,
+   "fails": 870,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -5969,6 +5970,7 @@
     "163421": "2026-12-10",
     "163422": "2026-12-10",
     "163423": "2026-12-09",
+    "163424": "2026-12-23",
     "163425": "2026-12-10",
     "163433": "2026-12-14",
     "163438": "2026-12-10",
@@ -8370,7 +8372,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 869,
+   "fails": 870,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -16003,7 +16005,8 @@
     "191958_GS_MID_CAREER": "2026-12-23",
     "192017_GS_MID_CAREER": "2026-12-23",
     "192040_GS_NOTICE_OF_FILING_LCA": "2026-12-23",
-    "192041_GS_NOTICE_OF_FILING_LCA": "2026-12-23"
+    "192041_GS_NOTICE_OF_FILING_LCA": "2026-12-23",
+    "192114_GS_NOTICE_OF_FILING_LCA": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -27273,7 +27276,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.ashbyhq.com/notion": {
-   "count": 174,
+   "count": 175,
    "fails": 0,
    "seen": {
     "00960f3c-46b6-4ad5-ae6b-4175035b3cb9": "2026-12-23",
@@ -27420,6 +27423,7 @@
     "c64a2cda-4c84-45bd-823d-f9141c316733": "2026-12-23",
     "c65b26b9-df54-481a-817b-c6551be2373b": "2026-12-23",
     "c777ed1e-e23f-4b76-bc21-039aaf06c1de": "2026-12-23",
+    "c95e9307-edfd-4c4d-8020-1b6eef7c1e26": "2026-12-23",
     "ca74504a-9b91-4ce3-b0df-97919b46e749": "2026-12-23",
     "d02d5ff4-fea3-4be8-b142-cb120e966399": "2026-12-23",
     "d0b9e586-bdf9-4df2-a512-371a6492b2d9": "2026-12-23",
@@ -29268,7 +29272,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 869,
+   "fails": 870,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -30245,8 +30249,7 @@
   },
   "https://jobs.lever.co/palantir": {
    "count": 315,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "00c2c97b-8514-4617-9883-e53e486b6dcd": "2026-12-23",
     "0492e9c4-9ba9-4da0-896f-75be5151bae9": "2026-12-23",
@@ -32985,7 +32988,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 131,
+   "count": 132,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -33193,7 +33196,8 @@
     "6000000001672095": "2026-12-23",
     "6000000001672167": "2026-12-23",
     "6000000001672388": "2026-12-23",
-    "6000000001672415": "2026-12-23"
+    "6000000001672415": "2026-12-23",
+    "6000000001672583": "2026-12-23"
    },
    "started": "2026-12-11"
   },
@@ -33743,7 +33747,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 869,
+   "fails": 870,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -35813,7 +35817,8 @@
     "210819506": "2026-12-23",
     "210819521": "2026-12-23",
     "210819730": "2026-12-23",
-    "210819743": "2026-12-23"
+    "210819743": "2026-12-23",
+    "210819780": "2026-12-23"
    },
    "started": "2026-12-03"
   },
