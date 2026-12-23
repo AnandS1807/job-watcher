@@ -2148,7 +2148,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 820,
+   "fails": 821,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6112,6 +6112,7 @@
     "163904": "2026-12-17",
     "163905": "2026-12-16",
     "163906": "2026-12-18",
+    "163908": "2026-12-23",
     "163909": "2026-12-23",
     "163910": "2026-12-23",
     "163911": "2026-12-23",
@@ -6125,6 +6126,8 @@
     "163925": "2026-12-21",
     "163930": "2026-12-22",
     "163933": "2026-12-22",
+    "163934": "2026-12-23",
+    "163935": "2026-12-23",
     "163937": "2026-12-21",
     "163938": "2026-12-23",
     "163939": "2026-12-16",
@@ -7525,8 +7528,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -8313,7 +8316,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 820,
+   "fails": 821,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13352,6 +13355,7 @@
     "25017883": "2026-12-23",
     "25017992": "2026-12-22",
     "25018026": "2026-12-15",
+    "25018047": "2026-12-23",
     "25018067": "2026-12-17",
     "25018081": "2026-12-11",
     "25018183": "2026-12-14",
@@ -18083,7 +18087,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/cloudflare": {
-   "count": 551,
+   "count": 552,
    "fails": 0,
    "seen": {
     "5390243": "2026-12-23",
@@ -18677,6 +18681,7 @@
     "8484221": "2026-12-23",
     "8484222": "2026-12-23",
     "8484655": "2026-12-23",
+    "8484836": "2026-12-23",
     "8485020": "2026-12-23",
     "8485088": "2026-12-23",
     "8485412": "2026-12-23",
@@ -24286,7 +24291,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited": {
-   "count": 24,
+   "count": 23,
    "fails": 0,
    "seen": {
     "4694507005": "2026-12-23",
@@ -24836,7 +24841,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/rubrik": {
-   "count": 237,
+   "count": 236,
    "fails": 0,
    "seen": {
     "2146030": "2026-12-23",
@@ -26604,7 +26609,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/zscaler": {
-   "count": 331,
+   "count": 330,
    "fails": 0,
    "seen": {
     "4656399007": "2026-12-23",
@@ -29114,7 +29119,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 820,
+   "fails": 821,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -33518,7 +33523,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 820,
+   "fails": 821,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
