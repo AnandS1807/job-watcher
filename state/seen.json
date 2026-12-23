@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1577,6 +1577,7 @@
     "1970393557136680": "2026-12-16",
     "1970393557136787": "2026-12-15",
     "1970393557136809": "2026-12-21",
+    "1970393557136812": "2026-12-23",
     "1970393557136815": "2026-12-18",
     "1970393557136820": "2026-12-23",
     "1970393557136829": "2026-12-16",
@@ -2166,7 +2167,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 878,
+   "fails": 879,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8387,7 +8388,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 878,
+   "fails": 879,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -14688,6 +14689,8 @@
     "84592": "2026-12-14",
     "84601": "2026-12-07",
     "84603": "2026-12-23",
+    "84611": "2026-12-23",
+    "84612": "2026-12-23",
     "84613": "2026-12-14",
     "84621": "2026-12-10",
     "84627": "2026-12-23",
@@ -18237,7 +18240,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/cloudflare": {
-   "count": 547,
+   "count": 548,
    "fails": 0,
    "seen": {
     "5390243": "2026-12-23",
@@ -18529,6 +18532,7 @@
     "8276155": "2026-12-23",
     "8278262": "2026-12-23",
     "8278383": "2026-12-22",
+    "8278702": "2026-12-23",
     "8279302": "2026-12-23",
     "8279346": "2026-12-23",
     "8279967": "2026-12-23",
@@ -20194,7 +20198,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/datadog": {
-   "count": 383,
+   "count": 382,
    "fails": 0,
    "seen": {
     "1497543": "2026-12-23",
@@ -21472,7 +21476,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/elastic": {
-   "count": 320,
+   "count": 319,
    "fails": 0,
    "seen": {
     "7349982": "2026-12-23",
@@ -23082,7 +23086,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/lgelectronics": {
-   "count": 105,
+   "count": 102,
    "fails": 0,
    "seen": {
     "4957810008": "2026-12-23",
@@ -23234,7 +23238,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
-   "count": 449,
+   "count": 448,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-23",
@@ -26788,7 +26792,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/zscaler": {
-   "count": 325,
+   "count": 323,
    "fails": 0,
    "seen": {
     "4656399007": "2026-12-23",
@@ -29303,7 +29307,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 878,
+   "fails": 879,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -29577,6 +29581,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Industrial-Control-Systems-Engineer-TX-77520/1452718100/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Industrial-Control-Systems-Specialist-TX-77520/1452721200/": "2026-12-23",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Instrumentation-&-Controls-Engineer-TX-77520/1428278700/": "2026-12-09",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Manufacturing-Process-Engineer-TX-77520/1460997800/": "2026-12-23",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Process-Control-Applications-Engineer-TX-77520/1455338900/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Process-Engineer-TX-77520/1455340000/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Venture-Planning-Advisor-TX-77520/1455324600/": "2026-12-03",
@@ -33788,7 +33793,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 878,
+   "fails": 879,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -35594,6 +35599,7 @@
     "210816821": "2026-12-16",
     "210816834": "2026-12-21",
     "210816836": "2026-12-23",
+    "210816842": "2026-12-23",
     "210816845": "2026-12-15",
     "210816846": "2026-12-15",
     "210816849": "2026-12-15",
@@ -35683,6 +35689,7 @@
     "210817573": "2026-12-21",
     "210817582": "2026-12-16",
     "210817585": "2026-12-22",
+    "210817611": "2026-12-23",
     "210817638": "2026-12-21",
     "210817662": "2026-12-22",
     "210817675": "2026-12-22",
@@ -35803,6 +35810,7 @@
     "210818794": "2026-12-23",
     "210818804": "2026-12-23",
     "210818808": "2026-12-21",
+    "210818816": "2026-12-23",
     "210818823": "2026-12-23",
     "210818837": "2026-12-23",
     "210818840": "2026-12-22",
@@ -35843,12 +35851,15 @@
     "210819225": "2026-12-23",
     "210819236": "2026-12-23",
     "210819244": "2026-12-22",
+    "210819246": "2026-12-23",
+    "210819252": "2026-12-23",
     "210819259": "2026-12-22",
     "210819288": "2026-12-23",
     "210819291": "2026-12-23",
     "210819292": "2026-12-23",
     "210819312": "2026-12-22",
     "210819326": "2026-12-22",
+    "210819331": "2026-12-23",
     "210819368": "2026-12-23",
     "210819378": "2026-12-22",
     "210819386": "2026-12-22",
@@ -35862,8 +35873,10 @@
     "210819439": "2026-12-23",
     "210819443": "2026-12-22",
     "210819477": "2026-12-23",
+    "210819495": "2026-12-23",
     "210819506": "2026-12-23",
     "210819521": "2026-12-23",
+    "210819693": "2026-12-23",
     "210819708": "2026-12-23",
     "210819730": "2026-12-23",
     "210819743": "2026-12-23",
@@ -41499,6 +41512,8 @@
     "10636525": "2026-12-23",
     "10636576": "2026-12-23",
     "10636586": "2026-12-23",
+    "10636592": "2026-12-23",
+    "10636596": "2026-12-23",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
