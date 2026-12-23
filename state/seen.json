@@ -1041,6 +1041,7 @@
     "1970393557095884": "2026-12-03",
     "1970393557095906": "2026-12-04",
     "1970393557096077": "2026-12-03",
+    "1970393557096471": "2026-12-23",
     "1970393557096600": "2026-12-15",
     "1970393557096641": "2026-12-07",
     "1970393557096695": "2026-12-06",
@@ -1839,8 +1840,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 82,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 2,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-23",
     "05306D3DE2": "2026-12-23",
@@ -2148,7 +2148,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 819,
+   "fails": 820,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8305,14 +8305,15 @@
     "446722927736": "2026-12-23",
     "446722928077": "2026-12-23",
     "446722928164": "2026-12-23",
-    "446722928379": "2026-12-23"
+    "446722928379": "2026-12-23",
+    "446722930207": "2026-12-23"
    },
    "started": "2026-12-03"
   },
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 819,
+   "fails": 820,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -17781,7 +17782,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/arcesiumllc": {
-   "count": 42,
+   "count": 41,
    "fails": 0,
    "seen": {
     "4325356007": "2026-12-15",
@@ -29113,7 +29114,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 819,
+   "fails": 820,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31844,7 +31845,9 @@
     "744000168677179": "2026-12-23",
     "744000168678089": "2026-12-23",
     "744000168678689": "2026-12-23",
-    "744000168678729": "2026-12-23"
+    "744000168678729": "2026-12-23",
+    "744000168679939": "2026-12-23",
+    "744000168680744": "2026-12-23"
    },
    "started": "2026-12-03"
   },
@@ -32215,7 +32218,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 413,
+   "count": 414,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-23",
@@ -32761,7 +32764,8 @@
     "744000168675879": "2026-12-23",
     "744000168676209": "2026-12-23",
     "744000168676249": "2026-12-23",
-    "744000168679526": "2026-12-23"
+    "744000168679526": "2026-12-23",
+    "744000168682069": "2026-12-23"
    },
    "started": "2026-12-11"
   },
@@ -33514,7 +33518,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 819,
+   "fails": 820,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
