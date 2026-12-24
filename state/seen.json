@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2211,7 +2211,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1003,
+   "fails": 1004,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7821,8 +7821,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -8636,7 +8636,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1003,
+   "fails": 1004,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -16763,7 +16763,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 296,
+   "count": 297,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-24",
@@ -17128,7 +17128,8 @@
     "8508762": "2026-12-24",
     "8509730": "2026-12-24",
     "8510559": "2026-12-24",
-    "8511076": "2026-12-24"
+    "8511076": "2026-12-24",
+    "8512749": "2026-12-24"
    },
    "started": "2026-12-11"
   },
@@ -24171,7 +24172,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/okta": {
-   "count": 323,
+   "count": 322,
    "fails": 0,
    "seen": {
     "6671260": "2026-12-24",
@@ -29744,7 +29745,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1003,
+   "fails": 1004,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -34319,7 +34320,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1003,
+   "fails": 1004,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34450,7 +34451,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 56,
+   "fails": 57,
    "seen": {
     "210571410": "2026-12-24",
     "210574371": "2026-12-07",
@@ -42627,6 +42628,7 @@
     "103146003242066630": "2026-12-15",
     "103239736608334534": "2026-12-16",
     "103286410017940166": "2026-12-21",
+    "103331524354417350": "2026-12-24",
     "103410427198612166": "2026-12-14",
     "103421512509203142": "2026-12-18",
     "103432060948882118": "2026-12-23",
@@ -43040,6 +43042,7 @@
     "116957565799015110": "2026-12-22",
     "116992028616598214": "2026-12-17",
     "117028986810180294": "2026-12-14",
+    "117071021655106246": "2026-12-24",
     "117094420636934854": "2026-12-16",
     "117135102567162566": "2026-12-17",
     "117155477892014790": "2026-12-21",
@@ -43300,6 +43303,7 @@
     "127969041607205574": "2026-12-08",
     "128037331587211974": "2026-12-11",
     "128049782697403078": "2026-12-23",
+    "128116165711930054": "2026-12-24",
     "128140084384801478": "2026-12-14",
     "128145521813398214": "2026-12-03",
     "128178219399422662": "2026-12-22",
@@ -43403,6 +43407,7 @@
     "132626031696585414": "2026-12-03",
     "132767409135067846": "2026-12-18",
     "132824583739712198": "2026-12-16",
+    "132961163699724998": "2026-12-24",
     "133061137653473990": "2026-12-11",
     "133093998448255686": "2026-12-21",
     "133108326459155142": "2026-12-18",
