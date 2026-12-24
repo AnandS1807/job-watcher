@@ -545,6 +545,7 @@
     "1970393556943764": "2026-12-04",
     "1970393556943776": "2026-12-23",
     "1970393556943987": "2026-12-24",
+    "1970393556944399": "2026-12-24",
     "1970393556944475": "2026-12-08",
     "1970393556944486": "2026-12-11",
     "1970393556944737": "2026-12-04",
@@ -695,6 +696,7 @@
     "1970393557038540": "2026-12-21",
     "1970393557038655": "2026-12-21",
     "1970393557038885": "2026-12-07",
+    "1970393557038887": "2026-12-24",
     "1970393557038901": "2026-12-08",
     "1970393557038945": "2026-12-24",
     "1970393557038947": "2026-12-21",
@@ -708,6 +710,7 @@
     "1970393557039427": "2026-12-21",
     "1970393557040326": "2026-12-05",
     "1970393557040363": "2026-12-09",
+    "1970393557040457": "2026-12-24",
     "1970393557040463": "2026-12-17",
     "1970393557040484": "2026-12-04",
     "1970393557040574": "2026-12-08",
@@ -1024,6 +1027,7 @@
     "1970393557078634": "2026-12-18",
     "1970393557079109": "2026-12-06",
     "1970393557079110": "2026-12-11",
+    "1970393557079148": "2026-12-24",
     "1970393557079152": "2026-12-03",
     "1970393557079153": "2026-12-07",
     "1970393557079154": "2026-12-16",
@@ -1900,8 +1904,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 85,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-24",
     "05306D3DE2": "2026-12-24",
@@ -2212,7 +2215,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1033,
+   "fails": 1034,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8631,6 +8634,7 @@
     "446722914992": "2026-12-24",
     "446722917241": "2026-12-24",
     "446722918803": "2026-12-24",
+    "446722925889": "2026-12-24",
     "446722927735": "2026-12-24",
     "446722927736": "2026-12-24",
     "446722928077": "2026-12-24",
@@ -8649,7 +8653,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1033,
+   "fails": 1034,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -29778,7 +29782,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1033,
+   "fails": 1034,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -30757,8 +30761,7 @@
   },
   "https://jobs.lever.co/mindtickle": {
    "count": 17,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "166a3fea-6a19-48da-9a7d-bbff7d3c2f95": "2026-12-24",
     "1f42a6e5-0cfa-4b7d-b22f-f8a26e56a7bd": "2026-12-24",
@@ -34359,7 +34362,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1033,
+   "fails": 1034,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34490,7 +34493,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 86,
+   "fails": 87,
    "seen": {
     "210571410": "2026-12-24",
     "210574371": "2026-12-07",
@@ -42184,6 +42187,7 @@
     "10637077": "2026-12-24",
     "10637079": "2026-12-24",
     "10637085": "2026-12-24",
+    "10637086": "2026-12-24",
     "10637088": "2026-12-24",
     "10637092": "2026-12-24",
     "10637110": "2026-12-24",
