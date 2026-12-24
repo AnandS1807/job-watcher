@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2211,7 +2211,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1018,
+   "fails": 1019,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8640,7 +8640,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1018,
+   "fails": 1019,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -19583,7 +19583,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/commvault": {
-   "count": 52,
+   "count": 53,
    "fails": 0,
    "seen": {
     "4609213008": "2026-12-24",
@@ -19613,7 +19613,7 @@
     "5446403008": "2026-12-16",
     "5446875008": "2026-12-16",
     "5447739008": "2026-12-24",
-    "5454376008": "2026-12-23",
+    "5454376008": "2026-12-24",
     "5454379008": "2026-12-18",
     "5456259008": "2026-12-24",
     "5456499008": "2026-12-24",
@@ -29761,7 +29761,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1018,
+   "fails": 1019,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -34340,7 +34340,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1018,
+   "fails": 1019,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34471,7 +34471,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 71,
+   "fails": 72,
    "seen": {
     "210571410": "2026-12-24",
     "210574371": "2026-12-07",
@@ -43413,6 +43413,7 @@
     "131637270095504070": "2026-12-11",
     "131643695366578886": "2026-12-14",
     "131700509193970374": "2026-12-08",
+    "131764895048704710": "2026-12-24",
     "131783058465399494": "2026-12-16",
     "131814304352477894": "2026-12-22",
     "131890183539696326": "2026-12-03",
@@ -45004,6 +45005,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=141103": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=141123": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=141125": "2026-12-09",
+    "https://careers.ibm.com/careers/JobDetail?jobId=141160": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=141169": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=141187": "2026-12-09",
     "https://careers.ibm.com/careers/JobDetail?jobId=141196": "2026-12-14",
@@ -45790,6 +45792,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=146562": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=146563": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=146567": "2026-12-15",
+    "https://careers.ibm.com/careers/JobDetail?jobId=146577": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=146606": "2026-12-16",
     "https://careers.ibm.com/careers/JobDetail?jobId=146607": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=146616": "2026-12-24",
@@ -46807,6 +46810,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150251": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150255": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150272": "2026-12-22",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150274": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150276": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=150278": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=150280": "2026-12-22",
@@ -46834,6 +46838,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150442": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150449": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150450": "2026-12-23",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150452": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150458": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150462": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150465": "2026-12-22",
@@ -46929,6 +46934,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150943": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150971": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150983": "2026-12-24",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150988": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150993": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=151040": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=151063": "2026-12-24",
@@ -46939,7 +46945,29 @@
    "started": "2026-12-03"
   }
  },
- "digest": [],
+ "digest": [
+  {
+   "company": "IBM",
+   "location": "BHUBANESWAR, IN",
+   "title": "Application Developer-SAP ABAP HANA",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=146577",
+   "years": null
+  },
+  {
+   "company": "IBM",
+   "location": "Bangalore, IN",
+   "title": "Data Scientist-Artificial Intelligence",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=141160",
+   "years": null
+  },
+  {
+   "company": "Google",
+   "location": "Bengaluru, Karnataka, India",
+   "title": "Pre-Doctoral Researcher, University Graduate, 2027 Starts (Fixed-Term Contract)",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/131764895048704710",
+   "years": null
+  }
+ ],
  "digest_at": 1798115551.6218176,
  "outbox": [],
  "profiles": {
