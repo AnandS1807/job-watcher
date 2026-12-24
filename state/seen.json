@@ -2216,7 +2216,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1054,
+   "fails": 1055,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7828,6 +7828,7 @@
     "355319": "2026-12-24",
     "355320": "2026-12-24",
     "355321": "2026-12-24",
+    "355348": "2026-12-24",
     "355368": "2026-12-24",
     "355369": "2026-12-24",
     "355370": "2026-12-24",
@@ -8659,7 +8660,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1054,
+   "fails": 1055,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -24714,7 +24715,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/pinterest": {
-   "count": 134,
+   "count": 135,
    "fails": 0,
    "seen": {
     "5132899": "2026-12-22",
@@ -24922,6 +24923,7 @@
     "8510405": "2026-12-24",
     "8510407": "2026-12-24",
     "8510409": "2026-12-24",
+    "8510413": "2026-12-24",
     "8510415": "2026-12-24",
     "8510417": "2026-12-24",
     "8510427": "2026-12-24",
@@ -29795,7 +29797,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1054,
+   "fails": 1055,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -34375,7 +34377,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1054,
+   "fails": 1055,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34506,7 +34508,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 107,
+   "fails": 108,
    "seen": {
     "210571410": "2026-12-24",
     "210574371": "2026-12-07",
@@ -38887,7 +38889,7 @@
    "started": "2026-12-11"
   },
   "https://talent.lowes.com/in/en": {
-   "count": 39,
+   "count": 38,
    "fails": 0,
    "feed": "phenom:[\"https://talent.lowes.com\", \"LOWEUS\", \"en_in\", \"in\", \"page13\"]",
    "seen": {
@@ -46937,6 +46939,8 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150626": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150627": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150628": "2026-12-24",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150629": "2026-12-24",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150630": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150636": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150648": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150649": "2026-12-23",
@@ -47008,7 +47012,8 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=151063": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=151085": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=151113": "2026-12-24",
-    "https://careers.ibm.com/careers/JobDetail?jobId=151116": "2026-12-24"
+    "https://careers.ibm.com/careers/JobDetail?jobId=151116": "2026-12-24",
+    "https://careers.ibm.com/careers/JobDetail?jobId=151207": "2026-12-24"
    },
    "started": "2026-12-03"
   }
