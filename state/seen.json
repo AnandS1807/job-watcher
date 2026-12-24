@@ -2205,7 +2205,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 971,
+   "fails": 972,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6456,6 +6456,7 @@
     "164588": "2026-12-24",
     "164590": "2026-12-24",
     "164607": "2026-12-24",
+    "164629": "2026-12-24",
     "164637": "2026-12-24"
    },
    "started": "2026-12-03"
@@ -7793,8 +7794,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -7892,6 +7893,7 @@
     "446720381547": "2026-12-17",
     "446720429937": "2026-12-22",
     "446720446607": "2026-12-07",
+    "446720446610": "2026-12-24",
     "446720486593": "2026-12-07",
     "446720513977": "2026-12-24",
     "446720513980": "2026-12-17",
@@ -8606,7 +8608,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 971,
+   "fails": 972,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12581,7 +12583,8 @@
     "744000168856309": "2026-12-24",
     "744000168856449": "2026-12-24",
     "744000168857139": "2026-12-24",
-    "744000168857179": "2026-12-24"
+    "744000168857179": "2026-12-24",
+    "744000168857529": "2026-12-24"
    },
    "started": "2026-12-03"
   },
@@ -29657,7 +29660,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 971,
+   "fails": 972,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -34201,7 +34204,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 971,
+   "fails": 972,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34332,7 +34335,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 24,
+   "fails": 25,
    "seen": {
     "210571410": "2026-12-24",
     "210574371": "2026-12-07",
@@ -46755,6 +46758,13 @@
    "location": "Bangalore, India",
    "title": "CA Industrial Trainee",
    "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4766971005",
+   "years": null
+  },
+  {
+   "company": "HONEYWELL",
+   "location": "Bengaluru, Karnataka, India",
+   "title": "Intern (Bachelor's) Strat Plan",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164629",
    "years": null
   }
  ],
