@@ -2197,7 +2197,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 944,
+   "fails": 945,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8589,7 +8589,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 944,
+   "fails": 945,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -14980,6 +14980,7 @@
     "84928": "2026-12-22",
     "84934": "2026-12-22",
     "84937": "2026-12-24",
+    "84948": "2026-12-24",
     "84968": "2026-12-23",
     "84969": "2026-12-24",
     "84992": "2026-12-24",
@@ -29604,7 +29605,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 944,
+   "fails": 945,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -34137,7 +34138,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 944,
+   "fails": 945,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -36243,6 +36244,7 @@
     "210819246": "2026-12-23",
     "210819252": "2026-12-23",
     "210819259": "2026-12-22",
+    "210819263": "2026-12-24",
     "210819283": "2026-12-24",
     "210819288": "2026-12-23",
     "210819291": "2026-12-23",
@@ -41957,12 +41959,16 @@
     "10637092": "2026-12-24",
     "10637110": "2026-12-24",
     "10637111": "2026-12-24",
+    "10637136": "2026-12-24",
     "10637137": "2026-12-24",
     "10637138": "2026-12-24",
     "10637142": "2026-12-24",
     "10637144": "2026-12-24",
     "10637150": "2026-12-24",
     "10637151": "2026-12-24",
+    "10637152": "2026-12-24",
+    "10637153": "2026-12-24",
+    "10637157": "2026-12-24",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
