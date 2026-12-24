@@ -1900,7 +1900,8 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 85,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
+   "fails": 1,
    "seen": {
     "040BAFB8BE": "2026-12-24",
     "05306D3DE2": "2026-12-24",
@@ -2211,7 +2212,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1032,
+   "fails": 1033,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8648,7 +8649,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1032,
+   "fails": 1033,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -21175,7 +21176,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashusa": {
-   "count": 395,
+   "count": 394,
    "fails": 0,
    "seen": {
     "3547547": "2026-12-24",
@@ -24697,7 +24698,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/pinterest": {
-   "count": 132,
+   "count": 134,
    "fails": 0,
    "seen": {
     "5132899": "2026-12-22",
@@ -24902,11 +24903,13 @@
     "8499452": "2026-12-24",
     "8505947": "2026-12-24",
     "8510403": "2026-12-24",
+    "8510405": "2026-12-24",
     "8510409": "2026-12-24",
     "8510415": "2026-12-24",
     "8510417": "2026-12-24",
     "8510427": "2026-12-24",
     "8510429": "2026-12-24",
+    "8510433": "2026-12-24",
     "8510439": "2026-12-24"
    },
    "started": "2026-12-03"
@@ -29775,7 +29778,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1032,
+   "fails": 1033,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -30754,7 +30757,8 @@
   },
   "https://jobs.lever.co/mindtickle": {
    "count": 17,
-   "fails": 0,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "166a3fea-6a19-48da-9a7d-bbff7d3c2f95": "2026-12-24",
     "1f42a6e5-0cfa-4b7d-b22f-f8a26e56a7bd": "2026-12-24",
@@ -33014,7 +33018,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 417,
+   "count": 416,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-24",
@@ -33573,7 +33577,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 125,
+   "count": 124,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -34355,7 +34359,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1032,
+   "fails": 1033,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34486,7 +34490,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 85,
+   "fails": 86,
    "seen": {
     "210571410": "2026-12-24",
     "210574371": "2026-12-07",
@@ -42218,6 +42222,7 @@
     "10637377": "2026-12-24",
     "10637383": "2026-12-24",
     "10637393": "2026-12-24",
+    "10637400": "2026-12-24",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
