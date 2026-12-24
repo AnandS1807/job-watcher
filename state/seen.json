@@ -2197,7 +2197,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 947,
+   "fails": 948,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8336,7 +8336,7 @@
     "446722651533": "2026-12-17",
     "446722651534": "2026-12-15",
     "446722651535": "2026-12-20",
-    "446722651717": "2026-12-16",
+    "446722651717": "2026-12-24",
     "446722663725": "2026-12-24",
     "446722663732": "2026-12-15",
     "446722664023": "2026-12-15",
@@ -8591,7 +8591,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 947,
+   "fails": 948,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -29609,7 +29609,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 947,
+   "fails": 948,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -30181,7 +30181,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.jobvite.com/nutanix/jobs": {
-   "count": 118,
+   "count": 117,
    "fails": 0,
    "seen": {
     "https://jobs.jobvite.com/nutanix/job/o06yAfwY": "2026-12-14",
@@ -34142,7 +34142,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 947,
+   "fails": 948,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34272,7 +34272,8 @@
   },
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
-   "fails": 0,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "fails": 1,
    "seen": {
     "210571410": "2026-12-24",
     "210574371": "2026-12-07",
