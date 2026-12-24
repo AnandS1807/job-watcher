@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2196,7 +2196,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 940,
+   "fails": 941,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3683,8 +3683,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -6038,6 +6038,7 @@
     "163395": "2026-12-03",
     "163404": "2026-12-07",
     "163409": "2026-12-10",
+    "163410": "2026-12-24",
     "163414": "2026-12-21",
     "163415": "2026-12-09",
     "163421": "2026-12-10",
@@ -6351,8 +6352,8 @@
   },
   "https://careers.oracle.com/en/sites/jobsearch": {
    "count": 100,
-   "fails": 0,
-   "feed": "oracle:[\"eeho.fa.us2.oraclecloud.com\", \"CX_45001\"]",
+   "error": "ReadTimeout: HTTPSConnectionPool(host='eeho.fa.us2.oraclecloud.com', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "304428": "2026-12-11",
     "310291": "2026-12-06",
@@ -8180,7 +8181,7 @@
     "446722619964": "2026-12-17",
     "446722620300": "2026-12-14",
     "446722621527": "2026-12-15",
-    "446722621779": "2026-12-15",
+    "446722621779": "2026-12-24",
     "446722621836": "2026-12-15",
     "446722622400": "2026-12-14",
     "446722624941": "2026-12-13",
@@ -8486,7 +8487,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 940,
+   "fails": 941,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13803,7 +13804,8 @@
     "25021052": "2026-12-24",
     "25021055": "2026-12-24",
     "25021056": "2026-12-24",
-    "25021057": "2026-12-24"
+    "25021057": "2026-12-24",
+    "25021060": "2026-12-24"
    },
    "started": "2026-12-03"
   },
@@ -29499,7 +29501,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 940,
+   "fails": 941,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -30372,7 +30374,8 @@
   },
   "https://jobs.lever.co/meesho": {
    "count": 63,
-   "fails": 0,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "00ce22b9-5185-4b21-a3c0-172a3fd74a30": "2026-12-24",
     "0770ebb0-71ea-41a4-bbb4-863524e11255": "2026-12-24",
@@ -30481,7 +30484,8 @@
   },
   "https://jobs.lever.co/palantir": {
    "count": 315,
-   "fails": 0,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "00c2c97b-8514-4617-9883-e53e486b6dcd": "2026-12-24",
     "0492e9c4-9ba9-4da0-896f-75be5151bae9": "2026-12-24",
@@ -34030,7 +34034,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 940,
+   "fails": 941,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
