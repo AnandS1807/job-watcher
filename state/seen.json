@@ -2211,7 +2211,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1005,
+   "fails": 1006,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -5039,6 +5039,7 @@
     "https://careers.ey.com/ey/job/Mumbai-Project-Consultant-Business-Consulting-Risk-FS-CNS-RISK-PROCESS-&-CONTROLS-Mumbai-MH-400028/1459903333/": "2026-12-23",
     "https://careers.ey.com/ey/job/Mumbai-Project-Consultant-Business-Consulting-Risk-FS-CNS-RISK-PROCESS-&-CONTROLS-Mumbai-MH-400028/1459905433/": "2026-12-23",
     "https://careers.ey.com/ey/job/Mumbai-Project-Consultant-Business-Consulting-Risk-FS-CNS-RISK-PROCESS-&-CONTROLS-Mumbai-MH-400028/1459907733/": "2026-12-23",
+    "https://careers.ey.com/ey/job/Mumbai-Project-Consultant-Business-Consulting-Risk-FS-CNS-RISK-PROCESS-&-CONTROLS-Mumbai-MH-400028/1460701233/": "2026-12-24",
     "https://careers.ey.com/ey/job/Mumbai-Senior-Analyst-Business-Consulting-Risk-AMI-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1459738233/": "2026-12-22",
     "https://careers.ey.com/ey/job/Mumbai-Senior-Analyst-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1458120933/": "2026-12-17",
     "https://careers.ey.com/ey/job/Mumbai-Senior-Associate-TAX-National-TAX-Indirect-Tax-Core-Mumbai-MH-400028/1458112933/": "2026-12-17",
@@ -8636,7 +8637,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1005,
+   "fails": 1006,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -29746,7 +29747,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1005,
+   "fails": 1006,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -34321,7 +34322,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1005,
+   "fails": 1006,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34452,7 +34453,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 58,
+   "fails": 59,
    "seen": {
     "210571410": "2026-12-24",
     "210574371": "2026-12-07",
@@ -46902,163 +46903,8 @@
    "started": "2026-12-03"
   }
  },
- "digest": [
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Software Developer - Confluent",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=148925",
-   "years": null
-  },
-  {
-   "company": "Microsoft",
-   "location": "India, Telangana, Hyderabad; India, Karnataka, Bangalore",
-   "title": "Software Engineering IC4",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138194",
-   "years": null
-  },
-  {
-   "company": "Rubrik",
-   "location": "Bangalore",
-   "title": "Product Management Intern",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
-   "years": null
-  },
-  {
-   "company": "Microsoft",
-   "location": "India, Karnataka, Bangalore",
-   "title": "Technical Support Engineering Perf",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557047550",
-   "years": null
-  },
-  {
-   "company": "Microsoft",
-   "location": "India, Karnataka, Bangalore",
-   "title": "Technical Support Engineering- SHA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557038945",
-   "years": null
-  },
-  {
-   "company": "Microsoft",
-   "location": "India, Telangana, Hyderabad",
-   "title": "Software Engineer",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557050960",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Kolkata, IN",
-   "title": "Package Consultant-SAP HANA Analytics",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=149854",
-   "years": null
-  },
-  {
-   "company": "Glean",
-   "location": "Bangalore, India",
-   "title": "CA Industrial Trainee",
-   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4766971005",
-   "years": null
-  },
-  {
-   "company": "HONEYWELL",
-   "location": "Bengaluru, Karnataka, India",
-   "title": "Intern (Bachelor's) Strat Plan",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164629",
-   "years": null
-  },
-  {
-   "company": "EXXONMOBIL",
-   "location": "Bangalore, KA, IN, 560066",
-   "title": "Citizen Data Science Specialist",
-   "url": "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Citizen-Data-Science-Specialist-KA-560066/1443957900/",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "GURGAON, IN",
-   "title": "Applied AI Specialist-Cloud FullStack",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=145806",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Kolkata, IN",
-   "title": "Quality Engineer-FullStack",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=150040",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Application Developer-System i",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=150215",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Quality Engineer-FullStack",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=150943",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Kolkata, IN",
-   "title": "Quality Engineer-FullStack",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=150038",
-   "years": null
-  },
-  {
-   "company": "ARCESIUM",
-   "location": "Hyderabad, Gurugram",
-   "title": "Software Engineer - Test Engineering",
-   "url": "https://job-boards.greenhouse.io/arcesiumllc/jobs/4853118007",
-   "years": 0
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Data Engineer-Data Platforms-Google",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=150872",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Data Engineer-Data Platforms-Google",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=150993",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Application Developer-SAP UX",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=150940",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Data Engineer-Data Platforms-Google",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=150871",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "GURGAON, IN",
-   "title": "Process Analyst-Order to Cash",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=147526",
-   "years": null
-  },
-  {
-   "company": "Innovaccer",
-   "location": "Noida, India",
-   "title": "Apprentice - Talent Acquisition (Night Shift)",
-   "url": "https://apply.workable.com/innovaccer-analytics/j/47A86DE96A/",
-   "years": null
-  }
- ],
- "digest_at": 1798083142.0550947,
+ "digest": [],
+ "digest_at": 1798115551.6218176,
  "outbox": [],
  "profiles": {
   "A": {
