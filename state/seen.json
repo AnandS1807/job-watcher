@@ -1350,6 +1350,7 @@
     "1970393557115449": "2026-12-14",
     "1970393557130442": "2026-12-18",
     "1970393557130479": "2026-12-08",
+    "1970393557130496": "2026-12-24",
     "1970393557130549": "2026-12-16",
     "1970393557130604": "2026-12-08",
     "1970393557130651": "2026-12-08",
@@ -2209,7 +2210,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 998,
+   "fails": 999,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -4836,6 +4837,7 @@
     "https://careers.ey.com/ey/job/Madrid-Abogadoa-Laboralista-%28Madrid%29-M-28003/1421199433/": "2026-12-23",
     "https://careers.ey.com/ey/job/Madrid-Arquitectoa-Seguridad-Cloud-M-28003/1370336333/": "2026-12-21",
     "https://careers.ey.com/ey/job/Madrid-Auditora-Junior-Enero-M-28020/1436278833/": "2026-12-08",
+    "https://careers.ey.com/ey/job/Madrid-Consultora-Contabilidad-y-Fiscalidad-M-28020/1441820033/": "2026-12-24",
     "https://careers.ey.com/ey/job/Madrid-Consultora-Internal-Audit-M-28003/1136094401/": "2026-12-08",
     "https://careers.ey.com/ey/job/Madrid-Consultora-Junior-IT-Risk-&-Audit-M-28003/1447752733/": "2026-12-12",
     "https://careers.ey.com/ey/job/Madrid-Consultora-Power-Platform-M-28003/1152773001/": "2026-12-21",
@@ -8628,7 +8630,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 998,
+   "fails": 999,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12961,7 +12963,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/averydennison": {
-   "count": 428,
+   "count": 429,
    "fails": 0,
    "seen": {
     "743999878030532": "2026-12-24",
@@ -13663,7 +13665,8 @@
     "744000168811989": "2026-12-24",
     "744000168853459": "2026-12-24",
     "744000168857269": "2026-12-24",
-    "744000168871879": "2026-12-24"
+    "744000168871879": "2026-12-24",
+    "744000168884551": "2026-12-24"
    },
    "started": "2026-12-03"
   },
@@ -15025,6 +15028,8 @@
     "84654": "2026-12-23",
     "84656": "2026-12-15",
     "84657": "2026-12-15",
+    "84659": "2026-12-24",
+    "84660": "2026-12-24",
     "84662": "2026-12-24",
     "84679": "2026-12-17",
     "84680": "2026-12-10",
@@ -15913,7 +15918,7 @@
     "169324_GS_MID_CAREER": "2026-12-18",
     "169648_GS_MID_CAREER": "2026-12-08",
     "169661_GS_MID_CAREER": "2026-12-16",
-    "170572_GS_MID_CAREER": "2026-12-23",
+    "170572_GS_MID_CAREER": "2026-12-24",
     "170575_GS_MID_CAREER": "2026-12-22",
     "170693_GS_MID_CAREER": "2026-12-18",
     "171763_GS_MID_CAREER": "2026-12-16",
@@ -16750,7 +16755,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 298,
+   "count": 296,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-24",
@@ -29729,7 +29734,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 998,
+   "fails": 999,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -34302,7 +34307,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 998,
+   "fails": 999,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34433,7 +34438,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 51,
+   "fails": 52,
    "seen": {
     "210571410": "2026-12-24",
     "210574371": "2026-12-07",
