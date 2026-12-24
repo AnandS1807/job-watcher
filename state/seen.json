@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2207,7 +2207,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 984,
+   "fails": 985,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -5777,7 +5777,7 @@
     "159471": "2026-12-04",
     "159496": "2026-12-04",
     "159623": "2026-12-10",
-    "159654": "2026-12-09",
+    "159654": "2026-12-24",
     "159675": "2026-12-09",
     "159682": "2026-12-22",
     "159698": "2026-12-07",
@@ -5849,6 +5849,7 @@
     "161868": "2026-12-24",
     "161887": "2026-12-21",
     "161921": "2026-12-09",
+    "161956": "2026-12-24",
     "161974": "2026-12-22",
     "162054": "2026-12-08",
     "162065": "2026-12-09",
@@ -5875,6 +5876,7 @@
     "162414": "2026-12-16",
     "162418": "2026-12-04",
     "162448": "2026-12-16",
+    "162451": "2026-12-24",
     "162462": "2026-12-08",
     "162465": "2026-12-03",
     "162469": "2026-12-03",
@@ -5999,7 +6001,7 @@
     "163054": "2026-12-21",
     "163057": "2026-12-14",
     "163058": "2026-12-10",
-    "163061": "2026-12-10",
+    "163061": "2026-12-24",
     "163064": "2026-12-03",
     "163066": "2026-12-08",
     "163070": "2026-12-03",
@@ -7803,8 +7805,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -8618,7 +8620,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 984,
+   "fails": 985,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12607,7 +12609,10 @@
     "744000168866115": "2026-12-24",
     "744000168866225": "2026-12-24",
     "744000168866239": "2026-12-24",
-    "744000168866420": "2026-12-24"
+    "744000168866420": "2026-12-24",
+    "744000168867859": "2026-12-24",
+    "744000168867999": "2026-12-24",
+    "744000168868099": "2026-12-24"
    },
    "started": "2026-12-03"
   },
@@ -29686,7 +29691,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 984,
+   "fails": 985,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -34255,7 +34260,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 984,
+   "fails": 985,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34386,7 +34391,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 37,
+   "fails": 38,
    "seen": {
     "210571410": "2026-12-24",
     "210574371": "2026-12-07",
@@ -42929,6 +42934,7 @@
     "115745891100304070": "2026-12-24",
     "115756972115927750": "2026-12-09",
     "115769371686511302": "2026-12-17",
+    "115864359183229638": "2026-12-24",
     "115874138823762630": "2026-12-09",
     "115913373350011590": "2026-12-23",
     "115922169443033798": "2026-12-23",
@@ -44199,6 +44205,7 @@
     "93265289243697862": "2026-12-21",
     "93321386079986374": "2026-12-18",
     "93326552657208006": "2026-12-16",
+    "93339162681189062": "2026-12-24",
     "93346824902845126": "2026-12-21",
     "93417524359504582": "2026-12-16",
     "93484869446705862": "2026-12-16",
@@ -46623,6 +46630,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150023": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150030": "2026-12-19",
     "https://careers.ibm.com/careers/JobDetail?jobId=150035": "2026-12-18",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150038": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150040": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150045": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150047": "2026-12-18",
@@ -46892,6 +46900,13 @@
    "location": "Bangalore, IN",
    "title": "Quality Engineer-FullStack",
    "url": "https://careers.ibm.com/careers/JobDetail?jobId=150943",
+   "years": null
+  },
+  {
+   "company": "IBM",
+   "location": "Kolkata, IN",
+   "title": "Quality Engineer-FullStack",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=150038",
    "years": null
   }
  ],
