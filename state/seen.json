@@ -2216,7 +2216,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1053,
+   "fails": 1054,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7803,6 +7803,7 @@
     "355137": "2026-12-24",
     "355154": "2026-12-24",
     "355161": "2026-12-24",
+    "355165": "2026-12-24",
     "355168": "2026-12-24",
     "355173": "2026-12-24",
     "355180": "2026-12-24",
@@ -7833,6 +7834,7 @@
     "355374": "2026-12-24",
     "355380": "2026-12-24",
     "355385": "2026-12-24",
+    "355389": "2026-12-24",
     "355401": "2026-12-24",
     "355406": "2026-12-24",
     "355411": "2026-12-24"
@@ -8657,7 +8659,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1053,
+   "fails": 1054,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -21185,7 +21187,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/doordashusa": {
-   "count": 394,
+   "count": 395,
    "fails": 0,
    "seen": {
     "3547547": "2026-12-24",
@@ -21633,6 +21635,7 @@
     "8471575": "2026-12-24",
     "8472859": "2026-12-24",
     "8473322": "2026-12-24",
+    "8473949": "2026-12-24",
     "8473961": "2026-12-18",
     "8473973": "2026-12-16",
     "8474647": "2026-12-24",
@@ -29792,7 +29795,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1053,
+   "fails": 1054,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -34372,7 +34375,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1053,
+   "fails": 1054,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34503,7 +34506,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 106,
+   "fails": 107,
    "seen": {
     "210571410": "2026-12-24",
     "210574371": "2026-12-07",
