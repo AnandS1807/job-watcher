@@ -2198,7 +2198,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 952,
+   "fails": 953,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8592,7 +8592,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 952,
+   "fails": 953,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -22852,7 +22852,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/harnessinc": {
-   "count": 58,
+   "count": 59,
    "fails": 0,
    "seen": {
     "4587663007": "2026-12-24",
@@ -22919,6 +22919,7 @@
     "5323935007": "2026-12-24",
     "5324142007": "2026-12-24",
     "5324184007": "2026-12-24",
+    "5324666007": "2026-12-24",
     "5328232007": "2026-12-24",
     "5330604007": "2026-12-24",
     "5333985007": "2026-12-24"
@@ -29616,7 +29617,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 952,
+   "fails": 953,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -34153,7 +34154,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 952,
+   "fails": 953,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34284,7 +34285,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 5,
+   "fails": 6,
    "seen": {
     "210571410": "2026-12-24",
     "210574371": "2026-12-07",
