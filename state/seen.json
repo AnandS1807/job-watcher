@@ -2198,7 +2198,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 961,
+   "fails": 962,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8100,6 +8100,7 @@
     "446722389051": "2026-12-14",
     "446722395070": "2026-12-04",
     "446722396208": "2026-12-16",
+    "446722408763": "2026-12-24",
     "446722413276": "2026-12-07",
     "446722413278": "2026-12-09",
     "446722415073": "2026-12-08",
@@ -8592,7 +8593,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 961,
+   "fails": 962,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -16662,7 +16663,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 300,
+   "count": 301,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-24",
@@ -16744,7 +16745,7 @@
     "8070835": "2026-12-24",
     "8070836": "2026-12-24",
     "8070837": "2026-12-24",
-    "8080914": "2026-12-17",
+    "8080914": "2026-12-24",
     "8090218": "2026-12-24",
     "8102594": "2026-12-24",
     "8102730": "2026-12-24",
@@ -29625,7 +29626,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 961,
+   "fails": 962,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -34163,7 +34164,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 961,
+   "fails": 962,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34294,7 +34295,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 14,
+   "fails": 15,
    "seen": {
     "210571410": "2026-12-24",
     "210574371": "2026-12-07",
