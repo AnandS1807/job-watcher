@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2206,7 +2206,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 976,
+   "fails": 977,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7799,8 +7799,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -8613,7 +8613,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 976,
+   "fails": 977,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -15875,6 +15875,8 @@
     "172257_GS_MID_CAREER": "2026-12-18",
     "172357_GS_MID_CAREER": "2026-12-15",
     "173119_GS_MID_CAREER": "2026-12-24",
+    "173599_GS_EARLY_CAREER": "2026-12-24",
+    "173600_GS_EARLY_CAREER": "2026-12-24",
     "173976_GS_MID_CAREER": "2026-12-09",
     "174177_GS_MID_CAREER": "2026-12-07",
     "174245_GS_MID_CAREER": "2026-12-10",
@@ -15890,6 +15892,7 @@
     "176217_GS_MID_CAREER": "2026-12-18",
     "176221_GS_MID_CAREER": "2026-12-09",
     "176399_GS_MID_CAREER": "2026-12-10",
+    "176582_GS_EARLY_CAREER": "2026-12-24",
     "176743_GS_MID_CAREER": "2026-12-24",
     "176748_GS_EARLY_CAREER": "2026-12-04",
     "176902_GS_EARLY_CAREER": "2026-12-11",
@@ -15920,7 +15923,7 @@
     "179748_GS_EARLY_CAREER": "2026-12-08",
     "179875_GS_MID_CAREER": "2026-12-11",
     "179882_GS_MID_CAREER": "2026-12-11",
-    "179950_GS_EARLY_CAREER": "2026-12-10",
+    "179950_GS_EARLY_CAREER": "2026-12-24",
     "180186_GS_MID_CAREER": "2026-12-23",
     "180263_GS_MID_CAREER": "2026-12-22",
     "180431_GS_MID_CAREER": "2026-12-04",
@@ -29667,7 +29670,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 976,
+   "fails": 977,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -34214,7 +34217,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 976,
+   "fails": 977,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34345,7 +34348,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 29,
+   "fails": 30,
    "seen": {
     "210571410": "2026-12-24",
     "210574371": "2026-12-07",
@@ -37816,7 +37819,7 @@
    "started": "2026-12-11"
   },
   "https://quant.dolatcapital.com/careers/": {
-   "count": 1,
+   "count": 0,
    "fails": 0,
    "seen": {
     "https://quant.dolatcapital.com/careers/quantitative-researcher/": "2026-12-24"
