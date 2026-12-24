@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -696,6 +696,7 @@
     "1970393557038655": "2026-12-21",
     "1970393557038885": "2026-12-07",
     "1970393557038901": "2026-12-08",
+    "1970393557038945": "2026-12-24",
     "1970393557038947": "2026-12-21",
     "1970393557039012": "2026-12-21",
     "1970393557039247": "2026-12-07",
@@ -756,6 +757,7 @@
     "1970393557047013": "2026-12-21",
     "1970393557047175": "2026-12-04",
     "1970393557047398": "2026-12-11",
+    "1970393557047550": "2026-12-24",
     "1970393557047620": "2026-12-17",
     "1970393557047625": "2026-12-23",
     "1970393557047820": "2026-12-21",
@@ -1806,6 +1808,7 @@
     "1970393557140133": "2026-12-21",
     "1970393557140177": "2026-12-21",
     "1970393557140202": "2026-12-24",
+    "1970393557140203": "2026-12-24",
     "1970393557140206": "2026-12-20",
     "1970393557140207": "2026-12-22",
     "1970393557140209": "2026-12-22",
@@ -2199,7 +2202,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 966,
+   "fails": 967,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7965,6 +7968,7 @@
     "446721332822": "2026-12-17",
     "446721334587": "2026-12-20",
     "446721334863": "2026-12-14",
+    "446721344974": "2026-12-24",
     "446721348988": "2026-12-14",
     "446721365051": "2026-12-15",
     "446721376067": "2026-12-07",
@@ -8597,7 +8601,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 966,
+   "fails": 967,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -15331,7 +15335,7 @@
     "790319816796": "2026-12-24",
     "790319816797": "2026-12-24",
     "790319819644": "2026-12-24",
-    "790319819645": "2026-12-23",
+    "790319819645": "2026-12-24",
     "790319836457": "2026-12-22",
     "790319839467": "2026-12-24",
     "790319854842": "2026-12-24",
@@ -27114,7 +27118,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/zscaler": {
-   "count": 322,
+   "count": 321,
    "fails": 0,
    "seen": {
     "4656399007": "2026-12-24",
@@ -29638,7 +29642,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 966,
+   "fails": 967,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32845,7 +32849,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 417,
+   "count": 416,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-24",
@@ -34179,7 +34183,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 966,
+   "fails": 967,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34310,7 +34314,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 19,
+   "fails": 20,
    "seen": {
     "210571410": "2026-12-24",
     "210574371": "2026-12-07",
@@ -42014,6 +42018,7 @@
     "10637157": "2026-12-24",
     "10637162": "2026-12-24",
     "10637167": "2026-12-24",
+    "10637186": "2026-12-24",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -46692,6 +46697,20 @@
    "location": "Bangalore",
    "title": "Product Management Intern",
    "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
+   "years": null
+  },
+  {
+   "company": "Microsoft",
+   "location": "India, Karnataka, Bangalore",
+   "title": "Technical Support Engineering Perf",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557047550",
+   "years": null
+  },
+  {
+   "company": "Microsoft",
+   "location": "India, Karnataka, Bangalore",
+   "title": "Technical Support Engineering- SHA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557038945",
    "years": null
   }
  ],
