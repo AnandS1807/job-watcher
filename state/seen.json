@@ -1615,6 +1615,7 @@
     "1970393557138179": "2026-12-15",
     "1970393557138187": "2026-12-15",
     "1970393557138190": "2026-12-18",
+    "1970393557138194": "2026-12-24",
     "1970393557138195": "2026-12-15",
     "1970393557138196": "2026-12-15",
     "1970393557138198": "2026-12-15",
@@ -2198,7 +2199,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 964,
+   "fails": 965,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3685,8 +3686,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -8517,7 +8518,7 @@
     "446722792963": "2026-12-23",
     "446722793113": "2026-12-21",
     "446722793262": "2026-12-21",
-    "446722793480": "2026-12-23",
+    "446722793480": "2026-12-24",
     "446722793513": "2026-12-21",
     "446722794292": "2026-12-23",
     "446722794850": "2026-12-21",
@@ -8595,7 +8596,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 964,
+   "fails": 965,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12563,7 +12564,8 @@
     "744000168853209": "2026-12-24",
     "744000168853259": "2026-12-24",
     "744000168854089": "2026-12-24",
-    "744000168854469": "2026-12-24"
+    "744000168854469": "2026-12-24",
+    "744000168854819": "2026-12-24"
    },
    "started": "2026-12-03"
   },
@@ -19745,6 +19747,7 @@
     "8403943002": "2026-12-24",
     "8407869002": "2026-12-24",
     "8407875002": "2026-12-24",
+    "8407883002": "2026-12-24",
     "8407895002": "2026-12-24",
     "8407913002": "2026-12-24",
     "8407917002": "2026-12-24",
@@ -24062,7 +24065,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/okta": {
-   "count": 327,
+   "count": 326,
    "fails": 0,
    "seen": {
     "6671260": "2026-12-24",
@@ -25328,7 +25331,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/rubrik": {
-   "count": 235,
+   "count": 236,
    "fails": 0,
    "seen": {
     "2146030": "2026-12-24",
@@ -25625,6 +25628,7 @@
     "8500724": "2026-12-24",
     "8500726": "2026-12-24",
     "8501230": "2026-12-24",
+    "8506024": "2026-12-24",
     "8506566": "2026-12-24",
     "8507498": "2026-12-24"
    },
@@ -29631,7 +29635,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 964,
+   "fails": 965,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -30941,7 +30945,8 @@
   },
   "https://jobs.lever.co/pattern": {
    "count": 80,
-   "fails": 0,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "03f7f302-c31f-460b-a09d-ed0847524b20": "2026-12-24",
     "048881c9-9b97-4f7d-9e57-566420851525": "2026-12-24",
@@ -34171,7 +34176,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 964,
+   "fails": 965,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34302,7 +34307,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 17,
+   "fails": 18,
    "seen": {
     "210571410": "2026-12-24",
     "210574371": "2026-12-07",
@@ -36895,8 +36900,7 @@
   },
   "https://moengage.hire.trakstar.com/": {
    "count": 0,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='moengage.hire.trakstar.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "https://moengage.hire.trakstar.com/jobs/fk0ss6a/": "2026-12-21",
     "https://moengage.hire.trakstar.com/jobs/fk0z3dc/": "2026-12-21",
@@ -46372,6 +46376,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=149633": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=149634": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=149640": "2026-12-22",
+    "https://careers.ibm.com/careers/JobDetail?jobId=149642": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=149649": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=149652": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=149656": "2026-12-18",
@@ -46589,10 +46594,17 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150465": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150470": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150474": "2026-12-21",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150491": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150495": "2026-12-24",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150496": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150497": "2026-12-24",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150498": "2026-12-24",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150499": "2026-12-24",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150500": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150501": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150502": "2026-12-24",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150503": "2026-12-24",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150509": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150510": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=150516": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=150517": "2026-12-22",
@@ -46617,6 +46629,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150661": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150662": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150663": "2026-12-23",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150667": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150669": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150670": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150673": "2026-12-23",
@@ -46661,6 +46674,20 @@
    "location": "Bangalore, IN",
    "title": "Software Developer - Confluent",
    "url": "https://careers.ibm.com/careers/JobDetail?jobId=148925",
+   "years": null
+  },
+  {
+   "company": "Microsoft",
+   "location": "India, Telangana, Hyderabad; India, Karnataka, Bangalore",
+   "title": "Software Engineering IC4",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138194",
+   "years": null
+  },
+  {
+   "company": "Rubrik",
+   "location": "Bangalore",
+   "title": "Product Management Intern",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
    "years": null
   }
  ],
