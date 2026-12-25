@@ -2217,7 +2217,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1127,
+   "fails": 1128,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7928,6 +7928,7 @@
     "355401": "2026-12-25",
     "355402": "2026-12-25",
     "355406": "2026-12-25",
+    "355409": "2026-12-25",
     "355411": "2026-12-25",
     "355413": "2026-12-25",
     "355415": "2026-12-25",
@@ -8757,7 +8758,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1127,
+   "fails": 1128,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12849,7 +12850,11 @@
     "744000168970669": "2026-12-25",
     "744000168970759": "2026-12-25",
     "744000168970849": "2026-12-25",
-    "744000168970929": "2026-12-25"
+    "744000168970929": "2026-12-25",
+    "744000168971009": "2026-12-25",
+    "744000168971049": "2026-12-25",
+    "744000168971059": "2026-12-25",
+    "744000168971109": "2026-12-25"
    },
    "started": "2026-12-03"
   },
@@ -29979,7 +29984,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1127,
+   "fails": 1128,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -34575,7 +34580,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1127,
+   "fails": 1128,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34706,7 +34711,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 180,
+   "fails": 181,
    "seen": {
     "210571410": "2026-12-24",
     "210574371": "2026-12-07",
@@ -42450,6 +42455,7 @@
     "10637577": "2026-12-25",
     "10637588": "2026-12-25",
     "10637618": "2026-12-25",
+    "10637619": "2026-12-25",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -42459,7 +42465,8 @@
   },
   "https://www.atlassian.com/company/careers/all-jobs": {
    "count": 208,
-   "fails": 0,
+   "error": "shows 0 jobs now, it had 208 before. The site may have changed",
+   "fails": 1,
    "seen": {
     "https://www.atlassian.com/company/careers/details/24831": "2026-12-11",
     "https://www.atlassian.com/company/careers/details/24899": "2026-12-25",
