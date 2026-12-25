@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2216,7 +2216,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1082,
+   "fails": 1083,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8699,7 +8699,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1082,
+   "fails": 1083,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -29350,7 +29350,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.ashbyhq.com/snowflake": {
-   "count": 398,
+   "count": 399,
    "fails": 0,
    "seen": {
     "02e9f023-ffc7-408e-b602-eb852a5a8e2e": "2026-12-16",
@@ -29570,6 +29570,7 @@
     "7a085d1a-9732-4322-a997-fb14dbce5a9c": "2026-12-25",
     "7ac52393-1247-4eaf-8363-64760e7cd401": "2026-12-25",
     "7b43d330-5158-49be-bf09-aaa1d984238e": "2026-12-25",
+    "7c2df064-0f9b-4ff8-b170-90ca2a0fd9db": "2026-12-25",
     "7cfc07dd-927e-4bb5-8a31-a4028cc00a17": "2026-12-25",
     "7d56d42e-4157-47df-81b3-d5e2f5abacde": "2026-12-25",
     "7d81a1dc-eab3-4d97-89b8-a031c5a7e7e2": "2026-12-25",
@@ -29842,7 +29843,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1082,
+   "fails": 1083,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32652,7 +32653,7 @@
     "744000168718624": "2026-12-24",
     "744000168719954": "2026-12-23",
     "744000168719977": "2026-12-24",
-    "744000168731229": "2026-12-24",
+    "744000168731229": "2026-12-25",
     "744000168733130": "2026-12-25",
     "744000168738689": "2026-12-25",
     "744000168745590": "2026-12-25",
@@ -34422,7 +34423,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1082,
+   "fails": 1083,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34553,7 +34554,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 135,
+   "fails": 136,
    "seen": {
     "210571410": "2026-12-24",
     "210574371": "2026-12-07",
