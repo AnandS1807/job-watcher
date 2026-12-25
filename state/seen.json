@@ -1906,7 +1906,8 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 85,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
+   "fails": 1,
    "seen": {
     "040BAFB8BE": "2026-12-25",
     "05306D3DE2": "2026-12-25",
@@ -2217,7 +2218,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1120,
+   "fails": 1121,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8756,7 +8757,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1120,
+   "fails": 1121,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12839,7 +12840,9 @@
     "744000168968075": "2026-12-25",
     "744000168968079": "2026-12-25",
     "744000168968210": "2026-12-25",
-    "744000168969059": "2026-12-25"
+    "744000168969059": "2026-12-25",
+    "744000168969139": "2026-12-25",
+    "744000168969779": "2026-12-25"
    },
    "started": "2026-12-03"
   },
@@ -29969,7 +29972,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1120,
+   "fails": 1121,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -30975,7 +30978,8 @@
   },
   "https://jobs.lever.co/palantir": {
    "count": 315,
-   "fails": 0,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "00c2c97b-8514-4617-9883-e53e486b6dcd": "2026-12-25",
     "0492e9c4-9ba9-4da0-896f-75be5151bae9": "2026-12-25",
@@ -31410,7 +31414,8 @@
   },
   "https://jobs.lever.co/paytm": {
    "count": 188,
-   "fails": 0,
+   "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://api.lever.co/v0/postings/paytm?mode=json",
+   "fails": 1,
    "seen": {
     "0110fe33-f00f-409b-bf8d-bd6486419077": "2026-12-25",
     "0196d8f3-c3dd-40a0-b2d2-ef364c727733": "2026-12-25",
@@ -34549,7 +34554,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1120,
+   "fails": 1121,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34680,7 +34685,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 173,
+   "fails": 174,
    "seen": {
     "210571410": "2026-12-24",
     "210574371": "2026-12-07",
