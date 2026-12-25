@@ -2217,7 +2217,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1133,
+   "fails": 1134,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8758,7 +8758,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1133,
+   "fails": 1134,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12869,7 +12869,8 @@
     "744000168971799": "2026-12-25",
     "744000168971859": "2026-12-25",
     "744000168971898": "2026-12-25",
-    "744000168971909": "2026-12-25"
+    "744000168971909": "2026-12-25",
+    "744000168972089": "2026-12-25"
    },
    "started": "2026-12-03"
   },
@@ -29999,7 +30000,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1133,
+   "fails": 1134,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -30363,6 +30364,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Huizhou-Huizhou-STEM-Early-Career-Full-Time-Opportunities-%282027-Campus%29-GD-516281/1421837900/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Huizhou-Instrument-Engineer-%28Huizhou%29-GD-516281/1408524500/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Huizhou-Machinery-Engineer-%28Huizhou%29-GD-516281/1408522400/": "2026-12-09",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Huizhou-Pilot-Plant-Process-Engineer-GD-516281/1444561400/": "2026-12-25",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Huizhou-Process-Analyzer-Engineer-Associate-1-GD-516281/1458214800/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Huntsville-Lab-Quality-Advisor-TX-77340/1456107600/": "2026-12-06",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Huntsville-Operations-Planner-TX-77340/1456107300/": "2026-12-06",
@@ -30469,10 +30471,14 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2026-Campus-Hire-Electrical-Mechanical-Instrumentation-Engineer-627596/1386870700/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2026-Campus-Hire-Process-Engineer-627596/1386450200/": "2026-12-19",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2026-Inexperienced-Hire-HR-Professional-98633/1399280500/": "2026-12-09",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2027-Campus-Hire-Electrical-Engineer-627596/1453975700/": "2026-12-25",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2027-Campus-Hire-Electrical-Mechanical-Instrumentation-Engineer-627596/1421839200/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2027-Campus-Hire-Process-Engineer-627596/1421840200/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2027-Campus-Hire-Trader-Development-Program-98633/1400140300/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2027-Internship-Combined-Manufacturing-Engineering-%281H2027%29-627596/1427845900/": "2026-12-08",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2027-Internship-Electrical-Engineer-627596/1453976400/": "2026-12-25",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2027-Maintenance-technician-628498/1453977900/": "2026-12-25",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Business-Planning-&-Performance-Analyst-Associate-628133/1453994500/": "2026-12-25",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Industrial-Hygiene-Advisor-Associate-628498/1437658200/": "2026-12-06",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Internship-Trading-Analyst-%281H2027%29-98633/1432849900/": "2026-12-23",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Manufacturing-Process-Engineer-Advanced-627596/1452113300/": "2026-12-22",
@@ -30570,6 +30576,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Washington-Media-Relations-Advisor-%28DC%29-DC-20006/1444034200/": "2026-12-25",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Washington-Public-Policy-Advisor-DC-20006/1384904400/": "2026-12-25",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Washington-Senior-Writer%2C-Brief-Writer-DC-DC-20006/1423258300/": "2026-12-23",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Williston-Chemical-Technician-%28Bakken%29-ND-58801/1444724100/": "2026-12-25",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Williston-IC&E-Technician-%28Bakken%29-ND-58801/1444224800/": "2026-12-25",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Williston-Midstream-Operator-%28Bakken%29-ND-58801/1444231300/": "2026-12-25",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Zwijndrecht-E&I-Technician-Antwerp-Polymers-Plant-VAN-2070/1382250300/": "2026-12-03",
@@ -34595,7 +34602,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1133,
+   "fails": 1134,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34726,7 +34733,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 186,
+   "fails": 187,
    "seen": {
     "210571410": "2026-12-24",
     "210574371": "2026-12-07",
