@@ -2216,7 +2216,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1098,
+   "fails": 1099,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8754,7 +8754,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1098,
+   "fails": 1099,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12795,7 +12795,9 @@
     "744000168963159": "2026-12-25",
     "744000168963169": "2026-12-25",
     "744000168963239": "2026-12-25",
-    "744000168963279": "2026-12-25"
+    "744000168963279": "2026-12-25",
+    "744000168963479": "2026-12-25",
+    "744000168963519": "2026-12-25"
    },
    "started": "2026-12-03"
   },
@@ -14163,7 +14165,8 @@
     "25021056": "2026-12-25",
     "25021057": "2026-12-25",
     "25021060": "2026-12-24",
-    "25021071": "2026-12-25"
+    "25021071": "2026-12-25",
+    "25021072": "2026-12-25"
    },
    "started": "2026-12-03"
   },
@@ -29924,7 +29927,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1098,
+   "fails": 1099,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -34504,7 +34507,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1098,
+   "fails": 1099,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34635,7 +34638,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 151,
+   "fails": 152,
    "seen": {
     "210571410": "2026-12-24",
     "210574371": "2026-12-07",
@@ -47023,7 +47026,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150368": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150373": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150374": "2026-12-21",
-    "https://careers.ibm.com/careers/JobDetail?jobId=150376": "2026-12-24",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150376": "2026-12-25",
     "https://careers.ibm.com/careers/JobDetail?jobId=150377": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150378": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150393": "2026-12-21",
