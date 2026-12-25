@@ -2216,7 +2216,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1097,
+   "fails": 1098,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8754,7 +8754,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1097,
+   "fails": 1098,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -12791,8 +12791,11 @@
     "744000168963039": "2026-12-25",
     "744000168963079": "2026-12-25",
     "744000168963119": "2026-12-25",
+    "744000168963124": "2026-12-25",
     "744000168963159": "2026-12-25",
-    "744000168963169": "2026-12-25"
+    "744000168963169": "2026-12-25",
+    "744000168963239": "2026-12-25",
+    "744000168963279": "2026-12-25"
    },
    "started": "2026-12-03"
   },
@@ -26100,7 +26103,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 722,
+   "count": 721,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-25",
@@ -29921,7 +29924,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1097,
+   "fails": 1098,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -34501,7 +34504,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1097,
+   "fails": 1098,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34632,7 +34635,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 150,
+   "fails": 151,
    "seen": {
     "210571410": "2026-12-24",
     "210574371": "2026-12-07",
@@ -45554,7 +45557,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=143296": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=143297": "2026-12-10",
     "https://careers.ibm.com/careers/JobDetail?jobId=143303": "2026-12-21",
-    "https://careers.ibm.com/careers/JobDetail?jobId=143310": "2026-12-24",
+    "https://careers.ibm.com/careers/JobDetail?jobId=143310": "2026-12-25",
     "https://careers.ibm.com/careers/JobDetail?jobId=143315": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=143322": "2026-12-25",
     "https://careers.ibm.com/careers/JobDetail?jobId=143324": "2026-12-18",
@@ -47146,37 +47149,8 @@
    "started": "2026-12-03"
   }
  },
- "digest": [
-  {
-   "company": "IBM",
-   "location": "BHUBANESWAR, IN",
-   "title": "Application Developer-SAP ABAP HANA",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=146577",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Data Scientist-Artificial Intelligence",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=141160",
-   "years": null
-  },
-  {
-   "company": "Google",
-   "location": "Bengaluru, Karnataka, India",
-   "title": "Pre-Doctoral Researcher, University Graduate, 2027 Starts (Fixed-Term Contract)",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/131764895048704710",
-   "years": null
-  },
-  {
-   "company": "HONEYWELL",
-   "location": "Pune, Maharashtra, India",
-   "title": "Software Engr I",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164541",
-   "years": null
-  }
- ],
- "digest_at": 1798115551.6218176,
+ "digest": [],
+ "digest_at": 1798169547.0211103,
  "outbox": [],
  "profiles": {
   "A": {
