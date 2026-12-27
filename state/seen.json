@@ -2218,7 +2218,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1512,
+   "fails": 1513,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3794,6 +3794,7 @@
     "https://careers.ey.com/ey/job/Associate-Senior-Associate%2C-Climate-Change-and-Sustainability-Services%2C-Assurance-048583/1029272001/": "2026-12-15",
     "https://careers.ey.com/ey/job/AssociateSenior-Associate%2C-Business-Analyst-%28Contract-Renewable%29%2C-Technology-Consulting-048583/1379723133/": "2026-12-19",
     "https://careers.ey.com/ey/job/Athens-EY-Studio%2B-Creative-Lead-15125/1285762001/": "2026-12-24",
+    "https://careers.ey.com/ey/job/Athens-Experienced-Financial-Crime-Professional-15125/1382093833/": "2026-12-27",
     "https://careers.ey.com/ey/job/Athens-Experienced-Internal-Controls-&-Internal-Audit-Professional-15125/1431374633/": "2026-12-22",
     "https://careers.ey.com/ey/job/Athens-Financial-Accounting-Advisor-15125/1431977933/": "2026-12-07",
     "https://careers.ey.com/ey/job/Athens-Financial-and-Banking-Regulatory-Reporting-Experienced-Professionals-FY27-15125/1456493933/": "2026-12-10",
@@ -4933,6 +4934,7 @@
     "https://careers.ey.com/ey/job/London-FS-Tax-Manager-Wealth-&-Asset-Management-LondonManchester-1-E14-5EY/1426653033/": "2026-12-08",
     "https://careers.ey.com/ey/job/London-FS-Tax-Senior-Manager-Wealth-&-Asset-Management-LondonManchester-E14-5EY/1426650133/": "2026-12-08",
     "https://careers.ey.com/ey/job/London-Financial-Services-Tax-&-Law-US-Global-Compliance-&-Reporting-SALT-Senior-Manager-Tax-E14-5EY/1284317001/": "2026-12-17",
+    "https://careers.ey.com/ey/job/London-Financial-Services-Tax-Senior-Advisor-Transfer-Pricing-London-E14-5EY/1366053533/": "2026-12-27",
     "https://careers.ey.com/ey/job/London-Global-Alliances-and-Ecosystems-Executive-Communications-and-Strategic-Programs-SE1-2AF/1431529933/": "2026-12-22",
     "https://careers.ey.com/ey/job/London-Global-Statutory-Reporting-Manager-SE1-2AF/1441057333/": "2026-12-21",
     "https://careers.ey.com/ey/job/London-IT-Manager-Deal-Technology%2C-Strategy-and-Execution-Financial-Services%2C-London-E14-5EY/1453045833/": "2026-12-27",
@@ -8165,8 +8167,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -8987,7 +8989,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1512,
+   "fails": 1513,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -30297,7 +30299,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1512,
+   "fails": 1513,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -34944,7 +34946,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1512,
+   "fails": 1513,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -35075,7 +35077,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 56,
+   "fails": 57,
    "seen": {
     "210571410": "2026-12-27",
     "210574371": "2026-12-07",
