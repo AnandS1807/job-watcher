@@ -2218,7 +2218,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1407,
+   "fails": 1408,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8983,7 +8983,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1407,
+   "fails": 1408,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -16640,7 +16640,7 @@
     "188798_GS_MID_CAREER": "2026-12-17",
     "188825_GS_MID_CAREER": "2026-12-21",
     "188834_GS_MID_CAREER": "2026-12-09",
-    "188835_GS_MID_CAREER": "2026-12-26",
+    "188835_GS_MID_CAREER": "2026-12-27",
     "188884_GS_MID_CAREER": "2026-12-23",
     "188886_GS_MID_CAREER": "2026-12-27",
     "188893_GS_MID_CAREER": "2026-12-27",
@@ -30279,7 +30279,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1407,
+   "fails": 1408,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31657,8 +31657,7 @@
   },
   "https://jobs.lever.co/pattern": {
    "count": 79,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "03f7f302-c31f-460b-a09d-ed0847524b20": "2026-12-27",
     "048881c9-9b97-4f7d-9e57-566420851525": "2026-12-27",
@@ -34907,7 +34906,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1407,
+   "fails": 1408,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
