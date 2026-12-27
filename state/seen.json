@@ -2218,7 +2218,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1482,
+   "fails": 1483,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -4912,6 +4912,7 @@
     "https://careers.ey.com/ey/job/Lisbon-Manager-People-Consulting-Lisboa-Lisb-1349-066/1456951033/": "2026-12-12",
     "https://careers.ey.com/ey/job/Lisbon-Manager-SAP-SuccessFactors-Lisb-1349-066/1443356833/": "2026-12-27",
     "https://careers.ey.com/ey/job/Lisbon-OT-Security-Senior-Consultant-Lisb-1349-066/1418429233/": "2026-12-15",
+    "https://careers.ey.com/ey/job/Lisbon-Senior-Accounting-Compliance-&-Reporting-%28Financial-Services%29-Lisb-1349-066/1382815533/": "2026-12-27",
     "https://careers.ey.com/ey/job/Lisbon-Senior-Consultant-Data-Governance-LisboaPorto-Lisb-1349-066/1451607733/": "2026-12-24",
     "https://careers.ey.com/ey/job/Lisbon-Senior-Cybersecurity-Consultant-IAM-&-SailPoint-Lisb-1349-066/1452196333/": "2026-12-25",
     "https://careers.ey.com/ey/job/Lisbon-Senior-EY-Parthenon-Commercial-Due-Diligence-HUB-Lisb-1349-066/1414909733/": "2026-12-06",
@@ -8985,7 +8986,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1482,
+   "fails": 1483,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -30295,7 +30296,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1482,
+   "fails": 1483,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31364,8 +31365,7 @@
   },
   "https://jobs.lever.co/palantir": {
    "count": 315,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "00c2c97b-8514-4617-9883-e53e486b6dcd": "2026-12-27",
     "0492e9c4-9ba9-4da0-896f-75be5151bae9": "2026-12-27",
@@ -34943,7 +34943,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1482,
+   "fails": 1483,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -35074,7 +35074,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 26,
+   "fails": 27,
    "seen": {
     "210571410": "2026-12-27",
     "210574371": "2026-12-07",
