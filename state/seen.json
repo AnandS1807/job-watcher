@@ -2217,7 +2217,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1371,
+   "fails": 1372,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8112,8 +8112,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -8932,7 +8932,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1371,
+   "fails": 1372,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -30208,7 +30208,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1371,
+   "fails": 1372,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -30683,7 +30683,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Products-Technology-Technologist-Associate-%28PE-CAD%29-SH-200241/1458672200/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Products-Technology-Technologist-Associate-SH-200241/1434294800/": "2026-12-26",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Research-Scientist-SH-200241/1438944800/": "2026-12-11",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Research-Scientist-SH-200241/1443956500/": "2026-12-26",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Research-Scientist-SH-200241/1443956500/": "2026-12-27",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Sales-Representative-Associate-SH-200241/1457838100/": "2026-12-13",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Shanghai-STEM-Early-Career-Full-Time-Opportunities-%282027-Campus%29-SH-200241/1432401300/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Value-Chain-Advisor-SH-200241/1460592800/": "2026-12-23",
@@ -30712,7 +30712,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Quantitative-Analyst-Lead%2C-V&S-LNG-98633/1411113600/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Quantitative-Analyst-Trading-Strategies%2C-Gas-&-Power-98633/1411237300/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Rotating-Equipment-Engineer-Advanced-627596/1447586100/": "2026-12-05",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Sales-Representative-Associate-98633/1453769900/": "2026-12-26",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Sales-Representative-Associate-98633/1453769900/": "2026-12-27",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Trading-Desk-Full-Stack-Developer-98633/1403530100/": "2026-12-19",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Trading-Market-Risk-Advisor-Expert-98633/1392851800/": "2026-12-13",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Trading-Market-Risk-Analyst-Crude-Asia-Pacific-98633/1440345900/": "2026-12-15",
@@ -30781,7 +30781,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Sales-Development-Manager%2C-Battery-Anode-Material-TX-77389/1391619300/": "2026-12-06",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Sales-Development-Manager%2C-Composites-TX-77389/1452458000/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Sales-Development-Manager%2C-Infrastructure-TX-77389/1379126000/": "2026-12-23",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Sales-Representative-Polymers-Midwest-Territory-TX-77389/1453755300/": "2026-12-26",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Sales-Representative-Polymers-Midwest-Territory-TX-77389/1453755300/": "2026-12-27",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Senior-Gas-Trading-Analyst-TX-77389/1419962900/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Senior-Sales-Representative-Fluids-&-Chemical-Intermediates-TX-77389/1457832100/": "2026-12-13",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Senior-Tax-Counsel-TX-77389/1403280400/": "2026-12-17",
@@ -30808,7 +30808,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Washington-Senior-Writer%2C-Brief-Writer-DC-DC-20006/1423258300/": "2026-12-23",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Williston-Chemical-Technician-%28Bakken%29-ND-58801/1444724100/": "2026-12-27",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Williston-IC&E-Technician-%28Bakken%29-ND-58801/1444224800/": "2026-12-27",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Williston-Midstream-Operator-%28Bakken%29-ND-58801/1444231300/": "2026-12-26",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Williston-Midstream-Operator-%28Bakken%29-ND-58801/1444231300/": "2026-12-27",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Zwijndrecht-E&I-Technician-Antwerp-Polymers-Plant-VAN-2070/1382250300/": "2026-12-03",
     "https://jobs.exxonmobil.com/Imperial/job/Calgary-Human-Resources-Labour-Advisor-Edmonton-AB-T2C-5N1/1448163700/": "2026-12-07",
     "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-ElectricianMillwright-Technician-%28Cold-Lake%2C-AB%29-AB-T0A-2E0/1456007300/": "2026-12-06",
@@ -34835,7 +34835,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1371,
+   "fails": 1372,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -34966,7 +34966,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 424,
+   "fails": 425,
    "seen": {
     "210571410": "2026-12-24",
     "210574371": "2026-12-07",
