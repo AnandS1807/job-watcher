@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2222,7 +2222,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1571,
+   "fails": 1572,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7096,6 +7096,7 @@
     "345896": "2026-12-05",
     "346005": "2026-12-28",
     "346016": "2026-12-09",
+    "346142": "2026-12-28",
     "346190": "2026-12-11",
     "346195": "2026-12-19",
     "346203": "2026-12-15",
@@ -8053,6 +8054,7 @@
     "354413": "2026-12-18",
     "354414": "2026-12-18",
     "354415": "2026-12-18",
+    "354416": "2026-12-28",
     "354428": "2026-12-18",
     "354429": "2026-12-18",
     "354432": "2026-12-18",
@@ -8279,8 +8281,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -9113,7 +9115,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1571,
+   "fails": 1572,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -30546,7 +30548,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1571,
+   "fails": 1572,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -35221,7 +35223,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1571,
+   "fails": 1572,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -47043,6 +47045,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=147537": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=147538": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=147539": "2026-12-07",
+    "https://careers.ibm.com/careers/JobDetail?jobId=147545": "2026-12-28",
     "https://careers.ibm.com/careers/JobDetail?jobId=147546": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=147547": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=147556": "2026-12-07",
@@ -48023,6 +48026,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=151113": "2026-12-28",
     "https://careers.ibm.com/careers/JobDetail?jobId=151116": "2026-12-28",
     "https://careers.ibm.com/careers/JobDetail?jobId=151132": "2026-12-28",
+    "https://careers.ibm.com/careers/JobDetail?jobId=151200": "2026-12-28",
     "https://careers.ibm.com/careers/JobDetail?jobId=151207": "2026-12-28",
     "https://careers.ibm.com/careers/JobDetail?jobId=151209": "2026-12-28",
     "https://careers.ibm.com/careers/JobDetail?jobId=151260": "2026-12-28"
@@ -48079,6 +48083,13 @@
    "title": "Asset & Wealth Management-AM Mosaic Technology-Bengaluru-Associate-Software Engineering",
    "url": "https://higher.gs.com/roles/186504",
    "years": null
+  },
+  {
+   "company": "ORACLE",
+   "location": "India; BENGALURU, KARNATAKA, India",
+   "title": "Application Software Engineer 1",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354416",
+   "years": 0
   }
  ],
  "digest_at": 1798428765.2959485,
