@@ -571,6 +571,7 @@
     "1970393556971312": "2026-12-15",
     "1970393556971459": "2026-12-07",
     "1970393556971484": "2026-12-21",
+    "1970393556971513": "2026-12-28",
     "1970393556972065": "2026-12-21",
     "1970393556972090": "2026-12-03",
     "1970393556977363": "2026-12-12",
@@ -2228,7 +2229,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1620,
+   "fails": 1621,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -3715,8 +3716,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
-   "fails": 1,
+   "fails": 0,
+   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/%286-months%29-GigNow-Contractor%2C-People-Advisory-Services%2C-Mobility-%28Tax%29-048583/1439346833/": "2026-12-17",
     "https://careers.ey.com/ey/job/%C5%81%C3%B3d%C5%BA-HR-Business-Partner-92-332/1445191833/": "2026-12-04",
@@ -9126,7 +9127,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1620,
+   "fails": 1621,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -18299,7 +18300,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 737,
+   "count": 738,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-28",
@@ -19130,7 +19131,8 @@
     "5519125008": "2026-12-28",
     "5519901008": "2026-12-28",
     "5519906008": "2026-12-28",
-    "5519911008": "2026-12-28"
+    "5519911008": "2026-12-28",
+    "5520359008": "2026-12-28"
    },
    "started": "2026-12-11"
   },
@@ -23821,7 +23823,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/harnessinc": {
-   "count": 59,
+   "count": 58,
    "fails": 0,
    "seen": {
     "4587663007": "2026-12-28",
@@ -30621,7 +30623,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1620,
+   "fails": 1621,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31499,6 +31501,7 @@
     "https://jobs.jobvite.com/nutanix/job/otBdBfwC": "2026-12-15",
     "https://jobs.jobvite.com/nutanix/job/ovkHAfwQ": "2026-12-28",
     "https://jobs.jobvite.com/nutanix/job/ovm9Bfwl": "2026-12-24",
+    "https://jobs.jobvite.com/nutanix/job/ow2gBfw9": "2026-12-28",
     "https://jobs.jobvite.com/nutanix/job/owhfBfwn": "2026-12-28",
     "https://jobs.jobvite.com/nutanix/job/oxL3AfwF": "2026-12-28",
     "https://jobs.jobvite.com/nutanix/job/oxOWAfwB": "2026-12-28",
@@ -31540,7 +31543,8 @@
   },
   "https://jobs.lever.co/entrata": {
    "count": 34,
-   "fails": 0,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "0402d7e4-15e8-4160-9445-c0e34fced898": "2026-12-28",
     "049439fd-829b-4f33-9154-0eed229ed795": "2026-12-28",
@@ -35328,7 +35332,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1620,
+   "fails": 1621,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -37437,6 +37441,7 @@
     "210818730": "2026-12-28",
     "210818735": "2026-12-28",
     "210818741": "2026-12-22",
+    "210818745": "2026-12-28",
     "210818748": "2026-12-22",
     "210818754": "2026-12-28",
     "210818765": "2026-12-22",
@@ -44073,6 +44078,7 @@
     "110746390253970118": "2026-12-16",
     "110768487860708038": "2026-12-09",
     "110788721451639494": "2026-12-16",
+    "110802551246332614": "2026-12-28",
     "110817149840171718": "2026-12-08",
     "110842425722708678": "2026-12-24",
     "110874195595797190": "2026-12-15",
