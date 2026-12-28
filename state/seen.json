@@ -2218,7 +2218,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1528,
+   "fails": 1529,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6824,8 +6824,8 @@
   },
   "https://careers.oracle.com/en/sites/jobsearch": {
    "count": 100,
-   "fails": 0,
-   "feed": "oracle:[\"eeho.fa.us2.oraclecloud.com\", \"CX_45001\"]",
+   "error": "ReadTimeout: HTTPSConnectionPool(host='eeho.fa.us2.oraclecloud.com', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "304428": "2026-12-11",
     "310291": "2026-12-06",
@@ -9011,7 +9011,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1528,
+   "fails": 1529,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13182,7 +13182,11 @@
     "744000169045018": "2026-12-28",
     "744000169064889": "2026-12-28",
     "744000169068146": "2026-12-28",
-    "744000169068399": "2026-12-28"
+    "744000169068399": "2026-12-28",
+    "744000169068426": "2026-12-28",
+    "744000169068499": "2026-12-28",
+    "744000169068539": "2026-12-28",
+    "744000169068569": "2026-12-28"
    },
    "started": "2026-12-03"
   },
@@ -30325,7 +30329,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1528,
+   "fails": 1529,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -34972,7 +34976,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1528,
+   "fails": 1529,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -35103,7 +35107,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 72,
+   "fails": 73,
    "seen": {
     "210571410": "2026-12-27",
     "210574371": "2026-12-07",
