@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1908,8 +1908,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 85,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-28",
     "05306D3DE2": "2026-12-28",
@@ -2220,7 +2219,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1553,
+   "fails": 1554,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7677,7 +7676,7 @@
     "353120": "2026-12-09",
     "353123": "2026-12-09",
     "353124": "2026-12-10",
-    "353125": "2026-12-17",
+    "353125": "2026-12-28",
     "353126": "2026-12-18",
     "353129": "2026-12-15",
     "353130": "2026-12-16",
@@ -9108,7 +9107,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1553,
+   "fails": 1554,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13338,7 +13337,11 @@
     "744000169074669": "2026-12-28",
     "744000169074859": "2026-12-28",
     "744000169074909": "2026-12-28",
-    "744000169075119": "2026-12-28"
+    "744000169075119": "2026-12-28",
+    "744000169075199": "2026-12-28",
+    "744000169075249": "2026-12-28",
+    "744000169075479": "2026-12-28",
+    "744000169075839": "2026-12-28"
    },
    "started": "2026-12-03"
   },
@@ -15658,7 +15661,7 @@
     "84171": "2026-12-11",
     "84177": "2026-12-18",
     "84185": "2026-12-11",
-    "84187": "2026-12-24",
+    "84187": "2026-12-28",
     "84188": "2026-12-24",
     "84191": "2026-12-18",
     "84212": "2026-12-08",
@@ -17086,6 +17089,7 @@
     "191876_GS_MID_CAREER": "2026-12-28",
     "191877_GS_MID_CAREER": "2026-12-28",
     "191948_GS_MID_CAREER": "2026-12-28",
+    "191957_GS_MID_CAREER": "2026-12-28",
     "191958_GS_MID_CAREER": "2026-12-28",
     "191963_GS_MID_CAREER": "2026-12-28",
     "192017_GS_MID_CAREER": "2026-12-28",
@@ -30485,7 +30489,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1553,
+   "fails": 1554,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31449,7 +31453,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.lever.co/meesho": {
-   "count": 61,
+   "count": 60,
    "fails": 0,
    "seen": {
     "00ce22b9-5185-4b21-a3c0-172a3fd74a30": "2026-12-28",
@@ -35144,7 +35148,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1553,
+   "fails": 1554,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
