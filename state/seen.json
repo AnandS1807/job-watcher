@@ -504,8 +504,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2226,7 +2226,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1599,
+   "fails": 1600,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9121,7 +9121,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1599,
+   "fails": 1600,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13422,7 +13422,8 @@
     "744000169114279": "2026-12-28",
     "744000169114789": "2026-12-28",
     "744000169115249": "2026-12-28",
-    "744000169115709": "2026-12-28"
+    "744000169115709": "2026-12-28",
+    "744000169116100": "2026-12-28"
    },
    "started": "2026-12-03"
   },
@@ -13750,7 +13751,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/averydennison": {
-   "count": 423,
+   "count": 426,
    "fails": 0,
    "seen": {
     "743999878030532": "2026-12-28",
@@ -14455,7 +14456,10 @@
     "744000168871879": "2026-12-28",
     "744000168884551": "2026-12-28",
     "744000169006129": "2026-12-28",
-    "744000169111480": "2026-12-28"
+    "744000169111480": "2026-12-28",
+    "744000169115555": "2026-12-28",
+    "744000169115929": "2026-12-28",
+    "744000169116479": "2026-12-28"
    },
    "started": "2026-12-03"
   },
@@ -20475,7 +20479,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 716,
+   "count": 715,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-28",
@@ -24154,7 +24158,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/instacart": {
-   "count": 67,
+   "count": 68,
    "fails": 0,
    "seen": {
     "6819435": "2026-12-21",
@@ -24307,6 +24311,7 @@
     "8509099": "2026-12-28",
     "8509125": "2026-12-28",
     "8509712": "2026-12-22",
+    "8510160": "2026-12-28",
     "8512382": "2026-12-28"
    },
    "started": "2026-12-03"
@@ -30592,7 +30597,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1599,
+   "fails": 1600,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -33545,7 +33550,8 @@
     "744000169110049": "2026-12-28",
     "744000169111529": "2026-12-28",
     "744000169112039": "2026-12-28",
-    "744000169112048": "2026-12-28"
+    "744000169112048": "2026-12-28",
+    "744000169112127": "2026-12-28"
    },
    "started": "2026-12-03"
   },
@@ -33926,7 +33932,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 412,
+   "count": 410,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-28",
@@ -35289,7 +35295,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1599,
+   "fails": 1600,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -45005,6 +45011,7 @@
     "76153190348661446": "2026-12-04",
     "76186162812592838": "2026-12-22",
     "76236040267801286": "2026-12-11",
+    "76346846129070790": "2026-12-28",
     "76400863932752582": "2026-12-23",
     "76429245076644550": "2026-12-15",
     "76441249510236870": "2026-12-22",
@@ -45062,6 +45069,7 @@
     "78136009245500102": "2026-12-21",
     "78149443903201990": "2026-12-16",
     "78170871495041734": "2026-12-18",
+    "78186638319985350": "2026-12-28",
     "78210947834880710": "2026-12-21",
     "78277090331239110": "2026-12-24",
     "78321019256742598": "2026-12-28",
