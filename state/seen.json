@@ -2227,7 +2227,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1617,
+   "fails": 1618,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9125,7 +9125,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1617,
+   "fails": 1618,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -16799,6 +16799,7 @@
     "180700_GS_MID_CAREER": "2026-12-14",
     "180726_GS_MID_CAREER": "2026-12-08",
     "180779_GS_MID_CAREER": "2026-12-16",
+    "180809_GS_MID_CAREER": "2026-12-28",
     "180899_GS_MID_CAREER": "2026-12-28",
     "180909_GS_MID_CAREER": "2026-12-28",
     "180918_GS_EARLY_CAREER": "2026-12-09",
@@ -16860,6 +16861,7 @@
     "185238_GS_EARLY_CAREER": "2026-12-17",
     "185273_GS_MID_CAREER": "2026-12-23",
     "185319_GS_MID_CAREER": "2026-12-16",
+    "185331_GS_MID_CAREER": "2026-12-28",
     "185346_GS_MID_CAREER": "2026-12-28",
     "185468_GS_MID_CAREER": "2026-12-16",
     "185536_GS_MID_CAREER": "2026-12-21",
@@ -25019,7 +25021,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/okta": {
-   "count": 312,
+   "count": 311,
    "fails": 0,
    "seen": {
     "6671260": "2026-12-28",
@@ -30616,7 +30618,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1617,
+   "fails": 1618,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -35323,7 +35325,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1617,
+   "fails": 1618,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -43365,6 +43367,22 @@
     "10637847": "2026-12-28",
     "10637848": "2026-12-28",
     "10637853": "2026-12-28",
+    "10637862": "2026-12-28",
+    "10637871": "2026-12-28",
+    "10637872": "2026-12-28",
+    "10637873": "2026-12-28",
+    "10637874": "2026-12-28",
+    "10637875": "2026-12-28",
+    "10637877": "2026-12-28",
+    "10637878": "2026-12-28",
+    "10637879": "2026-12-28",
+    "10637880": "2026-12-28",
+    "10637882": "2026-12-28",
+    "10637883": "2026-12-28",
+    "10637884": "2026-12-28",
+    "10637886": "2026-12-28",
+    "10637889": "2026-12-28",
+    "10637890": "2026-12-28",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
