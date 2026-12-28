@@ -2224,7 +2224,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1592,
+   "fails": 1593,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8285,8 +8285,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -9119,7 +9119,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1592,
+   "fails": 1593,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13406,7 +13406,10 @@
     "744000169105709": "2026-12-28",
     "744000169106734": "2026-12-28",
     "744000169106900": "2026-12-28",
-    "744000169107909": "2026-12-28"
+    "744000169107672": "2026-12-28",
+    "744000169107909": "2026-12-28",
+    "744000169108640": "2026-12-28",
+    "744000169108700": "2026-12-28"
    },
    "started": "2026-12-03"
   },
@@ -30575,7 +30578,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1592,
+   "fails": 1593,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31632,7 +31635,8 @@
   },
   "https://jobs.lever.co/mindtickle": {
    "count": 16,
-   "fails": 0,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "166a3fea-6a19-48da-9a7d-bbff7d3c2f95": "2026-12-28",
     "1f42a6e5-0cfa-4b7d-b22f-f8a26e56a7bd": "2026-12-28",
@@ -35266,7 +35270,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1592,
+   "fails": 1593,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -37180,7 +37184,7 @@
     "210817276": "2026-12-16",
     "210817277": "2026-12-15",
     "210817290": "2026-12-16",
-    "210817292": "2026-12-21",
+    "210817292": "2026-12-28",
     "210817294": "2026-12-15",
     "210817295": "2026-12-16",
     "210817297": "2026-12-15",
@@ -48127,100 +48131,8 @@
    "started": "2026-12-03"
   }
  },
- "digest": [
-  {
-   "company": "Microsoft",
-   "location": "India, Karnataka, Bangalore",
-   "title": "Software Engineering IC5",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557141572",
-   "years": null
-  },
-  {
-   "company": "MINDTICKLE",
-   "location": "Pune, Maharashtra",
-   "title": "Software Development Engineer -Intern",
-   "url": "https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb",
-   "years": null
-  },
-  {
-   "company": "Qualcomm",
-   "location": "Bangalore, India",
-   "title": "Software Development Engineer - Full Stack and AI Applications",
-   "url": "https://careers.qualcomm.com/careers/job/446722986773",
-   "years": null
-  },
-  {
-   "company": "Razorpay",
-   "location": "Bengaluru",
-   "title": "Analyst, Financial Operations",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764211005",
-   "years": null
-  },
-  {
-   "company": "Lowe's",
-   "location": "Bengaluru 1499",
-   "title": "Analyst, Customer Insights",
-   "url": "https://talent.lowes.com/in/en/job/JR-02652511",
-   "years": null
-  },
-  {
-   "company": "JPMorgan Chase",
-   "location": "Mumbai, Maharashtra, India",
-   "title": "Relationship Partner - Analyst",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210789446",
-   "years": 2
-  },
-  {
-   "company": "GOLDMAN SACHS",
-   "location": "Bengaluru, India",
-   "title": "Asset & Wealth Management-AM Mosaic Technology-Bengaluru-Associate-Software Engineering",
-   "url": "https://higher.gs.com/roles/186504",
-   "years": null
-  },
-  {
-   "company": "ORACLE",
-   "location": "India; BENGALURU, KARNATAKA, India",
-   "title": "Application Software Engineer 1",
-   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354416",
-   "years": 0
-  },
-  {
-   "company": "PhonePe",
-   "location": "Bengaluru, India",
-   "title": "Analyst, Credit Risk Management",
-   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000009235",
-   "years": null
-  },
-  {
-   "company": "JPMorgan Chase",
-   "location": "Bengaluru, Karnataka, India",
-   "title": "Software Engineer III \u2013 Java Backend, Microservices & Payments",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819748",
-   "years": 3
-  },
-  {
-   "company": "JPMorgan Chase",
-   "location": "Mumbai, Maharashtra, India",
-   "title": "Trade Lifecycle Analyst",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819972",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Quote to Cash Intern",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=138721",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Application Developer-SAP ABAP HANA",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=141892",
-   "years": null
-  }
- ],
- "digest_at": 1798428765.2959485,
+ "digest": [],
+ "digest_at": 1798461151.2548723,
  "outbox": [],
  "profiles": {
   "A": {
