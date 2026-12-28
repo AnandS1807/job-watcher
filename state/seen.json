@@ -2220,7 +2220,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1558,
+   "fails": 1559,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9108,7 +9108,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1558,
+   "fails": 1559,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13354,7 +13354,8 @@
     "744000169077189": "2026-12-28",
     "744000169077429": "2026-12-28",
     "744000169077599": "2026-12-28",
-    "744000169077709": "2026-12-28"
+    "744000169077709": "2026-12-28",
+    "744000169078059": "2026-12-28"
    },
    "started": "2026-12-03"
   },
@@ -14484,6 +14485,7 @@
     "25015964": "2026-12-09",
     "25016014": "2026-12-22",
     "25016016": "2026-12-17",
+    "25016158": "2026-12-28",
     "25016220": "2026-12-28",
     "25016327": "2026-12-15",
     "25016331": "2026-12-03",
@@ -17486,7 +17488,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 293,
+   "count": 296,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-28",
@@ -17739,6 +17741,7 @@
     "8358261": "2026-12-28",
     "8364743": "2026-12-28",
     "8364768": "2026-12-28",
+    "8364809": "2026-12-28",
     "8364830": "2026-12-28",
     "8364870": "2026-12-28",
     "8364896": "2026-12-28",
@@ -17791,6 +17794,8 @@
     "8418944": "2026-12-21",
     "8419096": "2026-12-28",
     "8419880": "2026-12-28",
+    "8429253": "2026-12-28",
+    "8429256": "2026-12-28",
     "8434518": "2026-12-28",
     "8436192": "2026-12-28",
     "8436260": "2026-12-28",
@@ -21308,7 +21313,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/datadog": {
-   "count": 375,
+   "count": 374,
    "fails": 0,
    "seen": {
     "1497543": "2026-12-28",
@@ -26683,7 +26688,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 722,
+   "count": 721,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-28",
@@ -30505,7 +30510,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1558,
+   "fails": 1559,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -35164,7 +35169,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1558,
+   "fails": 1559,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -36468,6 +36473,7 @@
     "210812756": "2026-12-14",
     "210812758": "2026-12-14",
     "210812776": "2026-12-08",
+    "210812781": "2026-12-28",
     "210812796": "2026-12-16",
     "210812797": "2026-12-08",
     "210812807": "2026-12-03",
@@ -39766,7 +39772,7 @@
    "started": "2026-12-11"
   },
   "https://talent.lowes.com/in/en": {
-   "count": 34,
+   "count": 35,
    "fails": 0,
    "feed": "phenom:[\"https://talent.lowes.com\", \"LOWEUS\", \"en_in\", \"in\", \"page13\"]",
    "seen": {
@@ -39785,6 +39791,7 @@
     "LOWEUSJR02651156EXTERNALENIN": "2026-12-28",
     "LOWEUSJR02651552EXTERNALENIN": "2026-12-28",
     "LOWEUSJR02652504EXTERNALENIN": "2026-12-16",
+    "LOWEUSJR02652511EXTERNALENIN": "2026-12-28",
     "LOWEUSJR02656597EXTERNALENIN": "2026-12-13",
     "LOWEUSJR02657197EXTERNALENIN": "2026-12-22",
     "LOWEUSJR02660102EXTERNALENIN": "2026-12-28",
@@ -47967,6 +47974,13 @@
    "location": "Bengaluru",
    "title": "Analyst, Financial Operations",
    "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764211005",
+   "years": null
+  },
+  {
+   "company": "Lowe's",
+   "location": "Bengaluru 1499",
+   "title": "Analyst, Customer Insights",
+   "url": "https://talent.lowes.com/in/en/job/JR-02652511",
    "years": null
   }
  ],
