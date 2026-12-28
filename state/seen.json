@@ -2220,7 +2220,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1557,
+   "fails": 1558,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8276,8 +8276,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -9108,7 +9108,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1557,
+   "fails": 1558,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13352,7 +13352,9 @@
     "744000169076970": "2026-12-28",
     "744000169077089": "2026-12-28",
     "744000169077189": "2026-12-28",
-    "744000169077429": "2026-12-28"
+    "744000169077429": "2026-12-28",
+    "744000169077599": "2026-12-28",
+    "744000169077709": "2026-12-28"
    },
    "started": "2026-12-03"
   },
@@ -25630,7 +25632,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited": {
-   "count": 19,
+   "count": 20,
    "fails": 0,
    "seen": {
     "4694507005": "2026-12-28",
@@ -25668,6 +25670,7 @@
     "4762418005": "2026-12-28",
     "4762435005": "2026-12-21",
     "4763023005": "2026-12-15",
+    "4764211005": "2026-12-28",
     "4764674005": "2026-12-20",
     "4764687005": "2026-12-18",
     "4764692005": "2026-12-27",
@@ -30502,7 +30505,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1557,
+   "fails": 1558,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -35161,7 +35164,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1557,
+   "fails": 1558,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -44146,6 +44149,7 @@
     "122411143472784070": "2026-12-22",
     "122434374950888134": "2026-12-08",
     "122556279007650502": "2026-12-21",
+    "122624500268180166": "2026-12-28",
     "122676641171153606": "2026-12-17",
     "122721721147892422": "2026-12-17",
     "122774325907333830": "2026-12-23",
@@ -45005,6 +45009,7 @@
     "82809771182170822": "2026-12-14",
     "82903264030270150": "2026-12-09",
     "82962624773268166": "2026-12-18",
+    "82971712924066502": "2026-12-28",
     "83004925906166470": "2026-12-11",
     "83098139581391558": "2026-12-18",
     "83114877068944070": "2026-12-07",
@@ -47955,6 +47960,13 @@
    "location": "Bangalore, India",
    "title": "Software Development Engineer - Full Stack and AI Applications",
    "url": "https://careers.qualcomm.com/careers/job/446722986773",
+   "years": null
+  },
+  {
+   "company": "Razorpay",
+   "location": "Bengaluru",
+   "title": "Analyst, Financial Operations",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764211005",
    "years": null
   }
  ],
