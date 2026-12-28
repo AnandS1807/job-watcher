@@ -134,6 +134,31 @@ powershell -ExecutionPolicy Bypass -File pc-task.ps1
 Profiles and commands still work only through Telegram. After the PC was off, it catches up on jobs posted in the
 last 3 days. `state/workday.log` shows what each check did; add `-Remove` to the command to delete the task.
 
+## Applying: the Prepare button and `Apply.cmd`
+
+Alerts for profile **A** have a **📝 Prepare** button under each job. Tap the ones you like, then double-click `Apply.cmd` on
+the PC when you have time. It opens each application in Chrome, fills in what it can and shows a list of what is left.
+**You check every form and press Submit yourself.** Taps take about 10 minutes to arrive.
+
+One-time setup:
+
+```powershell
+.venv\Scripts\python.exe -m pip install -r requirements-apply.txt
+```
+
+Then run `Apply.cmd` once. It makes a private folder, `job-applications`, in your user folder. Fill in `answers.yml` there and
+add your resume as `resume.pdf`. That folder is outside this repository on purpose: the repository may be public.
+
+- **Fills in:** Greenhouse, Lever and Ashby. Other sites are opened for you to do yourself.
+- **Always left for you:** consents, privacy notices, gender, ethnicity and similar surveys, and anything it isn't sure about.
+- **Remembers:** when you type an answer it didn't have and submit, it uses it next time a form asks the same question.
+- **Before you submit:** these sites receive your resume as soon as it is attached, and Ashby also saves answers as they are typed.
+  So only prepare jobs you mean to apply for.
+- One job from a link: `Apply.cmd https://jobs.lever.co/company/job-id`. What is waiting: `Apply.cmd --list`.
+- Which jobs you tapped can't be read from this repository: `state/seen.json` holds only a code made with your bot token.
+- To give another profile the buttons, change `APPLY_PROFILE` in `watcher.py`.
+- Tests: `.venv\Scripts\python.exe -m unittest discover tests`
+
 ## Changing the list later
 
 Edit `companies.xlsx` and push it again (or upload it on github.com). New companies are picked up

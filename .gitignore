@@ -6,3 +6,9 @@ __pycache__/
 .env
 state/workday.json
 state/workday.log
+
+# personal data belongs in the job-applications folder, outside this repo
+answers.yml
+applications.json
+learned.json
+resume*.pdf

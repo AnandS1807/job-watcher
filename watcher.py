@@ -12,6 +12,8 @@ matching job appears.
 from __future__ import annotations
 
 import argparse
+import hashlib
+import hmac
 import json
 import os
 import re
@@ -45,6 +47,8 @@ MAX_JOBS_PER_ALERT = 15
 MAX_LOOKUPS = 150  # job detail pages opened per run, to learn real locations and experience asked
 PUBLIC = "PUBLIC"  # this profile's jobs go only into the WhatsApp digest, in the public Telegram group
 DIGEST_HOURS = (9, 18)  # when the WhatsApp digest is sent, India time
+APPLY_PROFILE = "A"  # this profile's alerts get "Prepare" buttons, read by apply.py on the PC
+APPLY_DAYS = 21  # how long alerted jobs and button taps are remembered
 OUTBOX_LIMIT = 200  # undelivered Telegram messages kept for the next run
 
 SESSION = requests.Session()
@@ -821,9 +825,11 @@ def guess_feed(c: Company, page_jobs: list[Job]) -> tuple[str, tuple[str, ...], 
 # --------------------------------------------------------------------------- telegram
 
 
-def _tg_post(text: str, chat: str) -> None:
+def _tg_post(text: str, chat: str, buttons: list | None = None) -> None:
     token = os.environ["TELEGRAM_BOT_TOKEN"]
     data = {"chat_id": chat, "text": text, "parse_mode": "HTML", "disable_web_page_preview": "true"}
+    if buttons:
+        data["reply_markup"] = json.dumps({"inline_keyboard": buttons})
     for _ in range(4):
         r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage", data=data, timeout=TIMEOUT)
         if r.ok:
@@ -846,14 +852,15 @@ class Sender:
 
     def __init__(self, state: dict, dry_run: bool, chat: str = "", outbox: str = "outbox"):
         self.chat = chat
-        self.outbox: list[str] = state.setdefault(outbox, [])
+        self.outbox: list = state.setdefault(outbox, [])
         self.dry_run = dry_run
         self.down = False  # Telegram unreachable or refusing us: queue the rest without trying
         self.failed = False
 
-    def __call__(self, text: str) -> None:
+    def __call__(self, text: str, buttons: list | None = None) -> None:
         if self.dry_run:
-            print("\n----- telegram -----\n" + re.sub(r"<[^>]+>", "", text) + "\n--------------------")
+            labels = "".join(f"\n[{b['text']}]" for row in buttons or [] for b in row)
+            print("\n----- telegram -----\n" + re.sub(r"<[^>]+>", "", text) + labels + "\n--------------------")
             return
         chunk = ""
         for line in text.split("\n"):
@@ -861,26 +868,26 @@ class Sender:
                 self._deliver(chunk)
                 chunk = ""
             chunk += line + "\n"
-        self._deliver(chunk)
+        self._deliver(chunk, buttons)
 
     def flush(self) -> None:
         """Send what an earlier run could not."""
         waiting = self.outbox[:]
         self.outbox.clear()
-        for chunk in waiting:
-            self._deliver(chunk)
+        for item in waiting:  # a plain text, or [text, buttons]
+            self._deliver(*(item if isinstance(item, list) else [item]))
 
-    def _deliver(self, chunk: str) -> None:
+    def _deliver(self, chunk: str, buttons: list | None = None) -> None:
         if not self.down:
             try:
-                return _tg_post(chunk, self.chat)
+                return _tg_post(chunk, self.chat, buttons)
             except Exception as e:
                 self.failed = True
                 # A 400 can be about this one message; anything else will hit the others too.
                 self.down = not (isinstance(e, RuntimeError) and " 400 " in str(e))
                 # A network error's text contains the bot token in its URL: print only its type.
                 print(f"[warn] Telegram message kept for the next run: {e if isinstance(e, RuntimeError) else type(e).__name__}")
-        self.outbox.append(chunk)
+        self.outbox.append([chunk, buttons] if buttons else chunk)
         del self.outbox[:-OUTBOX_LIMIT]
 
 
@@ -943,6 +950,46 @@ def people_line(c: Company, keywords: list[str]) -> str:
     return "👥 People there: " + " · ".join(link(r.replace(" + ", " ")) for r in list(dict.fromkeys(["recruiter", *keywords]))[:5])
 
 
+# --------------------------------------------------------------------------- applications
+
+
+def apply_id(url: str) -> str:
+    return hashlib.sha256(url.encode()).hexdigest()[:16]
+
+
+def tap_key(job_id: str) -> str:
+    """How a tapped job is written in the saved state. That file may be public, so it must not show
+    which jobs you picked: only someone with the bot token can tell."""
+    return hmac.new(os.environ["TELEGRAM_BOT_TOKEN"].encode(), job_id.encode(), hashlib.sha256).hexdigest()[:24]
+
+
+def prepare_buttons(state: dict, c: Company, jobs: list[Job]) -> list:
+    """One "Prepare" button per job, and a note of each job so apply.py can find it from the button."""
+    since = time.time() - APPLY_DAYS * 86400
+    known = state["apply_jobs"] = {k: v for k, v in state.get("apply_jobs", {}).items() if v["at"] > since}
+    rows = []
+    for j in jobs:
+        jid = apply_id(j.url)
+        known[jid] = {"at": time.time(), "company": c.name, "title": " ".join(j.title.split()), "location": j.location[:200],
+                      "url": j.url, "detail": j.detail}
+        title = known[jid]["title"]
+        rows.append([{"text": "📝 Prepare: " + (title if len(title) <= 40 else title[:39] + "…"), "callback_data": "prep:" + jid}])
+    return rows
+
+
+def remember_taps(state: dict, texts: list[str], send) -> None:
+    """Save the jobs whose Prepare button was tapped, and forget old taps."""
+    since = time.time() - APPLY_DAYS * 86400
+    taps = state["apply_taps"] = {k: at for k, at in state.get("apply_taps", {}).items() if at > since}
+    names = []
+    for jid in dict.fromkeys(t.split()[1] for t in texts):
+        taps[tap_key(jid)] = time.time()
+        j = state.get("apply_jobs", {}).get(jid)
+        names.append(f"• {escape(j['title'])}, {escape(j['company'])}" if j else "• a job from a Workday company")
+    if names:
+        send("📝 <b>Saved for your next apply session</b>\n" + "\n".join(names) + "\n\nOpen <b>Apply</b> on your PC when you're ready.")
+
+
 # --------------------------------------------------------------------------- telegram commands
 
 HELP = """<b>Job watcher commands</b>
@@ -992,14 +1039,25 @@ def describe_profile(name: str, p: dict) -> str:
 
 
 def read_commands(state: dict) -> list[str]:
-    """New messages you sent the bot, oldest first. Messages from anyone else are ignored."""
+    """New messages you sent the bot, oldest first. Messages from anyone else are ignored.
+    A tap on a Prepare button is returned as "/prepare <job id>"."""
     token, chat = os.environ["TELEGRAM_BOT_TOKEN"], str(os.environ["TELEGRAM_CHAT_ID"])
     r = requests.get(f"https://api.telegram.org/bot{token}/getUpdates",
-                     params={"offset": state.get("tg_offset", 0), "timeout": 0, "allowed_updates": '["message"]'}, timeout=TIMEOUT)
+                     params={"offset": state.get("tg_offset", 0), "timeout": 0, "allowed_updates": '["message","callback_query"]'}, timeout=TIMEOUT)
     r.raise_for_status()
     texts = []
     for u in r.json().get("result", []):
         state["tg_offset"] = u["update_id"] + 1
+        tap = u.get("callback_query") or {}
+        if tap:
+            m = re.fullmatch(r"prep:([0-9a-f]{16})", tap.get("data") or "")
+            if m and str(((tap.get("message") or {}).get("chat") or {}).get("id")) == chat:
+                texts.append(f"/prepare {m.group(1)}")
+                try:  # stops the button's spinner; Telegram refuses when the tap is more than a moment old
+                    requests.post(f"https://api.telegram.org/bot{token}/answerCallbackQuery", data={"callback_query_id": tap["id"], "text": "Saved"}, timeout=5)
+                except requests.RequestException:
+                    pass
+            continue
         msg = u.get("message") or {}
         text = (msg.get("text") or "").strip()
         # Only commands: in a group the bot also sees normal chat, which it must not answer.
@@ -1278,6 +1336,8 @@ def run(check: bool, dry_run: bool, skip_workday: bool = False, pc: bool = False
     elif not (check or dry_run):
         try:
             texts = read_commands(state)
+            remember_taps(state, [t for t in texts if re.fullmatch(r"/prepare [0-9a-f]{16}", t)], tg_send)
+            texts = [t for t in texts if not re.fullmatch(r"/prepare [0-9a-f]{16}", t)]
             others = [t for t in texts if not re.match(r"/digest\b", t, re.I)]
             if len(others) < len(texts):
                 digest_asked, state["digest_asked"] = True, time.time()  # the saved time tells the PC to send its part
@@ -1378,7 +1438,7 @@ def run(check: bool, dry_run: bool, skip_workday: bool = False, pc: bool = False
             if len(hits) > MAX_JOBS_PER_ALERT:
                 lines.append(f'…and {len(hits) - MAX_JOBS_PER_ALERT} more: <a href="{escape(c.url, quote=True)}">careers page</a>')
             lines.append("\n" + people_line(c, [k for _, k in hits]))
-            tg_send("\n".join(lines))
+            tg_send("\n".join(lines), prepare_buttons(state, c, [j for j, _ in hits[:MAX_JOBS_PER_ALERT]]) if name == APPLY_PROFILE else None)
 
     send_digest(state, public_send, tg_send, digest_asked, time.time(), " from Workday companies" if pc else "")
     for name, terms in searches:

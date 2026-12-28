@@ -1,0 +1,40 @@
+# Your answers for job applications. apply.py copies this file to the private folder
+# (job-applications, in your user folder). Fill in THAT copy, never this one: this repository is public.
+# Leave a line empty and the question is left for you.
+
+first_name:
+last_name:
+email:
+phone:              # with country code, in quotes: "+91 98765 43210"
+location:           # "City, State, Country"
+state:
+country:
+linkedin:
+github:
+portfolio:
+resume: resume.pdf  # a file in the private folder
+
+current_company:
+current_title:
+years_experience:
+notice_period:      # for example: 30 days
+current_salary:
+expected_salary:
+
+willing_to_relocate:   # yes or no
+can_work_from_office:  # yes or no
+# Several wordings in [ ] help with dropdowns: the first one the form has is chosen.
+how_heard: [Company website, Company careers page, Careers page, Corporate website, Website]
+
+school:
+degree:             # for example: Bachelor's Degree
+discipline:
+cgpa:
+
+# Used for "Why do you want to work here?". {company} and {title} are replaced.
+why_company:
+
+# Your own rules, used before everything else. "match" is any part of the question.
+custom:
+#  - match: years of experience do you have with python
+#    answer: 2
