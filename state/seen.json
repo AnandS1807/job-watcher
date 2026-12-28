@@ -506,8 +506,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2235,7 +2235,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1639,
+   "fails": 1640,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9136,7 +9136,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1639,
+   "fails": 1640,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -18271,7 +18271,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/algolia": {
-   "count": 21,
+   "count": 22,
    "fails": 0,
    "seen": {
     "5256159004": "2026-12-28",
@@ -18307,7 +18307,7 @@
     "6277527004": "2026-12-28",
     "6277541004": "2026-12-28",
     "6279733004": "2026-12-28",
-    "6285944004": "2026-12-22",
+    "6285944004": "2026-12-28",
     "6288671004": "2026-12-28",
     "6288672004": "2026-12-28",
     "6288718004": "2026-12-28",
@@ -30649,7 +30649,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1639,
+   "fails": 1640,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -35365,7 +35365,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1639,
+   "fails": 1640,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -37644,7 +37644,8 @@
     "210820028": "2026-12-28",
     "210820044": "2026-12-27",
     "210820082": "2026-12-28",
-    "210820170": "2026-12-28"
+    "210820170": "2026-12-28",
+    "210820179": "2026-12-28"
    },
    "started": "2026-12-03"
   },
@@ -43392,6 +43393,7 @@
     "10637588": "2026-12-28",
     "10637618": "2026-12-28",
     "10637619": "2026-12-28",
+    "10637629": "2026-12-28",
     "10637634": "2026-12-27",
     "10637640": "2026-12-28",
     "10637653": "2026-12-28",
@@ -43455,6 +43457,8 @@
     "10638096": "2026-12-28",
     "10638121": "2026-12-28",
     "10638144": "2026-12-28",
+    "10638164": "2026-12-28",
+    "10638168": "2026-12-28",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
