@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2224,7 +2224,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1586,
+   "fails": 1587,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9119,7 +9119,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1586,
+   "fails": 1587,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13397,7 +13397,8 @@
     "744000169093149": "2026-12-28",
     "744000169093320": "2026-12-28",
     "744000169098330": "2026-12-28",
-    "744000169102948": "2026-12-28"
+    "744000169102948": "2026-12-28",
+    "744000169104059": "2026-12-28"
    },
    "started": "2026-12-03"
   },
@@ -24438,7 +24439,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
-   "count": 440,
+   "count": 441,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-28",
@@ -24958,6 +24959,7 @@
     "8495000": "2026-12-28",
     "8499562": "2026-12-28",
     "8500222": "2026-12-28",
+    "8500341": "2026-12-28",
     "8500534": "2026-12-28",
     "8500971": "2026-12-28",
     "8501248": "2026-12-28",
@@ -30565,7 +30567,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1586,
+   "fails": 1587,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -35252,7 +35254,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1586,
+   "fails": 1587,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -36548,7 +36550,7 @@
     "210812573": "2026-12-04",
     "210812574": "2026-12-03",
     "210812578": "2026-12-07",
-    "210812580": "2026-12-16",
+    "210812580": "2026-12-28",
     "210812616": "2026-12-22",
     "210812617": "2026-12-14",
     "210812673": "2026-12-14",
@@ -37477,6 +37479,7 @@
     "210819748": "2026-12-28",
     "210819757": "2026-12-23",
     "210819759": "2026-12-23",
+    "210819763": "2026-12-28",
     "210819775": "2026-12-28",
     "210819780": "2026-12-23",
     "210819797": "2026-12-23",
@@ -37495,6 +37498,8 @@
     "210819956": "2026-12-28",
     "210819964": "2026-12-28",
     "210819966": "2026-12-28",
+    "210819972": "2026-12-28",
+    "210819977": "2026-12-28",
     "210820001": "2026-12-28",
     "210820044": "2026-12-27"
    },
@@ -48154,6 +48159,13 @@
    "title": "Software Engineer III \u2013 Java Backend, Microservices & Payments",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819748",
    "years": 3
+  },
+  {
+   "company": "JPMorgan Chase",
+   "location": "Mumbai, Maharashtra, India",
+   "title": "Trade Lifecycle Analyst",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819972",
+   "years": null
   }
  ],
  "digest_at": 1798428765.2959485,
