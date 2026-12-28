@@ -535,7 +535,7 @@
     "1970393556938683": "2026-12-16",
     "1970393556938801": "2026-12-14",
     "1970393556938879": "2026-12-09",
-    "1970393556939266": "2026-12-18",
+    "1970393556939266": "2026-12-28",
     "1970393556939563": "2026-12-14",
     "1970393556939564": "2026-12-16",
     "1970393556939567": "2026-12-14",
@@ -2220,7 +2220,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1561,
+   "fails": 1562,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9108,7 +9108,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1561,
+   "fails": 1562,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13357,9 +13357,12 @@
     "744000169077709": "2026-12-28",
     "744000169078059": "2026-12-28",
     "744000169078639": "2026-12-28",
+    "744000169079112": "2026-12-28",
     "744000169079149": "2026-12-28",
     "744000169079289": "2026-12-28",
-    "744000169079659": "2026-12-28"
+    "744000169079659": "2026-12-28",
+    "744000169079849": "2026-12-28",
+    "744000169080139": "2026-12-28"
    },
    "started": "2026-12-03"
   },
@@ -16623,7 +16626,7 @@
     "155682_GS_MID_CAREER": "2026-12-11",
     "158823_GS_MID_CAREER": "2026-12-17",
     "159964_GS_MID_CAREER": "2026-12-28",
-    "160096_GS_MID_CAREER": "2026-12-21",
+    "160096_GS_MID_CAREER": "2026-12-28",
     "161052_GS_MID_CAREER": "2026-12-28",
     "163039_GS_MID_CAREER": "2026-12-04",
     "163530_GS_MID_CAREER": "2026-12-09",
@@ -30515,7 +30518,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1561,
+   "fails": 1562,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31173,7 +31176,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.jobvite.com/nutanix/jobs": {
-   "count": 118,
+   "count": 117,
    "fails": 0,
    "seen": {
     "https://jobs.jobvite.com/nutanix/job/o06yAfwY": "2026-12-14",
@@ -34389,7 +34392,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 120,
+   "count": 121,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -34605,7 +34608,8 @@
     "6000000001673735": "2026-12-28",
     "6000000001673760": "2026-12-28",
     "6000000001673864": "2026-12-28",
-    "6000000001673869": "2026-12-28"
+    "6000000001673869": "2026-12-28",
+    "6000000001673997": "2026-12-28"
    },
    "started": "2026-12-11"
   },
@@ -35175,7 +35179,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1561,
+   "fails": 1562,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
