@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2222,7 +2222,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1578,
+   "fails": 1579,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9116,7 +9116,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1578,
+   "fails": 1579,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -19385,7 +19385,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/cloudflare": {
-   "count": 541,
+   "count": 540,
    "fails": 0,
    "seen": {
     "5390243": "2026-12-28",
@@ -30558,7 +30558,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1578,
+   "fails": 1579,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -34445,7 +34445,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 121,
+   "count": 120,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -35239,7 +35239,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1578,
+   "fails": 1579,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -36417,6 +36417,7 @@
     "210811649": "2026-12-07",
     "210811661": "2026-12-15",
     "210811669": "2026-12-07",
+    "210811675": "2026-12-28",
     "210811681": "2026-12-16",
     "210811693": "2026-12-03",
     "210811713": "2026-12-07",
@@ -44641,6 +44642,7 @@
     "139021143511048902": "2026-12-23",
     "139038684157485766": "2026-12-07",
     "139048201805013702": "2026-12-09",
+    "139072640168927942": "2026-12-28",
     "139128874175734470": "2026-12-28",
     "139135058928640710": "2026-12-24",
     "139145311015576262": "2026-12-04",
