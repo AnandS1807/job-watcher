@@ -506,8 +506,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2232,7 +2232,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1628,
+   "fails": 1629,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9132,7 +9132,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1628,
+   "fails": 1629,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -16841,6 +16841,7 @@
     "183283_GS_MID_CAREER": "2026-12-28",
     "183356_GS_MID_CAREER": "2026-12-10",
     "183377_GS_MID_CAREER": "2026-12-14",
+    "183413_GS_MID_CAREER": "2026-12-28",
     "184063_GS_MID_CAREER": "2026-12-16",
     "184073_GS_MID_CAREER": "2026-12-17",
     "184090_GS_MID_CAREER": "2026-12-18",
@@ -30158,6 +30159,7 @@
     "0b830c52-5bdc-4149-8937-9a78e011fcbe": "2026-12-28",
     "0be92cda-a07a-4df5-a8a3-5ca11c3f791d": "2026-12-28",
     "0d7f4c12-fc1b-481d-b61b-4984ece8606d": "2026-12-28",
+    "0daa902f-64ce-4aba-a015-abcca5f867e8": "2026-12-28",
     "0ddafec6-21fb-4b2a-b7ba-7d137695340c": "2026-12-28",
     "0ddbb960-df61-4d19-82f1-e6cd5ab8dd64": "2026-12-28",
     "0ded6dad-82a0-4c4e-a618-e442fd02ec63": "2026-12-28",
@@ -30635,7 +30637,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1628,
+   "fails": 1629,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -35345,7 +35347,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1628,
+   "fails": 1629,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -37405,6 +37407,7 @@
     "210818307": "2026-12-24",
     "210818313": "2026-12-21",
     "210818319": "2026-12-28",
+    "210818323": "2026-12-28",
     "210818332": "2026-12-21",
     "210818337": "2026-12-28",
     "210818342": "2026-12-21",
@@ -37557,8 +37560,10 @@
     "210819506": "2026-12-23",
     "210819516": "2026-12-28",
     "210819521": "2026-12-23",
+    "210819528": "2026-12-28",
     "210819558": "2026-12-28",
     "210819573": "2026-12-28",
+    "210819579": "2026-12-28",
     "210819601": "2026-12-28",
     "210819602": "2026-12-28",
     "210819605": "2026-12-28",
