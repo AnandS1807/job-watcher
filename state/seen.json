@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2221,7 +2221,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1566,
+   "fails": 1567,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9111,7 +9111,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1566,
+   "fails": 1567,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -30535,7 +30535,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1566,
+   "fails": 1567,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -30653,6 +30653,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Antwerpen-Metal-Trades-Jobleader-Raffinaderij-Antwerpen-VAN-2030/1459380900/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Antwerpen-Process-Operator-Raffinaderij-Antwerpen-VAN-2030/1439930400/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Antwerpen-Senior-Ecotoxicologist-VAN-2030/1429303900/": "2026-12-10",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-2026INH-Procurement-Operations-Execution-Specialist-Associate-KA-560066/1397506900/": "2026-12-28",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-2027ING-Wells-Research-Engineer-%28Fluid-Mechanics%29-KA-560066/1459921600/": "2026-12-21",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-2027INH-Completions-Engineer%28INDIA-ONLY%29-KA-560066/1459923500/": "2026-12-21",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-2027INH-Full-Stack-Web-Developer%28ASP_NET%2CC%29-KA-560066/1460219300/": "2026-12-24",
@@ -31006,6 +31007,8 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Praha-Fuels-Products-Technologist-Prah-13000/1450828500/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Praha-Heavy-Duty-Engine-Reliability-&-Biodiesel-Technology-Intern-Prague-Prah-13000/1459929400/": "2026-12-21",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Praha-Technical-Sales-Engineer-Industrial-Lubricants-%28German-Speaking%29-Prah-13000/1422843800/": "2026-12-23",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Praha-Technology-Operations-Specialist-Prah-13000/1406210000/": "2026-12-28",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Praha-Technology-Support-Engineer-Prah-13000/1406197400/": "2026-12-28",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Praha-Wind-&-Mining-Technology-Intern-Prague-Prah-13000/1459928600/": "2026-12-21",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Riverton-Field-Operator-%28Riverton%2C-WY%29-WY-82501/1447415000/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Rotterdam-Internship-Engineer-Netherlands-ZH-3197-KA/1438129000/": "2026-12-09",
@@ -31095,6 +31098,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Full-Stack-Web-Developer-Advanced-WDF-Lead-Developer-TX-77389/1446543600/": "2026-12-28",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Geomechanics-Research-Engineer-TX-77389/1394957200/": "2026-12-19",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Global-Trading-Process-Advisor%2C-Americas-Power-TX-77389/1439169300/": "2026-12-12",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-HR-Business-Partner-TX-77389/1416173600/": "2026-12-28",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-HR-Technology-Advisor-TX-77389/1450014100/": "2026-12-13",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Identity-&-Access-Management-Technologist-Advanced-TX-77389/1446542900/": "2026-12-28",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Laboratory-Technologist-Full-Time-TX-77389/1449118100/": "2026-12-11",
@@ -31180,6 +31184,7 @@
     "https://jobs.exxonmobil.com/Imperial/job/Sarnia-Industrial-Control-Systems-Engineer-ON-N7T-7M5/1450633000/": "2026-12-15",
     "https://jobs.exxonmobil.com/job/Fawley-Electrical-Engineer-HAM-SO45-1TX/1442163900/": "2026-12-22",
     "https://jobs.exxonmobil.com/job/Fawley-Regional-Experienced-Talent-Recruiter-HAM-SO45-1TX/1393640100/": "2026-12-16",
+    "https://jobs.exxonmobil.com/job/London-Allegro-ETRM-Business-Analyst-LND/1436355900/": "2026-12-28",
     "https://jobs.exxonmobil.com/job/London-Lead-Crude-Quantitative-Risk-Modeler-LND/1394606000/": "2026-12-19",
     "https://jobs.exxonmobil.com/job/London-Lead-Power-Quantitative-Risk-Modeler-LND/1394600700/": "2026-12-19",
     "https://jobs.exxonmobil.com/job/London-Lead-Products-Quantitative-Risk-Modeler-LND/1394609800/": "2026-12-19",
@@ -31613,7 +31618,8 @@
   },
   "https://jobs.lever.co/palantir": {
    "count": 315,
-   "fails": 0,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "00c2c97b-8514-4617-9883-e53e486b6dcd": "2026-12-28",
     "0492e9c4-9ba9-4da0-896f-75be5151bae9": "2026-12-28",
@@ -34411,7 +34417,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 120,
+   "count": 121,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -34628,7 +34634,9 @@
     "6000000001673760": "2026-12-28",
     "6000000001673864": "2026-12-28",
     "6000000001673869": "2026-12-28",
-    "6000000001673997": "2026-12-28"
+    "6000000001673997": "2026-12-28",
+    "6000000001674022": "2026-12-28",
+    "6000000001674067": "2026-12-28"
    },
    "started": "2026-12-11"
   },
@@ -35154,6 +35162,7 @@
     "306519": "2026-12-28",
     "306574": "2026-12-28",
     "306658": "2026-12-28",
+    "306675": "2026-12-28",
     "306681": "2026-12-28",
     "306687": "2026-12-28",
     "306688": "2026-12-28",
@@ -35199,7 +35208,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1566,
+   "fails": 1567,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -43867,6 +43876,7 @@
     "110935613628129990": "2026-12-09",
     "110947051126039238": "2026-12-17",
     "110972477332431558": "2026-12-18",
+    "111027092136567494": "2026-12-28",
     "111032654119215814": "2026-12-04",
     "111046801741488838": "2026-12-11",
     "111080641788814022": "2026-12-16",
@@ -44111,6 +44121,7 @@
     "119160643503694534": "2026-12-28",
     "119215980936078022": "2026-12-16",
     "119243660926558918": "2026-12-11",
+    "119253088379773638": "2026-12-28",
     "119266540217344710": "2026-12-23",
     "119462940481856198": "2026-12-23",
     "119482216295080646": "2026-12-21",
@@ -44198,7 +44209,7 @@
     "122624500268180166": "2026-12-28",
     "122676641171153606": "2026-12-17",
     "122721721147892422": "2026-12-17",
-    "122774325907333830": "2026-12-23",
+    "122774325907333830": "2026-12-28",
     "122834489809216198": "2026-12-18",
     "122855900221186758": "2026-12-07",
     "122865757171131078": "2026-12-16",
@@ -44265,7 +44276,7 @@
     "125139066181034694": "2026-12-18",
     "125161163787772614": "2026-12-08",
     "125320531770516166": "2026-12-11",
-    "125325901553377990": "2026-12-15",
+    "125325901553377990": "2026-12-28",
     "125366630728245958": "2026-12-22",
     "125440242172732102": "2026-12-07",
     "125451297418552006": "2026-12-07",
@@ -44997,6 +45008,7 @@
     "80661574569599686": "2026-12-11",
     "80661737778356934": "2026-12-03",
     "80673213930971846": "2026-12-04",
+    "80684728738292422": "2026-12-28",
     "80736388604928710": "2026-12-18",
     "80757244966118086": "2026-12-21",
     "80869536886072006": "2026-12-08",
@@ -45034,7 +45046,7 @@
     "82119415318880966": "2026-12-04",
     "82147027663626950": "2026-12-22",
     "82214613268996806": "2026-12-17",
-    "82237874811871942": "2026-12-22",
+    "82237874811871942": "2026-12-28",
     "82241001548063430": "2026-12-17",
     "82332995452576454": "2026-12-03",
     "82373355260256966": "2026-12-17",
@@ -45168,6 +45180,7 @@
     "87517386051068614": "2026-12-23",
     "87545840209404614": "2026-12-11",
     "87597920982835910": "2026-12-14",
+    "87599832243282630": "2026-12-28",
     "87605845197497030": "2026-12-28",
     "87659863001178822": "2026-12-14",
     "87691074528518854": "2026-12-18",
@@ -45398,7 +45411,7 @@
     "95934065957315270": "2026-12-11",
     "95936449664164550": "2026-12-18",
     "95949141292524230": "2026-12-07",
-    "95956687550063302": "2026-12-23",
+    "95956687550063302": "2026-12-28",
     "95959303185146566": "2026-12-11",
     "96048874728104646": "2026-12-21",
     "96069387491910342": "2026-12-23",
