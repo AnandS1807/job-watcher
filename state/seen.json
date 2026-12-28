@@ -503,8 +503,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2220,7 +2220,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1560,
+   "fails": 1561,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8276,8 +8276,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -9108,7 +9108,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1560,
+   "fails": 1561,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13357,7 +13357,9 @@
     "744000169077709": "2026-12-28",
     "744000169078059": "2026-12-28",
     "744000169078639": "2026-12-28",
-    "744000169079149": "2026-12-28"
+    "744000169079149": "2026-12-28",
+    "744000169079289": "2026-12-28",
+    "744000169079659": "2026-12-28"
    },
    "started": "2026-12-03"
   },
@@ -30513,7 +30515,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1560,
+   "fails": 1561,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -33453,7 +33455,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.smartrecruiters.com/PHONEPELIMITED": {
-   "count": 185,
+   "count": 184,
    "fails": 0,
    "seen": {
     "1000000000001173": "2026-12-28",
@@ -33825,7 +33827,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 416,
+   "count": 412,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-28",
@@ -35173,7 +35175,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1560,
+   "fails": 1561,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -35672,6 +35674,7 @@
     "210789284": "2026-12-04",
     "210789370": "2026-12-03",
     "210789439": "2026-12-10",
+    "210789446": "2026-12-28",
     "210789564": "2026-12-08",
     "210789752": "2026-12-27",
     "210789770": "2026-12-04",
@@ -43636,6 +43639,7 @@
     "104417223367369414": "2026-12-23",
     "104434270092567238": "2026-12-08",
     "104469999925502662": "2026-12-23",
+    "104610101758698182": "2026-12-28",
     "104628411204281030": "2026-12-07",
     "104635167187837638": "2026-12-17",
     "104658106608165574": "2026-12-16",
@@ -43821,6 +43825,7 @@
     "110561831214293702": "2026-12-11",
     "110603440857457350": "2026-12-14",
     "110638822798041798": "2026-12-03",
+    "110688202037043910": "2026-12-28",
     "110706468532953798": "2026-12-07",
     "110746390253970118": "2026-12-16",
     "110768487860708038": "2026-12-09",
@@ -44126,7 +44131,7 @@
     "120872449964155590": "2026-12-09",
     "120882500187628230": "2026-12-16",
     "120909554186625734": "2026-12-24",
-    "120944738558714566": "2026-12-24",
+    "120944738558714566": "2026-12-28",
     "121002261055709894": "2026-12-09",
     "121143737278440134": "2026-12-14",
     "121209725155975878": "2026-12-09",
@@ -44153,6 +44158,7 @@
     "122079435632321222": "2026-12-14",
     "122129668496073414": "2026-12-21",
     "122134925536043718": "2026-12-18",
+    "122202287803114182": "2026-12-28",
     "122205676532310726": "2026-12-08",
     "122238107830362822": "2026-12-23",
     "122331085282386630": "2026-12-28",
@@ -45381,6 +45387,7 @@
     "96496079607866054": "2026-12-03",
     "96524585305809606": "2026-12-23",
     "96527093566710470": "2026-12-17",
+    "96607031498023622": "2026-12-28",
     "96632169941607110": "2026-12-07",
     "96634592303162054": "2026-12-11",
     "96817055398798022": "2026-12-24",
@@ -47986,6 +47993,13 @@
    "title": "Analyst, Customer Insights",
    "url": "https://talent.lowes.com/in/en/job/JR-02652511",
    "years": null
+  },
+  {
+   "company": "JPMorgan Chase",
+   "location": "Mumbai, Maharashtra, India",
+   "title": "Relationship Partner - Analyst",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210789446",
+   "years": 2
   }
  ],
  "digest_at": 1798428765.2959485,
