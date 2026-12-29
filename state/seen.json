@@ -506,8 +506,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1680,6 +1680,7 @@
     "1970393557138461": "2026-12-22",
     "1970393557138471": "2026-12-16",
     "1970393557138472": "2026-12-16",
+    "1970393557138475": "2026-12-29",
     "1970393557138484": "2026-12-22",
     "1970393557138498": "2026-12-15",
     "1970393557138500": "2026-12-17",
@@ -2243,7 +2244,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1669,
+   "fails": 1670,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9177,7 +9178,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1669,
+   "fails": 1670,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13491,7 +13492,9 @@
     "744000169156109": "2026-12-29",
     "744000169156209": "2026-12-29",
     "744000169181519": "2026-12-29",
-    "744000169181709": "2026-12-29"
+    "744000169181709": "2026-12-29",
+    "744000169183749": "2026-12-29",
+    "744000169183859": "2026-12-29"
    },
    "started": "2026-12-03"
   },
@@ -14865,6 +14868,7 @@
     "25021018": "2026-12-29",
     "25021022": "2026-12-29",
     "25021023": "2026-12-29",
+    "25021027": "2026-12-29",
     "25021037": "2026-12-29",
     "25021038": "2026-12-29",
     "25021040": "2026-12-29",
@@ -30699,7 +30703,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1669,
+   "fails": 1670,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -35420,7 +35424,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1669,
+   "fails": 1670,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
