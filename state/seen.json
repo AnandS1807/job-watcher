@@ -1945,8 +1945,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 85,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-29",
     "05306D3DE2": "2026-12-29",
@@ -2258,7 +2257,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1719,
+   "fails": 1720,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9265,7 +9264,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1719,
+   "fails": 1720,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -30870,7 +30869,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1719,
+   "fails": 1720,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -33862,7 +33861,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.smartrecruiters.com/PHONEPELIMITED": {
-   "count": 187,
+   "count": 186,
    "fails": 0,
    "seen": {
     "1000000000001173": "2026-12-29",
@@ -35617,7 +35616,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1719,
+   "fails": 1720,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -37895,6 +37894,7 @@
     "210819818": "2026-12-29",
     "210819824": "2026-12-29",
     "210819825": "2026-12-29",
+    "210819826": "2026-12-29",
     "210819828": "2026-12-29",
     "210819839": "2026-12-29",
     "210819840": "2026-12-29",
@@ -37931,7 +37931,8 @@
     "210820170": "2026-12-29",
     "210820179": "2026-12-29",
     "210820255": "2026-12-29",
-    "210820259": "2026-12-29"
+    "210820259": "2026-12-29",
+    "210820264": "2026-12-29"
    },
    "started": "2026-12-03"
   },
