@@ -516,8 +516,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2272,7 +2272,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1786,
+   "fails": 1787,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9289,7 +9289,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1786,
+   "fails": 1787,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -19515,7 +19515,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/block": {
-   "count": 169,
+   "count": 170,
    "fails": 0,
    "seen": {
     "4901418008": "2026-12-29",
@@ -19523,6 +19523,7 @@
     "5021176008": "2026-12-29",
     "5025529008": "2026-12-29",
     "5043053008": "2026-12-10",
+    "5100615008": "2026-12-29",
     "5108007008": "2026-12-29",
     "5108009008": "2026-12-29",
     "5109493008": "2026-12-07",
@@ -30985,7 +30986,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1786,
+   "fails": 1787,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -35754,7 +35755,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1786,
+   "fails": 1787,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -36932,6 +36933,7 @@
     "210811369": "2026-12-16",
     "210811373": "2026-12-16",
     "210811374": "2026-12-11",
+    "210811383": "2026-12-29",
     "210811384": "2026-12-11",
     "210811387": "2026-12-29",
     "210811392": "2026-12-05",
@@ -37627,6 +37629,7 @@
     "210816653": "2026-12-15",
     "210816665": "2026-12-21",
     "210816694": "2026-12-29",
+    "210816695": "2026-12-29",
     "210816707": "2026-12-22",
     "210816711": "2026-12-22",
     "210816713": "2026-12-22",
@@ -45266,6 +45269,7 @@
     "130830069646926534": "2026-12-16",
     "130863780845232838": "2026-12-09",
     "130881991506567878": "2026-12-11",
+    "130934093754835654": "2026-12-29",
     "131007468976120518": "2026-12-28",
     "131093729099293382": "2026-12-29",
     "131108624045875910": "2026-12-24",
@@ -45794,6 +45798,7 @@
     "77065023347663558": "2026-12-10",
     "77092439566754502": "2026-12-08",
     "77102352351273670": "2026-12-14",
+    "77126468592640710": "2026-12-29",
     "77140195308118726": "2026-12-24",
     "77177987799098054": "2026-12-08",
     "77203301262598854": "2026-12-15",
