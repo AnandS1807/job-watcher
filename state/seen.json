@@ -516,8 +516,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2272,7 +2272,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1783,
+   "fails": 1784,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9289,7 +9289,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1783,
+   "fails": 1784,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -30981,7 +30981,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1783,
+   "fails": 1784,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -35750,7 +35750,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1783,
+   "fails": 1784,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -44421,6 +44421,7 @@
     "102101136483197638": "2026-12-19",
     "102110538166608582": "2026-12-15",
     "102154047527494342": "2026-12-14",
+    "102185163223376582": "2026-12-29",
     "102191468235367110": "2026-12-23",
     "102222598158328518": "2026-12-22",
     "102318479008244422": "2026-12-29",
@@ -45371,6 +45372,7 @@
     "135775260631802566": "2026-12-18",
     "135842382380704454": "2026-12-29",
     "135868444242256582": "2026-12-17",
+    "135886569004245702": "2026-12-29",
     "135890846791672518": "2026-12-16",
     "135898818250973894": "2026-12-18",
     "135929226619429574": "2026-12-22",
@@ -49051,6 +49053,8 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150993": "2026-12-28",
     "https://careers.ibm.com/careers/JobDetail?jobId=151006": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=151008": "2026-12-28",
+    "https://careers.ibm.com/careers/JobDetail?jobId=151009": "2026-12-29",
+    "https://careers.ibm.com/careers/JobDetail?jobId=151010": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=151018": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=151028": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=151032": "2026-12-29",
