@@ -506,8 +506,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2245,7 +2245,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1674,
+   "fails": 1675,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6961,8 +6961,8 @@
   },
   "https://careers.oracle.com/en/sites/jobsearch": {
    "count": 100,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='eeho.fa.us2.oraclecloud.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1,
+   "fails": 0,
+   "feed": "oracle:[\"eeho.fa.us2.oraclecloud.com\", \"CX_45001\"]",
    "seen": {
     "304428": "2026-12-11",
     "310291": "2026-12-06",
@@ -9179,7 +9179,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1674,
+   "fails": 1675,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13501,7 +13501,9 @@
     "744000169184029": "2026-12-29",
     "744000169184149": "2026-12-29",
     "744000169184349": "2026-12-29",
-    "744000169184499": "2026-12-29"
+    "744000169184499": "2026-12-29",
+    "744000169184819": "2026-12-29",
+    "744000169184949": "2026-12-29"
    },
    "started": "2026-12-03"
   },
@@ -16773,7 +16775,7 @@
     "152248_GS_MID_CAREER": "2026-12-29",
     "152429_GS_MID_CAREER": "2026-12-28",
     "152963_GS_MID_CAREER": "2026-12-15",
-    "153098_GS_MID_CAREER": "2026-12-15",
+    "153098_GS_MID_CAREER": "2026-12-29",
     "153467_GS_MID_CAREER": "2026-12-08",
     "154323_GS_MID_CAREER": "2026-12-07",
     "155286_GS_MID_CAREER": "2026-12-29",
@@ -30710,7 +30712,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1674,
+   "fails": 1675,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -35431,7 +35433,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1674,
+   "fails": 1675,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
