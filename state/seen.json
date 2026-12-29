@@ -516,8 +516,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2263,7 +2263,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1744,
+   "fails": 1745,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9274,7 +9274,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1744,
+   "fails": 1745,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -16143,6 +16143,7 @@
     "84948": "2026-12-29",
     "84968": "2026-12-23",
     "84969": "2026-12-26",
+    "84983": "2026-12-29",
     "84992": "2026-12-29",
     "84994": "2026-12-29",
     "85010": "2026-12-22"
@@ -19396,7 +19397,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/arcesiumllc": {
-   "count": 45,
+   "count": 44,
    "fails": 0,
    "seen": {
     "4325356007": "2026-12-15",
@@ -24614,7 +24615,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/lgelectronics": {
-   "count": 100,
+   "count": 99,
    "fails": 0,
    "seen": {
     "4957810008": "2026-12-29",
@@ -30911,7 +30912,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1744,
+   "fails": 1745,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -35669,7 +35670,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1744,
+   "fails": 1745,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -37894,6 +37895,7 @@
     "210819389": "2026-12-22",
     "210819401": "2026-12-22",
     "210819411": "2026-12-22",
+    "210819416": "2026-12-29",
     "210819421": "2026-12-22",
     "210819426": "2026-12-23",
     "210819427": "2026-12-23",
