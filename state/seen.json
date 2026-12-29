@@ -2242,7 +2242,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1664,
+   "fails": 1665,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8329,8 +8329,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -9169,7 +9169,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1664,
+   "fails": 1665,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -16996,7 +16996,7 @@
     "188406_GS_MID_CAREER": "2026-12-15",
     "188450_GS_MID_CAREER": "2026-12-09",
     "188523_GS_MID_CAREER": "2026-12-16",
-    "188545_GS_MID_CAREER": "2026-12-28",
+    "188545_GS_MID_CAREER": "2026-12-29",
     "188549_GS_MID_CAREER": "2026-12-11",
     "188551_GS_MID_CAREER": "2026-12-21",
     "188557_GS_MID_CAREER": "2026-12-09",
@@ -17057,7 +17057,7 @@
     "189608_GS_MID_CAREER": "2026-12-07",
     "189666_GS_MID_CAREER": "2026-12-04",
     "189668_GS_MID_CAREER": "2026-12-23",
-    "189669_GS_MID_CAREER": "2026-12-28",
+    "189669_GS_MID_CAREER": "2026-12-29",
     "189670_GS_NOTICE_OF_FILING_LCA": "2026-12-28",
     "189681_GS_NOTICE_OF_FILING_LCA": "2026-12-28",
     "189731_GS_MID_CAREER": "2026-12-03",
@@ -30690,7 +30690,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1664,
+   "fails": 1665,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31021,7 +31021,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Exchange-Management-Analyst-Capi-C1001ADA/1427415000/": "2026-12-06",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Financial-Close-Analyst-Capi-C1001ADA/1457871500/": "2026-12-13",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Fuels-Product-Supply-Scheduler-Capi-C1001ADA/1453793400/": "2026-12-27",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Full-Stack-Web-Developer-Associate-Capi-C1107CBE/1397146900/": "2026-12-27",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Full-Stack-Web-Developer-Associate-Capi-C1107CBE/1397146900/": "2026-12-29",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Integrated-Talent-Insights-Sr_-Advisor-1-Capi-C1107CBE/1455269700/": "2026-12-03",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Lawyer-Capi-C1107CBE/1444510200/": "2026-12-28",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Legal-Administrative-Assistant-Capi-C1107CBE/1460396500/": "2026-12-24",
@@ -31193,7 +31193,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2026-Campus-Hire-Electrical-Mechanical-Instrumentation-Engineer-627596/1386870700/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2026-Campus-Hire-Process-Engineer-627596/1386450200/": "2026-12-19",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2026-Inexperienced-Hire-HR-Professional-98633/1399280500/": "2026-12-09",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2027-Campus-Hire-Electrical-Engineer-627596/1453975700/": "2026-12-27",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2027-Campus-Hire-Electrical-Engineer-627596/1453975700/": "2026-12-29",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2027-Campus-Hire-Electrical-Mechanical-Instrumentation-Engineer-627596/1421839200/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2027-Campus-Hire-Process-Engineer-627596/1421840200/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2027-Campus-Hire-Trader-Development-Program-98633/1400140300/": "2026-12-11",
@@ -35411,7 +35411,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1664,
+   "fails": 1665,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
