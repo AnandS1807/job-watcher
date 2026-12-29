@@ -528,6 +528,7 @@
     "1970393556860172": "2026-12-07",
     "1970393556863227": "2026-12-11",
     "1970393556864608": "2026-12-04",
+    "1970393556864894": "2026-12-29",
     "1970393556867062": "2026-12-14",
     "1970393556874276": "2026-12-04",
     "1970393556874976": "2026-12-18",
@@ -686,7 +687,7 @@
     "1970393557022469": "2026-12-11",
     "1970393557023800": "2026-12-03",
     "1970393557024893": "2026-12-08",
-    "1970393557025051": "2026-12-08",
+    "1970393557025051": "2026-12-29",
     "1970393557025075": "2026-12-15",
     "1970393557025642": "2026-12-04",
     "1970393557025694": "2026-12-15",
@@ -2259,7 +2260,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1739,
+   "fails": 1740,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9269,7 +9270,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1739,
+   "fails": 1740,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13654,7 +13655,8 @@
     "744000169225109": "2026-12-29",
     "744000169225739": "2026-12-29",
     "744000169228390": "2026-12-29",
-    "744000169228759": "2026-12-29"
+    "744000169228759": "2026-12-29",
+    "744000169230969": "2026-12-29"
    },
    "started": "2026-12-03"
   },
@@ -16124,6 +16126,7 @@
     "84903": "2026-12-22",
     "84907": "2026-12-29",
     "84912": "2026-12-21",
+    "84918": "2026-12-29",
     "84919": "2026-12-29",
     "84928": "2026-12-22",
     "84934": "2026-12-22",
@@ -19381,7 +19384,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/arcesiumllc": {
-   "count": 44,
+   "count": 45,
    "fails": 0,
    "seen": {
     "4325356007": "2026-12-15",
@@ -19397,6 +19400,7 @@
     "5140690007": "2026-12-29",
     "5141577007": "2026-12-08",
     "5169479007": "2026-12-29",
+    "5185433007": "2026-12-29",
     "5194791007": "2026-12-29",
     "5204600007": "2026-12-29",
     "5209554007": "2026-12-29",
@@ -30894,7 +30898,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1739,
+   "fails": 1740,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32430,8 +32434,7 @@
   },
   "https://jobs.lever.co/paytm": {
    "count": 188,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "0110fe33-f00f-409b-bf8d-bd6486419077": "2026-12-29",
     "0196d8f3-c3dd-40a0-b2d2-ef364c727733": "2026-12-29",
@@ -35650,7 +35653,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1739,
+   "fails": 1740,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -43815,6 +43818,7 @@
     "10638397": "2026-12-29",
     "10638400": "2026-12-29",
     "10638408": "2026-12-29",
+    "10638415": "2026-12-29",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -48886,7 +48890,15 @@
    "started": "2026-12-03"
   }
  },
- "digest": [],
+ "digest": [
+  {
+   "company": "ARCESIUM",
+   "location": "Hyderabad",
+   "title": "Analyst-Financial Operations",
+   "url": "https://job-boards.greenhouse.io/arcesiumllc/jobs/5185433007",
+   "years": 2
+  }
+ ],
  "digest_at": 1798547550.0587401,
  "outbox": [],
  "profiles": {
