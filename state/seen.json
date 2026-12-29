@@ -2258,7 +2258,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1728,
+   "fails": 1729,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9265,7 +9265,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1728,
+   "fails": 1729,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13643,7 +13643,8 @@
     "744000169212319": "2026-12-29",
     "744000169212839": "2026-12-29",
     "744000169218029": "2026-12-29",
-    "744000169218839": "2026-12-29"
+    "744000169218839": "2026-12-29",
+    "744000169221132": "2026-12-29"
    },
    "started": "2026-12-03"
   },
@@ -30877,7 +30878,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1728,
+   "fails": 1729,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -35629,7 +35630,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1728,
+   "fails": 1729,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -46585,7 +46586,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=140053": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=140063": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=140065": "2026-12-22",
-    "https://careers.ibm.com/careers/JobDetail?jobId=140091": "2026-12-22",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140091": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=140092": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=140113": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=140154": "2026-12-09",
@@ -47062,6 +47063,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=142974": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=142981": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=142982": "2026-12-23",
+    "https://careers.ibm.com/careers/JobDetail?jobId=142983": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=142985": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=142988": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=143024": "2026-12-15",
@@ -47584,6 +47586,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=146889": "2026-12-10",
     "https://careers.ibm.com/careers/JobDetail?jobId=146891": "2026-12-10",
     "https://careers.ibm.com/careers/JobDetail?jobId=146892": "2026-12-09",
+    "https://careers.ibm.com/careers/JobDetail?jobId=146896": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=146898": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=146899": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=146900": "2026-12-08",
@@ -47631,6 +47634,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=147078": "2026-12-16",
     "https://careers.ibm.com/careers/JobDetail?jobId=147086": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=147090": "2026-12-16",
+    "https://careers.ibm.com/careers/JobDetail?jobId=147092": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=147094": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=147095": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=147101": "2026-12-17",
@@ -48113,10 +48117,14 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=148801": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=148806": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=148808": "2026-12-10",
+    "https://careers.ibm.com/careers/JobDetail?jobId=148810": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=148815": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=148816": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=148817": "2026-12-15",
+    "https://careers.ibm.com/careers/JobDetail?jobId=148821": "2026-12-29",
+    "https://careers.ibm.com/careers/JobDetail?jobId=148827": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=148829": "2026-12-23",
+    "https://careers.ibm.com/careers/JobDetail?jobId=148830": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=148834": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=148836": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=148837": "2026-12-14",
@@ -48444,7 +48452,10 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=149769": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=149770": "2026-12-20",
     "https://careers.ibm.com/careers/JobDetail?jobId=149775": "2026-12-18",
+    "https://careers.ibm.com/careers/JobDetail?jobId=149777": "2026-12-29",
+    "https://careers.ibm.com/careers/JobDetail?jobId=149780": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=149782": "2026-12-29",
+    "https://careers.ibm.com/careers/JobDetail?jobId=149785": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=149789": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=149790": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=149792": "2026-12-18",
@@ -48533,6 +48544,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150028": "2026-12-28",
     "https://careers.ibm.com/careers/JobDetail?jobId=150030": "2026-12-19",
     "https://careers.ibm.com/careers/JobDetail?jobId=150035": "2026-12-18",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150036": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=150038": "2026-12-28",
     "https://careers.ibm.com/careers/JobDetail?jobId=150040": "2026-12-28",
     "https://careers.ibm.com/careers/JobDetail?jobId=150045": "2026-12-23",
@@ -48560,6 +48572,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150093": "2026-12-28",
     "https://careers.ibm.com/careers/JobDetail?jobId=150097": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=150100": "2026-12-23",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150102": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=150104": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150110": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150111": "2026-12-23",
@@ -48641,7 +48654,9 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150451": "2026-12-28",
     "https://careers.ibm.com/careers/JobDetail?jobId=150452": "2026-12-28",
     "https://careers.ibm.com/careers/JobDetail?jobId=150453": "2026-12-29",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150456": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=150458": "2026-12-24",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150461": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=150462": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150465": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150470": "2026-12-22",
@@ -48760,6 +48775,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150926": "2026-12-28",
     "https://careers.ibm.com/careers/JobDetail?jobId=150929": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=150940": "2026-12-28",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150941": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=150943": "2026-12-28",
     "https://careers.ibm.com/careers/JobDetail?jobId=150959": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=150961": "2026-12-29",
@@ -48821,6 +48837,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=151281": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=151341": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=151349": "2026-12-29",
+    "https://careers.ibm.com/careers/JobDetail?jobId=151385": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=151408": "2026-12-29"
    },
    "started": "2026-12-03"
@@ -48860,6 +48877,20 @@
    "location": "Bangalore, IN",
    "title": "Back-End Developer",
    "url": "https://careers.ibm.com/careers/JobDetail?jobId=151239",
+   "years": null
+  },
+  {
+   "company": "IBM",
+   "location": "Bangalore, IN",
+   "title": "Application Developer-Microsoft Cloud",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=147092",
+   "years": null
+  },
+  {
+   "company": "IBM",
+   "location": "Bangalore, IN",
+   "title": "Quality Engineer-FullStack",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=150941",
    "years": null
   }
  ],
