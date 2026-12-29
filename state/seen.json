@@ -516,8 +516,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2272,7 +2272,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1780,
+   "fails": 1781,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9289,7 +9289,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1780,
+   "fails": 1781,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -18274,7 +18274,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/airbnb": {
-   "count": 198,
+   "count": 196,
    "fails": 0,
    "seen": {
     "6757302": "2026-12-29",
@@ -22881,13 +22881,14 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/dropbox": {
-   "count": 86,
+   "count": 87,
    "fails": 0,
    "seen": {
     "6330333": "2026-12-29",
     "6333181": "2026-12-11",
     "7172701": "2026-12-29",
     "7172713": "2026-12-17",
+    "7172851": "2026-12-29",
     "7752226": "2026-12-29",
     "7758123": "2026-12-18",
     "8048844": "2026-12-29",
@@ -26648,7 +26649,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/rubrik": {
-   "count": 232,
+   "count": 234,
    "fails": 0,
    "seen": {
     "2146030": "2026-12-29",
@@ -26834,6 +26835,7 @@
     "8382781": "2026-12-29",
     "8382786": "2026-12-13",
     "8382805": "2026-12-29",
+    "8384365": "2026-12-29",
     "8385208": "2026-12-29",
     "8385224": "2026-12-29",
     "8385230": "2026-12-29",
@@ -26947,7 +26949,8 @@
     "8501230": "2026-12-29",
     "8506024": "2026-12-29",
     "8506566": "2026-12-29",
-    "8507498": "2026-12-29"
+    "8507498": "2026-12-29",
+    "8521489": "2026-12-29"
    },
    "started": "2026-12-11"
   },
@@ -30977,7 +30980,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1780,
+   "fails": 1781,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31913,7 +31916,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.lever.co/entrata": {
-   "count": 34,
+   "count": 33,
    "fails": 0,
    "seen": {
     "0402d7e4-15e8-4160-9445-c0e34fced898": "2026-12-29",
@@ -35746,7 +35749,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1780,
+   "fails": 1781,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -36122,6 +36125,7 @@
     "210781313": "2026-12-03",
     "210781318": "2026-12-23",
     "210781321": "2026-12-10",
+    "210781323": "2026-12-29",
     "210781469": "2026-12-16",
     "210781516": "2026-12-04",
     "210781634": "2026-12-22",
@@ -38108,6 +38112,7 @@
     "210820259": "2026-12-29",
     "210820264": "2026-12-29",
     "210820277": "2026-12-29",
+    "210820285": "2026-12-29",
     "210820298": "2026-12-29",
     "210820302": "2026-12-29"
    },
@@ -43986,6 +43991,7 @@
     "10638852": "2026-12-29",
     "10638869": "2026-12-29",
     "10638875": "2026-12-29",
+    "10638878": "2026-12-29",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
