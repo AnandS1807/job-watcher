@@ -2276,7 +2276,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1796,
+   "fails": 1797,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9293,8 +9293,8 @@
   },
   "https://careers.se.com/jobs": {
    "count": 50,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1796,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.se.com/jobs",
+   "fails": 1797,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -20833,7 +20833,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 688,
+   "count": 687,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-29",
@@ -30999,7 +30999,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1796,
+   "fails": 1797,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -35768,7 +35768,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1796,
+   "fails": 1797,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -38127,6 +38127,7 @@
     "210820152": "2026-12-29",
     "210820161": "2026-12-29",
     "210820164": "2026-12-29",
+    "210820169": "2026-12-29",
     "210820170": "2026-12-29",
     "210820177": "2026-12-29",
     "210820179": "2026-12-29",
@@ -40510,7 +40511,7 @@
    "started": "2026-12-11"
   },
   "https://talent.lowes.com/in/en": {
-   "count": 31,
+   "count": 30,
    "fails": 0,
    "feed": "phenom:[\"https://talent.lowes.com\", \"LOWEUS\", \"en_in\", \"in\", \"page13\"]",
    "seen": {
@@ -44020,6 +44021,7 @@
     "10638878": "2026-12-29",
     "10638885": "2026-12-29",
     "10638922": "2026-12-29",
+    "10638945": "2026-12-29",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
