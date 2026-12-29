@@ -2247,7 +2247,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1707,
+   "fails": 1706,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6959,6 +6959,7 @@
     "164301": "2026-12-29",
     "164303": "2026-12-22",
     "164306": "2026-12-29",
+    "164307": "2026-12-29",
     "164310": "2026-12-22",
     "164313": "2026-12-23",
     "164314": "2026-12-23",
@@ -6975,6 +6976,7 @@
     "164336": "2026-12-28",
     "164347": "2026-12-29",
     "164354": "2026-12-29",
+    "164355": "2026-12-29",
     "164362": "2026-12-29",
     "164363": "2026-12-23",
     "164365": "2026-12-23",
@@ -7000,6 +7002,7 @@
     "164528": "2026-12-29",
     "164540": "2026-12-23",
     "164541": "2026-12-29",
+    "164544": "2026-12-29",
     "164546": "2026-12-29",
     "164548": "2026-12-23",
     "164551": "2026-12-29",
@@ -7011,6 +7014,9 @@
     "164607": "2026-12-29",
     "164629": "2026-12-24",
     "164637": "2026-12-29",
+    "164697": "2026-12-29",
+    "164698": "2026-12-29",
+    "164700": "2026-12-29",
     "164703": "2026-12-29"
    },
    "started": "2026-12-03"
@@ -8397,8 +8403,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -9246,7 +9252,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1707,
+   "fails": 1706,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13595,9 +13601,9 @@
     "744000169194899": "2026-12-29",
     "744000169195179": "2026-12-29",
     "744000169196039": "2026-12-29",
-    "744000169196714": "2026-12-29",
     "744000169197289": "2026-12-29",
-    "744000169197589": "2026-12-29"
+    "744000169197589": "2026-12-29",
+    "744000169197782": "2026-12-29"
    },
    "started": "2026-12-03"
   },
@@ -17048,6 +17054,7 @@
     "185468_GS_MID_CAREER": "2026-12-16",
     "185536_GS_MID_CAREER": "2026-12-21",
     "185538_GS_MID_CAREER": "2026-12-23",
+    "185606_GS_MID_CAREER": "2026-12-29",
     "185655_GS_MID_CAREER": "2026-12-15",
     "185768_GS_MID_CAREER": "2026-12-15",
     "185848_GS_EARLY_CAREER": "2026-12-11",
@@ -27928,7 +27935,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/towerresearchcapital": {
-   "count": 89,
+   "count": 87,
    "fails": 0,
    "seen": {
     "16619": "2026-12-29",
@@ -30821,7 +30828,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1707,
+   "fails": 1706,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -35561,7 +35568,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1707,
+   "fails": 1706,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -46125,7 +46132,8 @@
   },
   "https://www.ibm.com/careers/search": {
    "count": 100,
-   "fails": 0,
+   "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://www-api.ibm.com/search/api/v2",
+   "fails": 1,
    "seen": {
     "https://careers.ibm.com/careers/JobDetail?jobId=103465": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=116130": "2026-12-14",
