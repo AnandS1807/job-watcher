@@ -506,8 +506,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2247,7 +2247,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1697,
+   "fails": 1698,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6265,6 +6265,7 @@
     "156468": "2026-12-22",
     "156481": "2026-12-08",
     "156774": "2026-12-08",
+    "157090": "2026-12-29",
     "157119": "2026-12-21",
     "157127": "2026-12-04",
     "157304": "2026-12-23",
@@ -7666,6 +7667,7 @@
     "352565": "2026-12-04",
     "352580": "2026-12-04",
     "352581": "2026-12-18",
+    "352584": "2026-12-29",
     "352616": "2026-12-08",
     "352626": "2026-12-04",
     "352637": "2026-12-04",
@@ -9241,7 +9243,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1697,
+   "fails": 1698,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13908,7 +13910,7 @@
    "started": "2026-12-03"
   },
   "https://careers.smartrecruiters.com/averydennison": {
-   "count": 424,
+   "count": 421,
    "fails": 0,
    "seen": {
     "743999878030532": "2026-12-29",
@@ -30796,7 +30798,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1697,
+   "fails": 1698,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -35520,7 +35522,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1697,
+   "fails": 1698,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -48613,18 +48615,24 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=151112": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=151113": "2026-12-28",
     "https://careers.ibm.com/careers/JobDetail?jobId=151116": "2026-12-28",
+    "https://careers.ibm.com/careers/JobDetail?jobId=151118": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=151121": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=151124": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=151127": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=151132": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=151137": "2026-12-29",
+    "https://careers.ibm.com/careers/JobDetail?jobId=151138": "2026-12-29",
+    "https://careers.ibm.com/careers/JobDetail?jobId=151140": "2026-12-29",
+    "https://careers.ibm.com/careers/JobDetail?jobId=151142": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=151191": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=151200": "2026-12-28",
     "https://careers.ibm.com/careers/JobDetail?jobId=151207": "2026-12-28",
     "https://careers.ibm.com/careers/JobDetail?jobId=151209": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=151244": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=151260": "2026-12-28",
+    "https://careers.ibm.com/careers/JobDetail?jobId=151263": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=151266": "2026-12-29",
+    "https://careers.ibm.com/careers/JobDetail?jobId=151270": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=151271": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=151349": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=151408": "2026-12-29"
@@ -48638,6 +48646,13 @@
    "location": "Bangalore, IN",
    "title": "Infrastructure Specialist-AWS DevOps",
    "url": "https://careers.ibm.com/careers/JobDetail?jobId=151049",
+   "years": null
+  },
+  {
+   "company": "IBM",
+   "location": "Bangalore, IN",
+   "title": "Data Engineer-Data Platforms-SnowFlake",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=151270",
    "years": null
   }
  ],
