@@ -516,8 +516,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2263,7 +2263,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1749,
+   "fails": 1750,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9275,7 +9275,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1749,
+   "fails": 1750,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -20781,7 +20781,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 691,
+   "count": 690,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-29",
@@ -30931,7 +30931,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1749,
+   "fails": 1750,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31518,6 +31518,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Market-Risk-Analyst-North-America-Crude-&-Freight-TX-77389/1379604100/": "2026-12-25",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Material-&-Catalyst-Testing-Technologist-TX-77389/1447961300/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Material-Synthesis-&-Characterization-Technologist-TX-77389/1449128100/": "2026-12-11",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Materials-Strategy-Advisor-Advanced-TX-77389/1461590200/": "2026-12-29",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Mergers-&-Acquisitions-Counsel-TX-77389/1442316900/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Modeling-Quantitative-Analyst%2C-Cross-Asset-Trading-Analytics-TX-77389/1411047400/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-NMR-Spectroscopy-Technologist-TX-77389/1450038600/": "2026-12-13",
@@ -32782,7 +32783,7 @@
     "744000165180838": "2026-12-04",
     "744000165182505": "2026-12-04",
     "744000165186412": "2026-12-04",
-    "744000165193451": "2026-12-04",
+    "744000165193451": "2026-12-29",
     "744000165195263": "2026-12-04",
     "744000165195359": "2026-12-04",
     "744000165197187": "2026-12-04",
@@ -35690,7 +35691,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1749,
+   "fails": 1750,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -36763,6 +36764,7 @@
     "210810147": "2026-12-09",
     "210810169": "2026-12-21",
     "210810176": "2026-12-24",
+    "210810185": "2026-12-29",
     "210810230": "2026-12-03",
     "210810246": "2026-12-22",
     "210810248": "2026-12-22",
@@ -43881,6 +43883,7 @@
     "10638450": "2026-12-29",
     "10638459": "2026-12-29",
     "10638460": "2026-12-29",
+    "10638477": "2026-12-29",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -44546,6 +44549,7 @@
     "110038412139864774": "2026-12-11",
     "110070435416023750": "2026-12-11",
     "110099499459715782": "2026-12-23",
+    "110122606383768262": "2026-12-29",
     "110157159395664582": "2026-12-09",
     "110172616982962886": "2026-12-22",
     "110182546947351238": "2026-12-21",
@@ -45200,6 +45204,7 @@
     "133253380389642950": "2026-12-15",
     "133508664655782598": "2026-12-03",
     "133555943655776966": "2026-12-03",
+    "133586184520508102": "2026-12-29",
     "133644107523203782": "2026-12-28",
     "133744256496870086": "2026-12-18",
     "133756746261766854": "2026-12-29",
