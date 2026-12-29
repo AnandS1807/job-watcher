@@ -1935,8 +1935,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 85,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-29",
     "05306D3DE2": "2026-12-29",
@@ -2248,7 +2247,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1699,
+   "fails": 1700,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9245,7 +9244,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1699,
+   "fails": 1700,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13589,7 +13588,8 @@
     "744000169191329": "2026-12-29",
     "744000169191579": "2026-12-29",
     "744000169191759": "2026-12-29",
-    "744000169191899": "2026-12-29"
+    "744000169191899": "2026-12-29",
+    "744000169192759": "2026-12-29"
    },
    "started": "2026-12-03"
   },
@@ -25924,7 +25924,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited": {
-   "count": 24,
+   "count": 26,
    "fails": 0,
    "seen": {
     "4694507005": "2026-12-29",
@@ -25950,6 +25950,7 @@
     "4755657005": "2026-12-24",
     "4756464005": "2026-12-11",
     "4757185005": "2026-12-29",
+    "4759101005": "2026-12-29",
     "4759115005": "2026-12-29",
     "4759463005": "2026-12-22",
     "4759465005": "2026-12-29",
@@ -25971,6 +25972,7 @@
     "4765710005": "2026-12-29",
     "4766159005": "2026-12-29",
     "4767128005": "2026-12-29",
+    "4767141005": "2026-12-29",
     "4767143005": "2026-12-29"
    },
    "started": "2026-12-11"
@@ -30808,7 +30810,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1699,
+   "fails": 1700,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -34729,7 +34731,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 125,
+   "count": 124,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -35533,7 +35535,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1699,
+   "fails": 1700,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -37354,6 +37356,7 @@
     "210816558": "2026-12-16",
     "210816560": "2026-12-22",
     "210816561": "2026-12-22",
+    "210816563": "2026-12-29",
     "210816565": "2026-12-16",
     "210816567": "2026-12-21",
     "210816571": "2026-12-15",
@@ -40207,7 +40210,7 @@
    "started": "2026-12-11"
   },
   "https://talent.lowes.com/in/en": {
-   "count": 33,
+   "count": 32,
    "fails": 0,
    "feed": "phenom:[\"https://talent.lowes.com\", \"LOWEUS\", \"en_in\", \"in\", \"page13\"]",
    "seen": {
