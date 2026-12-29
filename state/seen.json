@@ -2247,7 +2247,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1682,
+   "fails": 1683,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9234,7 +9234,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1682,
+   "fails": 1683,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13567,7 +13567,10 @@
     "744000169185699": "2026-12-29",
     "744000169185739": "2026-12-29",
     "744000169186319": "2026-12-29",
-    "744000169186649": "2026-12-29"
+    "744000169186649": "2026-12-29",
+    "744000169186769": "2026-12-29",
+    "744000169186829": "2026-12-29",
+    "744000169186879": "2026-12-29"
    },
    "started": "2026-12-03"
   },
@@ -14698,6 +14701,7 @@
     "25014494": "2026-12-17",
     "25014498": "2026-12-14",
     "25014841": "2026-12-14",
+    "25014901": "2026-12-29",
     "25014954": "2026-12-29",
     "25015213": "2026-12-10",
     "25015214": "2026-12-10",
@@ -14867,7 +14871,7 @@
     "25020648": "2026-12-17",
     "25020660": "2026-12-29",
     "25020662": "2026-12-22",
-    "25020664": "2026-12-09",
+    "25020664": "2026-12-29",
     "25020665": "2026-12-17",
     "25020670": "2026-12-18",
     "25020671": "2026-12-29",
@@ -30778,7 +30782,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1682,
+   "fails": 1683,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -34133,7 +34137,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 408,
+   "count": 407,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-29",
@@ -35500,7 +35504,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1682,
+   "fails": 1683,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -47783,7 +47787,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=148373": "2026-12-09",
     "https://careers.ibm.com/careers/JobDetail?jobId=148374": "2026-12-09",
     "https://careers.ibm.com/careers/JobDetail?jobId=148375": "2026-12-09",
-    "https://careers.ibm.com/careers/JobDetail?jobId=148376": "2026-12-08",
+    "https://careers.ibm.com/careers/JobDetail?jobId=148376": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=148377": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=148378": "2026-12-09",
     "https://careers.ibm.com/careers/JobDetail?jobId=148379": "2026-12-09",
@@ -48579,72 +48583,8 @@
    "started": "2026-12-03"
   }
  },
- "digest": [
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Data Engineer-Data Platforms-SnowFlake",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=151271",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Application Developer-Asset Management",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=142225",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Application Developer-Asset Management",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=142182",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Application Developer-Asset Management",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=142236",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Application Developer-Asset Management",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=142229",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Application Developer-Asset Management",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=142226",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Application Developer-Commerce Transformation",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=146155",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Application Developer-Asset Management",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=146154",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Kolkata, IN",
-   "title": "Business Transformation Consultant-Finance Analytics",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=134765",
-   "years": null
-  }
- ],
- "digest_at": 1798461151.2548723,
+ "digest": [],
+ "digest_at": 1798515170.737286,
  "outbox": [],
  "profiles": {
   "A": {
