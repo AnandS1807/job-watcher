@@ -532,8 +532,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1852,6 +1852,7 @@
     "1970393557139505": "2026-12-19",
     "1970393557139515": "2026-12-20",
     "1970393557139516": "2026-12-19",
+    "1970393557139525": "2026-12-30",
     "1970393557139530": "2026-12-18",
     "1970393557139532": "2026-12-23",
     "1970393557139543": "2026-12-18",
@@ -2012,8 +2013,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 85,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-30",
     "05306D3DE2": "2026-12-30",
@@ -2325,7 +2325,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1892,
+   "fails": 1893,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9475,8 +9475,8 @@
   },
   "https://careers.se.com/jobs": {
    "count": 50,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.se.com/jobs",
-   "fails": 1892,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
+   "fails": 1893,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -20033,7 +20033,8 @@
     "5516018008": "2026-12-30",
     "5517097008": "2026-12-24",
     "5519291008": "2026-12-30",
-    "5521714008": "2026-12-30"
+    "5521714008": "2026-12-30",
+    "5521727008": "2026-12-30"
    },
    "started": "2026-12-03"
   },
@@ -26373,7 +26374,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited": {
-   "count": 20,
+   "count": 18,
    "fails": 0,
    "seen": {
     "4694507005": "2026-12-30",
@@ -31283,7 +31284,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1892,
+   "fails": 1893,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -36115,7 +36116,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1892,
+   "fails": 1893,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -36912,6 +36913,7 @@
     "210804212": "2026-12-15",
     "210804255": "2026-12-15",
     "210804262": "2026-12-08",
+    "210804272": "2026-12-30",
     "210804309": "2026-12-11",
     "210804353": "2026-12-30",
     "210804370": "2026-12-21",
@@ -37935,6 +37937,7 @@
     "210816429": "2026-12-22",
     "210816442": "2026-12-22",
     "210816453": "2026-12-16",
+    "210816458": "2026-12-30",
     "210816473": "2026-12-15",
     "210816474": "2026-12-16",
     "210816475": "2026-12-15",
@@ -44420,6 +44423,21 @@
     "10639140": "2026-12-30",
     "10639143": "2026-12-30",
     "10639186": "2026-12-30",
+    "10639212": "2026-12-30",
+    "10639216": "2026-12-30",
+    "10639217": "2026-12-30",
+    "10639218": "2026-12-30",
+    "10639219": "2026-12-30",
+    "10639220": "2026-12-30",
+    "10639221": "2026-12-30",
+    "10639222": "2026-12-30",
+    "10639223": "2026-12-30",
+    "10639224": "2026-12-30",
+    "10639225": "2026-12-30",
+    "10639226": "2026-12-30",
+    "10639227": "2026-12-30",
+    "10639228": "2026-12-30",
+    "10639229": "2026-12-30",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -47119,7 +47137,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=137372": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=137445": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=137482": "2026-12-14",
-    "https://careers.ibm.com/careers/JobDetail?jobId=137514": "2026-12-15",
+    "https://careers.ibm.com/careers/JobDetail?jobId=137514": "2026-12-30",
     "https://careers.ibm.com/careers/JobDetail?jobId=137557": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=137558": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=137567": "2026-12-22",
@@ -47240,6 +47258,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=139164": "2026-12-12",
     "https://careers.ibm.com/careers/JobDetail?jobId=139166": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=139169": "2026-12-14",
+    "https://careers.ibm.com/careers/JobDetail?jobId=139172": "2026-12-30",
     "https://careers.ibm.com/careers/JobDetail?jobId=139177": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=139182": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=139185": "2026-12-06",
@@ -47301,7 +47320,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=140053": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=140063": "2026-12-08",
     "https://careers.ibm.com/careers/JobDetail?jobId=140065": "2026-12-22",
-    "https://careers.ibm.com/careers/JobDetail?jobId=140091": "2026-12-29",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140091": "2026-12-30",
     "https://careers.ibm.com/careers/JobDetail?jobId=140092": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=140113": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=140154": "2026-12-09",
@@ -49496,6 +49515,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150781": "2026-12-30",
     "https://careers.ibm.com/careers/JobDetail?jobId=150782": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150787": "2026-12-30",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150788": "2026-12-30",
     "https://careers.ibm.com/careers/JobDetail?jobId=150789": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150791": "2026-12-30",
     "https://careers.ibm.com/careers/JobDetail?jobId=150792": "2026-12-23",
@@ -49623,6 +49643,13 @@
    "location": "India, Karnataka, Bangalore",
    "title": "Software Engineer II",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557078654",
+   "years": null
+  },
+  {
+   "company": "IBM",
+   "location": "Bangalore, IN",
+   "title": "Application Developer-AWS Cloud FullStack",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=139172",
    "years": null
   }
  ],
