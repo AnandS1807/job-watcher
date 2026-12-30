@@ -2292,7 +2292,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1845,
+   "fails": 1846,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9429,7 +9429,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1845,
+   "fails": 1846,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -31192,7 +31192,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1845,
+   "fails": 1846,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32730,7 +32730,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.lever.co/paytm": {
-   "count": 188,
+   "count": 187,
    "fails": 0,
    "seen": {
     "0110fe33-f00f-409b-bf8d-bd6486419077": "2026-12-30",
@@ -35156,7 +35156,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 120,
+   "count": 121,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -35393,7 +35393,8 @@
     "6000000001675228": "2026-12-30",
     "6000000001675277": "2026-12-30",
     "6000000001675303": "2026-12-30",
-    "6000000001675329": "2026-12-30"
+    "6000000001675329": "2026-12-30",
+    "6000000001675830": "2026-12-30"
    },
    "started": "2026-12-11"
   },
@@ -35970,7 +35971,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1845,
+   "fails": 1846,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
