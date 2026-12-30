@@ -516,8 +516,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -952,6 +952,7 @@
     "1970393557074111": "2026-12-03",
     "1970393557074117": "2026-12-04",
     "1970393557074346": "2026-12-30",
+    "1970393557074418": "2026-12-30",
     "1970393557074420": "2026-12-09",
     "1970393557074512": "2026-12-18",
     "1970393557074525": "2026-12-09",
@@ -2279,7 +2280,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1805,
+   "fails": 1806,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8513,7 +8514,7 @@
     "446717435878": "2026-12-17",
     "446717469613": "2026-12-20",
     "446717670646": "2026-12-10",
-    "446717672570": "2026-12-29",
+    "446717672570": "2026-12-30",
     "446717732133": "2026-12-15",
     "446717827966": "2026-12-20",
     "446718097471": "2026-12-14",
@@ -9342,7 +9343,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1805,
+   "fails": 1806,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -18334,7 +18335,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/airbnb": {
-   "count": 196,
+   "count": 197,
    "fails": 0,
    "seen": {
     "6757302": "2026-12-30",
@@ -18420,6 +18421,7 @@
     "8275370": "2026-12-08",
     "8275416": "2026-12-16",
     "8275755": "2026-12-11",
+    "8280719": "2026-12-30",
     "8281533": "2026-12-30",
     "8282322": "2026-12-03",
     "8287849": "2026-12-30",
@@ -31050,7 +31052,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1805,
+   "fails": 1806,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31164,7 +31166,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Altona-Mobil-Card-Strategy-and-Growth-Manager-VIC-3025/1456672800/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Antwerpen-Elektrisch-Technieker-Antwerpen-Raffinaderij-VAN-2030/1382986300/": "2026-12-25",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Antwerpen-Graduate-Engineer-Belgium-VAN-2030/1435248200/": "2026-12-29",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Antwerpen-Internship-Engineer-Belgium-VAN-2030/1435261900/": "2026-12-29",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Antwerpen-Internship-Engineer-Belgium-VAN-2030/1435261900/": "2026-12-30",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Antwerpen-Metal-Trades-Jobleader-Raffinaderij-Antwerpen-VAN-2030/1459380900/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Antwerpen-Process-Operator-Raffinaderij-Antwerpen-VAN-2030/1439930400/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Antwerpen-Senior-Ecotoxicologist-VAN-2030/1429303900/": "2026-12-10",
@@ -31492,10 +31494,10 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Static-Engineer-Fede-50088/1420909000/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Telecommunications-Engineer-Fede-50088/1423818300/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Water-Treatment-Engineer-Fede-50088/1415585600/": "2026-12-30",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/London-Biofuel-Trading-Analyst-LND/1415450100/": "2026-12-29",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/London-Biofuel-Trading-Analyst-LND/1415450100/": "2026-12-30",
     "https://jobs.exxonmobil.com/ExxonMobil/job/London-Commercial-Coordinator-LND/1432181100/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/London-EMEA-Gas-Originator-LND/1456347800/": "2026-12-10",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/London-Freight-Trading-Analyst%2C-Asset-Book-LND/1415497900/": "2026-12-29",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/London-Freight-Trading-Analyst%2C-Asset-Book-LND/1415497900/": "2026-12-30",
     "https://jobs.exxonmobil.com/ExxonMobil/job/London-Full-Stack-Developer-Global-Trading-LND/1457724300/": "2026-12-12",
     "https://jobs.exxonmobil.com/ExxonMobil/job/London-Gas-Trading-Analyst-LND/1379255600/": "2026-12-23",
     "https://jobs.exxonmobil.com/ExxonMobil/job/London-Light-Ends-Distillates-Trading-Analyst-LND/1379284500/": "2026-12-22",
@@ -31645,7 +31647,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Natural-Gas-Scheduler-TX-77389/1383463600/": "2026-12-08",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Operations-Integrity-Advisor-TX-77389/1459495800/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Organizational-Design-&-Effectiveness-Advisor-Advanced-TX-77389/1397449900/": "2026-12-07",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-PhD-Early-Career-Full-Time-Opportunities-TX-77389/1415279800/": "2026-12-29",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-PhD-Early-Career-Full-Time-Opportunities-TX-77389/1415279800/": "2026-12-30",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-PhD-Students-Seeking-Internship-Opportunities-TX-77389/1415301000/": "2026-12-30",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Physical-&-Elemental-Properties-Technologist-TX-77389/1437544000/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Policy-Strategy-Advisor-TX-77389/1457571300/": "2026-12-12",
@@ -31657,7 +31659,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Quantitative-Strategist%2C-Gas-&-Power-TX-77389/1439984600/": "2026-12-14",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Reservoir-Simulation-Engineer-TX-77389/1399957900/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-STEM-Early-Career-Full-Time-Opportunities-TX-77389/1415272400/": "2026-12-30",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-STEM-Students-Seeking-Internship-or-Co-op-Opportunities-TX-77389/1415276000/": "2026-12-29",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-STEM-Students-Seeking-Internship-or-Co-op-Opportunities-TX-77389/1415276000/": "2026-12-30",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Sales-Development-Manager%2C-Battery-Anode-Material-TX-77389/1391619300/": "2026-12-06",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Sales-Development-Manager%2C-Composites-TX-77389/1452458000/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Sales-Development-Manager%2C-Infrastructure-TX-77389/1379126000/": "2026-12-23",
@@ -35819,7 +35821,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1805,
+   "fails": 1806,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
