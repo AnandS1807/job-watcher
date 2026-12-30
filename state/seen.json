@@ -532,8 +532,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2339,7 +2339,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1948,
+   "fails": 1949,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -5009,6 +5009,7 @@
     "https://careers.ey.com/ey/job/Katowice-Junior-Professionals-with-French-%C5%9Al%C4%85s-40-202/1407409933/": "2026-12-16",
     "https://careers.ey.com/ey/job/Katowice-Lead-Data-&-AI-Solutions-Architect-Government-&-Infrastructure-%C5%9Al%C4%85s-40-202/1455654933/": "2026-12-08",
     "https://careers.ey.com/ey/job/Katowice-Manager-SAP-Production-Planning-%C5%9Al%C4%85s-40-202/1447700733/": "2026-12-12",
+    "https://careers.ey.com/ey/job/Katowice-On-site-Technology-Support-Junior-Specialist-%C5%9Al%C4%85s-40-202/1462241933/": "2026-12-30",
     "https://careers.ey.com/ey/job/Katowice-Oracle-FCCS-Workstream-Lead-%C5%9Al%C4%85s-40-202/1458156533/": "2026-12-17",
     "https://careers.ey.com/ey/job/Katowice-Principal-Software-Engineer-%C5%9Al%C4%85s-40-202/1454822933/": "2026-12-05",
     "https://careers.ey.com/ey/job/Katowice-Product-Manager-%28Search%29-%C5%9Al%C4%85s-40-202/1441444333/": "2026-12-22",
@@ -5480,6 +5481,7 @@
     "https://careers.ey.com/ey/job/Mumbai-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1462129833/": "2026-12-30",
     "https://careers.ey.com/ey/job/Mumbai-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1462134833/": "2026-12-30",
     "https://careers.ey.com/ey/job/Mumbai-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1462138433/": "2026-12-30",
+    "https://careers.ey.com/ey/job/Mumbai-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1462142533/": "2026-12-30",
     "https://careers.ey.com/ey/job/Mumbai-Consultant-TAX-CHS-TAX-ITTS-Transfer-Pricing-Mumbai-MH-400028/1456341433/": "2026-12-10",
     "https://careers.ey.com/ey/job/Mumbai-Consultant-TAX-CHS-TAX-ITTS-Transfer-Pricing-Mumbai-MH-400028/1456347433/": "2026-12-10",
     "https://careers.ey.com/ey/job/Mumbai-Consultant-TAX-FS-TAX-GCR-Global-Compliance-&-Reporting-Mumbai-MH-400028/1448724133/": "2026-12-15",
@@ -6092,6 +6094,7 @@
     "https://careers.ey.com/ey/job/Sofia-Specialist%2C-Learning-Operations-and-Certifications-1124/1456306933/": "2026-12-10",
     "https://careers.ey.com/ey/job/Sofia-Tax-Senior-Consultant-1124/1231618301/": "2026-12-26",
     "https://careers.ey.com/ey/job/Sofia-Tax-Technology-Consultant-1124/1459327933/": "2026-12-19",
+    "https://careers.ey.com/ey/job/Stavanger-Konsulent-Risk-Consulting-Financial-Services-Stavanger-4012/1462322733/": "2026-12-30",
     "https://careers.ey.com/ey/job/Stavanger-Senior-konsulent-CFO-Services-Stavanger-4012/1458188633/": "2026-12-17",
     "https://careers.ey.com/ey/job/Stockholm-Cyber-Local-Competency-Area-Lead-Technology-Consulting-Stockholm-111-47/1457739033/": "2026-12-16",
     "https://careers.ey.com/ey/job/Stockholm-Konsult-Cybers%C3%A4kerhet-Technology-Consulting-Stockholm-111-47/1455626933/": "2026-12-08",
@@ -6249,6 +6252,7 @@
     "https://careers.ey.com/ey/job/Toronto-Incentives-and-Capital-Investments-SRED-Finance-Senior-Tax-Staff-Toronto-ON-M5H-0B3/1453085333/": "2026-12-28",
     "https://careers.ey.com/ey/job/Toronto-Incentives-and-Capital-Investments-SRED-Toronto-Senior-Tax-Staff-IT-ON-M5H-0B3/1442006533/": "2026-12-25",
     "https://careers.ey.com/ey/job/Toronto-M365-Architect-ON-M5H-0B3/1454497733/": "2026-12-03",
+    "https://careers.ey.com/ey/job/Toronto-Manager%2C-Operations-&-Finance-Innovation-ON-M5H-0B3/1462349333/": "2026-12-30",
     "https://careers.ey.com/ey/job/Toronto-Manager%2C-Transaction-Analytics-%28Toronto%2C-Vancouver%2C-Calgary%2C-Ottawa%29-ON-M5H-0B3/1461483833/": "2026-12-26",
     "https://careers.ey.com/ey/job/Toronto-Manager-Capital-Markets-ON-M5H-0B3/1449485033/": "2026-12-18",
     "https://careers.ey.com/ey/job/Toronto-Manager-Capital-Markets-Quant-ON-M5H-0B3/1450067533/": "2026-12-18",
@@ -6368,6 +6372,7 @@
     "https://careers.ey.com/ey/job/Warszawa-Specjalista_ka_Starszy_a-Specjalista_ka-ds-implementacji-system%C3%B3w-kadrowo-p%C5%82acowych-00-124/1439277433/": "2026-12-17",
     "https://careers.ey.com/ey/job/Warszawa-Starszy-Konsultant_Starsza-Konsultantka-zesp%C3%B3%C5%82-doradztwa-dla-CFO-00-124/1458422233/": "2026-12-17",
     "https://careers.ey.com/ey/job/Warszawa-Strategy-Senior-Manager-Director-EY-Parthenon-00-124/1456178333/": "2026-12-09",
+    "https://careers.ey.com/ey/job/Washington-Tax-Accountant-Tax-GCR-FSO-Insurance-Manager-Multiple-Positions-1765700-DC-20005/1462333833/": "2026-12-30",
     "https://careers.ey.com/ey/job/Wellington-Power-Platform-Techno-Functional-Consultant-Technology-Consulting-6011/1411045133/": "2026-12-23",
     "https://careers.ey.com/ey/job/Wellington-Senior-Associates-Audit-Wellington-6011/1467515233/": "2026-12-18",
     "https://careers.ey.com/ey/job/Wellington-Senior-Manager-Business-Transformation-Business-Consulting-6011/1452333733/": "2026-12-26",
@@ -9503,7 +9508,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1948,
+   "fails": 1949,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13973,7 +13978,8 @@
     "744000169390779": "2026-12-30",
     "744000169393519": "2026-12-30",
     "744000169398759": "2026-12-30",
-    "744000169451979": "2026-12-30"
+    "744000169451979": "2026-12-30",
+    "744000169453239": "2026-12-30"
    },
    "started": "2026-12-03"
   },
@@ -31332,7 +31338,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1948,
+   "fails": 1949,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -36173,7 +36179,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1948,
+   "fails": 1949,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -49814,9 +49820,12 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=151450": "2026-12-30",
     "https://careers.ibm.com/careers/JobDetail?jobId=151454": "2026-12-30",
     "https://careers.ibm.com/careers/JobDetail?jobId=151455": "2026-12-30",
+    "https://careers.ibm.com/careers/JobDetail?jobId=151472": "2026-12-30",
     "https://careers.ibm.com/careers/JobDetail?jobId=151483": "2026-12-30",
     "https://careers.ibm.com/careers/JobDetail?jobId=151489": "2026-12-30",
-    "https://careers.ibm.com/careers/JobDetail?jobId=151511": "2026-12-30"
+    "https://careers.ibm.com/careers/JobDetail?jobId=151511": "2026-12-30",
+    "https://careers.ibm.com/careers/JobDetail?jobId=151518": "2026-12-30",
+    "https://careers.ibm.com/careers/JobDetail?jobId=151532": "2026-12-30"
    },
    "started": "2026-12-03"
   }
