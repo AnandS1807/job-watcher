@@ -2283,7 +2283,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1838,
+   "fails": 1839,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9415,7 +9415,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1838,
+   "fails": 1839,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -20898,7 +20898,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/commvault": {
-   "count": 54,
+   "count": 53,
    "fails": 0,
    "seen": {
     "4609213008": "2026-12-30",
@@ -26265,7 +26265,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited": {
-   "count": 25,
+   "count": 24,
    "fails": 0,
    "seen": {
     "4694507005": "2026-12-30",
@@ -31170,7 +31170,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1838,
+   "fails": 1839,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32159,7 +32159,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.lever.co/meesho": {
-   "count": 62,
+   "count": 61,
    "fails": 0,
    "seen": {
     "00ce22b9-5185-4b21-a3c0-172a3fd74a30": "2026-12-30",
@@ -35947,7 +35947,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1838,
+   "fails": 1839,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -44214,6 +44214,7 @@
     "10639026": "2026-12-30",
     "10639027": "2026-12-30",
     "10639041": "2026-12-30",
+    "10639055": "2026-12-30",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -47961,6 +47962,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=146205": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=146209": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=146222": "2026-12-17",
+    "https://careers.ibm.com/careers/JobDetail?jobId=146226": "2026-12-30",
     "https://careers.ibm.com/careers/JobDetail?jobId=146229": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=146230": "2026-12-10",
     "https://careers.ibm.com/careers/JobDetail?jobId=146231": "2026-12-14",
@@ -49068,6 +49070,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150174": "2026-12-21",
     "https://careers.ibm.com/careers/JobDetail?jobId=150175": "2026-12-19",
     "https://careers.ibm.com/careers/JobDetail?jobId=150178": "2026-12-23",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150180": "2026-12-30",
     "https://careers.ibm.com/careers/JobDetail?jobId=150181": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150182": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150184": "2026-12-28",
@@ -49350,7 +49353,15 @@
    "started": "2026-12-03"
   }
  },
- "digest": [],
+ "digest": [
+  {
+   "company": "IBM",
+   "location": "MUMBAI, IN",
+   "title": "Application Developer-Experience Fullstack",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=146226",
+   "years": null
+  }
+ ],
  "digest_at": 1798601546.9104927,
  "outbox": [],
  "profiles": {
