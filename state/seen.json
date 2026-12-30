@@ -524,8 +524,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -1991,7 +1991,8 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 85,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
+   "fails": 1,
    "seen": {
     "040BAFB8BE": "2026-12-30",
     "05306D3DE2": "2026-12-30",
@@ -2303,7 +2304,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1878,
+   "fails": 1879,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8582,8 +8583,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -9451,7 +9452,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1878,
+   "fails": 1879,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -31246,7 +31247,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1878,
+   "fails": 1879,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -36074,7 +36075,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1878,
+   "fails": 1879,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -38451,6 +38452,7 @@
     "210820177": "2026-12-30",
     "210820179": "2026-12-29",
     "210820193": "2026-12-30",
+    "210820201": "2026-12-30",
     "210820236": "2026-12-30",
     "210820239": "2026-12-30",
     "210820254": "2026-12-30",
@@ -49547,79 +49549,8 @@
    "started": "2026-12-03"
   }
  },
- "digest": [
-  {
-   "company": "IBM",
-   "location": "MUMBAI, IN",
-   "title": "Application Developer-Experience Fullstack",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=146226",
-   "years": null
-  },
-  {
-   "company": "SAP",
-   "location": "Bangalore, India",
-   "title": "Associate Platform Engineering",
-   "url": "https://jobs.sap.com/en/jobs/744000169358379/associate-platform-engineering/",
-   "years": 1
-  },
-  {
-   "company": "Microsoft",
-   "location": "India, Telangana, Hyderabad",
-   "title": "Software Engineer",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557136868",
-   "years": null
-  },
-  {
-   "company": "Amazon",
-   "location": "Hyderabad, Telangana, IND",
-   "title": "Software Development Engineer, Ship With Amazon",
-   "url": "https://www.amazon.jobs/en/jobs/10639065/software-development-engineer-ship-with-amazon",
-   "years": 3
-  },
-  {
-   "company": "IBM",
-   "location": "MUMBAI, IN",
-   "title": "Data Engineer-Data Integration",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=146225",
-   "years": null
-  },
-  {
-   "company": "EXXONMOBIL",
-   "location": "Bangalore, KA, IN, 560066",
-   "title": "Security Platform Developer",
-   "url": "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Security-Platform-Developer-KA-560066/1390121100/",
-   "years": 3
-  },
-  {
-   "company": "EXXONMOBIL",
-   "location": "Bangalore, KA, IN, 560066",
-   "title": "Energy Component Analyst",
-   "url": "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Energy-Component-Analyst-KA-560066/1381625100/",
-   "years": 3
-  },
-  {
-   "company": "EXXONMOBIL",
-   "location": "Bangalore, KA, IN, 560066",
-   "title": "Modern Accounting & Technology Office (MA&TO) Analyst",
-   "url": "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Modern-Accounting-&-Technology-Office-%28MA&TO%29-Analyst-KA-560066/1387644400/",
-   "years": 3
-  },
-  {
-   "company": "HONEYWELL",
-   "location": "Pune, Maharashtra, India",
-   "title": "Materials Mgmt Analyst II",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163669",
-   "years": 3
-  },
-  {
-   "company": "JPMorgan Chase",
-   "location": "Mumbai, Maharashtra, India",
-   "title": "Fund Servicing Analyst",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820279",
-   "years": null
-  }
- ],
- "digest_at": 1798601546.9104927,
+ "digest": [],
+ "digest_at": 1798633968.0142534,
  "outbox": [],
  "profiles": {
   "A": {
