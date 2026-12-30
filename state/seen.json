@@ -516,8 +516,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2280,7 +2280,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1807,
+   "fails": 1808,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -4628,6 +4628,7 @@
     "https://careers.ey.com/ey/job/Dublin-2-UKI-Business-Consulting-Life-Sciences%2C-Pricing%2C-Reimbursement-and-Market-Access%2C-Manager/1412466433/": "2026-12-22",
     "https://careers.ey.com/ey/job/Dublin-2-UKI-Business-Consulting-Supply-Chain-&-Operations%2C-Procurement%2C-Manager/1452908833/": "2026-12-28",
     "https://careers.ey.com/ey/job/Dublin-2-UKI-Business-Consulting-TA%2C-Energy-Transition-Policy%2C-Markets-and-Grid-Transformation%2C-MSM/1459390133/": "2026-12-19",
+    "https://careers.ey.com/ey/job/Dublin-2-UKI-People-Consulting-Organisation-Design%2C-Manager/1423788033/": "2026-12-30",
     "https://careers.ey.com/ey/job/Dublin-2-UKI-Technology-Consulting-Microsoft-Cloud-Cloud-Engineer%2C-Senior-Consultant/1433037333/": "2026-12-29",
     "https://careers.ey.com/ey/job/Dublin-UKI-Technology-Consulting-Oracle-EPM-Workstream-Lead%2C-Senior-Manager-Director-D02/1451667333/": "2026-12-24",
     "https://careers.ey.com/ey/job/EY-Parthenon-Associate-Director-Director-Transactions-and-Corporate-Finance-%28CDD%29-048583/1423189933/": "2026-12-29",
@@ -4642,6 +4643,7 @@
     "https://careers.ey.com/ey/job/Ebene-Manager-Cybersecurity-Technology-Consulting-EY-Mauritius/1438438233/": "2026-12-14",
     "https://careers.ey.com/ey/job/Ebene-Quantitative-Analyst-%28Quants%29-Assistant-to-Senior-Assurance-FAAS-EY-Mauritius/1433268033/": "2026-12-29",
     "https://careers.ey.com/ey/job/Ebene-Senior-Consultant-Assistant-Manager-Cloud-Tech-Consulting-EY-Mauritius/1459390833/": "2026-12-20",
+    "https://careers.ey.com/ey/job/Ebene-Senior-Consultant-Strategy-and-Innovation-EY-Parthenon/1293728501/": "2026-12-30",
     "https://careers.ey.com/ey/job/Edinburgh-Senior-Consultant%2C-Data-Management-and-Strategy%2C-Financial-Services%2C-Edinburgh-EH3-8EX/1453434933/": "2026-12-12",
     "https://careers.ey.com/ey/job/Edinburgh-Senior-Manager-Financial-Diligence-Financial-Services%2C-Edinburgh-EH3-8EX/1424822733/": "2026-12-06",
     "https://careers.ey.com/ey/job/Edinburgh-Senior-Manager-Tax-Compliance-and-Reporting-EH3-8EX/1412257933/": "2026-12-29",
@@ -5110,6 +5112,7 @@
     "https://careers.ey.com/ey/job/London-Manager%2C-Cybersecurity%2C-Engineering-%2C-TC%2C-UKI-SE1-2AF/1283169101/": "2026-12-21",
     "https://careers.ey.com/ey/job/London-Manager%2C-FS-Operational-Tax-Advisory%2C-London-E14-5EY/1371965733/": "2026-12-26",
     "https://careers.ey.com/ey/job/London-Manager%2C-Funds-Tax%2C-UK-Locations-%28Workaround%29-SE1-2AF/1447985833/": "2026-12-12",
+    "https://careers.ey.com/ey/job/London-Manager%2C-International-Corporate-Tax-Advisory%2C-UK-Nationwide-SE1-2AF/1258669701/": "2026-12-30",
     "https://careers.ey.com/ey/job/London-Manager%2C-Research-and-Development-Tax%2C-London-1-SE1-2AF/1427246433/": "2026-12-26",
     "https://careers.ey.com/ey/job/London-Manager%2C-Research-and-Development-Tax%2C-London-SE1-2AF/1427246533/": "2026-12-26",
     "https://careers.ey.com/ey/job/London-Manager%2C-Software-Asset-Management%2C-Digital-Risk-SE1-2AF/1455919433/": "2026-12-09",
@@ -6196,11 +6199,14 @@
     "https://careers.ey.com/ey/job/Utrecht-Senior-Auditor-3584-BL/1235576601/": "2026-12-20",
     "https://careers.ey.com/ey/job/Valencia-Auditora-Senior-46023/1440038633/": "2026-12-19",
     "https://careers.ey.com/ey/job/Valencia-EY-Parthenon-Manager-Restructuring-Financiero-46023/1433942533/": "2026-12-29",
+    "https://careers.ey.com/ey/job/Valladolid-Auditora-Senior-47001/1423710733/": "2026-12-30",
     "https://careers.ey.com/ey/job/Vancouver-Consultant%2C-Strategy-and-Execution-Deal-Management-%28Vancouver%29-Brit-V6E-4E5/1285568601/": "2026-12-23",
     "https://careers.ey.com/ey/job/Vancouver-EY-Law-Employment-Lawyer%2C-Senior-Associate-Vancouver-Brit-V6E-4E5/1270427201/": "2026-12-24",
     "https://careers.ey.com/ey/job/Vancouver-Incentives-and-Capital-Investments-Manager-Financial-Vancouver-Brit-V6E-4E5/1448659333/": "2026-12-14",
     "https://careers.ey.com/ey/job/Vancouver-Indirect-Tax-Vancouver-Senior-Tax-Staff-OR-Manager-Brit-V6E-4E5/1439182333/": "2026-12-15",
+    "https://careers.ey.com/ey/job/Vancouver-Manager%2C-Strategy-and-Execution-Deal-Management-%28Vancouver%29-Brit-V6E-4E5/1293943901/": "2026-12-30",
     "https://careers.ey.com/ey/job/Vancouver-Manager-Tax-Global-Compliance-and-Reporting-Vancouver-Brit-V6E-4E5/1412448833/": "2026-12-29",
+    "https://careers.ey.com/ey/job/Vancouver-Senior-Manager%2C-Strategy-and-Execution-Deal-Management-%28Vancouver%29-Brit-V6E-4E5/1293945201/": "2026-12-30",
     "https://careers.ey.com/ey/job/Vancouver-Senior-Manager-Tax-Global-Compliance-and-Reporting-Vancouver-Brit-V6E-4E5/1412402733/": "2026-12-29",
     "https://careers.ey.com/ey/job/Vancouver-Senior-Staff-Accountant-Enterprise-Assurance-Vancouver-Brit-V6E-4E5/1447748733/": "2026-12-12",
     "https://careers.ey.com/ey/job/Vancouver-Vancouver-Law-Clerk-U_S_-Business-Immigration-Brit-V6E-4E5/1263536901/": "2026-12-25",
@@ -8489,8 +8495,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -9343,7 +9349,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1807,
+   "fails": 1808,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -31052,7 +31058,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1807,
+   "fails": 1808,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -35821,7 +35827,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1807,
+   "fails": 1808,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -44080,6 +44086,7 @@
     "10638922": "2026-12-30",
     "10638945": "2026-12-30",
     "10638953": "2026-12-30",
+    "10638982": "2026-12-30",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
