@@ -1966,7 +1966,9 @@
     "1970393557153540": "2026-12-24",
     "1970393557157433": "2026-12-24",
     "1970393557158183": "2026-12-29",
+    "1970393557158985": "2026-12-30",
     "1970393557158988": "2026-12-29",
+    "1970393557158997": "2026-12-30",
     "1970393557159012": "2026-12-28",
     "1970393557159027": "2026-12-30",
     "1970393557159042": "2026-12-29",
@@ -2294,7 +2296,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1864,
+   "fails": 1865,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6908,6 +6910,7 @@
     "163665": "2026-12-11",
     "163666": "2026-12-24",
     "163667": "2026-12-15",
+    "163669": "2026-12-30",
     "163670": "2026-12-24",
     "163672": "2026-12-22",
     "163673": "2026-12-13",
@@ -8568,8 +8571,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -9437,7 +9440,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1864,
+   "fails": 1865,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -13900,7 +13903,9 @@
     "744000169371878": "2026-12-30",
     "744000169375350": "2026-12-30",
     "744000169376639": "2026-12-30",
-    "744000169377828": "2026-12-30"
+    "744000169377604": "2026-12-30",
+    "744000169377828": "2026-12-30",
+    "744000169378189": "2026-12-30"
    },
    "started": "2026-12-03"
   },
@@ -26314,7 +26319,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited": {
-   "count": 24,
+   "count": 25,
    "fails": 0,
    "seen": {
     "4694507005": "2026-12-30",
@@ -26338,7 +26343,7 @@
     "4754447005": "2026-12-30",
     "4754926005": "2026-12-23",
     "4755657005": "2026-12-24",
-    "4756464005": "2026-12-11",
+    "4756464005": "2026-12-30",
     "4757185005": "2026-12-30",
     "4759101005": "2026-12-30",
     "4759115005": "2026-12-30",
@@ -31223,7 +31228,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1864,
+   "fails": 1865,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31729,6 +31734,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Chemical-Synthesis-Technician-Associate-Proxxima-Lab-1-SH-200241/1461302400/": "2026-12-28",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Chemical-Synthesis-Technician-Associate-Proxxima-Lab-1-SH-200241/1461302500/": "2026-12-28",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Chemical-Synthesis-Technician-Associate-Proxxima-Lab-1-SH-200241/1461302700/": "2026-12-30",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Chemical-Synthesis-Technician-Associate-Proxxima-Lab-1-SH-200241/1461783900/": "2026-12-30",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Chemical-Synthesis-Technician-Associate-Proxxima-Lab-SH-200241/1430459400/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Formulation-Development-Engineer-SH-200241/1440748200/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Infrastructure-Business-Development-Manager-SH-200241/1380823100/": "2026-12-22",
@@ -32116,7 +32122,7 @@
     "https://jobs.jobvite.com/nutanix/job/omv6Afwh": "2026-12-30",
     "https://jobs.jobvite.com/nutanix/job/onEAAfwV": "2026-12-14",
     "https://jobs.jobvite.com/nutanix/job/oncCAfwv": "2026-12-29",
-    "https://jobs.jobvite.com/nutanix/job/op8YAfwP": "2026-12-28",
+    "https://jobs.jobvite.com/nutanix/job/op8YAfwP": "2026-12-30",
     "https://jobs.jobvite.com/nutanix/job/op9ZAfwR": "2026-12-30",
     "https://jobs.jobvite.com/nutanix/job/opgLAfwK": "2026-12-28",
     "https://jobs.jobvite.com/nutanix/job/opvaBfwp": "2026-12-29",
@@ -34255,7 +34261,10 @@
     "744000169370188": "2026-12-30",
     "744000169373489": "2026-12-30",
     "744000169373709": "2026-12-30",
-    "744000169374039": "2026-12-30"
+    "744000169374039": "2026-12-30",
+    "744000169374144": "2026-12-30",
+    "744000169375558": "2026-12-30",
+    "744000169376429": "2026-12-30"
    },
    "started": "2026-12-03"
   },
@@ -36042,7 +36051,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1864,
+   "fails": 1865,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -44236,6 +44245,7 @@
     "10637913": "2026-12-29",
     "10637919": "2026-12-30",
     "10637920": "2026-12-30",
+    "10637921": "2026-12-30",
     "10637925": "2026-12-30",
     "10637938": "2026-12-29",
     "10637940": "2026-12-28",
@@ -45503,6 +45513,7 @@
     "126738155687551686": "2026-12-03",
     "126738821239710406": "2026-12-30",
     "126750159953371846": "2026-12-28",
+    "126758011153588934": "2026-12-30",
     "126786890513687238": "2026-12-16",
     "126857246372963014": "2026-12-15",
     "126935577986507462": "2026-12-07",
@@ -46583,7 +46594,7 @@
     "92746972590416582": "2026-12-17",
     "92754909689979590": "2026-12-23",
     "92770659335054022": "2026-12-18",
-    "92794440568971974": "2026-12-28",
+    "92794440568971974": "2026-12-30",
     "92802751330689734": "2026-12-08",
     "92804254569243334": "2026-12-11",
     "92805843707142854": "2026-12-03",
@@ -49541,6 +49552,13 @@
    "location": "Bangalore, KA, IN, 560066",
    "title": "Modern Accounting & Technology Office (MA&TO) Analyst",
    "url": "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Modern-Accounting-&-Technology-Office-%28MA&TO%29-Analyst-KA-560066/1387644400/",
+   "years": 3
+  },
+  {
+   "company": "HONEYWELL",
+   "location": "Pune, Maharashtra, India",
+   "title": "Materials Mgmt Analyst II",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163669",
    "years": 3
   }
  ],
