@@ -532,8 +532,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -868,6 +868,7 @@
     "1970393557053204": "2026-12-11",
     "1970393557053269": "2026-12-22",
     "1970393557053283": "2026-12-17",
+    "1970393557053436": "2026-12-30",
     "1970393557053468": "2026-12-16",
     "1970393557053492": "2026-12-09",
     "1970393557053525": "2026-12-15",
@@ -2323,7 +2324,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1888,
+   "fails": 1889,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8603,8 +8604,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -9474,7 +9475,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1888,
+   "fails": 1889,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -31276,7 +31277,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1888,
+   "fails": 1889,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32236,8 +32237,7 @@
   },
   "https://jobs.lever.co/entrata": {
    "count": 33,
-   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://api.lever.co/v0/postings/entrata?mode=json",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "0402d7e4-15e8-4160-9445-c0e34fced898": "2026-12-30",
     "049439fd-829b-4f33-9154-0eed229ed795": "2026-12-30",
@@ -36109,7 +36109,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1888,
+   "fails": 1889,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -38377,6 +38377,7 @@
     "210819443": "2026-12-22",
     "210819446": "2026-12-30",
     "210819449": "2026-12-30",
+    "210819450": "2026-12-30",
     "210819459": "2026-12-30",
     "210819464": "2026-12-30",
     "210819477": "2026-12-30",
@@ -44405,6 +44406,7 @@
     "10639128": "2026-12-30",
     "10639140": "2026-12-30",
     "10639143": "2026-12-30",
+    "10639186": "2026-12-30",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -46199,6 +46201,7 @@
     "75979192633565894": "2026-12-09",
     "76000973486465734": "2026-12-03",
     "76004197933163206": "2026-12-08",
+    "76022146601493190": "2026-12-30",
     "76036444547621574": "2026-12-18",
     "76052900446380742": "2026-12-10",
     "76087769406808774": "2026-12-03",
@@ -46518,6 +46521,7 @@
     "86474516451992262": "2026-12-30",
     "86512780315632326": "2026-12-09",
     "86526760434180806": "2026-12-17",
+    "86568662135120582": "2026-12-30",
     "86607699092873926": "2026-12-14",
     "86632979270378182": "2026-12-04",
     "86676693447516870": "2026-12-18",
