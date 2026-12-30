@@ -34604,7 +34604,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 406,
+   "count": 407,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-30",
@@ -35177,12 +35177,13 @@
     "744000169362584": "2026-12-30",
     "744000169363261": "2026-12-30",
     "744000169364319": "2026-12-30",
-    "744000169364604": "2026-12-30"
+    "744000169364604": "2026-12-30",
+    "744000169367085": "2026-12-30"
    },
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 122,
+   "count": 121,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -35422,8 +35423,7 @@
     "6000000001675329": "2026-12-30",
     "6000000001675830": "2026-12-30",
     "6000000001675930": "2026-12-30",
-    "6000000001675976": "2026-12-30",
-    "6000000001675982": "2026-12-30"
+    "6000000001675976": "2026-12-30"
    },
    "started": "2026-12-11"
   },
@@ -47628,6 +47628,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=143085": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=143086": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=143092": "2026-12-03",
+    "https://careers.ibm.com/careers/JobDetail?jobId=143145": "2026-12-30",
     "https://careers.ibm.com/careers/JobDetail?jobId=143161": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=143164": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=143169": "2026-12-21",
@@ -48009,6 +48010,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=146045": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=146047": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=146052": "2026-12-17",
+    "https://careers.ibm.com/careers/JobDetail?jobId=146054": "2026-12-30",
     "https://careers.ibm.com/careers/JobDetail?jobId=146056": "2026-12-16",
     "https://careers.ibm.com/careers/JobDetail?jobId=146065": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=146073": "2026-12-23",
@@ -48039,6 +48041,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=146205": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=146209": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=146222": "2026-12-17",
+    "https://careers.ibm.com/careers/JobDetail?jobId=146225": "2026-12-30",
     "https://careers.ibm.com/careers/JobDetail?jobId=146226": "2026-12-30",
     "https://careers.ibm.com/careers/JobDetail?jobId=146229": "2026-12-11",
     "https://careers.ibm.com/careers/JobDetail?jobId=146230": "2026-12-10",
@@ -49100,6 +49103,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150000": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=150017": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150020": "2026-12-21",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150021": "2026-12-30",
     "https://careers.ibm.com/careers/JobDetail?jobId=150023": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150028": "2026-12-28",
     "https://careers.ibm.com/careers/JobDetail?jobId=150030": "2026-12-19",
@@ -49426,7 +49430,8 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=151427": "2026-12-30",
     "https://careers.ibm.com/careers/JobDetail?jobId=151428": "2026-12-30",
     "https://careers.ibm.com/careers/JobDetail?jobId=151449": "2026-12-30",
-    "https://careers.ibm.com/careers/JobDetail?jobId=151450": "2026-12-30"
+    "https://careers.ibm.com/careers/JobDetail?jobId=151450": "2026-12-30",
+    "https://careers.ibm.com/careers/JobDetail?jobId=151454": "2026-12-30"
    },
    "started": "2026-12-03"
   }
@@ -49462,9 +49467,9 @@
   },
   {
    "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Data Engineer-Data Platforms-Azure",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=140844",
+   "location": "MUMBAI, IN",
+   "title": "Data Engineer-Data Integration",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=146225",
    "years": null
   }
  ],
