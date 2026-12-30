@@ -524,8 +524,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2297,7 +2297,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1870,
+   "fails": 1871,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9442,7 +9442,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1870,
+   "fails": 1871,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -28688,7 +28688,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/zscaler": {
-   "count": 314,
+   "count": 313,
    "fails": 0,
    "seen": {
     "4656399007": "2026-12-30",
@@ -31233,7 +31233,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1870,
+   "fails": 1871,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -36058,7 +36058,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1870,
+   "fails": 1871,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -44723,6 +44723,7 @@
     "100267684737753798": "2026-12-14",
     "100288707528925894": "2026-12-04",
     "100295098440262342": "2026-12-04",
+    "100325751621853894": "2026-12-30",
     "100332834022924998": "2026-12-14",
     "100338207027012294": "2026-12-18",
     "100450013615661766": "2026-12-16",
@@ -44789,6 +44790,7 @@
     "102582975979233990": "2026-12-03",
     "102635499134296774": "2026-12-21",
     "102638041754936006": "2026-12-16",
+    "102709492830872262": "2026-12-30",
     "102755118268457670": "2026-12-07",
     "102758004486480582": "2026-12-04",
     "102765069707682502": "2026-12-21",
@@ -45295,7 +45297,7 @@
     "117946045005996742": "2026-12-08",
     "117969288295260870": "2026-12-21",
     "117983551881650886": "2026-12-08",
-    "118034692057244358": "2026-12-29",
+    "118034692057244358": "2026-12-30",
     "118046322828681926": "2026-12-16",
     "118121536295969478": "2026-12-23",
     "118208088476918470": "2026-12-17",
@@ -46173,6 +46175,7 @@
     "77409408153199302": "2026-12-07",
     "77414888531468998": "2026-12-14",
     "77522073735307974": "2026-12-09",
+    "77539472647824070": "2026-12-30",
     "77542423290356422": "2026-12-03",
     "77598313699779270": "2026-12-16",
     "77628344111112902": "2026-12-18",
