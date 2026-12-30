@@ -2296,7 +2296,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1866,
+   "fails": 1867,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9441,7 +9441,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1866,
+   "fails": 1867,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -31229,7 +31229,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1866,
+   "fails": 1867,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -35233,7 +35233,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 119,
+   "count": 118,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -36052,7 +36052,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1866,
+   "fails": 1867,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -38431,6 +38431,7 @@
     "210820259": "2026-12-30",
     "210820264": "2026-12-30",
     "210820277": "2026-12-30",
+    "210820279": "2026-12-30",
     "210820285": "2026-12-30",
     "210820298": "2026-12-30",
     "210820302": "2026-12-30",
@@ -44332,6 +44333,7 @@
     "10639065": "2026-12-30",
     "10639082": "2026-12-30",
     "10639083": "2026-12-30",
+    "10639084": "2026-12-30",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
@@ -49562,6 +49564,13 @@
    "title": "Materials Mgmt Analyst II",
    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163669",
    "years": 3
+  },
+  {
+   "company": "JPMorgan Chase",
+   "location": "Mumbai, Maharashtra, India",
+   "title": "Fund Servicing Analyst",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820279",
+   "years": null
   }
  ],
  "digest_at": 1798601546.9104927,
