@@ -1,5 +1,13 @@
 {
  "apply_jobs": {
+  "4f90a75e49bed906": {
+   "at": 1798701127.38781,
+   "company": "Microsoft",
+   "detail": "",
+   "location": "India, Telangana, Hyderabad; India, Uttar Pradesh, Noida; India, Karnataka, Bangalore",
+   "title": "Software Engineer II - CoreAI",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557041948"
+  },
   "66d5c385d19c9615": {
    "at": 1798636934.527623,
    "company": "Microsoft",
@@ -532,8 +540,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -777,6 +785,7 @@
     "1970393557041583": "2026-12-08",
     "1970393557041631": "2026-12-18",
     "1970393557041673": "2026-12-16",
+    "1970393557041948": "2026-12-31",
     "1970393557041954": "2026-12-31",
     "1970393557042026": "2026-12-30",
     "1970393557042197": "2026-12-03",
@@ -2347,7 +2356,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1992,
+   "fails": 1993,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8709,8 +8718,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -9588,7 +9597,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1992,
+   "fails": 1993,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -31450,7 +31459,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1992,
+   "fails": 1993,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -34500,7 +34509,8 @@
     "744000169418714": "2026-12-31",
     "744000169421081": "2026-12-31",
     "744000169429939": "2026-12-31",
-    "744000169438984": "2026-12-31"
+    "744000169438984": "2026-12-31",
+    "744000169494429": "2026-12-31"
    },
    "started": "2026-12-03"
   },
@@ -36296,7 +36306,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1992,
+   "fails": 1993,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -50014,6 +50024,13 @@
    "location": "GURGAON, IN",
    "title": "Application Developer-Microsoft Power Platform",
    "url": "https://careers.ibm.com/careers/JobDetail?jobId=151337",
+   "years": null
+  },
+  {
+   "company": "Microsoft",
+   "location": "India, Telangana, Hyderabad; India, Uttar Pradesh, Noida; India, Karnataka, Bangalore",
+   "title": "Software Engineer II - CoreAI",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557041948",
    "years": null
   }
  ],
