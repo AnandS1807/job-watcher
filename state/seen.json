@@ -2356,7 +2356,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1995,
+   "fails": 1996,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9597,7 +9597,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1995,
+   "fails": 1996,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -14093,7 +14093,8 @@
     "744000169494539": "2026-12-31",
     "744000169494779": "2026-12-31",
     "744000169494829": "2026-12-31",
-    "744000169494879": "2026-12-31"
+    "744000169494879": "2026-12-31",
+    "744000169496229": "2026-12-31"
    },
    "started": "2026-12-03"
   },
@@ -31460,7 +31461,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1995,
+   "fails": 1996,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -36307,7 +36308,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1995,
+   "fails": 1996,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -45726,6 +45727,7 @@
     "117450297332114118": "2026-12-03",
     "117472137240814278": "2026-12-21",
     "117506926475911878": "2026-12-30",
+    "117520215104725702": "2026-12-31",
     "117521756997984966": "2026-12-08",
     "117546684988170950": "2026-12-14",
     "117556833995891398": "2026-12-18",
@@ -46570,6 +46572,7 @@
     "75549236342465222": "2026-12-18",
     "75577961083740870": "2026-12-16",
     "75602721570202310": "2026-12-11",
+    "75606831853904582": "2026-12-31",
     "75639417770779334": "2026-12-11",
     "75702463595717318": "2026-12-31",
     "75746362456449734": "2026-12-09",
