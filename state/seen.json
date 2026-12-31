@@ -548,8 +548,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2365,7 +2365,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 2028,
+   "fails": 2029,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9610,7 +9610,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 2028,
+   "fails": 2029,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -31489,7 +31489,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 2028,
+   "fails": 2029,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -36345,7 +36345,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "HTTPError: 404 Client Error: Not Found for url: https://jobs.zs.com/jobs",
-   "fails": 2028,
+   "fails": 2029,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -38712,6 +38712,7 @@
     "210819797": "2026-12-23",
     "210819803": "2026-12-29",
     "210819808": "2026-12-29",
+    "210819810": "2026-12-31",
     "210819818": "2026-12-29",
     "210819824": "2026-12-29",
     "210819825": "2026-12-29",
@@ -38798,6 +38799,7 @@
     "210820270": "2026-12-31",
     "210820275": "2026-12-31",
     "210820277": "2026-12-30",
+    "210820278": "2026-12-31",
     "210820279": "2026-12-31",
     "210820285": "2026-12-30",
     "210820298": "2026-12-30",
@@ -38805,6 +38807,7 @@
     "210820302": "2026-12-30",
     "210820324": "2026-12-31",
     "210820327": "2026-12-31",
+    "210820335": "2026-12-31",
     "210820349": "2026-12-31",
     "210820352": "2026-12-31",
     "210820354": "2026-12-31",
@@ -38815,6 +38818,7 @@
     "210820381": "2026-12-31",
     "210820389": "2026-12-31",
     "210820398": "2026-12-31",
+    "210820406": "2026-12-31",
     "210820417": "2026-12-31",
     "210820421": "2026-12-31",
     "210820439": "2026-12-31",
