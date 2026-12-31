@@ -540,8 +540,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2044,8 +2044,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 85,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-31",
     "05306D3DE2": "2026-12-31",
@@ -2357,7 +2356,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 2011,
+   "fails": 2012,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9600,7 +9599,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 2011,
+   "fails": 2012,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -21186,7 +21185,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/commvault": {
-   "count": 53,
+   "count": 52,
    "fails": 0,
    "seen": {
     "4609213008": "2026-12-31",
@@ -31478,7 +31477,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 2011,
+   "fails": 2012,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -33044,7 +33043,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.lever.co/paytm": {
-   "count": 188,
+   "count": 189,
    "fails": 0,
    "seen": {
     "0110fe33-f00f-409b-bf8d-bd6486419077": "2026-12-31",
@@ -33178,6 +33177,7 @@
     "8fa6cee3-4f15-488d-b9b4-d39c60b69b09": "2026-12-31",
     "90880e44-06b6-4fd3-a651-9b4a2616e730": "2026-12-31",
     "95eadc2b-27bf-40fe-b6e6-93aaeadd08f7": "2026-12-31",
+    "972d12ff-51a3-4196-a96f-62a9e38b7773": "2026-12-31",
     "9fe6d1ae-b69f-4f7c-91d7-78e16d6cfebe": "2026-12-31",
     "a05d6a6e-6923-4fae-a1e0-ebe93fe4ec0a": "2026-12-31",
     "a1579930-8f2d-4046-bc7c-067a97ca8d11": "2026-12-31",
@@ -36331,7 +36331,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 2011,
+   "fails": 2012,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
