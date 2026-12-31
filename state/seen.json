@@ -548,8 +548,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2054,7 +2054,8 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 85,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
+   "fails": 1,
    "seen": {
     "040BAFB8BE": "2026-12-31",
     "05306D3DE2": "2026-12-31",
@@ -2366,7 +2367,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 2045,
+   "fails": 2046,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9611,7 +9612,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 2045,
+   "fails": 2046,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -14126,7 +14127,8 @@
     "744000169521689": "2026-12-31",
     "744000169521860": "2026-12-31",
     "744000169528029": "2026-12-31",
-    "744000169529904": "2026-12-31"
+    "744000169529904": "2026-12-31",
+    "744000169531709": "2026-12-31"
    },
    "started": "2026-12-03"
   },
@@ -25321,7 +25323,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/mongodb": {
-   "count": 430,
+   "count": 431,
    "fails": 0,
    "seen": {
     "5607962": "2026-12-31",
@@ -25847,6 +25849,7 @@
     "8500534": "2026-12-31",
     "8500971": "2026-12-31",
     "8501248": "2026-12-31",
+    "8506530": "2026-12-31",
     "8507403": "2026-12-31",
     "8507425": "2026-12-28",
     "8511228": "2026-12-31",
@@ -31499,7 +31502,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 2045,
+   "fails": 2046,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31980,6 +31983,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Meerhout-Operator-Meerhout-Polymers-Plant-VAN-2450/1439927200/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Meppen-EMSR-Techniker-Automatisierungstechniker-NI-49716/1451792900/": "2026-12-19",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Meppen-Operator-Multiskill-R%C3%BChlermoor-Osterwald-NI-49716/1458250300/": "2026-12-16",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Midland-Compressor-Operator-TX-79706/1462038400/": "2026-12-31",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Midland-Lease-Operator-%28Midland%2C-TX%29-TX-79706/1433528600/": "2026-12-06",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Midland-Machinery-Engineering-Lead-TX-79711/1461563800/": "2026-12-31",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Midland-Portfolio-Project-Management-Engineer-Permian-TX-79711/1459491100/": "2026-12-18",
@@ -36356,7 +36360,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 2045,
+   "fails": 2046,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -44811,6 +44815,7 @@
     "10639269": "2026-12-31",
     "10639270": "2026-12-31",
     "10639288": "2026-12-31",
+    "10639297": "2026-12-31",
     "10639299": "2026-12-31",
     "10639303": "2026-12-31",
     "10639347": "2026-12-31",
