@@ -2356,7 +2356,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1993,
+   "fails": 1994,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9597,7 +9597,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1993,
+   "fails": 1994,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -31459,7 +31459,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1993,
+   "fails": 1994,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -36306,7 +36306,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1993,
+   "fails": 1994,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -37649,6 +37649,7 @@
     "210812580": "2026-12-29",
     "210812616": "2026-12-22",
     "210812617": "2026-12-14",
+    "210812635": "2026-12-31",
     "210812673": "2026-12-14",
     "210812681": "2026-12-23",
     "210812728": "2026-12-23",
@@ -50032,6 +50033,13 @@
    "title": "Software Engineer II - CoreAI",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557041948",
    "years": null
+  },
+  {
+   "company": "JPMorgan Chase",
+   "location": "Hyderabad, Telangana, India",
+   "title": "Software Engineer III - Java, Kafka",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812635",
+   "years": 3
   }
  ],
  "digest_at": 1798687946.2408242,
