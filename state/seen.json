@@ -2026,6 +2026,7 @@
     "1970393557150457": "2026-12-28",
     "1970393557150925": "2026-12-28",
     "1970393557151067": "2026-12-31",
+    "1970393557151493": "2026-12-31",
     "1970393557152452": "2026-12-31",
     "1970393557152985": "2026-12-28",
     "1970393557153540": "2026-12-24",
@@ -2368,7 +2369,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 2071,
+   "fails": 2072,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9587,6 +9588,7 @@
     "446723017934": "2026-12-31",
     "446723017935": "2026-12-31",
     "446723018080": "2026-12-31",
+    "446723018293": "2026-12-31",
     "446723020961": "2026-12-31",
     "446723020969": "2026-12-31",
     "446723020970": "2026-12-31",
@@ -9615,7 +9617,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 2071,
+   "fails": 2072,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -31510,7 +31512,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 2071,
+   "fails": 2072,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -36370,7 +36372,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 2071,
+   "fails": 2072,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
