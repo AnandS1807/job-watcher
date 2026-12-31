@@ -532,8 +532,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2339,7 +2339,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1953,
+   "fails": 1954,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -5899,7 +5899,7 @@
     "https://careers.ey.com/ey/job/Porto-Alegre-Assistente-Tribut%C3%A1rio-S%C3%A3o-Paulo-RS-90470-000/1433055133/": "2026-12-29",
     "https://careers.ey.com/ey/job/Porto-Alegre-S%C3%AAnior-de-Auditoria-Externa-Porto-Alegre-RS-90470-000/1285933501/": "2026-12-23",
     "https://careers.ey.com/ey/job/Practicante-de-Auditor%C3%ADa-Financiera-Trujillo-Chiclayo-13009/1438286333/": "2026-12-15",
-    "https://careers.ey.com/ey/job/Practicantes-Practica-Profesional/1462271033/": "2026-12-30",
+    "https://careers.ey.com/ey/job/Practicantes-Practica-Profesional/1462271033/": "2026-12-31",
     "https://careers.ey.com/ey/job/Prague-Internship-Korpor%C3%A1tn%C3%AD-finance-&-Restrukturalizace-1-110-00/1431373333/": "2026-12-22",
     "https://careers.ey.com/ey/job/Prague-Junior-konzultant-Audit-Praha-110-00/1459782633/": "2026-12-22",
     "https://careers.ey.com/ey/job/Prague-Junior-konzultant-People-Advisory-Services-110-00/1444766933/": "2026-12-03",
@@ -6069,7 +6069,7 @@
     "https://careers.ey.com/ey/job/Seattle-Cyber-Data-Protection-Zscaler-Architect-Senior-Consulting-WA-98104/1436385833/": "2026-12-08",
     "https://careers.ey.com/ey/job/Seattle-Cyber-Microsoft-Security-Senior-Consulting-WA-98104/1459451033/": "2026-12-20",
     "https://careers.ey.com/ey/job/Seattle-Cyber-Microsoft-Security-Solution-Architect-Manager-Consulting-WA-98104/1434856733/": "2026-12-21",
-    "https://careers.ey.com/ey/job/Seattle-Cybersecurity-Microsoft-Enterprise-Platform-Senior-Manager-%28Architect-&-Solution-Lead-Roles%29-WA-98104/1462285733/": "2026-12-30",
+    "https://careers.ey.com/ey/job/Seattle-Cybersecurity-Microsoft-Enterprise-Platform-Senior-Manager-%28Architect-&-Solution-Lead-Roles%29-WA-98104/1462285733/": "2026-12-31",
     "https://careers.ey.com/ey/job/Seattle-Risk-Consulting-Digital-Risk-%28Cloud%2C-AI%2C-&-Platforms%29-TMT-Sector-Senior-Consultant-Seattle-WA-98104/1456594633/": "2026-12-10",
     "https://careers.ey.com/ey/job/Seattle-Supply-Chain-Analyst-SCO-Manufacturing-Manager-Multiple-Positions-1758095-WA-98104/1454874633/": "2026-12-05",
     "https://careers.ey.com/ey/job/Seattle-Tech-Cons-Tech-Platforms-Risk-Tech-Oracle-Manager-Multiple-Positions-1765675-WA-98104/1462342433/": "2026-12-31",
@@ -8633,8 +8633,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -9510,7 +9510,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1953,
+   "fails": 1954,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -31341,7 +31341,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1953,
+   "fails": 1954,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32470,8 +32470,7 @@
   },
   "https://jobs.lever.co/palantir": {
    "count": 315,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "00c2c97b-8514-4617-9883-e53e486b6dcd": "2026-12-31",
     "0492e9c4-9ba9-4da0-896f-75be5151bae9": "2026-12-31",
@@ -36183,7 +36182,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1953,
+   "fails": 1954,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -44628,6 +44627,10 @@
     "10639719": "2026-12-31",
     "10639720": "2026-12-31",
     "10639725": "2026-12-31",
+    "10639728": "2026-12-31",
+    "10639730": "2026-12-31",
+    "10639734": "2026-12-31",
+    "10639735": "2026-12-31",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
