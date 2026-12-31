@@ -532,8 +532,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2347,7 +2347,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1991,
+   "fails": 1992,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8709,8 +8709,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -9588,7 +9588,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1991,
+   "fails": 1992,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -14083,7 +14083,8 @@
     "744000169494310": "2026-12-31",
     "744000169494539": "2026-12-31",
     "744000169494779": "2026-12-31",
-    "744000169494829": "2026-12-31"
+    "744000169494829": "2026-12-31",
+    "744000169494879": "2026-12-31"
    },
    "started": "2026-12-03"
   },
@@ -31449,7 +31450,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1991,
+   "fails": 1992,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -33012,7 +33013,7 @@
    "started": "2026-12-03"
   },
   "https://jobs.lever.co/paytm": {
-   "count": 187,
+   "count": 188,
    "fails": 0,
    "seen": {
     "0110fe33-f00f-409b-bf8d-bd6486419077": "2026-12-31",
@@ -33107,6 +33108,7 @@
     "6cfdd7f0-f4c0-4cb5-9eee-43fe837cbeca": "2026-12-31",
     "6d7551f7-34c3-46a2-a4e4-18b29f15338c": "2026-12-31",
     "6e7665ba-738e-4e3c-8748-da935eb21cd5": "2026-12-31",
+    "6fc868eb-1069-4f68-adba-b02be122cf90": "2026-12-31",
     "6fec7cc2-d2f2-454d-afbf-7fd526d493d2": "2026-12-31",
     "715e52dd-0a51-4ff7-be68-855112e56b99": "2026-12-31",
     "7261405f-4ba8-48b9-9e9d-6dc4e4c1d3be": "2026-12-14",
@@ -36294,7 +36296,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1991,
+   "fails": 1992,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
