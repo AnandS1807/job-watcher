@@ -532,8 +532,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2339,7 +2339,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1951,
+   "fails": 1952,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -4582,7 +4582,7 @@
     "https://careers.ey.com/ey/job/Ciudad-de-M%C3%A9xico-STAFF-2-AUDITORIA-TI-FSO-1-Ciud-11520/1428510233/": "2026-12-15",
     "https://careers.ey.com/ey/job/Ciudad-de-M%C3%A9xico-Senior-2-Auditor%C3%ADa-TI-Ciud-11520/1449634533/": "2026-12-18",
     "https://careers.ey.com/ey/job/Ciudad-de-M%C3%A9xico-Senior-Consultant%2C-Accounting-Advisory-&-Capital-Markets-%28Financial-Services%29-Ciud-11520/1453028733/": "2026-12-28",
-    "https://careers.ey.com/ey/job/Ciudad-de-M%C3%A9xico-Senior-Forensics-Consultant%2C-Corporate-Investigations-&-Integrity-Ciud-11520/1462342233/": "2026-12-30",
+    "https://careers.ey.com/ey/job/Ciudad-de-M%C3%A9xico-Senior-Forensics-Consultant%2C-Corporate-Investigations-&-Integrity-Ciud-11520/1462342233/": "2026-12-31",
     "https://careers.ey.com/ey/job/Ciudad-de-M%C3%A9xico-Senior-Manager-de-Riesgos-y-Control-Interno-CDMX-Ciud-11520/1459878433/": "2026-12-23",
     "https://careers.ey.com/ey/job/Ciudad-de-M%C3%A9xico-Senior-de-Consultor%C3%ADa-y-Controversia-Fiscal_-Ciud-11520/1461509233/": "2026-12-27",
     "https://careers.ey.com/ey/job/Ciudad-de-M%C3%A9xico-Staff-de-Controversia-y-Litigio-Fiscal-Ciud-11520/1461507833/": "2026-12-27",
@@ -4794,7 +4794,7 @@
     "https://careers.ey.com/ey/job/Gurugram-Associate-Vice-President-Business-Consulting-PI-AMI-CNS-BC-Marketing-Sales-&-Service-Gurgaon-HR-122003/1459418633/": "2026-12-19",
     "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-FS-ASU-TR-Technology-Risk-Gurgaon-HR-122003/1454522333/": "2026-12-05",
     "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-TMT-ASU-TR-Technology-Risk-Gurgaon-HR-122003/1462235733/": "2026-12-31",
-    "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-TMT-ASU-TR-Technology-Risk-Gurgaon-HR-122003/1462240833/": "2026-12-30",
+    "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-TMT-ASU-TR-Technology-Risk-Gurgaon-HR-122003/1462240833/": "2026-12-31",
     "https://careers.ey.com/ey/job/Gurugram-Consultant-Business-Consulting-Risk-CHS-CNS-Risk-Digital-Risk-Gurgaon-HR-122003/1458266733/": "2026-12-18",
     "https://careers.ey.com/ey/job/Gurugram-Consultant-Business-Consulting-Risk-CHS-CNS-Risk-Digital-Risk-Gurgaon-HR-122003/1458267233/": "2026-12-18",
     "https://careers.ey.com/ey/job/Gurugram-Consultant-Business-Consulting-Risk-CHS-CNS-Risk-Digital-Risk-Gurgaon-HR-122003/1458267433/": "2026-12-18",
@@ -5294,6 +5294,7 @@
     "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Consultora-Senior-Valoraciones-RICS-%28Transaction-Real-Estate%29-M-28003/1449981533/": "2026-12-19",
     "https://careers.ey.com/ey/job/Madrid-EY-Parthenon-Manager-Restructuring-Financiero-%28Madrid%29-M-28003/1433481933/": "2026-12-30",
     "https://careers.ey.com/ey/job/Madrid-Fiscalista-Senior-Transaction-Tax-Services-%28Madrid%29-M-28003/1391011833/": "2026-12-25",
+    "https://careers.ey.com/ey/job/Madrid-Junior-Global-Compliance-&-Reporting-M-28003/1462315133/": "2026-12-31",
     "https://careers.ey.com/ey/job/Madrid-Manager-Forensic-&-Integrity-Services-%28Disputes%29-M-28003/1436249033/": "2026-12-08",
     "https://careers.ey.com/ey/job/Madrid-Pr%C3%A1cticas-IT-Risk-Enero-2027-M-28003/1436152133/": "2026-12-08",
     "https://careers.ey.com/ey/job/Madrid-Senior-Consultant-Forensic-&-Integrity-Services-M-28003/1276421001/": "2026-12-21",
@@ -5619,7 +5620,7 @@
     "https://careers.ey.com/ey/job/New-Delhi-Manager-Business-Consulting-PI-TMT-CNS-BC-FINANCE-New-Delhi-Nati-110037/1448378333/": "2026-12-13",
     "https://careers.ey.com/ey/job/New-Delhi-Manager-Business-Consulting-Risk-CHS-CNS-Risk-Process-&-Controls-New-Delhi-Nati-110037/1408603333/": "2026-12-08",
     "https://careers.ey.com/ey/job/New-Delhi-Manager-TAX-National-TAX-ITTS-Advisory-New-Delhi-Nati-110037/1438169533/": "2026-12-14",
-    "https://careers.ey.com/ey/job/New-Delhi-Manager-TAX-National-TAX-ITTS-Corporate-Tax-Advisory-New-Delhi-Nati-110037/1462308433/": "2026-12-30",
+    "https://careers.ey.com/ey/job/New-Delhi-Manager-TAX-National-TAX-ITTS-Corporate-Tax-Advisory-New-Delhi-Nati-110037/1462308433/": "2026-12-31",
     "https://careers.ey.com/ey/job/New-Delhi-Project-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-New-Delhi-Nati-110037/1457361833/": "2026-12-13",
     "https://careers.ey.com/ey/job/New-Delhi-Project-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-New-Delhi-Nati-110037/1459582933/": "2026-12-22",
     "https://careers.ey.com/ey/job/New-Delhi-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-New-Delhi-Nati-110037/1444981733/": "2026-12-03",
@@ -6043,6 +6044,7 @@
     "https://careers.ey.com/ey/job/San-Francisco-Risk-Consulting-Digital-Risk-%28Cloud%2C-AI%2C-&-Platforms%29-TMT-Sector-Manager-Bay-Area-CA-94105-2907/1452259433/": "2026-12-26",
     "https://careers.ey.com/ey/job/San-Francisco-Risk-Consulting-Digital-Risk-%28Cloud%2C-AI%2C-&-Platforms%29-TMT-Sector-Senior-Consultant-Bay-Area-CA-94105-2907/1452301433/": "2026-12-26",
     "https://careers.ey.com/ey/job/San-Jos%C3%A9-Ingeniero-en-Telecomunicaciones/1441488233/": "2026-12-22",
+    "https://careers.ey.com/ey/job/San-Jose-Consulting-TC-AI-Data-AAA-Adv-Analytics-Data-Scientist-Manager-Multiple-Positions-1765988-CA-95110/1462301433/": "2026-12-31",
     "https://careers.ey.com/ey/job/San-Jose-EY-Parthenon-Deals-Transaction-Analytics-Manager-Multiple-Positions-1761356-CA-95110/1458145633/": "2026-12-17",
     "https://careers.ey.com/ey/job/San-Juan-CBS-Talent-Consulting-Assistant-Director-San-Juan-PR-00918/1445844033/": "2026-12-26",
     "https://careers.ey.com/ey/job/San-Sebastian-Pr%C3%A1cticas-Auditor%C3%ADa-Enero-20004/1448460833/": "2026-12-13",
@@ -6227,7 +6229,7 @@
     "https://careers.ey.com/ey/job/Thessaloniki-EY-Parthenon-Careers-Join-our-network-54625/728311201/": "2026-12-20",
     "https://careers.ey.com/ey/job/Timisoara-AI-Architect-300011/1407356333/": "2026-12-15",
     "https://careers.ey.com/ey/job/Toronto-AI-and-Data-Data-Architect-Healthcare-ON-M5H-0B3/1373769433/": "2026-12-29",
-    "https://careers.ey.com/ey/job/Toronto-Analyste-senior-Transformation-op%C3%A9rationnelle-ON-M5H-0B3/1462354033/": "2026-12-30",
+    "https://careers.ey.com/ey/job/Toronto-Analyste-senior-Transformation-op%C3%A9rationnelle-ON-M5H-0B3/1462354033/": "2026-12-31",
     "https://careers.ey.com/ey/job/Toronto-Architecte-technique%2C-Salesforce-Financial-Services-Cloud-ON-M5H-0B3/1433065733/": "2026-12-28",
     "https://careers.ey.com/ey/job/Toronto-Attorney-Independent-Contractor-U_S-Business-Immigration-Remote-from-U_S-or-Canada-ON-M5H-0B3/1405294233/": "2026-12-26",
     "https://careers.ey.com/ey/job/Toronto-Bilingual-English-and-Japanese-or-Cantonese-or-Mandarin-Law-Clerk-U_S-Business-Immigration-ON-M5H-0B3/1405675933/": "2026-12-24",
@@ -8631,8 +8633,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -9508,7 +9510,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1951,
+   "fails": 1952,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -17285,7 +17287,7 @@
    "seen": {
     "113300_GS_MID_CAREER": "2026-12-09",
     "124441_GS_MID_CAREER": "2026-12-29",
-    "126158_GS_MID_CAREER": "2026-12-07",
+    "126158_GS_MID_CAREER": "2026-12-31",
     "137513_GS_MID_CAREER": "2026-12-15",
     "139020_GS_MID_CAREER": "2026-12-10",
     "139331_GS_MID_CAREER": "2026-12-31",
@@ -23372,7 +23374,7 @@
    "started": "2026-12-11"
   },
   "https://job-boards.greenhouse.io/elastic": {
-   "count": 296,
+   "count": 295,
    "fails": 0,
    "seen": {
     "7349982": "2026-12-31",
@@ -28791,7 +28793,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/zscaler": {
-   "count": 306,
+   "count": 305,
    "fails": 0,
    "seen": {
     "4656399007": "2026-12-31",
@@ -31339,7 +31341,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1951,
+   "fails": 1952,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -36180,7 +36182,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1951,
+   "fails": 1952,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -38631,6 +38633,7 @@
     "210820381": "2026-12-31",
     "210820389": "2026-12-31",
     "210820398": "2026-12-31",
+    "210820417": "2026-12-31",
     "210820421": "2026-12-31",
     "210820439": "2026-12-31",
     "210820440": "2026-12-31",
@@ -38641,7 +38644,10 @@
     "210820503": "2026-12-30",
     "210820507": "2026-12-30",
     "210820514": "2026-12-30",
-    "210820539": "2026-12-30"
+    "210820539": "2026-12-30",
+    "210820562": "2026-12-31",
+    "210820572": "2026-12-31",
+    "210820585": "2026-12-31"
    },
    "started": "2026-12-03"
   },
@@ -49129,7 +49135,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=148989": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=148990": "2026-12-16",
     "https://careers.ibm.com/careers/JobDetail?jobId=148993": "2026-12-14",
-    "https://careers.ibm.com/careers/JobDetail?jobId=149015": "2026-12-30",
+    "https://careers.ibm.com/careers/JobDetail?jobId=149015": "2026-12-31",
     "https://careers.ibm.com/careers/JobDetail?jobId=149018": "2026-12-31",
     "https://careers.ibm.com/careers/JobDetail?jobId=149023": "2026-12-31",
     "https://careers.ibm.com/careers/JobDetail?jobId=149038": "2026-12-22",
