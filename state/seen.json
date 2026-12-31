@@ -1024,6 +1024,7 @@
     "1970393557075510": "2026-12-04",
     "1970393557075559": "2026-12-03",
     "1970393557075560": "2026-12-16",
+    "1970393557075581": "2026-12-31",
     "1970393557075588": "2026-12-19",
     "1970393557075613": "2026-12-04",
     "1970393557075625": "2026-12-14",
@@ -2341,7 +2342,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1957,
+   "fails": 1958,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8635,8 +8636,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -9513,7 +9514,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1957,
+   "fails": 1958,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -17670,7 +17671,7 @@
     "190414_GS_MID_CAREER": "2026-12-17",
     "190415_GS_MID_CAREER": "2026-12-25",
     "190424_GS_MID_CAREER": "2026-12-29",
-    "190425_GS_EARLY_CAREER": "2026-12-09",
+    "190425_GS_EARLY_CAREER": "2026-12-31",
     "190434_GS_MID_CAREER": "2026-12-09",
     "190453_GS_NOTICE_OF_FILING_LCA": "2026-12-23",
     "190456_GS_NOTICE_OF_FILING_LCA": "2026-12-23",
@@ -31344,7 +31345,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1957,
+   "fails": 1958,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31745,9 +31746,9 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-2027-KL-Hub-Internship-Program-Chemical-Engineering-Fede-50088/1452075900/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-2027-KL-Hub-Internship-Program-Mechanical-Engineering-Fede-50088/1447989400/": "2026-12-07",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-2027-KL-Hub-Internship-Program-Reservoir-&-Production-Engineering-Fede-50088/1451678300/": "2026-12-19",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Advanced-Gas-Treating-Engineer-Fede-50088/1381206200/": "2026-12-30",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Advanced-Gas-Treating-Engineer-Fede-50088/1381206200/": "2026-12-31",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Advanced-Reforming-Process-Engineer-Fede-50088/1434677800/": "2026-12-27",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Air-Emissions-Engineer-Fede-50088/1415572600/": "2026-12-30",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Air-Emissions-Engineer-Fede-50088/1415572600/": "2026-12-31",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Artificial-Intelligence-Scientist-Fede-50088/1457077200/": "2026-12-12",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Base-Stocks-Process-Specialist-Fede-50088/1384820600/": "2026-12-14",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Campus-Hire-Chemical-Engineer-Fede-50088/1451689800/": "2026-12-19",
@@ -31775,7 +31776,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Mechanical-Integrity-Engineer-Fede-50088/1457452900/": "2026-12-12",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-NDE-&-Inspection-Specialist-Fede-50088/1385598600/": "2026-12-09",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Offsites-&-Utilities-Engineer-Fede-50088/1415572700/": "2026-12-29",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Olefins-Process-Engineer-Fede-50088/1381211500/": "2026-12-30",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Olefins-Process-Engineer-Fede-50088/1381211500/": "2026-12-31",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Operations-Research-Engineer-Fede-50088/1457078200/": "2026-12-12",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Polymer-Account-Manager-Fede-50088/1448115100/": "2026-12-07",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Process-Engineer-%28Project-Development%29-Fede-50088/1385209400/": "2026-12-15",
@@ -31921,7 +31922,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Commercial-Manager-Midstream-Business-Development-TX-77389/1432207800/": "2026-12-19",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Commodity-Trading-Coordinator-TX-77389/1413902600/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Computational-Scientist-Production-Modeling-&-Optimization-TX-77389/1456494200/": "2026-12-11",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Cybersecurity-Technologist-Associate-Cyber-Security-Operator-TX-77389/1446545800/": "2026-12-30",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Cybersecurity-Technologist-Associate-Cyber-Security-Operator-TX-77389/1446545800/": "2026-12-31",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Cybersecurity-Technologist-Associate-Penetration-Tester-TX-77389/1446966900/": "2026-12-31",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Data-Engineer-Advanced-TX-77389/1446986700/": "2026-12-31",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Data-Scientist%2C-Upstream-Development-TX-77389/1459787000/": "2026-12-18",
@@ -36185,7 +36186,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1957,
+   "fails": 1958,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
