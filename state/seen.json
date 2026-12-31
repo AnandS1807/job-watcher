@@ -2365,7 +2365,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 2025,
+   "fails": 2026,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9610,7 +9610,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 2025,
+   "fails": 2026,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -20231,7 +20231,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/cloudflare": {
-   "count": 533,
+   "count": 532,
    "fails": 0,
    "seen": {
     "5390243": "2026-12-31",
@@ -31488,7 +31488,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 2025,
+   "fails": 2026,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -36344,7 +36344,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "HTTPError: 404 Client Error: Not Found for url: https://jobs.zs.com/jobs",
-   "fails": 2025,
+   "fails": 2026,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -50086,72 +50086,8 @@
    "started": "2026-12-03"
   }
  },
- "digest": [
-  {
-   "company": "JPMorgan Chase",
-   "location": "Mumbai, Maharashtra, India",
-   "title": "Operations Automation Analyst",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816199",
-   "years": 3
-  },
-  {
-   "company": "IBM",
-   "location": "GURGAON, IN",
-   "title": "Application Developer-Microsoft Power Platform",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=151338",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "GURGAON, IN",
-   "title": "Application Developer-Microsoft Power Platform",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=151337",
-   "years": null
-  },
-  {
-   "company": "Microsoft",
-   "location": "India, Telangana, Hyderabad; India, Uttar Pradesh, Noida; India, Karnataka, Bangalore",
-   "title": "Software Engineer II - CoreAI",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557041948",
-   "years": null
-  },
-  {
-   "company": "JPMorgan Chase",
-   "location": "Hyderabad, Telangana, India",
-   "title": "Software Engineer III - Java, Kafka",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812635",
-   "years": 3
-  },
-  {
-   "company": "JPMorgan Chase",
-   "location": "Mumbai, Maharashtra, India",
-   "title": "Associate - Business Management - Data Analytics & Transformation",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812261",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Application Developer-Google Cloud FullStack",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=151562",
-   "years": null
-  },
-  {
-   "company": "IBM",
-   "location": "Bangalore, IN",
-   "title": "Application Developer-Microsoft Dynamics 365 Finance & Operations",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=151335",
-   "years": null
-  },
-  {
-   "company": "BOSCH",
-   "location": "Kanchipuram, India",
-   "title": "Group Leader of  Technical Support and Services",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169502229",
-   "years": null
-  }
- ],
- "digest_at": 1798687946.2408242,
+ "digest": [],
+ "digest_at": 1798720349.9008749,
  "outbox": [],
  "profiles": {
   "A": {
