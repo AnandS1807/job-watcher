@@ -2347,7 +2347,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1987,
+   "fails": 1988,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9584,7 +9584,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1987,
+   "fails": 1988,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -14074,7 +14074,8 @@
     "744000169491009": "2026-12-31",
     "744000169491639": "2026-12-31",
     "744000169491679": "2026-12-31",
-    "744000169491729": "2026-12-31"
+    "744000169491729": "2026-12-31",
+    "744000169492999": "2026-12-31"
    },
    "started": "2026-12-03"
   },
@@ -31440,7 +31441,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1987,
+   "fails": 1988,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32896,8 +32897,7 @@
   },
   "https://jobs.lever.co/pattern": {
    "count": 77,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "03f7f302-c31f-460b-a09d-ed0847524b20": "2026-12-31",
     "048881c9-9b97-4f7d-9e57-566420851525": "2026-12-31",
@@ -33005,8 +33005,7 @@
   },
   "https://jobs.lever.co/paytm": {
    "count": 187,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "0110fe33-f00f-409b-bf8d-bd6486419077": "2026-12-31",
     "0196d8f3-c3dd-40a0-b2d2-ef364c727733": "2026-12-31",
@@ -35463,7 +35462,7 @@
    "started": "2026-12-11"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 121,
+   "count": 123,
    "fails": 0,
    "seen": {
     "6000000001292035": "2026-12-14",
@@ -35707,7 +35706,9 @@
     "6000000001676057": "2026-12-30",
     "6000000001676080": "2026-12-31",
     "6000000001676111": "2026-12-31",
-    "6000000001676469": "2026-12-31"
+    "6000000001676469": "2026-12-31",
+    "6000000001676492": "2026-12-31",
+    "6000000001676498": "2026-12-31"
    },
    "started": "2026-12-11"
   },
@@ -36285,7 +36286,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1987,
+   "fails": 1988,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -37407,7 +37408,7 @@
     "210810461": "2026-12-15",
     "210810463": "2026-12-09",
     "210810465": "2026-12-03",
-    "210810470": "2026-12-07",
+    "210810470": "2026-12-31",
     "210810487": "2026-12-07",
     "210810488": "2026-12-06",
     "210810489": "2026-12-16",
