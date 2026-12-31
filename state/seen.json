@@ -548,8 +548,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2054,8 +2054,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 85,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2026-12-31",
     "05306D3DE2": "2026-12-31",
@@ -2367,7 +2366,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 2046,
+   "fails": 2047,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9612,7 +9611,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 2046,
+   "fails": 2047,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -15479,7 +15478,7 @@
     "25020714": "2026-12-18",
     "25020715": "2026-12-18",
     "25020717": "2026-12-18",
-    "25020720": "2026-12-23",
+    "25020720": "2026-12-31",
     "25020729": "2026-12-18",
     "25020731": "2026-12-17",
     "25020734": "2026-12-31",
@@ -31502,7 +31501,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 2046,
+   "fails": 2047,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -36360,7 +36359,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 2046,
+   "fails": 2047,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -37085,6 +37084,7 @@
     "210801777": "2026-12-04",
     "210801874": "2026-12-16",
     "210801890": "2026-12-11",
+    "210801925": "2026-12-31",
     "210801968": "2026-12-16",
     "210801970": "2026-12-30",
     "210802036": "2026-12-07",
