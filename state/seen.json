@@ -2357,7 +2357,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 2020,
+   "fails": 2021,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9602,7 +9602,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 2020,
+   "fails": 2021,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -18357,7 +18357,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 285,
+   "count": 284,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-31",
@@ -31480,7 +31480,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 2020,
+   "fails": 2021,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -36334,8 +36334,8 @@
   },
   "https://jobs.zs.com/jobs": {
    "count": 50,
-   "error": "SSLError: HTTPSConnectionPool(host='jobs.zs.com', port=443): Max retries exceeded with url: /jobs (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIF",
-   "fails": 2020,
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://jobs.zs.com/jobs",
+   "fails": 2021,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -47293,6 +47293,7 @@
     "97558937984737990": "2026-12-14",
     "97559023884083910": "2026-12-08",
     "97596408353170118": "2026-12-15",
+    "97649840967557830": "2026-12-31",
     "97684604432851654": "2026-12-17",
     "97718998530958022": "2026-12-22",
     "97723052980085446": "2026-12-24",
@@ -48043,7 +48044,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=141955": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=141986": "2026-12-14",
     "https://careers.ibm.com/careers/JobDetail?jobId=141993": "2026-12-08",
-    "https://careers.ibm.com/careers/JobDetail?jobId=142013": "2026-12-29",
+    "https://careers.ibm.com/careers/JobDetail?jobId=142013": "2026-12-31",
     "https://careers.ibm.com/careers/JobDetail?jobId=142055": "2026-12-16",
     "https://careers.ibm.com/careers/JobDetail?jobId=142057": "2026-12-17",
     "https://careers.ibm.com/careers/JobDetail?jobId=142075": "2026-12-07",
@@ -49810,6 +49811,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150349": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150353": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150354": "2026-12-31",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150363": "2026-12-31",
     "https://careers.ibm.com/careers/JobDetail?jobId=150368": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150373": "2026-12-22",
     "https://careers.ibm.com/careers/JobDetail?jobId=150374": "2026-12-21",
