@@ -2356,7 +2356,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 2001,
+   "fails": 2002,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6517,7 +6517,7 @@
    "started": "2026-12-03"
   },
   "https://careers.honeywell.com/en/sites/Honeywell/jobs": {
-   "count": 25,
+   "count": 100,
    "fails": 0,
    "feed": "oracle:[\"ibqbjb.fa.ocs.oraclecloud.com\", \"CX_1\"]",
    "seen": {
@@ -9597,7 +9597,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 2001,
+   "fails": 2002,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -14098,7 +14098,8 @@
     "744000169497539": "2026-12-31",
     "744000169497929": "2026-12-31",
     "744000169498449": "2026-12-31",
-    "744000169498679": "2026-12-31"
+    "744000169498679": "2026-12-31",
+    "744000169499369": "2026-12-31"
    },
    "started": "2026-12-03"
   },
@@ -31466,7 +31467,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 2001,
+   "fails": 2002,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -36315,7 +36316,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 2001,
+   "fails": 2002,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -46388,6 +46389,7 @@
     "141492603370513094": "2026-12-23",
     "141493043218784966": "2026-12-04",
     "141503007542911686": "2026-12-07",
+    "141515956869309126": "2026-12-31",
     "141520797297451718": "2026-12-31",
     "141554418301444806": "2026-12-17",
     "141603209129927366": "2026-12-14",
@@ -49993,6 +49995,8 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=151271": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=151274": "2026-12-31",
     "https://careers.ibm.com/careers/JobDetail?jobId=151281": "2026-12-31",
+    "https://careers.ibm.com/careers/JobDetail?jobId=151286": "2026-12-31",
+    "https://careers.ibm.com/careers/JobDetail?jobId=151291": "2026-12-31",
     "https://careers.ibm.com/careers/JobDetail?jobId=151337": "2026-12-31",
     "https://careers.ibm.com/careers/JobDetail?jobId=151338": "2026-12-31",
     "https://careers.ibm.com/careers/JobDetail?jobId=151341": "2026-12-31",
@@ -50016,7 +50020,8 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=151489": "2026-12-31",
     "https://careers.ibm.com/careers/JobDetail?jobId=151511": "2026-12-30",
     "https://careers.ibm.com/careers/JobDetail?jobId=151518": "2026-12-31",
-    "https://careers.ibm.com/careers/JobDetail?jobId=151532": "2026-12-31"
+    "https://careers.ibm.com/careers/JobDetail?jobId=151532": "2026-12-31",
+    "https://careers.ibm.com/careers/JobDetail?jobId=151559": "2026-12-31"
    },
    "started": "2026-12-03"
   }
