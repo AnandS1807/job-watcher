@@ -540,8 +540,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2356,7 +2356,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1997,
+   "fails": 1998,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8662,8 +8662,8 @@
     "355197": "2026-12-31",
     "355198": "2026-12-31",
     "355201": "2026-12-31",
-    "355203": "2026-12-28",
-    "355208": "2026-12-28",
+    "355203": "2026-12-31",
+    "355208": "2026-12-31",
     "355217": "2026-12-24",
     "355219": "2026-12-28",
     "355225": "2026-12-24",
@@ -8718,8 +8718,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -9597,7 +9597,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1997,
+   "fails": 1998,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -15238,6 +15238,7 @@
     "25011773": "2026-12-31",
     "25011801": "2026-12-31",
     "25011895": "2026-12-31",
+    "25011985": "2026-12-31",
     "25012045": "2026-12-31",
     "25012436": "2026-12-31",
     "25012456": "2026-12-31",
@@ -31461,7 +31462,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1997,
+   "fails": 1998,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31737,7 +31738,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Static-Equipment-Engineer-Piping-and-Valves-KA-560066/1390917900/": "2026-12-04",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Static-Equipment-Engineer-Pressure-Vessel-and-Heat-Exchanger-KA-560066/1390917000/": "2026-12-04",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Supplier-Development-Manager-KA-560066/1387656900/": "2026-12-25",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Supply-Chain-Advanced-Analytics-Advisor-KA-560066/1387709400/": "2026-12-03",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Supply-Chain-Advanced-Analytics-Advisor-KA-560066/1387709400/": "2026-12-31",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Supply-Chain-Process-Advisor-KA-560066/1439394500/": "2026-12-13",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Sustainability-Reporting-Analyst-KA-560066/1451232200/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Sustainability-Reporting-Specialist-KA-560066/1451230900/": "2026-12-17",
@@ -32065,7 +32066,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Logistics-Advisor-Advanced-TX-77389/1458500900/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Logistics-Asset-Forward-Advisor-TX-77389/1450629600/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Market-Development-Manager-High-Performance-Polymers-&-Composites-TX-77389/1411706200/": "2026-12-08",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Market-Risk-Analyst-Crude-&-Freight-TX-77389/1384683000/": "2026-12-03",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Market-Risk-Analyst-Crude-&-Freight-TX-77389/1384683000/": "2026-12-31",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Market-Risk-Analyst-North-America-Crude-&-Freight-TX-77389/1379604100/": "2026-12-25",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Material-&-Catalyst-Testing-Technologist-TX-77389/1447961300/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Material-Synthesis-&-Characterization-Technologist-TX-77389/1449128100/": "2026-12-11",
@@ -32123,7 +32124,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Williston-Chemical-Technician-%28Bakken%29-ND-58801/1444724100/": "2026-12-28",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Williston-IC&E-Technician-%28Bakken%29-ND-58801/1444224800/": "2026-12-27",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Williston-Midstream-Operator-%28Bakken%29-ND-58801/1444231300/": "2026-12-27",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Zwijndrecht-E&I-Technician-Antwerp-Polymers-Plant-VAN-2070/1382250300/": "2026-12-03",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Zwijndrecht-E&I-Technician-Antwerp-Polymers-Plant-VAN-2070/1382250300/": "2026-12-31",
     "https://jobs.exxonmobil.com/Imperial/job/Calgary-Human-Resources-Labour-Advisor-Edmonton-AB-T2C-5N1/1448163700/": "2026-12-07",
     "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-ElectricianMillwright-Technician-%28Cold-Lake%2C-AB%29-AB-T0A-2E0/1456007300/": "2026-12-06",
     "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-Field-Operator-%284-Month-Student-Trainee%29-AB-T0A-2E0/1457918000/": "2026-12-14",
@@ -36308,7 +36309,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1997,
+   "fails": 1998,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
