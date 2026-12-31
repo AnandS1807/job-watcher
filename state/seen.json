@@ -548,8 +548,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2026-12-13",
     "1970393556654637": "2026-12-18",
@@ -2365,7 +2365,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 2029,
+   "fails": 2030,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8731,8 +8731,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -9610,7 +9610,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 2029,
+   "fails": 2030,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -31489,7 +31489,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 2029,
+   "fails": 2030,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -34546,7 +34546,8 @@
     "744000169429939": "2026-12-31",
     "744000169438984": "2026-12-31",
     "744000169494429": "2026-12-31",
-    "744000169508980": "2026-12-31"
+    "744000169508980": "2026-12-31",
+    "744000169518449": "2026-12-31"
    },
    "started": "2026-12-03"
   },
@@ -36345,7 +36346,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "HTTPError: 404 Client Error: Not Found for url: https://jobs.zs.com/jobs",
-   "fails": 2029,
+   "fails": 2030,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -38013,7 +38014,7 @@
     "210814830": "2026-12-14",
     "210814831": "2026-12-15",
     "210814835": "2026-12-15",
-    "210814852": "2026-12-30",
+    "210814852": "2026-12-31",
     "210814853": "2026-12-14",
     "210814854": "2026-12-15",
     "210814874": "2026-12-16",
@@ -38837,7 +38838,9 @@
     "210820564": "2026-12-31",
     "210820572": "2026-12-31",
     "210820585": "2026-12-31",
-    "210820619": "2026-12-31"
+    "210820619": "2026-12-31",
+    "210820630": "2026-12-31",
+    "210820631": "2026-12-31"
    },
    "started": "2026-12-03"
   },
@@ -45576,6 +45579,7 @@
     "111314476988277446": "2026-12-30",
     "111327464969380550": "2026-12-31",
     "111365501199753926": "2026-12-29",
+    "111371746082202310": "2026-12-31",
     "111386825712378566": "2026-12-10",
     "111403464415683270": "2026-12-04",
     "111420425241535174": "2026-12-21",
@@ -46365,6 +46369,7 @@
     "139128874175734470": "2026-12-28",
     "139135058928640710": "2026-12-24",
     "139145311015576262": "2026-12-31",
+    "139167400032379590": "2026-12-31",
     "139193680937263814": "2026-12-09",
     "139208369725416134": "2026-12-14",
     "139304040121934534": "2026-12-21",
@@ -50092,7 +50097,15 @@
    "started": "2026-12-03"
   }
  },
- "digest": [],
+ "digest": [
+  {
+   "company": "JPMorgan Chase",
+   "location": "Mumbai, Maharashtra, India",
+   "title": "India Branch - Regulatory Reporting Market Operations Analyst",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820630",
+   "years": 3
+  }
+ ],
  "digest_at": 1798720349.9008749,
  "outbox": [],
  "profiles": {
