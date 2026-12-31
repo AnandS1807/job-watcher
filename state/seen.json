@@ -2366,7 +2366,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 2044,
+   "fails": 2045,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9611,7 +9611,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 2044,
+   "fails": 2045,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -14125,7 +14125,8 @@
     "744000169518719": "2026-12-31",
     "744000169521689": "2026-12-31",
     "744000169521860": "2026-12-31",
-    "744000169528029": "2026-12-31"
+    "744000169528029": "2026-12-31",
+    "744000169529904": "2026-12-31"
    },
    "started": "2026-12-03"
   },
@@ -26868,7 +26869,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/robinhood": {
-   "count": 217,
+   "count": 216,
    "fails": 0,
    "seen": {
     "5616144": "2026-12-31",
@@ -31498,7 +31499,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 2044,
+   "fails": 2045,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -36355,7 +36356,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 2044,
+   "fails": 2045,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -38566,6 +38567,7 @@
     "210818849": "2026-12-28",
     "210818851": "2026-12-31",
     "210818852": "2026-12-31",
+    "210818861": "2026-12-31",
     "210818865": "2026-12-22",
     "210818873": "2026-12-28",
     "210818890": "2026-12-30",
@@ -44699,6 +44701,7 @@
     "10638149": "2026-12-31",
     "10638150": "2026-12-31",
     "10638164": "2026-12-30",
+    "10638167": "2026-12-31",
     "10638168": "2026-12-31",
     "10638169": "2026-12-31",
     "10638170": "2026-12-30",
