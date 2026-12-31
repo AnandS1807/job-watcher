@@ -2347,7 +2347,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 1983,
+   "fails": 1984,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -7186,6 +7186,7 @@
     "164099": "2026-12-31",
     "164100": "2026-12-31",
     "164115": "2026-12-22",
+    "164133": "2026-12-31",
     "164135": "2026-12-30",
     "164138": "2026-12-31",
     "164139": "2026-12-22",
@@ -7260,7 +7261,9 @@
     "164389": "2026-12-29",
     "164413": "2026-12-31",
     "164415": "2026-12-23",
+    "164418": "2026-12-31",
     "164419": "2026-12-31",
+    "164420": "2026-12-31",
     "164432": "2026-12-23",
     "164435": "2026-12-23",
     "164438": "2026-12-28",
@@ -8698,8 +8701,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -9577,7 +9580,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 1983,
+   "fails": 1984,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -14065,7 +14068,9 @@
     "744000169489560": "2026-12-31",
     "744000169490059": "2026-12-31",
     "744000169491009": "2026-12-31",
-    "744000169491639": "2026-12-31"
+    "744000169491639": "2026-12-31",
+    "744000169491679": "2026-12-31",
+    "744000169491729": "2026-12-31"
    },
    "started": "2026-12-03"
   },
@@ -31431,7 +31436,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 1983,
+   "fails": 1984,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -36273,7 +36278,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 1983,
+   "fails": 1984,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -47279,6 +47284,7 @@
    "seen": {
     "https://careers.ibm.com/careers/JobDetail?jobId=103465": "2026-12-04",
     "https://careers.ibm.com/careers/JobDetail?jobId=116130": "2026-12-14",
+    "https://careers.ibm.com/careers/JobDetail?jobId=117214": "2026-12-31",
     "https://careers.ibm.com/careers/JobDetail?jobId=120520": "2026-12-16",
     "https://careers.ibm.com/careers/JobDetail?jobId=120562": "2026-12-07",
     "https://careers.ibm.com/careers/JobDetail?jobId=121847": "2026-12-11",
@@ -49940,6 +49946,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=151271": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=151274": "2026-12-31",
     "https://careers.ibm.com/careers/JobDetail?jobId=151281": "2026-12-31",
+    "https://careers.ibm.com/careers/JobDetail?jobId=151338": "2026-12-31",
     "https://careers.ibm.com/careers/JobDetail?jobId=151341": "2026-12-31",
     "https://careers.ibm.com/careers/JobDetail?jobId=151349": "2026-12-29",
     "https://careers.ibm.com/careers/JobDetail?jobId=151385": "2026-12-31",
@@ -49948,6 +49955,8 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=151425": "2026-12-30",
     "https://careers.ibm.com/careers/JobDetail?jobId=151427": "2026-12-31",
     "https://careers.ibm.com/careers/JobDetail?jobId=151428": "2026-12-31",
+    "https://careers.ibm.com/careers/JobDetail?jobId=151443": "2026-12-31",
+    "https://careers.ibm.com/careers/JobDetail?jobId=151444": "2026-12-31",
     "https://careers.ibm.com/careers/JobDetail?jobId=151449": "2026-12-31",
     "https://careers.ibm.com/careers/JobDetail?jobId=151450": "2026-12-31",
     "https://careers.ibm.com/careers/JobDetail?jobId=151454": "2026-12-31",
@@ -49969,6 +49978,13 @@
    "title": "Operations Automation Analyst",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816199",
    "years": 3
+  },
+  {
+   "company": "IBM",
+   "location": "GURGAON, IN",
+   "title": "Application Developer-Microsoft Power Platform",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=151338",
+   "years": null
   }
  ],
  "digest_at": 1798687946.2408242,
