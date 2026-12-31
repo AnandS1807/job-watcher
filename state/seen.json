@@ -2356,7 +2356,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 2000,
+   "fails": 2001,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -6517,7 +6517,7 @@
    "started": "2026-12-03"
   },
   "https://careers.honeywell.com/en/sites/Honeywell/jobs": {
-   "count": 100,
+   "count": 25,
    "fails": 0,
    "feed": "oracle:[\"ibqbjb.fa.ocs.oraclecloud.com\", \"CX_1\"]",
    "seen": {
@@ -9597,7 +9597,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 2000,
+   "fails": 2001,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -14096,7 +14096,9 @@
     "744000169494879": "2026-12-31",
     "744000169496229": "2026-12-31",
     "744000169497539": "2026-12-31",
-    "744000169497929": "2026-12-31"
+    "744000169497929": "2026-12-31",
+    "744000169498449": "2026-12-31",
+    "744000169498679": "2026-12-31"
    },
    "started": "2026-12-03"
   },
@@ -26547,7 +26549,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited": {
-   "count": 18,
+   "count": 17,
    "fails": 0,
    "seen": {
     "4694507005": "2026-12-31",
@@ -31464,7 +31466,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 2000,
+   "fails": 2001,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -36313,7 +36315,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 2000,
+   "fails": 2001,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -37599,6 +37601,7 @@
     "210812252": "2026-12-16",
     "210812256": "2026-12-03",
     "210812257": "2026-12-08",
+    "210812261": "2026-12-31",
     "210812266": "2026-12-14",
     "210812267": "2026-12-11",
     "210812270": "2026-12-28",
@@ -38756,6 +38759,7 @@
     "210820259": "2026-12-30",
     "210820264": "2026-12-30",
     "210820267": "2026-12-31",
+    "210820270": "2026-12-31",
     "210820275": "2026-12-31",
     "210820277": "2026-12-30",
     "210820279": "2026-12-31",
@@ -50052,6 +50056,13 @@
    "title": "Software Engineer III - Java, Kafka",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812635",
    "years": 3
+  },
+  {
+   "company": "JPMorgan Chase",
+   "location": "Mumbai, Maharashtra, India",
+   "title": "Associate - Business Management - Data Analytics & Transformation",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812261",
+   "years": null
   }
  ],
  "digest_at": 1798687946.2408242,
