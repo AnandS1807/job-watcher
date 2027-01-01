@@ -2059,7 +2059,8 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 85,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
+   "fails": 1,
    "seen": {
     "040BAFB8BE": "2027-01-01",
     "05306D3DE2": "2027-01-01",
@@ -2371,7 +2372,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 2150,
+   "fails": 2151,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9677,7 +9678,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 2150,
+   "fails": 2151,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -31590,7 +31591,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 2150,
+   "fails": 2151,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -36455,7 +36456,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 2150,
+   "fails": 2151,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -48924,6 +48925,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=146495": "2026-12-03",
     "https://careers.ibm.com/careers/JobDetail?jobId=146503": "2026-12-09",
     "https://careers.ibm.com/careers/JobDetail?jobId=146506": "2026-12-15",
+    "https://careers.ibm.com/careers/JobDetail?jobId=146508": "2027-01-01",
     "https://careers.ibm.com/careers/JobDetail?jobId=146511": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=146530": "2026-12-15",
     "https://careers.ibm.com/careers/JobDetail?jobId=146540": "2026-12-15",
@@ -49948,6 +49950,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150030": "2026-12-19",
     "https://careers.ibm.com/careers/JobDetail?jobId=150035": "2026-12-18",
     "https://careers.ibm.com/careers/JobDetail?jobId=150036": "2026-12-31",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150037": "2027-01-01",
     "https://careers.ibm.com/careers/JobDetail?jobId=150038": "2026-12-28",
     "https://careers.ibm.com/careers/JobDetail?jobId=150040": "2026-12-28",
     "https://careers.ibm.com/careers/JobDetail?jobId=150045": "2026-12-23",
@@ -50055,6 +50058,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150378": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150379": "2027-01-01",
     "https://careers.ibm.com/careers/JobDetail?jobId=150393": "2026-12-21",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150396": "2027-01-01",
     "https://careers.ibm.com/careers/JobDetail?jobId=150398": "2027-01-01",
     "https://careers.ibm.com/careers/JobDetail?jobId=150401": "2027-01-01",
     "https://careers.ibm.com/careers/JobDetail?jobId=150402": "2026-12-31",
@@ -50355,6 +50359,13 @@
    "location": "AHMEDABAD, IN",
    "title": "Application Developer-SAP ABAP HANA",
    "url": "https://careers.ibm.com/careers/JobDetail?jobId=150366",
+   "years": null
+  },
+  {
+   "company": "IBM",
+   "location": "MUMBAI, IN",
+   "title": "Application Developer-Experience Front End",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=146508",
    "years": null
   }
  ],
