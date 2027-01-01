@@ -548,8 +548,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2027-01-01",
     "1970393556654637": "2026-12-18",
@@ -2371,7 +2371,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 2176,
+   "fails": 2177,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9677,7 +9677,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 2176,
+   "fails": 2177,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -31590,7 +31590,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 2176,
+   "fails": 2177,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -36455,7 +36455,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 2176,
+   "fails": 2177,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -45017,6 +45017,7 @@
     "10640162": "2027-01-01",
     "10640167": "2027-01-01",
     "10640180": "2027-01-01",
+    "10640210": "2027-01-01",
     "10640223": "2027-01-01",
     "10640236": "2027-01-01",
     "10640237": "2027-01-01",
@@ -45057,6 +45058,25 @@
     "10640496": "2027-01-01",
     "10640497": "2027-01-01",
     "10640498": "2027-01-01",
+    "10640499": "2027-01-01",
+    "10640500": "2027-01-01",
+    "10640501": "2027-01-01",
+    "10640502": "2027-01-01",
+    "10640503": "2027-01-01",
+    "10640504": "2027-01-01",
+    "10640505": "2027-01-01",
+    "10640506": "2027-01-01",
+    "10640507": "2027-01-01",
+    "10640508": "2027-01-01",
+    "10640509": "2027-01-01",
+    "10640510": "2027-01-01",
+    "10640511": "2027-01-01",
+    "10640512": "2027-01-01",
+    "10640513": "2027-01-01",
+    "10640514": "2027-01-01",
+    "10640515": "2027-01-01",
+    "10640516": "2027-01-01",
+    "10640517": "2027-01-01",
     "SF260126689": "2026-12-03",
     "SF260126881": "2026-12-15",
     "SF260126882": "2026-12-15",
