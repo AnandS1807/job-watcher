@@ -548,8 +548,8 @@
   },
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556639567": "2027-01-01",
     "1970393556654637": "2026-12-18",
@@ -2371,7 +2371,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 2145,
+   "fails": 2146,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8794,8 +8794,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -9677,7 +9677,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 2145,
+   "fails": 2146,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -26958,7 +26958,7 @@
    "started": "2026-12-03"
   },
   "https://job-boards.greenhouse.io/robinhood": {
-   "count": 214,
+   "count": 199,
    "fails": 0,
    "seen": {
     "5616144": "2027-01-01",
@@ -31590,7 +31590,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 2145,
+   "fails": 2146,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31721,10 +31721,10 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Advanced-Data-Scientist-KA-560066/1379967700/": "2026-12-31",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Advanced-Mechanical-Integrity-Engineer-KA-560066/1388458500/": "2026-12-26",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Analytics-Advisor-KA-560066/1387599600/": "2026-12-18",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Analyzer-Engineer-KA-560066/1390915400/": "2026-12-05",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Analyzer-Engineer-KA-560066/1390915400/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Application-Support-Engineer-OR-Platform-Administration-Engineer%28SQL%2CERStudio-&-Azure%29-KA-560066/1424065400/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Artificial-Intelligence-Scientist-KA-560066/1435637000/": "2026-12-31",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Bangalore-Career-Fair-21&22-November-Business-Compliance-Advisor-KA-560066/1380528300/": "2026-12-05",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Bangalore-Career-Fair-21&22-November-Business-Compliance-Advisor-KA-560066/1380528300/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Bangalore-Career-Fair-21&22-November-Product-Sustainability-&-Regulatory-Affairs-Operations-Advisor-KA-560066/1442155000/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Bangalore-Career-Fair-21st-&-22nd-Nov-Construction-Lead-Engineer-KA-560066/1443045300/": "2026-12-21",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Bangalore-Career-Fair-22nd-&-23rd-Nov-26-System-Completion-Engineer-KA-560066/1439881100/": "2026-12-15",
@@ -31820,7 +31820,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Process-Design-Engineer-Advanced-KA-560066/1460210700/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Process-Design-Engineer-KA-560066/1379356800/": "2026-12-21",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Process-Safety-Engineer-KA-560066/1451243900/": "2026-12-17",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Product-Development-Advisor-Finished-Lubricants-Technology-KA-560066/1390939900/": "2026-12-05",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Product-Development-Advisor-Finished-Lubricants-Technology-KA-560066/1390939900/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Product-Lifecycle-Manager-KA-560066/1402335200/": "2026-12-23",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Product-Performance-Advisor-KA-560066/1390945900/": "2026-12-05",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Production-Engineer-Oil-&-Gas-KA-560066/1454273000/": "2027-01-01",
@@ -31874,7 +31874,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Tax-Analyst-KA-560066/1456280300/": "2026-12-10",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Tax-Supervisor-KA-560066/1456277800/": "2026-12-10",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Technical-Buyer-KA-560066/1459093600/": "2026-12-17",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Technology-Solutions-Professional-Finished-Lubricants-KA-560066/1390943500/": "2026-12-04",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Technology-Solutions-Professional-Finished-Lubricants-KA-560066/1390943500/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Terms-and-Conditions-Advisor-KA-560066/1405713400/": "2026-12-29",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Treasury-Cash-Management-Analyst-EAME-KA-560066/1401541600/": "2026-12-13",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Venture-Planning-Advisor-KA-560066/1404076500/": "2026-12-23",
@@ -32287,7 +32287,7 @@
     "https://jobs.exxonmobil.com/job/London-Market-Risk-Supervisor-EAME-Crude-&-Freight-LND/1379611300/": "2026-12-26",
     "https://jobs.exxonmobil.com/job/London-Senior-EAME-Gasoline-Trader-LND/1451616100/": "2026-12-18",
     "https://jobs.exxonmobil.com/job/London-Trading-Market-Risk-Advisor-EAME-Freight-LND/1381218700/": "2027-01-01",
-    "https://jobs.exxonmobil.com/job/London-Trading-Market-Risk-Advisor-EMEA-Gas-LND/1382451200/": "2026-12-05",
+    "https://jobs.exxonmobil.com/job/London-Trading-Market-Risk-Advisor-EMEA-Gas-LND/1382451200/": "2027-01-01",
     "https://jobs.exxonmobil.com/job/London-Trading-Market-Risk-Advisor-EMEA-Power-LND/1382452200/": "2026-12-05",
     "https://jobs.exxonmobil.com/job/Rotterdam-Blending-Process-Operator-ZH-3196-KC/1383271700/": "2026-12-25"
    },
@@ -36455,7 +36455,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 2145,
+   "fails": 2146,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
