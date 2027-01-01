@@ -2059,8 +2059,7 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 85,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
-   "fails": 1,
+   "fails": 0,
    "seen": {
     "040BAFB8BE": "2027-01-01",
     "05306D3DE2": "2027-01-01",
@@ -2372,7 +2371,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 2151,
+   "fails": 2152,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -9678,7 +9677,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 2151,
+   "fails": 2152,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -31591,7 +31590,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 2151,
+   "fails": 2152,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -32726,7 +32725,8 @@
   },
   "https://jobs.lever.co/palantir": {
    "count": 315,
-   "fails": 0,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
+   "fails": 1,
    "seen": {
     "00c2c97b-8514-4617-9883-e53e486b6dcd": "2027-01-01",
     "0492e9c4-9ba9-4da0-896f-75be5151bae9": "2027-01-01",
@@ -36456,7 +36456,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 2151,
+   "fails": 2152,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
@@ -38057,7 +38057,7 @@
     "210814307": "2026-12-31",
     "210814311": "2027-01-01",
     "210814312": "2026-12-07",
-    "210814313": "2026-12-23",
+    "210814313": "2027-01-01",
     "210814320": "2026-12-10",
     "210814322": "2026-12-14",
     "210814328": "2026-12-14",
