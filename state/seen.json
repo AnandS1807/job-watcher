@@ -2059,7 +2059,8 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 85,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
+   "fails": 1,
    "seen": {
     "040BAFB8BE": "2027-01-02",
     "05306D3DE2": "2027-01-02",
@@ -2371,7 +2372,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 2258,
+   "fails": 2259,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -4698,6 +4699,7 @@
     "https://careers.ey.com/ey/job/Colombo-Senior-Consultant-Project-ManagerPMO/1443065433/": "2026-12-05",
     "https://careers.ey.com/ey/job/Colombo-Senior-Consultant_DevSecOps/1458347633/": "2026-12-17",
     "https://careers.ey.com/ey/job/Consultant%28e%29-Senior-en-Capital-Humain-HF/1449818033/": "2026-12-19",
+    "https://careers.ey.com/ey/job/Copenhagen-AI-led-Finance-Operations-%28FinOps%29-Transformation-Lead-Business-Consulting-Finance-Copenhagen-2100/1463314333/": "2027-01-02",
     "https://careers.ey.com/ey/job/Copenhagen-Finance-Transformation-Manager-R2R-&-P2P-Business-Consulting-Finance-Copenhagen-2100/1463335933/": "2027-01-02",
     "https://careers.ey.com/ey/job/Copenhagen-Transformation-Lead-Business-Consulting-Finance-Copenhagen-2100/1463171733/": "2027-01-01",
     "https://careers.ey.com/ey/job/Cork-Payroll-Senior-Manager-Cork-%28Tax%29/1400901933/": "2026-12-24",
@@ -5151,6 +5153,7 @@
     "https://careers.ey.com/ey/job/Katowice-Junior-Consultant-in-Project-Management-with-French-in-Katowice-%C5%9Al%C4%85s-40-202/1462949433/": "2027-01-02",
     "https://careers.ey.com/ey/job/Katowice-Junior-Financial-Crime-Risk-Associate-%C5%9Al%C4%85s-40-202/1452181433/": "2026-12-26",
     "https://careers.ey.com/ey/job/Katowice-Junior-Professionals-with-French-%C5%9Al%C4%85s-40-202/1407409933/": "2026-12-16",
+    "https://careers.ey.com/ey/job/Katowice-Junior-Risk-Associate-with-English-%C5%9Al%C4%85s-40-202/1463558133/": "2027-01-02",
     "https://careers.ey.com/ey/job/Katowice-Lead-Data-&-AI-Solutions-Architect-Government-&-Infrastructure-%C5%9Al%C4%85s-40-202/1455654933/": "2026-12-08",
     "https://careers.ey.com/ey/job/Katowice-MS-DYNAMICS-365-multiple-opportunities-%28CRM%2C-F&O%2C-BC%29-%C5%9Al%C4%85s-40-202/1462619133/": "2027-01-01",
     "https://careers.ey.com/ey/job/Katowice-Manager-SAP-Production-Planning-%C5%9Al%C4%85s-40-202/1447700733/": "2026-12-12",
@@ -9801,7 +9804,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 2258,
+   "fails": 2259,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -31716,7 +31719,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 2258,
+   "fails": 2259,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -36585,7 +36588,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 2258,
+   "fails": 2259,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
