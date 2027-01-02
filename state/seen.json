@@ -2059,7 +2059,8 @@
   },
   "https://apply.workable.com/innovaccer-analytics/": {
    "count": 85,
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/innovaccer-analytics/jobs",
+   "fails": 1,
    "seen": {
     "040BAFB8BE": "2027-01-02",
     "05306D3DE2": "2027-01-02",
@@ -2371,7 +2372,7 @@
   "https://careers.amd.com/careers-home/jobs": {
    "count": 50,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 2292,
+   "fails": 2293,
    "seen": {
     "100482": "2026-12-03",
     "100485": "2026-12-03",
@@ -8920,8 +8921,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446702813023": "2026-12-17",
     "446704787413": "2026-12-03",
@@ -9803,7 +9804,7 @@
   "https://careers.se.com/jobs": {
    "count": 50,
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 2292,
+   "fails": 2293,
    "seen": {
     "102906": "2026-12-09",
     "104243": "2026-12-07",
@@ -31719,7 +31720,7 @@
   "https://jobs.booking.com": {
    "count": 50,
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 2292,
+   "fails": 2293,
    "seen": {
     "13208": "2026-12-17",
     "13402": "2026-12-17",
@@ -31924,6 +31925,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Maintenance-Engineer-CMMS-KA-560066/1450825000/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Maintenance-Engineer-KA-560066/1450827100/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Market-Insights-Lead-KA-560066/1412268400/": "2026-12-28",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Materials-Engineer-Advanced-Refractory-Engineer-KA-560066/1455873500/": "2027-01-02",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Materials-Engineer-Advanced-Welding-Engineer-Advanced-Welding-Engineer-KA-560066/1456339000/": "2026-12-10",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Mechanical-Integrity-&-Heat-Transfer-Supervisor-KA-560066/1459449700/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Mechanical-Integrity-Engineer-KA-560066/1388456800/": "2026-12-26",
@@ -31967,7 +31969,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Reliability-Engineer-KA-560066/1459230300/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Reservoir-Engineer-KA-560066/1453687700/": "2026-12-26",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Reservoir-Engineer-Technology-Development-KA-560066/1428059200/": "2026-12-08",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Reservoir-Engineer-Technology-Development-KA-560066/1455875900/": "2026-12-06",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Reservoir-Engineer-Technology-Development-KA-560066/1455875900/": "2027-01-02",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-SAP-Software-Developer-Associate-KA-560066/1459523800/": "2026-12-18",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-SC-Bulk-Marine-Analyst-KA-560066/1458237900/": "2026-12-16",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-SC-Business-Intelligence-Analyst-KA-560066/1456268800/": "2026-12-10",
@@ -32040,6 +32042,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Sr_-Customer-&-Application-Development-Engineer-Pultruded-Composites-TX-77520/1436036100/": "2026-12-30",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Turnaround-First-Line-Supervisor-TX-77520/1461060800/": "2026-12-25",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Venture-Planning-Advisor-TX-77520/1455324600/": "2027-01-01",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Beaumont-Chemical-Composition-PhD-Chemist-TX-77701/1456104800/": "2027-01-02",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Beaumont-Chemical-Composition-Technician-TX-77701/1456104800/": "2026-12-06",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Beaumont-Economic-Optimization-Coordinator-TX-77701/1433495500/": "2026-12-08",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Beaumont-Electrical-Engineer-TX-77701/1450538800/": "2026-12-15",
@@ -32153,7 +32156,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Offsites-&-Utilities-Engineer-Fede-50088/1415572700/": "2026-12-29",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Olefins-Process-Engineer-Fede-50088/1381211500/": "2026-12-31",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Operations-Research-Engineer-Fede-50088/1457078200/": "2026-12-12",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Polymer-Account-Manager-Fede-50088/1448115100/": "2026-12-07",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Polymer-Account-Manager-Fede-50088/1448115100/": "2027-01-02",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Process-Engineer-%28Project-Development%29-Fede-50088/1385209400/": "2026-12-15",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Process-Safety-Engineer-Fede-50088/1381205200/": "2026-12-11",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-Production-Engineering-Engineer-Fede-50088/1412290500/": "2026-12-18",
@@ -32207,8 +32210,8 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Midland-Portfolio-Project-Management-Engineer-TX-79711/1459491100/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Polymers-Advanced-MFG-Process-Engineer/1384452700/": "2026-12-19",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Port-Allen-Laboratory-Technician-%28Port-Allen%2C-LA%29-LA-70767/1456939100/": "2026-12-11",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Port-Allen-Project-Management-Engineer-LA-70767/1456108300/": "2026-12-06",
-    "https://jobs.exxonmobil.com/ExxonMobil/job/Port-Allen-Reliability-Engineer-LA-70767/1456063100/": "2026-12-06",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Port-Allen-Project-Management-Engineer-LA-70767/1456108300/": "2027-01-02",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Port-Allen-Reliability-Engineer-LA-70767/1456063100/": "2027-01-02",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Praha-Finished-Lubricants-Technology-Solution-Professional-Prah-13000/1406220500/": "2026-12-07",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Praha-Fuels-Products-Technologist-Prah-13000/1450828500/": "2026-12-17",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Praha-Heavy-Duty-Engine-Reliability-&-Biodiesel-Technology-Intern-Prague-Prah-13000/1459929400/": "2026-12-21",
@@ -32390,7 +32393,7 @@
     "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-Indigenous-Internship-Program-Temporary-%28Cold-Lake%2C-AB%29-AB-T0A-2E0/1455248800/": "2027-01-01",
     "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-Operations-Advisor-AB-T0A-2E0/1460056200/": "2026-12-21",
     "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-Plant-Operator-%28Cold-Lake%2C-AB%29-AB-T0A-2E0/1459694300/": "2026-12-18",
-    "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-Plant-Operator-Student-%28Cold-Lake%2C-AB%29-AB-T0A-2E0/1456124900/": "2026-12-06",
+    "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-Plant-Operator-Student-%28Cold-Lake%2C-AB%29-AB-T0A-2E0/1456124900/": "2027-01-02",
     "https://jobs.exxonmobil.com/Imperial/job/Edmonton-Business-Planning-and-Performance-Advisor-AB-T6B-2T4/1415444500/": "2026-12-12",
     "https://jobs.exxonmobil.com/Imperial/job/Edmonton-Environmental-&-Regulatory-Advisor-Midstream-%28E&R-Advisor%29-AB-T6B-2T4/1459329700/": "2026-12-17",
     "https://jobs.exxonmobil.com/Imperial/job/Edmonton-ExtractionTailings-Area-Engineer-Kearl-AB-T6B-2T4/1460513400/": "2026-12-24",
@@ -36589,7 +36592,7 @@
   "https://jobs.zs.com/jobs": {
    "count": 50,
    "error": "shows 0 jobs now, it had 50 before. The site may have changed",
-   "fails": 2292,
+   "fails": 2293,
    "seen": {
     "23338": "2026-12-16",
     "23841": "2026-12-17",
